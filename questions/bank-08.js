@@ -1420,5 +1420,646 @@ window.ORIGINAL_QUESTIONS.push(
   ['Smell is carried by the facial nerve', 'Smell is carried by CN I.']
  ], a:0,
  k:'Smell: CN I through cribriform plate → olfactory bulb → piriform cortex, no thalamic relay; anosmia after anterior skull base fracture. Taste: VII, IX, X → solitary nucleus → VPM.'
+},
+{
+ id:'ne92', s:'Neurology', d:'Pathology',
+ q:'A 27-year-old woman has had recurrent throbbing headaches on one side of her head since her teens, lasting 12–24 hours, with nausea and sensitivity to light and sound. She prefers to lie in a dark room. Some attacks start with 20 minutes of zigzag flashing lights spreading across her vision. They often occur around her menstrual period. Neurologic exam between attacks is normal.',
+ ask:'Which mechanism is most closely linked to the headache pain in this condition?',
+ c:[
+  ['Compression of the trigeminal nerve root by a vessel', 'This causes trigeminal neuralgia.'],
+  ['Hypothalamic activation causing short, repeated attacks around the eye', 'This describes cluster headache.'],
+  ['Inflammation of the temporal artery', 'This is giant cell arteritis in older adults.'],
+  ['Activation of the trigeminovascular system with release of CGRP and substance P causing meningeal vasodilation and inflammation', 'Correct. Migraine involves activation of trigeminal nerve fibers around meningeal vessels, releasing calcitonin gene-related peptide (CGRP) and substance P, which cause vasodilation and neurogenic inflammation. Aura is thought to result from cortical spreading depression. Acute treatment: NSAIDs, triptans (5-HT1B/1D agonists), gepants (CGRP receptor blockers). Prevention: β-blockers, topiramate, amitriptyline, CGRP monoclonal antibodies. Estrogen-containing contraceptives are avoided in migraine with aura because of stroke risk.'],
+  ['Raised intracranial pressure from a mass', 'Her exam is normal and headaches are long-standing.'],
+  ['Sustained contraction of scalp muscles', 'This was the old explanation for tension headache.']
+ ], a:3,
+ k:'Migraine: trigeminovascular activation, CGRP/substance P; aura = cortical spreading depression; triptans, gepants, NSAIDs; prevention β-blockers, topiramate, amitriptyline, anti-CGRP; avoid estrogen with aura.'
+},
+{
+ id:'ne93', s:'Neurology', d:'Immunology',
+ q:'A 24-year-old woman is brought in after 2 weeks of new anxiety, insomnia, hallucinations and bizarre behavior. Yesterday she had a seizure. Today she has repetitive mouth and limb movements, fluctuating consciousness, a fast heart rate and swings in blood pressure. She had a mild flu-like illness a week before the symptoms began. CSF shows mild lymphocytic pleocytosis. Pelvic MRI shows a mass in the right ovary with fat and calcifications.',
+ labs:[['CSF WBC','28/mm³ (lymphocytes)'],['CSF antibodies','Positive for anti-NMDA receptor (GluN1)'],['HSV PCR','Negative']],
+ ask:'Which treatment approach is most appropriate?',
+ c:[
+  ['Give IV acyclovir alone for HSV encephalitis', 'HSV PCR is negative and NMDA antibodies are positive.'],
+  ['Remove the ovarian tumor and give immunotherapy (steroids, IVIG or plasma exchange)', 'Correct. Anti-NMDA receptor encephalitis is an autoimmune encephalitis, often in young women, frequently linked to ovarian teratomas that contain neural tissue expressing NMDA receptors. It causes psychiatric symptoms, seizures, dyskinesias (especially orofacial), decreased consciousness and autonomic instability. Antibodies against the GluN1 subunit cause receptor internalization. Tumor removal plus first-line immunotherapy (steroids, IVIG, plasma exchange), then rituximab if needed, leads to recovery in most patients.'],
+  ['Begin electroconvulsive therapy', 'This is not first-line treatment.'],
+  ['Observe because it will resolve without treatment', 'Early treatment improves outcomes.'],
+  ['Start chemotherapy for metastatic cancer', 'The teratoma is usually benign and treated surgically.'],
+  ['Start antipsychotics alone for a new psychotic disorder', 'This misses the autoimmune cause; antipsychotics may worsen symptoms.']
+ ], a:1,
+ k:'Anti-NMDA receptor encephalitis: young women, ovarian teratoma; psychiatric symptoms, seizures, orofacial dyskinesias, autonomic instability; remove tumor + steroids/IVIG/PLEX ± rituximab.'
+},
+{
+ id:'ne94', s:'Neurology', d:'Microbiology',
+ q:'A 10-month-old boy from a family that declined all childhood vaccines has fever, irritability, vomiting and a bulging fontanelle. CSF analysis is shown. Gram stain shows small, pleomorphic gram-negative coccobacilli. The organism grows on chocolate agar but on blood agar only near a streak of Staphylococcus aureus.',
+ labs:[['CSF WBC','2,400/mm³ (90% neutrophils)'],['CSF glucose','18 mg/dL'],['CSF protein','220 mg/dL']],
+ ask:'Which virulence factor of this organism is the target of the vaccine he did not receive?',
+ c:[
+  ['IgA protease', 'This aids colonization but is not in the vaccine.'],
+  ['A polyribosylribitol phosphate (PRP) polysaccharide capsule, conjugated to a protein in the vaccine', 'Correct. Haemophilus influenzae type b causes meningitis, epiglottitis, septic arthritis and pneumonia in unvaccinated children. It needs factors X (hemin) and V (NAD+) to grow; on blood agar it grows only near S. aureus, which releases NAD+ and lyses red cells (satellite growth). Its type b PRP capsule blocks phagocytosis. The Hib vaccine conjugates PRP to a protein to produce a T cell-dependent response in infants. Treat with ceftriaxone; dexamethasone reduces hearing loss.'],
+  ['M protein that resists phagocytosis', 'This is a group A strep factor.'],
+  ['Pili that undergo antigenic variation', 'This is a Neisseria gonorrhoeae feature.'],
+  ['Lipooligosaccharide endotoxin', 'This is a virulence factor, but not the vaccine target.'],
+  ['A toxin that inhibits protein synthesis', 'This describes diphtheria toxin.']
+ ], a:1,
+ k:'H. influenzae type b: PRP capsule (conjugate vaccine), needs factors X and V (satellite growth near S. aureus); meningitis, epiglottitis in unvaccinated; ceftriaxone + dexamethasone.'
+},
+{
+ id:'ne95', s:'Neurology', d:'Pathology',
+ q:'A 35-year-old man who smokes has had attacks of severe, stabbing pain behind his right eye almost every night for 3 weeks, usually starting about 1–2 hours after he falls asleep. Each attack lasts 45 minutes. During attacks his right eye tears and turns red, his right nostril runs, his right eyelid droops, and he paces the room. He had a similar 6-week period last year at the same time of year.',
+ ask:'Which treatment is most effective for stopping an individual attack?',
+ c:[
+  ['Oral acetaminophen', 'This is too slow and weak for cluster attacks.'],
+  ['Opioids', 'Opioids are not effective and are not recommended.'],
+  ['Breathing 100% oxygen through a face mask, or a subcutaneous triptan', 'Correct. Cluster headache is more common in men and smokers: severe unilateral orbital or temporal pain lasting 15–180 minutes, often at the same time of day, occurring in clusters of weeks to months, with ipsilateral autonomic signs (tearing, redness, rhinorrhea, ptosis, miosis) and restlessness. The hypothalamus is thought to drive the timing. Acute treatment: high-flow oxygen or subcutaneous sumatriptan. Prevention: verapamil (first line) plus short steroid bridges.'],
+  ['Indomethacin', 'This treats paroxysmal hemicrania, which has shorter, more frequent attacks.'],
+  ['Lying still in a dark, quiet room', 'This helps migraine; cluster patients are restless.'],
+  ['Carbamazepine', 'This treats trigeminal neuralgia.']
+ ], a:2,
+ k:'Cluster headache: men, smokers; unilateral orbital pain 15–180 min, nightly clusters, ipsilateral tearing/rhinorrhea/Horner, restlessness; acute 100% O2 or SC sumatriptan; prevent with verapamil.'
+},
+{
+ id:'ne96', s:'Neurology', d:'Anatomy',
+ q:'Two patients have cerebellar lesions. Patient A, a 52-year-old man with long-term heavy alcohol use, has a wide-based, staggering gait and falls when standing with feet together, but his finger-to-nose testing and arm movements are normal. Patient B, a 60-year-old woman with a stroke, has intention tremor and overshooting (dysmetria) when reaching with her left arm and falls toward the left.',
+ ask:'Which statement best localizes the lesions?',
+ c:[
+  ['Patient B has a right cerebellar hemisphere lesion', 'Cerebellar hemisphere lesions cause ipsilateral signs.'],
+  ['Patient A has a hemisphere lesion; Patient B has a vermis lesion', 'The localizations are reversed.'],
+  ['Patient A has a midline (vermis) lesion causing truncal ataxia; Patient B has a left cerebellar hemisphere lesion causing ipsilateral limb ataxia', 'Correct. The vermis (midline) controls axial and truncal muscles; lesions (e.g., alcohol-related anterior vermis degeneration) cause truncal ataxia and wide-based gait with relatively spared limbs. The cerebellar hemispheres control coordination of the limbs on the same side; lesions cause ipsilateral dysmetria, intention tremor and dysdiadochokinesia, with falls toward the side of the lesion. Cerebellar output crosses twice, so effects are ipsilateral.'],
+  ['Patient B has a lesion of the left motor cortex', 'This would cause right-sided weakness.'],
+  ['Patient A has a basal ganglia lesion', 'Basal ganglia lesions cause rigidity or abnormal movements.'],
+  ['Both patients have lesions in the dorsal columns', 'Dorsal column lesions cause sensory ataxia without intention tremor.']
+ ], a:2,
+ k:'Cerebellar vermis → truncal ataxia, wide-based gait (alcohol); hemisphere → ipsilateral limb dysmetria, intention tremor, dysdiadochokinesia, fall toward lesion.'
+},
+{
+ id:'ne97', s:'Neurology', d:'Physiology',
+ q:'A 74-year-old man has had worsening walking for a year. His wife says he walks with short, shuffling, wide-based steps as if his feet are stuck to the floor. Over the past 6 months he has had urinary urgency with accidents and has become forgetful and slow to respond. He has no tremor. MRI shows enlarged ventricles out of proportion to cortical atrophy. Lumbar puncture shows a normal opening pressure. After removal of 40 mL of CSF, his walking improves noticeably over the next day.',
+ ask:'Which statement best describes this condition?',
+ c:[
+  ['It is normal pressure hydrocephalus, in which ventricular enlargement stretches periventricular fibers and can improve with CSF shunting', 'Correct. Normal pressure hydrocephalus is a communicating hydrocephalus in older adults, likely from reduced CSF absorption at the arachnoid granulations. Classic triad: magnetic gait ("wobbly"), urinary incontinence ("wet") and cognitive decline ("wacky"). Opening pressure is normal or intermittently high. Ventricular enlargement stretches periventricular corona radiata fibers serving the legs and bladder. Improvement after a large-volume tap predicts benefit from a ventriculoperitoneal shunt.'],
+  ['It is Alzheimer disease with ex vacuo ventricular enlargement', 'Ventricles are enlarged out of proportion to atrophy, and gait improves after tapping.'],
+  ['It is idiopathic intracranial hypertension', 'This occurs in young women with high pressure and papilledema.'],
+  ['It is vascular dementia with no specific treatment', 'The tap response suggests a treatable cause.'],
+  ['It is obstructive hydrocephalus from a tumor', 'Opening pressure is normal and no mass is seen.'],
+  ['It is Parkinson disease', 'He has no tremor, and improvement after CSF removal points to NPH.']
+ ], a:0,
+ k:'NPH: wet, wobbly, wacky (incontinence, magnetic gait, dementia); enlarged ventricles, normal opening pressure; improves with large-volume tap → VP shunt.'
+},
+{
+ id:'ne98', s:'Neurology', d:'Pathology',
+ q:'A 62-year-old woman has sudden, brief attacks of severe electric shock-like pain in her right cheek and jaw lasting a few seconds, many times a day, for 3 months. Attacks are triggered by chewing, brushing her teeth or a light breeze on her face. Between attacks she has no pain. Neurologic exam, including facial sensation, is normal. MRI shows a blood vessel pressing on the right trigeminal nerve root near the brainstem.',
+ ask:'Which drug is the first-line treatment, and how does it work?',
+ c:[
+  ['Carbamazepine, which blocks voltage-gated sodium channels and reduces repetitive neuronal firing', 'Correct. Trigeminal neuralgia causes paroxysms of brief, stabbing pain in the V2/V3 distribution triggered by light touch, often from vascular compression of the nerve root causing focal demyelination. Carbamazepine (or oxcarbazepine) is first line; it stabilizes inactivated sodium channels. Side effects include hyponatremia (SIADH), agranulocytosis/aplastic anemia, SJS/TEN (HLA-B*15:02), and CYP induction. Microvascular decompression is an option. In a young patient, trigeminal neuralgia should prompt evaluation for MS.'],
+  ['Prednisone', 'Steroids are used for giant cell arteritis.'],
+  ['Indomethacin', 'This treats paroxysmal hemicrania.'],
+  ['Opioids', 'They are not effective for trigeminal neuralgia.'],
+  ['Oxygen therapy', 'This treats cluster headache.'],
+  ['Sumatriptan, which activates 5-HT1B/1D receptors', 'This treats migraine and cluster headache.']
+ ], a:0,
+ k:'Trigeminal neuralgia: seconds-long shocks in V2/V3, triggered by touch; vascular compression; carbamazepine (Na⁺ channel blocker; hyponatremia, agranulocytosis, SJS with HLA-B*15:02); MS in young patients.'
+},
+{
+ id:'ne99', s:'Neurology', d:'Anatomy',
+ q:'In a neuroscience lab, students study the basal ganglia circuits using a diagram. They are told that a patient with Parkinson disease has slow movements and rigidity, while a patient with Huntington disease has involuntary dance-like movements. Both disorders affect the balance between two pathways from the striatum to the thalamus.',
+ ex:[{t:'table',title:'Basal ganglia pathways',head:['Pathway','Route','Net effect on movement'],rows:[['Direct','Striatum → GPi (inhibits) → thalamus released','Increases movement'],['Indirect','Striatum → GPe → STN → GPi (excites) → thalamus inhibited','Decreases movement'],['Dopamine (substantia nigra)','D1 excites direct; D2 inhibits indirect','Net increase in movement']]}],
+ ask:'Which change best explains the slow movement in Parkinson disease?',
+ c:[
+  ['Loss of dopamine reduces direct pathway activity and releases the indirect pathway, increasing GPi inhibition of the thalamus', 'Correct. Dopamine from the substantia nigra pars compacta excites the direct pathway (D1) and inhibits the indirect pathway (D2), both of which promote movement. In Parkinson disease, loss of dopaminergic neurons weakens the direct pathway and strengthens the indirect pathway, so GPi output to the thalamus increases and movement is reduced (bradykinesia, rigidity). In Huntington disease, early loss of striatal neurons in the indirect pathway reduces GPi output, causing chorea.'],
+  ['Loss of upper motor neurons in the cortex', 'This causes spastic weakness.'],
+  ['Excess dopamine overactivates the direct pathway', 'This would increase movement.'],
+  ['Loss of indirect pathway neurons in the striatum', 'This happens in Huntington disease and causes chorea.'],
+  ['Cerebellar degeneration', 'This causes ataxia, not bradykinesia.'],
+  ['Damage to the subthalamic nucleus reducing GPi output', 'This causes hemiballismus.']
+ ], a:0,
+ k:'Basal ganglia: direct pathway (D1) ↑ movement; indirect (D2 inhibited) ↓ movement. Parkinson: ↓dopamine → ↑GPi inhibition → bradykinesia. Huntington: indirect loss → chorea. STN lesion → hemiballismus.'
+},
+{
+ id:'ps54', s:'Psychiatry', d:'Pharmacology',
+ q:'A 9-year-old boy with ADHD started an extended-release stimulant 3 months ago. His grades and behavior have improved. His mother reports he eats much less at lunch, has trouble falling asleep and seems irritable in the late afternoon. His weight has dropped from the 50th to the 35th percentile. His heart rate is 102/min and blood pressure 118/76 mm Hg.',
+ ask:'Which mechanism best explains this drug\'s therapeutic effect?',
+ c:[
+  ['Blocking D2 receptors in the mesolimbic pathway', 'This describes antipsychotics.'],
+  ['Activating α2-adrenergic receptors in the prefrontal cortex', 'This describes guanfacine and clonidine.'],
+  ['Inhibiting monoamine oxidase', 'This describes MAOIs.'],
+  ['Enhancing GABA-A receptor function', 'This describes benzodiazepines.'],
+  ['Blocking dopamine and norepinephrine reuptake transporters, raising these neurotransmitters in the prefrontal cortex', 'Correct. Methylphenidate blocks DAT and NET, increasing synaptic dopamine and norepinephrine, which improves attention and impulse control via prefrontal circuits. Amphetamines also reverse the transporters to release monoamines. Common side effects: decreased appetite, weight loss, slowed growth, insomnia, irritability, rebound symptoms, and raised heart rate and blood pressure. Management includes dosing after breakfast, adjusting timing, and monitoring growth; drug holidays are sometimes used.'],
+  ['Selectively blocking serotonin reuptake', 'This describes SSRIs.']
+ ], a:4,
+ k:'Methylphenidate: blocks DAT/NET (↑DA, NE); side effects ↓appetite, weight loss, growth slowing, insomnia, irritability, ↑HR/BP.'
+},
+{
+ id:'ps55', s:'Psychiatry', d:'Behavioral science',
+ q:'An 8-year-old girl has refused to go to school for 6 weeks since her grandmother died. Each morning she has stomachaches and headaches and cries that something bad will happen to her mother while she is away. She will not sleep alone, follows her mother around the house, and has nightmares about being separated. On weekends, when she is with her mother, she is happy and plays normally. Pediatric evaluation finds no medical illness.',
+ ask:'Which is the most appropriate first-line treatment?',
+ c:[
+  ['Home schooling permanently', 'This reinforces avoidance.'],
+  ['Cognitive behavioral therapy with gradual exposure and a plan for prompt return to school', 'Correct. Separation anxiety disorder is excessive fear about separation from attachment figures beyond what is expected for age, lasting at least 4 weeks in children: worry about harm to caregivers, school refusal, physical complaints, reluctance to sleep alone and nightmares. It can follow a loss or stressor. First-line treatment is CBT with gradual exposure and parent involvement, aiming for a quick return to school. SSRIs are added for severe cases.'],
+  ['A stimulant', 'This is for ADHD.'],
+  ['Allowing her to stay home until the fears fade', 'Avoidance reinforces anxiety.'],
+  ['An antipsychotic', 'There is no psychosis.'],
+  ['A benzodiazepine before school each day', 'Benzodiazepines are not recommended in children.']
+ ], a:1,
+ k:'Separation anxiety disorder: excessive fear of separation (≥4 weeks in children), school refusal, somatic complaints; CBT with exposure, quick school return; SSRIs if severe.'
+},
+{
+ id:'ps56', s:'Psychiatry', d:'Behavioral science',
+ q:'A 16-year-old girl is brought in by her parents for weight loss. She is a competitive runner. Over 8 months she has lost 12 kg and now has a BMI of 15.8 kg/m². She eats very little, exercises 3 hours a day and says she feels fat, especially her thighs. She has not had a period in 5 months. Exam shows fine body hair, dry skin, cold hands, bradycardia (heart rate 42/min) and orthostatic hypotension.',
+ labs:[['Potassium','3.5 mEq/L'],['Phosphate','3.0 mg/dL'],['Glucose','62 mg/dL'],['LH, FSH','Low'],['Estradiol','Low'],['Cortisol','High'],['TSH','Normal'],['Free T3','Low']],
+ ask:'Which complication is the greatest risk when nutrition is restarted?',
+ c:[
+  ['Hyperthyroidism from rising T3', 'T3 normalizes; hyperthyroidism is not the main risk.'],
+  ['Hypoglycemia-induced seizures from too much insulin', 'Electrolyte shifts are the main danger.'],
+  ['Refeeding syndrome with dangerously low phosphate, from insulin-driven shift of phosphate into cells', 'Correct. Anorexia nervosa: restriction leading to very low weight, intense fear of weight gain and distorted body image. Complications: bradycardia, hypotension, hypothermia, amenorrhea (hypothalamic hypogonadism), osteoporosis, lanugo, low T3 (euthyroid sick) and high cortisol. When feeding restarts, insulin rises and drives phosphate, potassium and magnesium into cells, causing hypophosphatemia, arrhythmias, heart failure and death (refeeding syndrome). Refeed slowly with electrolyte monitoring. Treat with nutritional rehabilitation and family-based therapy; olanzapine may help.'],
+  ['Hypercalcemia from bone breakdown', 'This is not the key refeeding risk.'],
+  ['Rapid weight gain causing hypertension', 'Hypotension and fluid shifts are more of a concern.'],
+  ['Hyperkalemia from potassium release', 'Potassium falls during refeeding.']
+ ], a:2,
+ k:'Anorexia nervosa: very low BMI, fear of weight gain, distorted image; bradycardia, amenorrhea, osteoporosis, lanugo, low T3; refeeding syndrome (↓phosphate, K, Mg) → slow refeeding.'
+},
+{
+ id:'ps57', s:'Psychiatry', d:'Behavioral science',
+ q:'A 21-year-old woman comes for a dental referral because of tooth enamel erosion. She admits that several times a week for a year she eats large amounts of food in a short time while feeling out of control, then makes herself vomit. She worries a lot about her weight. Her BMI is 22 kg/m². Exam shows swollen parotid glands and calluses on the backs of her knuckles.',
+ labs:[['Potassium','3.0 mEq/L'],['Chloride','92 mEq/L'],['Bicarbonate','32 mEq/L'],['Amylase','High (salivary)']],
+ ask:'Which statement about her condition is most accurate?',
+ c:[
+  ['It is bulimia nervosa; she has metabolic alkalosis from vomiting, and bupropion should be avoided because of seizure risk', 'Correct. Bulimia nervosa: recurrent binge eating with compensatory behaviors (vomiting, laxatives, exercise) at least weekly for 3 months, with self-worth tied to body shape, usually at normal weight. Vomiting causes hypokalemic, hypochloremic metabolic alkalosis, parotid enlargement, Russell sign (knuckle calluses) and enamel erosion. Treatment: CBT and SSRIs (fluoxetine). Bupropion is contraindicated because of seizure risk with electrolyte disturbances.'],
+  ['The high amylase indicates pancreatitis', 'Amylase is salivary from parotid swelling.'],
+  ['It is binge eating disorder', 'Binge eating disorder lacks compensatory behaviors.'],
+  ['It is anorexia nervosa, binge-purge type', 'Her BMI is normal.'],
+  ['Vomiting causes metabolic acidosis', 'Vomiting causes metabolic alkalosis.'],
+  ['Bupropion is the preferred antidepressant', 'Bupropion is contraindicated.']
+ ], a:0,
+ k:'Bulimia nervosa: binge + purge, normal weight; hypokalemic hypochloremic metabolic alkalosis, parotid swelling, Russell sign, enamel erosion; CBT + fluoxetine; avoid bupropion.'
+},
+{
+ id:'ps58', s:'Psychiatry', d:'Pathology',
+ q:'A 58-year-old woman with schizophrenia has taken haloperidol for 12 years. Over the past year she has developed repetitive lip smacking, tongue thrusting, grimacing and writhing movements of her fingers. The movements lessen when she concentrates on a task and disappear during sleep. Her psychiatric symptoms are well controlled.',
+ ask:'Which treatment is most appropriate for these movements?',
+ c:[
+  ['A VMAT2 inhibitor such as valbenazine or deutetrabenazine, and consider switching to clozapine or another lower-risk antipsychotic', 'Correct. Tardive dyskinesia is a late effect of long-term dopamine D2 blockade, thought to involve receptor upregulation and supersensitivity. It causes involuntary orofacial and limb movements that can be permanent. Treatment: VMAT2 inhibitors (valbenazine, deutetrabenazine) reduce presynaptic dopamine release; switching to a lower-risk antipsychotic (clozapine, quetiapine) can help. Anticholinergics (benztropine) can worsen TD.'],
+  ['Dantrolene', 'This treats neuroleptic malignant syndrome.'],
+  ['Levodopa', 'This would worsen psychosis and dyskinesias.'],
+  ['Propranolol', 'This treats akathisia.'],
+  ['Increasing the haloperidol dose', 'This may mask TD temporarily but worsens it long term.'],
+  ['Benztropine', 'Anticholinergics can worsen tardive dyskinesia.']
+ ], a:0,
+ k:'Tardive dyskinesia: long-term D2 blockade, orofacial/limb movements; VMAT2 inhibitors (valbenazine, deutetrabenazine), switch to clozapine/quetiapine; anticholinergics worsen it.'
+},
+{
+ id:'rn77', s:'Renal', d:'Immunology',
+ q:'A 54-year-old man has had swelling of his legs and face for 2 months and foamy urine. He has no rash, joint pain or recent infections. Age-appropriate cancer screening is up to date and normal. A kidney biopsy is done.',
+ ex:[{t:'table',title:'Kidney biopsy',head:['Method','Finding'],rows:[['Light microscopy','Diffusely thickened capillary walls'],['Silver stain','Spikes projecting from GBM'],['Immunofluorescence','Granular IgG and C3 along capillary loops'],['Electron microscopy','Subepithelial deposits']]}],
+ labs:[['Urine protein','9.2 g/day'],['Albumin','2.1 g/dL'],['Cholesterol','380 mg/dL'],['C3, C4','Normal'],['Hepatitis B and C serology','Negative'],['ANA','Negative'],['Anti-PLA2R antibodies','Positive, high titer']],
+ ask:'Which mechanism best explains the deposits?',
+ c:[
+  ['Podocyte injury without immune deposits', 'This describes minimal change disease or FSGS.'],
+  ['Antibodies against type IV collagen produce linear IgG deposits', 'This is anti-GBM disease with linear staining.'],
+  ['Autoantibodies bind a podocyte antigen and form immune complexes in place beneath the podocytes', 'Correct. Primary membranous nephropathy is the most common cause of nephrotic syndrome in white adults. Most cases have autoantibodies (IgG4) against the phospholipase A2 receptor on podocytes, forming immune complexes in situ in the subepithelial space; the GBM grows around them (spikes). IF shows granular IgG and C3. Anti-PLA2R levels track disease activity. Secondary causes include SLE, hepatitis B/C, solid tumors and drugs (NSAIDs, penicillamine).'],
+  ['Cryoglobulins deposit in capillary lumens', 'This is cryoglobulinemic GN with low complement.'],
+  ['IgA immune complexes deposit in the mesangium', 'This is IgA nephropathy.'],
+  ['Post-streptococcal complexes form subepithelial humps', 'PSGN is nephritic with low C3.']
+ ], a:2,
+ k:'Membranous nephropathy: anti-PLA2R (IgG4) in situ subepithelial complexes, spike-and-dome, granular IF; adult nephrotic; secondary SLE, HBV/HCV, tumors, NSAIDs.'
+},
+{
+ id:'rn78', s:'Renal', d:'Physiology',
+ q:'A 5-year-old boy has poor growth, constipation, muscle cramps and increased thirst and urination. His mother had excess amniotic fluid during pregnancy. His blood pressure is normal. He takes no medications.',
+ labs:[['Sodium','134 mEq/L'],['Potassium','2.6 mEq/L'],['Chloride','90 mEq/L'],['Bicarbonate','32 mEq/L'],['Magnesium','2.0 mg/dL'],['Renin','High'],['Aldosterone','High'],['Urine calcium','High'],['Urine chloride','High']],
+ ask:'Which transporter defect best explains these findings?',
+ c:[
+  ['Aldosterone-secreting adrenal adenoma', 'This causes hypertension and low renin.'],
+  ['Na-K-2Cl cotransporter in the thick ascending limb', 'Correct. Bartter syndrome (autosomal recessive) is a defect in thick ascending limb salt reabsorption (NKCC2 or associated channels). It mimics a loop diuretic: salt wasting, volume contraction with high renin and aldosterone, hypokalemic metabolic alkalosis, normal blood pressure, and high urine calcium (from loss of the lumen-positive voltage that drives paracellular Ca reabsorption). It often presents early, with polyhydramnios. Gitelman syndrome (NCC defect in the DCT) mimics a thiazide: low urine calcium and low magnesium.'],
+  ['Na-Cl cotransporter in the distal convoluted tubule', 'This is Gitelman syndrome with low urine calcium and low magnesium.'],
+  ['Loss of the aquaporin-2 channel', 'This causes nephrogenic DI without hypokalemic alkalosis.'],
+  ['Proximal tubule bicarbonate transport defect', 'This causes metabolic acidosis.'],
+  ['Gain of function in the collecting duct ENaC', 'This is Liddle syndrome, with hypertension and low aldosterone.']
+ ], a:1,
+ k:'Bartter: AR NKCC2 (TAL) defect = loop diuretic; hypokalemic alkalosis, high renin/aldo, normal BP, hypercalciuria, polyhydramnios. Gitelman (NCC/DCT) = thiazide; hypocalciuria, hypomagnesemia.'
+},
+{
+ id:'rn79', s:'Renal', d:'Pathology',
+ q:'A newborn boy has a weak, dribbling urinary stream and a distended bladder that can be felt above the pubis. Prenatal ultrasound showed bilateral hydronephrosis, a thick-walled bladder and low amniotic fluid. After birth he has breathing difficulty from small lungs. Voiding cystourethrogram shows a dilated posterior urethra with a sharp transition to a narrow distal urethra, and reflux into both ureters.',
+ labs:[['Creatinine (day 3)','1.6 mg/dL']],
+ ask:'Which statement best explains his findings?',
+ c:[
+  ['Prune belly syndrome with absent abdominal muscles', 'This has absent abdominal wall muscles.'],
+  ['A patent urachus', 'This causes urine leakage at the umbilicus.'],
+  ['Failure of the ureteric bud to form', 'This causes renal agenesis.'],
+  ['Folds of tissue in the posterior urethra block urine outflow, causing back pressure on the bladder, ureters and kidneys', 'Correct. Posterior urethral valves are the most common cause of bladder outlet obstruction in male newborns. Obstruction causes a thick-walled, trabeculated bladder, vesicoureteral reflux, bilateral hydronephrosis and kidney damage. Low fetal urine output causes oligohydramnios and pulmonary hypoplasia (Potter sequence). Treatment is valve ablation, but many boys develop chronic kidney disease.'],
+  ['Ureteropelvic junction obstruction on both sides', 'UPJ obstruction does not affect the bladder or urethra.'],
+  ['Neurogenic bladder from spina bifida', 'Imaging shows a urethral obstruction.']
+ ], a:3,
+ k:'Posterior urethral valves: male newborns; bladder outlet obstruction → thick bladder, VUR, bilateral hydronephrosis, oligohydramnios, pulmonary hypoplasia; valve ablation; CKD risk.'
+},
+{
+ id:'rn80', s:'Renal', d:'Physiology',
+ q:'A 19-year-old man has severe hypertension (172/104 mm Hg) found at a sports physical. His father and paternal aunt developed hypertension in their 20s. He takes no medications and does not use licorice. Spironolactone given for 4 weeks does not lower his blood pressure, but amiloride does.',
+ labs:[['Potassium','2.9 mEq/L'],['Bicarbonate','31 mEq/L'],['Renin','Low'],['Aldosterone','Low'],['Cortisol','Normal']],
+ ask:'Which mechanism best explains his condition?',
+ c:[
+  ['Deficiency of 11β-hydroxysteroid dehydrogenase 2', 'This (apparent mineralocorticoid excess) responds to spironolactone.'],
+  ['Renal artery stenosis activating renin', 'Renin would be high.'],
+  ['A gain-of-function mutation keeps epithelial sodium channels (ENaC) in the collecting duct active, independent of aldosterone', 'Correct. Liddle syndrome (autosomal dominant) results from mutations in ENaC subunits that prevent their removal from the cell membrane, increasing sodium reabsorption and potassium and hydrogen secretion. It mimics hyperaldosteronism (hypertension, hypokalemia, metabolic alkalosis) but renin and aldosterone are both low. Spironolactone does not work because aldosterone is not driving it; amiloride or triamterene block ENaC directly.'],
+  ['An aldosterone-producing adrenal adenoma', 'Aldosterone would be high.'],
+  ['Loss of function of the NKCC2 transporter', 'Bartter syndrome causes normal blood pressure.'],
+  ['Glucocorticoid-remediable aldosteronism', 'Aldosterone would be high.']
+ ], a:2,
+ k:'Liddle syndrome: AD ENaC gain of function → HTN, hypokalemia, alkalosis with LOW renin and LOW aldosterone; treat with amiloride/triamterene (not spironolactone).'
+},
+{
+ id:'rn81', s:'Renal', d:'Biochemistry',
+ q:'A 17-year-old boy has had three episodes of kidney stones since age 12. His brother also has stones. Urinalysis shows flat, hexagonal crystals. A urine cyanide-nitroprusside test turns purple-red. Stone analysis shows a yellow, radiopaque stone.',
+ labs:[['Urine cystine','High'],['Urine lysine, ornithine, arginine','High'],['Serum amino acids','Normal']],
+ ask:'Which defect best explains his condition?',
+ c:[
+  ['Deficiency of cystathionine β-synthase', 'This is homocystinuria.'],
+  ['Excess uric acid from purine breakdown', 'Uric acid stones are radiolucent and rhomboid.'],
+  ['A defect in a proximal tubule and intestinal transporter for cystine and the dibasic amino acids ornithine, lysine and arginine', 'Correct. Cystinuria (autosomal recessive, SLC3A1/SLC7A9) impairs reabsorption of cystine, ornithine, lysine and arginine (COLA) in the proximal tubule and gut. Only cystine is poorly soluble, forming hexagonal crystals and stones, often in childhood and recurrent. The nitroprusside test is positive. Treatment: high fluid intake, urine alkalinization (potassium citrate) and chelating agents (tiopronin, penicillamine) that make soluble cystine compounds.'],
+  ['Lysosomal accumulation of cystine from a transport defect', 'This is cystinosis, which causes Fanconi syndrome.'],
+  ['Urease-producing bacteria in the urine', 'This causes struvite stones.'],
+  ['Neutral amino acid transporter defect (Hartnup)', 'Hartnup disease causes pellagra-like symptoms.']
+ ], a:2,
+ k:'Cystinuria: AR PCT/gut transporter for COLA (cystine, ornithine, lysine, arginine); hexagonal crystals, recurrent stones, + nitroprusside; fluids, alkalinize urine, tiopronin.'
+},
+{
+ id:'rn82', s:'Renal', d:'Pathology',
+ q:'A 63-year-old man has a 5-cm kidney mass found incidentally on CT for back pain. It has a central star-shaped scar. He has no hematuria or flank pain. The kidney is removed partially. The tumor is mahogany brown on cut surface.',
+ ex:[{t:'table',title:'Pathology',head:['Feature','Finding'],rows:[['Cells','Large eosinophilic cells with granular cytoplasm'],['Electron microscopy','Cytoplasm packed with mitochondria'],['Origin','Intercalated cells of collecting duct'],['Invasion','None']]}],
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is a benign oncocytoma, which can look like renal cell carcinoma on imaging and is often removed for diagnosis', 'Correct. Renal oncocytoma is a benign tumor from collecting duct intercalated cells, made of large eosinophilic cells packed with mitochondria (granular pink cytoplasm), often brown with a central scar. It is usually found incidentally and does not metastasize. Because it is hard to distinguish from chromophobe or other RCC on imaging, it is often resected.'],
+  ['It is Wilms tumor of childhood', 'This occurs in young children.'],
+  ['It is urothelial carcinoma of the renal pelvis', 'The mass is in the cortex, not the pelvis.'],
+  ['It is clear cell renal cell carcinoma linked to VHL', 'Clear cell RCC has clear cytoplasm and is golden yellow.'],
+  ['It is papillary renal cell carcinoma', 'Papillary RCC forms papillae with foamy macrophages.'],
+  ['It is angiomyolipoma linked to tuberous sclerosis', 'AML contains fat, vessels and smooth muscle.']
+ ], a:0,
+ k:'Renal oncocytoma: benign, from intercalated cells; eosinophilic cells packed with mitochondria, mahogany brown, central scar; often resected because it mimics RCC.'
+},
+{
+ id:'rn83', s:'Renal', d:'Microbiology',
+ q:'A 32-year-old man returns from a whitewater rafting trip in Hawaii after heavy rains. Ten days later he has high fever, severe muscle pain in his calves, headache and red eyes without discharge. He initially improves, then becomes jaundiced with dark urine and decreased urine output. Exam shows conjunctival suffusion and calf tenderness.',
+ labs:[['Creatinine','4.2 mg/dL'],['Bilirubin','11.8 mg/dL'],['ALT','92 U/L'],['Platelets','48,000/mm³'],['CK','2,800 U/L'],['Urinalysis','Protein, granular casts']],
+ ask:'Which statement about the cause of his illness is most accurate?',
+ c:[
+  ['It is a virus spread by mosquitoes causing hemorrhagic fever', 'Dengue and yellow fever don\'t fit the water exposure and calf pain.'],
+  ['It is a spirochete shed in animal urine that enters through skin or mucous membranes from contaminated water', 'Correct. Leptospirosis (Leptospira interrogans) is acquired from water or soil contaminated with urine of infected animals (rats, dogs), especially after flooding or freshwater sports in tropical areas. It causes fever, myalgias (calves), conjunctival suffusion and headache; severe Weil disease adds jaundice, kidney failure (interstitial nephritis and tubular injury) and bleeding. Treat with doxycycline or penicillin/ceftriaxone.'],
+  ['It is a protozoan in red blood cells spread by ticks', 'This is babesiosis.'],
+  ['It is a fluke that penetrates skin in fresh water and lives in bladder veins', 'This is schistosomiasis.'],
+  ['It is hepatitis A spread by contaminated food', 'Hepatitis A does not cause kidney failure and calf pain.'],
+  ['It is a gram-negative rod spread by flea bites', 'This is plague.']
+ ], a:1,
+ k:'Leptospirosis: animal urine in water (flooding, rafting); fever, calf myalgia, conjunctival suffusion; Weil disease = jaundice + AKI + bleeding; doxycycline/penicillin.'
+},
+{
+ id:'rn84', s:'Renal', d:'Physiology',
+ q:'In a renal physiology experiment, glucose is infused into a healthy volunteer at increasing rates while GFR is held constant at 125 mL/min. Investigators measure filtered, reabsorbed and excreted glucose. Glucose first appears in the urine at a plasma level of about 200 mg/dL, while the reabsorption rate flattens completely at about 375 mg/min.',
+ ex:[{t:'line',title:'Renal glucose handling',x:{label:'Plasma glucose (mg/dL)',min:0,max:600,step:100},y:{label:'mg/min',min:0,max:750},series:[{name:'Filtered',pts:[[0,0],[100,125],[200,250],[300,375],[400,500],[500,625],[600,750]]},{name:'Reabsorbed',pts:[[0,0],[100,125],[200,245],[300,350],[400,372],[500,375],[600,375]],dash:true},{name:'Excreted',pts:[[0,0],[100,0],[200,5],[300,25],[400,128],[500,250],[600,375]],dots:true}]}],
+ ask:'Why does glucose appear in the urine before reabsorption reaches its maximum?',
+ c:[
+  ['Insulin blocks glucose reabsorption at high levels', 'Insulin does not control renal glucose transport this way.'],
+  ['Glucose is reabsorbed in the collecting duct', 'Glucose is reabsorbed in the proximal tubule.'],
+  ['Nephrons have different transport capacities, so some reach their maximum before others (splay)', 'Correct. Glucose is reabsorbed in the proximal tubule by SGLT2 (and SGLT1). The renal threshold (~200 mg/dL) is where glucose first appears in urine; the transport maximum (Tm, ~375 mg/min) is reached when all transporters are saturated. The curved gap between them (splay) exists because nephrons vary in transporter number and filtered load. Pregnancy lowers the threshold; SGLT2 inhibitors block reabsorption to treat diabetes.'],
+  ['Filtered glucose falls at high plasma levels', 'Filtered load rises linearly.'],
+  ['Glucose is secreted into the tubule at high plasma levels', 'Glucose is not secreted.'],
+  ['GFR rises as glucose rises', 'GFR is held constant.']
+ ], a:2,
+ k:'Renal glucose: PCT SGLT2/SGLT1; threshold ~200 mg/dL (first glucosuria), Tm ~375 mg/min (saturation); splay from nephron heterogeneity; pregnancy lowers threshold.'
+},
+{
+ id:'rn85', s:'Renal', d:'Pathology',
+ q:'A 4-year-old girl had bloody diarrhea for 3 days after eating at a petting zoo. A week later she is pale, irritable and has not urinated for 18 hours. She has small bruises on her legs. She is afebrile. Stool culture grows E. coli that does not ferment sorbitol.',
+ labs:[['Hemoglobin','6.8 g/dL'],['Platelets','42,000/mm³'],['Creatinine','3.4 mg/dL'],['LDH','High'],['Haptoglobin','Low'],['Smear','Schistocytes'],['PT/aPTT','Normal'],['Direct antiglobulin test','Negative']],
+ ask:'Which mechanism best explains her kidney failure?',
+ c:[
+  ['IgA immune complexes deposit in the mesangium', 'This causes IgA nephropathy without hemolysis.'],
+  ['Shiga toxin damages glomerular endothelial cells, causing microthrombi that consume platelets and shear red cells', 'Correct. Hemolytic uremic syndrome follows infection with Shiga toxin-producing E. coli (O157:H7, from undercooked beef, petting zoos, produce). Shiga toxin inactivates the 60S ribosome in endothelial cells (Gb3 receptors are dense in glomeruli), causing thrombotic microangiopathy: microangiopathic hemolytic anemia with schistocytes, thrombocytopenia and acute kidney injury. Coagulation tests are normal and DAT is negative. Treatment is supportive (dialysis if needed); antibiotics may increase toxin release.'],
+  ['Autoantibodies against red cells cause hemolysis', 'DAT is negative.'],
+  ['Disseminated intravascular coagulation consumes clotting factors', 'PT and aPTT are normal.'],
+  ['Antibodies against ADAMTS13 allow large vWF multimers', 'This is acquired TTP, more common in adults with neurologic symptoms.'],
+  ['Dehydration from diarrhea causes prerenal failure only', 'Hemolysis, schistocytes and low platelets indicate HUS.']
+ ], a:1,
+ k:'HUS: Shiga toxin E. coli O157:H7 → endothelial damage (Gb3) → MAHA (schistocytes), thrombocytopenia, AKI; normal PT/aPTT, DAT−; supportive care; avoid antibiotics.'
+},
+{
+ id:'rp86', s:'Reproductive', d:'Anatomy',
+ q:'Two newborn boys are examined. Baby A has a urethral opening on the underside of the penis near the corona, with a downward curve of the penis and a hooded foreskin that is incomplete on the underside. Baby B has a urethral opening on the top of the penis and a bladder that is exposed through a defect in the lower abdominal wall.',
+ ask:'Which statement best explains Baby A\'s condition?',
+ c:[
+  ['Persistence of the urachus', 'This causes urine leakage at the umbilicus.'],
+  ['Excess DHT action on the penis', 'Hypospadias is linked to reduced androgen action.'],
+  ['Abnormal positioning of the genital tubercle', 'This causes epispadias (Baby B).'],
+  ['Failure of the labioscrotal swellings to fuse', 'This affects the scrotum.'],
+  ['Failure of the urethral folds to fuse on the ventral side of the penis', 'Correct. Hypospadias (ventral urethral opening) results from incomplete fusion of the urethral folds, often from low androgen effect during development. It is more common than epispadias and is often linked to chordee and cryptorchidism; circumcision is delayed because the foreskin is used in repair. Epispadias (dorsal opening) results from faulty positioning of the genital tubercle and is linked to bladder exstrophy (Baby B).'],
+  ['Failure of the processus vaginalis to close', 'This causes hernia or hydrocele.']
+ ], a:4,
+ k:'Hypospadias: ventral opening, failed urethral fold fusion (↓androgen effect); chordee, cryptorchidism; delay circumcision. Epispadias: dorsal, genital tubercle malposition, bladder exstrophy.'
+},
+{
+ id:'rp87', s:'Reproductive', d:'Pathology',
+ q:'A 58-year-old man has a firm, painless lump under his left nipple for 2 months. The nipple has started to pull inward. His mother had ovarian cancer and his sister had breast cancer at 41. Exam shows a 2-cm hard, fixed mass beneath the areola and a firm left axillary node. Biopsy shows invasive ductal carcinoma that is estrogen receptor positive.',
+ ask:'Which inherited mutation most increases this man\'s risk of breast cancer?',
+ c:[
+  ['CDH1', 'This raises risk of lobular breast cancer and diffuse gastric cancer, but not most in male breast cancer.'],
+  ['RET', 'This causes MEN2.'],
+  ['MLH1', 'This causes Lynch syndrome.'],
+  ['APC', 'This causes familial adenomatous polyposis.'],
+  ['BRCA2', 'Correct. Male breast cancer is rare (about 1% of breast cancers) and usually invasive ductal, ER-positive, often presenting as a firm subareolar mass with nipple retraction. Risk factors: BRCA2 mutations (greatest), BRCA1, Klinefelter syndrome, high estrogen (cirrhosis, obesity), radiation and family history. BRCA2 carriers also have higher risks of prostate and pancreatic cancer.'],
+  ['NF1', 'This causes neurofibromatosis type 1.']
+ ], a:4,
+ k:'Male breast cancer: subareolar mass, nipple retraction, ER+ invasive ductal; BRCA2 (biggest risk), Klinefelter, high estrogen; BRCA2 also prostate/pancreas.'
+},
+{
+ id:'rp88', s:'Reproductive', d:'Histology',
+ q:'In a histology lab, students examine an ovary from a 25-year-old woman in the first half of her menstrual cycle. They see several follicle stages. One follicle has a single layer of flat cells around an oocyte. Another has several layers of cube-shaped cells around an oocyte with a thick, clear glycoprotein coat. The largest has a fluid-filled cavity, an oocyte sitting on a mound of cells, and a surrounding layer of cells outside a basement membrane.',
+ ask:'In the largest follicle, which cells convert androgens to estrogen?',
+ c:[
+  ['Theca interna cells, under LH stimulation', 'Theca cells make androgens.'],
+  ['Granulosa cells, under FSH stimulation, using aromatase on androgens made by theca cells', 'Correct. The two-cell, two-gonadotropin model: LH stimulates theca interna cells to make androgens from cholesterol; FSH stimulates granulosa cells to convert those androgens to estradiol by aromatase. Follicle stages: primordial (flat cells), primary (cuboidal granulosa, zona pellucida), secondary (antrum begins), Graafian (large antrum, cumulus oophorus, corona radiata). The oocyte is arrested in prophase I until the LH surge.'],
+  ['Leydig cells', 'These are testicular cells.'],
+  ['Stromal cells outside the follicle', 'These are not the main source.'],
+  ['The oocyte', 'The oocyte does not make most estrogen.'],
+  ['Corpus luteum cells', 'The corpus luteum forms after ovulation.']
+ ], a:1,
+ k:'Ovarian follicles: primordial → primary (zona pellucida) → secondary (antrum) → Graafian. LH → theca androgens; FSH → granulosa aromatase → estradiol. Oocyte arrested in prophase I.'
+},
+{
+ id:'rp89', s:'Reproductive', d:'Physiology',
+ q:'A 27-year-old competitive bodybuilder and his wife have been trying to conceive for 18 months. He has injected testosterone and other anabolic steroids for 3 years. Exam shows a muscular build, acne, mild breast enlargement and small, soft testes. Semen analysis shows no sperm.',
+ labs:[['Testosterone','1,400 ng/dL (high)'],['LH','<0.2 mIU/mL'],['FSH','<0.2 mIU/mL'],['Estradiol','High'],['Hematocrit','54%']],
+ ask:'Which mechanism best explains his lack of sperm?',
+ c:[
+  ['Testosterone directly damages sperm DNA', 'The main mechanism is suppression of gonadotropins.'],
+  ['Blocked vas deferens', 'Obstruction does not cause testicular atrophy or low gonadotropins.'],
+  ['Anti-sperm antibodies from steroid use', 'This is not the mechanism.'],
+  ['High testosterone suppresses GnRH, LH and FSH, so intratesticular testosterone falls and Sertoli cells are not stimulated', 'Correct. Spermatogenesis needs very high intratesticular testosterone (from LH-stimulated Leydig cells) and FSH acting on Sertoli cells. Exogenous androgens suppress the hypothalamic-pituitary axis by negative feedback, lowering LH and FSH. Intratesticular testosterone falls even though blood levels are high, causing testicular atrophy and azoospermia. Aromatization causes gynecomastia, and androgens raise hematocrit. Fertility often recovers months after stopping.'],
+  ['Primary testicular failure from Klinefelter syndrome', 'LH and FSH would be high.'],
+  ['High FSH overstimulates Sertoli cells', 'FSH is suppressed.']
+ ], a:3,
+ k:'Exogenous testosterone/anabolic steroids: ↓GnRH, LH, FSH → ↓intratesticular testosterone → atrophy, azoospermia; gynecomastia (aromatization), ↑hematocrit; often reversible.'
+},
+{
+ id:'rp90', s:'Reproductive', d:'Pathology',
+ q:'A 71-year-old man has a painless enlargement of his right testis for 2 months. He has also had night sweats and lost 5 kg. Exam shows a firm, enlarged right testis and a smaller mass in the left testis. Ultrasound shows diffuse hypoechoic infiltration of both testes. AFP and β-hCG are normal. Orchiectomy shows sheets of large atypical lymphoid cells that are CD20 positive.',
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is a Leydig cell tumor with Reinke crystals', 'The tumor is CD20+ lymphoid.'],
+  ['It is testicular lymphoma, the most common testicular tumor in men over 60, often bilateral and usually diffuse large B-cell type', 'Correct. Primary testicular lymphoma (usually DLBCL) is the most common testicular malignancy in older men, often bilateral, with B symptoms and normal germ cell markers. It can spread to the CNS and the other testis, so treatment includes R-CHOP, CNS prophylaxis and radiation to the opposite testis. Germ cell tumors occur mainly in men aged 15–35.'],
+  ['It is a yolk sac tumor with high AFP', 'AFP is normal and the patient is older.'],
+  ['It is a seminoma, the most common tumor at this age', 'Seminomas peak in men aged 25–45.'],
+  ['It is choriocarcinoma with high hCG', 'hCG is normal.'],
+  ['It is metastatic prostate cancer', 'The cells are lymphoid.']
+ ], a:1,
+ k:'Testicular lymphoma: most common testicular cancer >60, often bilateral, DLBCL (CD20+), normal AFP/hCG; R-CHOP + CNS prophylaxis.'
+},
+{
+ id:'rp91', s:'Reproductive', d:'Microbiology',
+ q:'A 36-year-old man who returned from Papua New Guinea has had slowly enlarging painless genital lesions for 2 months. Exam shows beefy-red, raised ulcers that bleed easily on the shaft of the penis and a swelling in the groin that is a subcutaneous granuloma rather than a true lymph node. A crushed tissue smear stained with Giemsa shows dark, bipolar-staining rods inside macrophages ("safety pin" appearance).',
+ labs:[['RPR','Nonreactive'],['HSV PCR','Negative'],['H. ducreyi culture','Negative']],
+ ask:'Which organism is most likely responsible?',
+ c:[
+  ['Chlamydia trachomatis L1–L3', 'LGV causes painful lymph nodes after a small ulcer.'],
+  ['Treponema pallidum', 'Syphilis chancres are clean-based and RPR would usually be reactive.'],
+  ['Yersinia pestis', 'Plague causes painful buboes and sepsis.'],
+  ['Haemophilus ducreyi', 'Chancroid ulcers are painful with true buboes.'],
+  ['Herpes simplex virus', 'HSV causes painful vesicles.'],
+  ['Klebsiella granulomatis', 'Correct. Granuloma inguinale (donovanosis) is caused by Klebsiella (formerly Calymmatobacterium) granulomatis in tropical areas. It causes painless, beefy-red, friable ulcers that grow slowly and pseudobuboes (subcutaneous granulomas). Donovan bodies (bipolar rods inside macrophages) are seen on Giemsa or Wright stain. Treat with azithromycin. Untreated, it can cause scarring and genital lymphedema.']
+ ], a:5,
+ k:'Granuloma inguinale: Klebsiella granulomatis (tropics); painless beefy-red friable ulcers, pseudobuboes, Donovan bodies; azithromycin.'
+},
+{
+ id:'rp92', s:'Reproductive', d:'Microbiology',
+ q:'A 34-year-old man has had high fever, chills, burning with urination, frequent urination and pain between his scrotum and anus for 2 days. He has trouble passing urine. Digital rectal exam, done gently, shows a warm, swollen and very tender prostate. He has a new sexual partner.',
+ labs:[['WBC','17,400/mm³'],['Urinalysis','Many WBCs, positive nitrite'],['Urine culture','E. coli >100,000 CFU/mL'],['Urethral NAAT','Negative for gonorrhea and chlamydia'],['PSA','Elevated']],
+ ask:'Which statement about this condition is most accurate?',
+ c:[
+  ['It is prostate adenocarcinoma', 'Cancer is usually painless and occurs in older men.'],
+  ['It is epididymitis', 'The prostate, not the epididymis, is tender.'],
+  ['It is chronic pelvic pain syndrome without infection', 'He has fever and a positive culture.'],
+  ['It is acute bacterial prostatitis, most often from gram-negative rods like E. coli, and prostate massage should be avoided because it can spread infection', 'Correct. Acute bacterial prostatitis causes fever, dysuria, frequency, obstructive symptoms and perineal pain with a tender, boggy prostate. In older men it is usually from E. coli and other gram-negative rods; in younger sexually active men, N. gonorrhoeae and C. trachomatis should also be considered. Vigorous massage can cause bacteremia. Treat with a fluoroquinolone or TMP-SMX for several weeks. PSA rises temporarily and should not be used for cancer screening during infection.'],
+  ['The high PSA indicates he needs a prostate biopsy now', 'PSA rises with inflammation; recheck after treatment.'],
+  ['It is benign prostatic hyperplasia', 'BPH does not cause fever or a tender prostate.']
+ ], a:3,
+ k:'Acute bacterial prostatitis: fever, dysuria, perineal pain, tender boggy prostate; E. coli (older), consider STI (young); avoid massage; fluoroquinolone/TMP-SMX for weeks; PSA transiently high.'
+},
+{
+ id:'rp93', s:'Reproductive', d:'Pathology',
+ q:'A 66-year-old Black man has a PSA of 9.8 ng/mL on screening, up from 4.1 two years ago. He has mild urinary hesitancy. Digital rectal exam shows a hard nodule in the posterior part of the prostate. MRI shows a suspicious lesion in the peripheral zone, and targeted biopsy is done.',
+ ex:[{t:'table',title:'Biopsy',head:['Feature','Finding'],rows:[['Glands','Small, crowded glands infiltrating stroma'],['Basal cell layer','Absent (p63 and high-molecular-weight keratin negative)'],['Nuclei','Prominent nucleoli'],['AMACR','Positive'],['Gleason score','4 + 3 = 7']]}],
+ ask:'Which statement about this cancer is most accurate?',
+ c:[
+  ['It spreads mainly to the liver with lytic lesions', 'It spreads mainly to bone with blastic lesions.'],
+  ['It does not depend on androgens', 'Most prostate cancers are androgen dependent at first.'],
+  ['Malignant glands keep a prominent basal cell layer', 'The basal layer is lost in cancer.'],
+  ['It arises in the transition zone and causes early urinary obstruction', 'This describes BPH.'],
+  ['It arises most often in the peripheral zone, is androgen-dependent, and lacks the basal cell layer of benign glands', 'Correct. Prostate adenocarcinoma usually arises in the peripheral (posterior) zone, where it can be felt on rectal exam; BPH arises in the transition zone. Malignant glands lack a basal cell layer (p63/HMWK negative) and are AMACR positive. Risk factors: age, Black ancestry, family history, BRCA2. Grading uses Gleason score. Advanced disease is treated with androgen deprivation (GnRH agonists/antagonists, androgen receptor blockers). Bone metastases are osteoblastic.'],
+  ['It is usually a squamous cell carcinoma', 'Most are adenocarcinomas.']
+ ], a:4,
+ k:'Prostate adenocarcinoma: peripheral zone (palpable), no basal cells (p63−), AMACR+; Gleason grading; androgen dependent (ADT); blastic bone mets; risk: age, Black ancestry, BRCA2.'
+},
+{
+ id:'rp94', s:'Reproductive', d:'Immunology',
+ q:'A 41-year-old man had a vasectomy 6 years ago. He has remarried and had a vasectomy reversal 1 year ago. The surgeon confirmed the vas deferens was reconnected and open. His semen now contains sperm, but his wife has not become pregnant. Semen analysis shows normal sperm count but many sperm stuck together in clumps and poor motility.',
+ labs:[['Sperm count','42 million/mL'],['Motility','18% (low)'],['Agglutination','Marked'],['Mixed antiglobulin reaction','70% of sperm coated with IgG and IgA']],
+ ask:'Which mechanism best explains his infertility?',
+ c:[
+  ['Varicocele raising scrotal temperature', 'This affects sperm production, not agglutination.'],
+  ['Persistent blockage of the vas deferens', 'Sperm are present, so the vas is open.'],
+  ['Klinefelter syndrome', 'This causes azoospermia and small testes.'],
+  ['Sertoli cell-only syndrome', 'This causes absent sperm.'],
+  ['Sperm antigens normally hidden behind the blood-testis barrier were exposed to the immune system after vasectomy, producing antisperm antibodies', 'Correct. Sertoli cell tight junctions form the blood-testis barrier, which hides developing sperm (which appear after immune tolerance forms) from the immune system. Vasectomy, trauma, torsion or infection can expose sperm antigens, leading to antisperm antibodies that cause agglutination and poor motility, reducing fertility. Options include intrauterine insemination or IVF with ICSI.'],
+  ['Low FSH from pituitary suppression', 'His count is normal.']
+ ], a:4,
+ k:'Antisperm antibodies: vasectomy/trauma breaches blood-testis barrier (Sertoli tight junctions) → agglutination, poor motility; IUI or IVF with ICSI.'
+},
+{
+ id:'rs79', s:'Respiratory', d:'Pharmacology',
+ q:'A 32-year-old woman has severe allergic asthma with frequent attacks despite high-dose inhaled corticosteroids, a long-acting β-agonist and a leukotriene antagonist. She is allergic to dust mites and cat dander. She is started on a subcutaneous injection every 4 weeks, with dosing based on her body weight and total IgE level. She is observed after early doses because of a small risk of anaphylaxis.',
+ labs:[['Total IgE','420 IU/mL'],['Eosinophils','380/mm³'],['FEV1','64% predicted']],
+ ask:'Which mechanism best explains how this drug works?',
+ c:[
+  ['It binds free IgE so it cannot attach to Fc epsilon receptors on mast cells and basophils', 'Correct. Omalizumab is a humanized monoclonal antibody against the Fc region of free IgE, preventing it from binding FcεRI on mast cells and basophils, which also downregulates the receptors. It is used for severe allergic asthma with high IgE and chronic urticaria. Other biologics: mepolizumab/reslizumab (anti-IL-5), benralizumab (anti-IL-5 receptor), dupilumab (anti-IL-4Rα) and tezepelumab (anti-TSLP).'],
+  ['It blocks the IL-4 receptor alpha chain', 'This describes dupilumab.'],
+  ['It blocks IL-5 to reduce eosinophils', 'This describes mepolizumab.'],
+  ['It blocks leukotriene receptors', 'This describes montelukast.'],
+  ['It inhibits phosphodiesterase', 'This describes theophylline or roflumilast.'],
+  ['It stabilizes mast cell membranes', 'This describes cromolyn.']
+ ], a:0,
+ k:'Omalizumab: anti-IgE (binds free IgE) → no FcεRI binding; severe allergic asthma, chronic urticaria; dosed by weight + IgE. Anti-IL-5: mepolizumab; anti-IL-4Rα: dupilumab.'
+},
+{
+ id:'rs80', s:'Respiratory', d:'Pathology',
+ q:'A 69-year-old man who worked for 30 years installing insulation in ships has had chest pain, shortness of breath and 8 kg weight loss for 4 months. He never smoked. Chest CT shows a thick, nodular rind of tissue encasing the right lung, a large right pleural effusion and calcified plaques on the diaphragm. Pleural biopsy is done.',
+ ex:[{t:'table',title:'Pleural biopsy',head:['Feature','Finding'],rows:[['Pattern','Malignant cells with epithelioid and spindle areas invading fat'],['Calretinin','Positive'],['WT1, cytokeratin 5/6','Positive'],['CEA, TTF-1','Negative'],['Electron microscopy','Long, slender microvilli']]}],
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is lung adenocarcinoma spreading to the pleura', 'CEA and TTF-1 are negative and calretinin is positive.'],
+  ['It is caused mainly by cigarette smoking', 'Mesothelioma is not linked to smoking.'],
+  ['It is benign pleural plaque disease', 'Plaques are benign, but biopsy shows invasive malignant cells.'],
+  ['It is a small cell carcinoma', 'Small cell is central with neuroendocrine markers.'],
+  ['It is tuberculous pleurisy', 'TB shows caseating granulomas.'],
+  ['It is malignant mesothelioma, linked to asbestos exposure, with a long latency and poor prognosis; smoking does not raise its risk', 'Correct. Malignant mesothelioma arises from pleural mesothelial cells, decades after asbestos exposure (shipbuilding, insulation, roofing). It encases the lung with a pleural rind and hemorrhagic effusion. It is calretinin, WT1 and cytokeratin 5/6 positive and has long microvilli on EM (adenocarcinoma has short microvilli and is CEA/TTF-1 positive). Smoking is not a risk factor for mesothelioma, though it multiplies asbestos-related lung cancer risk, which remains more common than mesothelioma in asbestos workers.']
+ ], a:5,
+ k:'Mesothelioma: asbestos, decades of latency, pleural rind, hemorrhagic effusion; calretinin, WT1, CK5/6+; long microvilli; not smoking-related. Asbestosis + smoking → lung cancer most common.'
+},
+{
+ id:'rs81', s:'Respiratory', d:'Pharmacology',
+ q:'A 52-year-old woman who has never smoked has a cough and a right lung mass. Biopsy shows lung adenocarcinoma (TTF-1 positive), and staging shows bone and brain metastases. Molecular testing of the tumor finds an exon 19 deletion in a gene encoding a growth factor receptor. She is started on a once-daily oral drug that targets this receptor. A month later she has an acne-like rash on her face and chest and diarrhea, and her tumors have shrunk.',
+ ask:'Which mechanism best explains this drug\'s effect?',
+ c:[
+  ['It inhibits topoisomerase I', 'This describes irinotecan.'],
+  ['It blocks PD-1 to release T-cell inhibition', 'This describes pembrolizumab, an immunotherapy.'],
+  ['It inhibits the tyrosine kinase activity of the mutated epidermal growth factor receptor', 'Correct. EGFR mutations (exon 19 deletions, L858R) occur in lung adenocarcinomas, more often in nonsmokers, women and people of East Asian ancestry. They make the receptor tyrosine kinase constitutively active. Oral EGFR tyrosine kinase inhibitors (osimertinib, erlotinib, gefitinib) block this signaling and shrink tumors; osimertinib also crosses into the brain and covers the T790M resistance mutation. Side effects: acneiform rash, diarrhea, interstitial lung disease. ALK rearrangements are treated with alectinib or crizotinib.'],
+  ['It inhibits the ALK fusion kinase', 'This targets ALK rearrangements.'],
+  ['It cross-links DNA', 'This describes platinum drugs.'],
+  ['It is a monoclonal antibody against VEGF', 'This describes bevacizumab.']
+ ], a:2,
+ k:'EGFR-mutant lung adenocarcinoma (nonsmokers, women, East Asian): EGFR TKIs (osimertinib, erlotinib); acneiform rash, diarrhea; ALK → alectinib/crizotinib.'
+},
+{
+ id:'rs82', s:'Respiratory', d:'Microbiology',
+ q:'A 15-year-old boy has had a cough for 4 weeks. It started like a cold, then became bouts of rapid coughing followed by a loud gasp when he breathes in, sometimes ending in vomiting. Between bouts he feels well. His vaccines were stopped at age 4. A nasopharyngeal swab PCR is positive. His white count is 28,000/mm³ with 75% lymphocytes.',
+ ask:'Which mechanism best explains his lymphocytosis?',
+ c:[
+  ['The toxin inactivates elongation factor 2', 'This is diphtheria toxin.'],
+  ['The toxin ADP-ribosylates Gs, permanently activating it', 'This is cholera toxin and E. coli heat-labile toxin.'],
+  ['The toxin cleaves SNARE proteins', 'This is tetanus and botulinum toxin.'],
+  ['Pertussis toxin ADP-ribosylates the Gi protein, raising cAMP and blocking lymphocyte movement out of the blood', 'Correct. Bordetella pertussis, a gram-negative coccobacillus, causes whooping cough: catarrhal, paroxysmal (whoop, post-tussive vomiting) and convalescent stages. Pertussis toxin ADP-ribosylates Gi, so adenylyl cyclase is not inhibited and cAMP rises; this impairs chemokine signaling, so lymphocytes cannot leave the blood (lymphocytosis). Tracheal cytotoxin damages ciliated cells. Treat with a macrolide (azithromycin) and give prophylaxis to close contacts; immunity wanes, so Tdap boosters are given to adolescents and pregnant women.'],
+  ['Viral infection of lymphocytes causes them to multiply', 'Pertussis is bacterial; lymphocytes are not infected.'],
+  ['A superantigen activates T cells', 'This is toxic shock syndrome toxin.']
+ ], a:3,
+ k:'Pertussis: toxin ADP-ribosylates Gi → ↑cAMP, lymphocytosis; catarrhal → paroxysmal (whoop) → convalescent; azithromycin + contact prophylaxis; Tdap for teens and pregnancy.'
+},
+{
+ id:'rs83', s:'Respiratory', d:'Histology',
+ q:'In a histology lab, students compare sections from different levels of the airway of a healthy adult. Section 1 has tall ciliated columnar cells with many goblet cells and cartilage plates. Section 2 has ciliated cuboidal cells, few goblet cells, no cartilage and smooth muscle in the wall, with dome-shaped nonciliated cells. Section 3 has a thin wall lined by flat cells and occasional cuboidal cells with lamellar bodies.',
+ ask:'Which section most likely comes from a terminal bronchiole?',
+ c:[
+  ['None, because terminal bronchioles have no epithelium', 'They are lined by cuboidal epithelium.'],
+  ['Section 1, with cartilage and goblet cells', 'This describes a bronchus.'],
+  ['Section 3, because it has smooth muscle', 'Alveoli have little smooth muscle.'],
+  ['Section 3, with flat cells and lamellar bodies', 'This describes alveoli.'],
+  ['Section 2, the last part of the conducting zone with cuboidal epithelium, smooth muscle, club cells and no cartilage', 'Correct. The trachea and bronchi have pseudostratified ciliated columnar epithelium, goblet cells and cartilage. Bronchioles lack cartilage and goblet cells decrease, with more smooth muscle (bronchoconstriction occurs here). Terminal bronchioles end the conducting zone and have ciliated cuboidal cells and club cells. Cilia extend to the respiratory bronchioles; goblet cells end at the terminal bronchioles. Alveoli have type I (flat, gas exchange) and type II (cuboidal, surfactant in lamellar bodies) pneumocytes.'],
+  ['Section 1, because it has cilia', 'Cilia continue past the bronchi.']
+ ], a:4,
+ k:'Airway: bronchi (pseudostratified ciliated columnar, goblet, cartilage) → bronchioles (no cartilage, smooth muscle) → terminal bronchioles (cuboidal, club cells, end of conducting zone) → alveoli (type I, type II).'
+},
+{
+ id:'rs84', s:'Respiratory', d:'Pathology',
+ q:'A 63-year-old man who has smoked 2 packs a day for 40 years has cough and weight loss. He has also noticed breast tenderness and enlargement. Chest CT shows a 7-cm peripheral mass in the left upper lobe with central necrosis. Biopsy shows sheets of large, highly atypical cells with prominent nucleoli and no glands, keratin, mucin or neuroendocrine markers.',
+ labs:[['β-hCG','Elevated'],['TTF-1','Negative'],['p40','Negative'],['Chromogranin','Negative']],
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is squamous cell carcinoma with keratin pearls', 'There is no keratin and p40 is negative.'],
+  ['It is a carcinoid tumor with salt-and-pepper chromatin', 'Neuroendocrine markers are negative.'],
+  ['It is a benign hamartoma', 'This is an aggressive malignant tumor.'],
+  ['It is a small cell carcinoma with chromogranin positivity', 'Chromogranin is negative and cells are large.'],
+  ['It is a large cell carcinoma, a poorly differentiated non-small cell cancer diagnosed by excluding other types, with a poor prognosis', 'Correct. Large cell carcinoma is an undifferentiated non-small cell lung cancer, strongly linked to smoking, usually peripheral and large. It lacks glandular, squamous or neuroendocrine differentiation on stains (a diagnosis of exclusion). It can secrete β-hCG, causing gynecomastia. It has a poor prognosis and is less responsive to chemotherapy; surgery is used when possible.'],
+  ['It is adenocarcinoma with TTF-1 and mucin', 'TTF-1 and mucin are negative.']
+ ], a:4,
+ k:'Large cell lung carcinoma: smokers, peripheral, undifferentiated (diagnosis of exclusion), may secrete β-hCG (gynecomastia), poor prognosis.'
+},
+{
+ id:'rs85', s:'Respiratory', d:'Physiology',
+ q:'A 45-year-old woman with heavy menstrual bleeding has fatigue and shortness of breath on exertion. Her lungs are clear. Pulse oximetry reads 98% on room air. An arterial blood gas and complete blood count are drawn.',
+ labs:[['Hemoglobin','7.0 g/dL'],['PaO2','96 mm Hg'],['SaO2','98%'],['PaCO2','38 mm Hg'],['MCV','68 fL']],
+ ask:'Which value is most reduced in her arterial blood?',
+ c:[
+  ['Dissolved oxygen', 'Dissolved O2 depends on PaO2, which is normal.'],
+  ['Total oxygen content', 'Correct. O2 content ≈ (1.34 × Hb × SaO2) + (0.003 × PaO2). With Hb 7 g/dL: 1.34 × 7 × 0.98 + 0.003 × 96 ≈ 9.5 mL O2/dL, about half of normal (~20 mL/dL). PaO2 depends on lung function and inspired O2 and is normal; SaO2 depends on PaO2 and hemoglobin\'s binding and is also normal. Anemia lowers O2 content and delivery without changing PaO2 or SaO2. Carbon monoxide lowers SaO2 (by co-oximetry) and content with normal PaO2.'],
+  ['PaCO2', 'PaCO2 is normal.'],
+  ['PaO2', 'PaO2 is normal because her lungs work normally.'],
+  ['Hemoglobin O2 saturation', 'SaO2 is normal.'],
+  ['Alveolar-arterial gradient', 'The A-a gradient is normal.']
+ ], a:1,
+ k:'O2 content = 1.34 × Hb × SaO2 + 0.003 × PaO2. Anemia: ↓content, normal PaO2 and SaO2. CO poisoning: ↓SaO2 (co-oximetry) and content, normal PaO2.'
+},
+{
+ id:'rs86', s:'Respiratory', d:'Anatomy',
+ q:'During a right lung lobectomy, a surgical resident reviews the structures at the hilum of each lung. At the right hilum, the main bronchus lies posterior and superior, and the pulmonary artery lies anterior to it. At the left hilum, the pulmonary artery lies superior to the main bronchus. The pulmonary veins are the most anterior and inferior structures on both sides.',
+ ask:'Which statement best summarizes the relationship of the pulmonary artery to the main bronchus?',
+ c:[
+  ['The artery is posterior to the bronchus on both sides', 'The bronchus is posterior.'],
+  ['The artery is inferior to the bronchus on both sides', 'The veins are inferior.'],
+  ['The artery is medial to the bronchus on both sides', 'This does not describe the relationship.'],
+  ['The veins are the most superior structures on both sides', 'The veins are inferior.'],
+  ['The artery is superior on the right and anterior on the left', 'This reverses RALS.'],
+  ['The artery is anterior to the bronchus on the right and superior to it on the left', 'Correct. The mnemonic RALS: Right Anterior, Left Superior, describes the position of the pulmonary artery relative to the main bronchus. The right main bronchus is shorter, wider and more vertical (aspiration). Pulmonary veins are anterior and inferior on both sides. The right upper lobe bronchus (eparterial) arises above the pulmonary artery.']
+ ], a:5,
+ k:'Hilum: pulmonary artery Right Anterior, Left Superior to bronchus (RALS); veins anterior and inferior; right bronchus wider, more vertical.'
+},
+{
+ id:'sk50', s:'Skin', d:'Pathology',
+ q:'A 27-year-old woman who is 24 weeks pregnant has a bright red, raised, moist lump on her gum that appeared 3 weeks ago and grew quickly. It bleeds easily when she brushes her teeth. It is not painful. Exam shows a 1-cm pedunculated, friable red papule on the gingiva. A similar lesion appeared on her finger after a minor cut a year ago.',
+ ask:'Which statement about this lesion is most accurate?',
+ c:[
+  ['It is a cherry angioma that increases with age', 'Cherry angiomas are small, stable papules.'],
+  ['It is a melanoma that must be widely excised', 'It is a benign vascular lesion.'],
+  ['It is Kaposi sarcoma caused by HHV-8', 'Kaposi sarcoma forms violaceous plaques in immunosuppressed patients.'],
+  ['It is a pyogenic granuloma, a benign proliferation of capillaries that often follows minor injury or pregnancy and may shrink after delivery', 'Correct. Pyogenic granuloma (lobular capillary hemangioma) is a benign, rapidly growing, friable vascular lesion on skin or mucosa that bleeds easily and often ulcerates. Triggers include minor trauma and pregnancy hormones (granuloma gravidarum on the gums). Despite the name it is neither infectious nor granulomatous. It may regress after pregnancy; otherwise it is removed by excision or curettage.'],
+  ['It is a bacterial abscess needing antibiotics', 'It is not infectious despite its name.'],
+  ['It is bacillary angiomatosis from Bartonella', 'This occurs in AIDS and responds to antibiotics.']
+ ], a:3,
+ k:'Pyogenic granuloma: benign rapidly growing friable capillary lesion; trauma, pregnancy (gums); bleeds easily; not infectious or granulomatous; may regress postpartum.'
+},
+{
+ id:'sk51', s:'Skin', d:'Microbiology',
+ q:'A 3-year-old boy in daycare has had a low-grade fever and sore mouth for 2 days and is refusing to eat. Exam shows small, painful ulcers on his tongue and inside his cheeks, and small oval gray vesicles with red rims on his palms, soles and buttocks. Several children in his class have similar rashes. It is late summer.',
+ ask:'Which statement about the cause is most accurate?',
+ c:[
+  ['It is caused by measles with Koplik spots', 'Measles causes a spreading maculopapular rash and Koplik spots.'],
+  ['It is caused by secondary syphilis', 'Syphilis can involve palms and soles but not in a daycare outbreak in toddlers.'],
+  ['It is caused by varicella with lesions in different stages', 'Varicella spreads over the trunk, not mainly hands and feet.'],
+  ['It is caused by a nonenveloped positive-sense RNA enterovirus, most often coxsackievirus A, spread by fecal-oral and respiratory routes', 'Correct. Hand-foot-mouth disease is caused by enteroviruses (coxsackievirus A16, A6; enterovirus 71), which are picornaviruses: nonenveloped, single-stranded positive-sense RNA. It spreads in summer and fall among young children by fecal-oral, respiratory and contact routes. It causes oral ulcers and vesicles on hands, feet and buttocks. It is usually self-limited; enterovirus 71 can rarely cause brainstem encephalitis. Coxsackie A also causes herpangina; coxsackie B causes myocarditis and pericarditis.'],
+  ['It is caused by herpes simplex virus with latency in ganglia', 'HSV gingivostomatitis affects gums and lips, not palms and soles.'],
+  ['It is caused by a bacterial toxin', 'This is a viral illness.']
+ ], a:3,
+ k:'Hand-foot-mouth disease: coxsackie A16/A6, EV71 (picornavirus, +ssRNA, nonenveloped); oral ulcers + palm/sole vesicles; summer/fall; self-limited.'
+},
+{
+ id:'sk52', s:'Skin', d:'Pathology',
+ q:'A 38-year-old man with untreated HIV has several purple-red, raised plaques and nodules on his legs, face and hard palate for 3 months. They do not blanch or hurt. He also has shortness of breath. His CD4 count is 60 cells/mm³. Skin biopsy shows spindle cells forming slit-like vascular spaces with extravasated red cells and hemosiderin.',
+ ask:'Which virus is responsible for this tumor?',
+ c:[
+  ['Human herpesvirus 8 (Kaposi sarcoma-associated herpesvirus)', 'Correct. Kaposi sarcoma is an endothelial-derived tumor caused by HHV-8, most common in people with advanced HIV/AIDS, transplant recipients, older Mediterranean men and in parts of Africa. It forms violaceous patches, plaques and nodules on skin and mucosa and can involve lungs and GI tract. Histology: spindle cells with slit-like vessels and red cell extravasation. Treatment: antiretroviral therapy to restore immunity, plus chemotherapy for extensive disease. HHV-8 also causes primary effusion lymphoma and multicentric Castleman disease.'],
+  ['Bartonella henselae', 'This bacterium causes bacillary angiomatosis, which looks similar but has neutrophils and responds to antibiotics.'],
+  ['Epstein-Barr virus', 'EBV causes lymphomas and oral hairy leukoplakia.'],
+  ['Human papillomavirus', 'HPV causes warts and cervical cancer.'],
+  ['HTLV-1', 'This causes adult T-cell leukemia.'],
+  ['Cytomegalovirus', 'CMV causes retinitis and colitis.']
+ ], a:0,
+ k:'Kaposi sarcoma: HHV-8; AIDS (low CD4), transplant, older Mediterranean men; violaceous plaques/nodules incl. palate; spindle cells, slit vessels; ART ± chemo. Bacillary angiomatosis = Bartonella.'
+},
+{
+ id:'sk53', s:'Skin', d:'Pharmacology',
+ q:'A 42-year-old man has psoriasis covering 25% of his body and painful swelling of several finger joints. Topical steroids and phototherapy have not controlled it. He takes methotrexate weekly with folic acid but has rising liver enzymes and drinks alcohol daily. His dermatologist plans to switch to a biologic injection. A screening test for latent tuberculosis is ordered first.',
+ labs:[['ALT','118 U/L'],['Interferon-γ release assay','Pending'],['Hepatitis B surface antigen','Negative']],
+ ask:'Why is latent tuberculosis screening needed before starting the biologic?',
+ c:[
+  ['Biologics cause TB by containing live bacteria', 'Biologics do not contain bacteria.'],
+  ['Biologics such as TNF-α inhibitors impair granuloma maintenance, which can reactivate latent TB', 'Correct. Moderate-severe psoriasis and psoriatic arthritis are treated with biologics targeting TNF-α (adalimumab, etanercept, infliximab), IL-17 (secukinumab, ixekizumab), IL-23 (guselkumab, risankizumab) or IL-12/23 (ustekinumab). TNF-α is needed to maintain granulomas, so blocking it can reactivate latent TB and fungal infections; screen for TB and hepatitis B first. Methotrexate (DHFR inhibitor) causes hepatotoxicity, worsened by alcohol, plus myelosuppression and mucositis.'],
+  ['TB screening is required for all skin disease', 'It is required because of immunosuppression from biologics.'],
+  ['TB causes psoriasis to worsen', 'TB does not drive psoriasis.'],
+  ['Methotrexate commonly reactivates TB more than biologics', 'Anti-TNF therapy carries the greater TB reactivation risk.'],
+  ['Biologics interact with TB drugs', 'The concern is reactivation, not drug interaction.']
+ ], a:1,
+ k:'Psoriasis biologics: anti-TNF, anti-IL-17, anti-IL-23, anti-IL-12/23; screen for latent TB and HBV (TNF maintains granulomas). Methotrexate: DHFR inhibitor, hepatotoxic (alcohol), myelosuppression.'
+},
+{
+ id:'sk54', s:'Skin', d:'Microbiology',
+ q:'A 79-year-old woman in a nursing home has had intense itching for 4 weeks, much worse at night. Several staff members and other residents have similar itching. Exam shows small red papules and thin, wavy gray lines a few millimeters long in the webs between her fingers, on her wrists, around her waist and under her breasts. Scraping a line and examining it under oil shows an eight-legged organism and eggs.',
+ ask:'Which is the most appropriate treatment?',
+ c:[
+  ['Antifungal cream', 'Scabies is not a fungal infection.'],
+  ['Oral antihistamines alone', 'These do not eliminate mites.'],
+  ['Oral antibiotics', 'Scabies is not bacterial.'],
+  ['Treat only the patient with symptoms', 'All close contacts need treatment at the same time.'],
+  ['Topical corticosteroids alone', 'Steroids relieve itch but do not kill mites.'],
+  ['Topical permethrin for the patient and all close contacts at the same time, plus washing bedding and clothes in hot water', 'Correct. Scabies is caused by the mite Sarcoptes scabiei, which burrows into the stratum corneum. It causes intense nocturnal itching and burrows in finger webs, wrists, waist, genitals and breasts. It spreads by close contact, causing outbreaks in nursing homes. Treat the patient and all contacts at once with topical permethrin (or oral ivermectin, especially for outbreaks or crusted scabies), and wash linens. Itching can persist for weeks after cure.']
+ ], a:5,
+ k:'Scabies: Sarcoptes scabiei burrows (finger webs, wrists, waist); nocturnal itch; outbreaks in nursing homes; permethrin or ivermectin for patient and all contacts; wash linens.'
 }
 );
