@@ -97,6 +97,8 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
 .weeks{display:grid;gap:0;max-width:820px;margin-top:20px}
 .wk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
 .wk b{color:var(--blue)}.wk.fin b{color:var(--red)}
+.others .df{margin-right:6px;font-weight:600}.df.easy{color:var(--ok)}.df.medium{color:var(--amber)}.df.hard{color:var(--red)}
+.chk{display:flex;gap:8px;align-items:center;font-weight:500}.chk input{width:auto}.flags{padding-left:20px}.flags li{margin:6px 0}
 .note{margin-top:28px;font-size:14px;color:var(--mut);max-width:70ch}
 .dlg{margin-top:12px;padding:12px;border:1.5px solid var(--red);border-radius:10px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-4px 0 14px}
@@ -173,6 +175,8 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
     <select id="bBank"><option value="own">Scenario questions (patient cases and experiments)</option><option value="mm">Quick review: short recall questions (MedMCQA)</option></select>
     <label for="bSrc">Pick from</label>
     <select id="bSrc"><option value="new">Not yet answered</option><option value="wrong">Answered wrong</option><option value="marked">Marked for review</option><option value="all">All questions</option></select>
+    <label for="bDiff">Difficulty</label>
+    <select id="bDiff"><option value="">Any difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option><option value="medium,hard">Medium and hard</option></select>
     <label for="bMode">Mode</label>
     <select id="bMode"><option value="tutor">Tutor: see answers as you go</option><option value="timed">Timed: 90 seconds a question, answers at the end</option><option value="exam">Exam simulation: blocks of 40 in 60 minutes, no going back</option></select>
     <div id="bExam" hidden>
@@ -197,6 +201,8 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
   <div class="bars" id="pBars"></div>
   <h3 style="margin:34px 0 14px">Flashcard memory</h3>
   <div class="bars" id="pCards"></div>
+  <h3>Shared answers and question review</h3>
+  <div id="pShared"></div>
   <div class="row"><button class="btn" id="pReset">Reset all progress</button></div>
   <div id="pDlg"></div>
 </div></section>
@@ -210,7 +216,8 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
   <p style="max-width:70ch;margin:8px 0 0">Clear your due flashcards first. Then do one question block in the week's systems, in timed mode once you're past the first two weeks. Read the explanation for every answer choice, including the ones you got right, and turn anything you missed into a flashcard.</p>
   <div class="weeks" id="weeks"></div>
 </div></section>
-<div class="band" style="padding-top:0"><p class="wrap note">Prototype content: patient-case questions and 36 flashcards written for this app, plus practice questions from the open MedMCQA dataset (Apache License 2.0; Pal, Umapathi and Sankarasubbu, 2022), which come from Indian medical entrance exams and have not been reviewed for this app. Have a physician or medical educator check content before relying on it. For real practice, use the free official sample questions at usmle.org and NBME self-assessments. <span id="saveMsg">Progress is saved in this browser.</span></p></div>
+<div class="band" style="padding-top:0"><p class="wrap note">Prototype content: patient-case questions and 36 flashcards written for this app, plus practice questions from the open MedMCQA dataset (Apache License 2.0; Pal, Umapathi and Sankarasubbu, 2022), which come from Indian medical entrance exams and have not been reviewed for this app. Have a physician or medical educator check content before relying on it. For real practice, use the free official sample questions at usmle.org and NBME self-assessments. <span id="saveMsg">Progress is saved in this browser.</span></p>
+  <div class="wrap note row" style="margin-top:12px"><button class="btn" id="shareBtn">Share with classmates</button><button class="btn" id="privBtn">Privacy</button><span class="small" id="shareMsg" role="status"></span></div></div>
 </main>
 <dialog class="labdlg" id="labs" aria-labelledby="labT">
   <div class="hd"><h2 id="labT">Lab values</h2><button class="btn" id="labClose">Close</button></div>
@@ -286,10 +293,22 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
     </tbody></table>
   </div>
 </dialog>
+<dialog class="labdlg" id="priv" aria-labelledby="privT">
+  <div class="hd"><h2 id="privT">Privacy</h2><button class="btn" id="privClose">Close</button></div>
+  <div class="bd">
+  <p>There are no accounts, and the app never asks for your name or email.</p>
+  <p><b>Saved on your device:</b> your answers, flashcard reviews, marks, notes and exam date. They stay in this browser and are not sent anywhere.</p>
+  <p id="privShared"></p>
+  <p><b>Not collected:</b> names, emails, location, contacts, or anything you type in notes. The answer data has no IP addresses. Supabase, the service that stores the shared totals, keeps ordinary short-term server logs like any website.</p>
+  <p class="small">The app is open source, so anyone can check exactly what it sends: see <code>stats.js</code> and <code>supabase/setup.sql</code> in the code.</p>
+  </div>
+</dialog>
 
 <script src="exhibits.js"></script>
 <script src="questions-original.js"></script>
 <script src="questions-medmcqa.js"></script>
+<script src="config.js"></script>
+<script src="stats.js"></script>
 <script>
 {
 const Q=[...(window.ORIGINAL_QUESTIONS||[])];
@@ -372,6 +391,7 @@ function startBlock(ids,mode,opt={}){
 }
 function record(id,c){
   const q=Q.find(x=>x.id===id);const p=S.ans[id];
+  if(!p)Stats.send(id,c,c===q.a);
   S.ans[id]={c,ok:c===q.a,t:Date.now(),n:(p?.n||0)+1};
   persist('ans',id,S.ans[id]);
 }
@@ -496,6 +516,7 @@ function renderQ(){
    <ol class="ch" id="ch">${ch}</ol>
    ${!r?'<p class="small hint">To cross out a choice you have ruled out, tap ✕ or right-click it.</p>':''}
    ${verdict}
+   ${r?others(q):''}
    ${r&&q.x?`<div class="exp"><h3>Explanation</h3><p>${q.x}</p></div>`:''}
    ${r?(mm?`<div class="key"><b>Explanation.</b> ${q.k}<br><span class="small">From the MedMCQA dataset (Apache License 2.0), written for Indian medical entrance exams. Not reviewed for this app.</span></div>`
           :`<div class="key obj"><b>Educational objective.</b> ${q.k}<br><span class="small">Written for this app. Not yet reviewed by a physician.</span></div>`):''}
@@ -513,6 +534,17 @@ function renderQ(){
     if(S.marks[x])c+=' m';
     return `<button data-j="${i}" class="${c} ${i===qi?'cur':''}" aria-label="Question ${i+1}${S.marks[x]?', marked':''}">${i+1}</button>`}).join('');
   timer();
+}
+// Difficulty and how other users did, shown once the answer is revealed
+const DL={easy:'Easy',medium:'Medium',hard:'Hard'};
+function others(q){
+  const d=Stats.diff(q),s=Stats.seen(q);
+  const lab=`<span class="tag df ${d.level}">${DL[d.level]||d.level}${d.from==='estimate'?' (estimated)':''}</span>`;
+  let txt;
+  if(s&&s.n>=Stats.MIN_SHOW)txt=`<b>${s.pct}%</b> of ${s.n} users got this right.`;
+  else if(Stats.enabled)txt=s?`${s.n} user${s.n>1?'s have':' has'} answered this so far. The share who got it right shows after ${Stats.MIN_SHOW}.`:'Not enough users have answered this yet to show how others did.';
+  else txt='Estimated from the number of reasoning steps the question needs.';
+  return `<p class="small others">${lab} ${txt}</p>`;
 }
 function toggleStrike(i){
   const id=blk.ids[qi],xs=struck(id);
@@ -573,8 +605,8 @@ $('bSys').addEventListener('click',e=>{
   renderChips();
 });
 function pool(src){
-  const bank=$('bBank').value;
-  return Q.filter(q=>pick.has(q.s)&&((bank==='mm')===(q.src==='MedMCQA'))&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)||(src==='marked'&&S.marks[q.id])));
+  const bank=$('bBank').value,dv=$('bDiff').value.split(',').filter(Boolean);
+  return Q.filter(q=>pick.has(q.s)&&(!dv.length||dv.includes(Stats.diff(q).level))&&((bank==='mm')===(q.src==='MedMCQA'))&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)||(src==='marked'&&S.marks[q.id])));
 }
 $('bMode').addEventListener('change',()=>{const x=$('bMode').value==='exam';$('bExam').hidden=!x;$('bCount').hidden=x;$('bCountL').hidden=x});
 let abandon=false;
@@ -639,8 +671,35 @@ function renderProg(){
   $('pBig').innerHTML=`<div><b>${a.length}/${Q.length}</b>questions answered</div><div><b>${a.length?Math.round(ok/a.length*100)+'%':'–'}</b>correct on latest attempt</div><div><b>${known}/${C.length}</b>cards well known</div>${weak&&weak.p<1?`<div class="w"><b>${weak.s}</b>weakest system, ${Math.round(weak.p*100)}% correct</div>`:''}`;
   $('pBars').innerHTML=per.map(x=>`<div class="bar"><span class="t">${x.s}</span><div class="track" title="${x.r} right, ${x.d-x.r} wrong, ${x.t-x.d} not answered"><i style="width:${x.r/x.t*100}%;background:var(--ok)"></i><i style="width:${(x.d-x.r)/x.t*100}%;background:var(--red)"></i></div><span class="v">${x.d?x.r+' of '+x.d+' right':'not started'}</span></div>`).join('')+`<p class="small">Green: right. Red: wrong. Grey: not answered yet.</p>`;
   const boxes=[['New',c=>!S.cards[c.id]],['Learning',c=>S.cards[c.id]&&S.cards[c.id].b<3],['Well known',c=>S.cards[c.id]&&S.cards[c.id].b>=3]];
+  renderShared();
   $('pCards').innerHTML=boxes.map(([n,f])=>{const k=C.filter(f).length;return `<div class="bar"><span class="t">${n}</span><div class="track"><i style="width:${k/C.length*100}%;background:var(--blue)"></i></div><span class="v">${k} cards</span></div>`}).join('');
 }
+function renderShared(){
+  const el=$('pShared');if(!el)return;
+  if(!Stats.enabled){el.innerHTML='<p class="small">Shared answer statistics are not set up yet, so difficulty labels are estimates based on how many reasoning steps each question needs.</p>';return}
+  const on=Stats.sharing(),up=Stats.updated();
+  const fl=Q.map(q=>[q,Stats.flags(q)]).filter(([,f])=>f.length);
+  const counted=Q.filter(q=>(Stats.seen(q)?.n||0)>=Stats.MIN_LABEL).length;
+  el.innerHTML=`<label class="chk"><input type="checkbox" id="pShare" ${on?'checked':''}> Share my answers anonymously to help rate question difficulty</label>
+   <p class="small">${on?'When you answer a question for the first time, the app sends a random ID made by this browser, the question ID, the choice you picked and whether it was right. Nothing that identifies you.':'Sharing is off. You still see how other users did.'}${Stats.pending()?` ${Stats.pending()} answer${Stats.pending()>1?'s':''} waiting to send when you're online.`:''}</p>
+   <p class="small">${counted} of ${Q.length} questions have ${Stats.MIN_LABEL} or more answers, so their difficulty comes from real results. The rest use an estimate.${up?' Updated '+new Date(up).toLocaleString()+'.':''}</p>
+   ${fl.length?`<details><summary><b>${fl.length} question${fl.length>1?'s':''} flagged for review</b></summary><ul class="flags">${fl.map(([q,f])=>`<li><b>${esc(q.id)}</b> (${q.s}): ${f.map(esc).join(' ')} <a href="${REPO}/issues/new?title=${encodeURIComponent('Review question '+q.id)}&body=${encodeURIComponent('Question ID: '+q.id+'\n\nFlag from answer data: '+f.join(' ')+'\n')}" target="_blank" rel="noopener">Report</a></li>`).join('')}</ul></details>`:'<p class="small">No questions flagged for review. A question is flagged once 30 or more people have answered it and almost everyone gets it right (95% or more), very few do (under 25%), or a wrong choice is picked more often than the right one.</p>'}`;
+}
+$('pShared').addEventListener('change',e=>{if(e.target.id==='pShare'){Stats.setSharing(e.target.checked);renderShared()}});
+Stats.onUpdate(()=>{if(location.hash==='#progress')renderShared()});
+$('shareBtn').addEventListener('click',async()=>{
+  const url=location.protocol.startsWith('http')?location.origin+location.pathname:'https://pixel2xl2017ky-alt.github.io/step1-study-app/';
+  const data={title:'Step 1 study app',text:'Free Step 1 practice questions and flashcards. No account needed.',url};
+  try{
+    if(navigator.share){await navigator.share(data);return}
+    await navigator.clipboard.writeText(url);$('shareMsg').textContent='Link copied. Paste it in a text or group chat.';
+  }catch(e){if(e.name!=='AbortError')$('shareMsg').textContent='Copy this link: '+url}
+});
+$('privBtn').addEventListener('click',()=>{
+  $('privShared').innerHTML=Stats.enabled?'<b>Shared anonymously (you can turn this off on the Progress tab):</b> the first time you answer each question, the app sends a random ID made by this browser, the question ID, the choice you picked, and whether it was right. This is combined with other users\' answers to show "% of users got this right" and to rate question difficulty. The random ID is not linked to you, and nobody can see your individual answers through the app.':'<b>Shared:</b> nothing. Shared answer statistics are not turned on in this copy of the app.';
+  $('priv').showModal();
+});
+$('priv').addEventListener('click',e=>{if(e.target===$('priv')||e.target.id==='privClose')$('priv').close()});
 $('pReset').addEventListener('click',()=>{
   $('pDlg').innerHTML=`<div class="dlg"><p style="margin-top:0">Erase every answer, flashcard review, mark and note? This can't be undone.</p><div class="row" style="margin-top:0"><button class="btn p" id="rYes" style="background:var(--red);border-color:var(--red)">Erase progress</button><button class="btn" id="rNo">Keep it</button></div></div>`;
 });
