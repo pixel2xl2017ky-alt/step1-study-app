@@ -16,6 +16,10 @@
 //        g is the generation (1 = top) and x the column; partners sit in neighboring columns.
 //   {t:'img', title, src:'images/file.jpg', alt, credit:'Author, licence, source link'}
 //        Only openly licensed images (for example CC BY or CC BY-SA from Wikimedia Commons), always with credit.
+//        Every image is listed in images/CREDITS.md too. Tap an image to see it full screen.
+//   {t:'audio', title, src:'audio/file.mp3', where?:'Heard best at ...', credit}
+//        A heart or lung sound with a play button. The clips in audio/ are simulated (made by
+//        tools/make_sounds.py), so they have no licence limits; any real recording needs an open licence and credit.
 window.renderExhibit = (function () {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const fig = (title, body, cls = '') =>
@@ -219,9 +223,77 @@ window.renderExhibit = (function () {
 
   // ---- Image (openly licensed only) ----
   function img(e) {
-    return fig(e.title, `<img src="${esc(e.src)}" alt="${esc(e.alt || e.title || '')}" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><p class="small pk">Image: ${e.credit}</p>`);
+    return fig(e.title, `<img class="exh-img" src="${esc(e.src)}" alt="${esc(e.alt || e.title || '')}" loading="lazy" title="Tap to enlarge"><p class="small pk">Image: ${e.credit}</p>`);
   }
 
-  const R = { line, bar, table, record, ecg, pedigree, img };
+  // ---- Heart and lung sounds ----
+  function audio(e) {
+    return fig(e.title, `<div class="aud"><button type="button" class="btn aud-play" data-src="${esc(e.src)}" aria-label="Play sound: ${esc(e.title || '')}"><span class="aud-ic" aria-hidden="true">▶</span> <span class="aud-tx">Play sound</span></button>` +
+      `<span class="aud-bar" aria-hidden="true"><i></i></span></div>` +
+      `${e.where ? `<p class="small pk">${esc(e.where)}</p>` : ''}<p class="small pk">Headphones help${/heart/i.test(e.title || '') ? ': heart sounds are low-pitched' : ''}. Sound: ${e.credit}</p>`, 'audio');
+  }
+
+  // One shared player. The clip is loaded as a blob so it plays offline from the saved copy on every browser.
+  let player = null, playing = null;
+  const blobs = {};
+  function setBtn(b, on) {
+    b.querySelector('.aud-ic').textContent = on ? '❚❚' : '▶';
+    b.querySelector('.aud-tx').textContent = on ? 'Pause' : 'Play sound';
+  }
+  function stop() {
+    if (player) player.pause();
+    if (playing) { setBtn(playing, false); playing.parentNode.querySelector('.aud-bar i').style.width = '0'; }
+    playing = null;
+  }
+  async function toggle(b) {
+    if (playing === b) { stop(); return; }
+    stop();
+    const src = b.dataset.src;
+    playing = b; setBtn(b, true);
+    try {
+      if (!blobs[src]) {
+        const r = await fetch(src);
+        if (!r.ok) throw new Error(r.status);
+        blobs[src] = URL.createObjectURL(await r.blob());
+      }
+      if (playing !== b) return;
+      if (!player) {
+        player = new Audio();
+        player.addEventListener('timeupdate', () => {
+          if (!playing) return;
+          if (!playing.isConnected) { stop(); return; }   // the question changed
+          const bar = playing.parentNode.querySelector('.aud-bar i');
+          bar.style.width = (100 * player.currentTime / (player.duration || 1)) + '%';
+        });
+        player.addEventListener('ended', stop);
+      }
+      player.src = blobs[src];
+      player.currentTime = 0;
+      await player.play();
+    } catch (err) {
+      stop();
+      b.querySelector('.aud-tx').textContent = 'Sound unavailable';
+    }
+  }
+
+  // Full-screen view for images.
+  function zoom(im) {
+    const d = document.createElement('div');
+    d.className = 'zoom';
+    d.innerHTML = `<img src="${esc(im.getAttribute('src'))}" alt="${esc(im.alt)}"><p>Tap anywhere to close</p>`;
+    d.addEventListener('click', () => d.remove());
+    document.body.appendChild(d);
+  }
+
+  // Capture phase, so the question screen's own button handler never sees these clicks.
+  document.addEventListener('click', ev => {
+    const b = ev.target.closest && ev.target.closest('.aud-play');
+    if (b) { ev.stopPropagation(); ev.preventDefault(); toggle(b); return; }
+    const im = ev.target.closest && ev.target.closest('img.exh-img');
+    if (im) { ev.stopPropagation(); zoom(im); }
+  }, true);
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.querySelectorAll('.zoom').forEach(z => z.remove()); });
+
+  const R = { line, bar, table, record, ecg, pedigree, img, audio };
   return e => (R[e.t] ? R[e.t](e) : '');
 })();
