@@ -2247,20 +2247,19 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Melanoma subtypes: superficial spreading (most common), nodular (early vertical growth), lentigo maligna (sun-damaged face, elderly), acral lentiginous (palms, soles, nails; most common in darker skin, not UV related). Breslow depth is the key prognostic factor; BRAF V600E is common in UV-related types.'
 },
 {
- id:'sk19', s:'Skin', d:'Immunology',
- q:'A 52-year-old Black woman is brought to the emergency department because of swelling of her lips and tongue that began 3 hours ago. She has no itching or hives. She has had hypertension for 5 years and was switched to a new medication 3 months ago. She has no family history of similar episodes. Her blood pressure is 148/88 mm Hg, and respiratory rate is 18/min. The lips and tongue are markedly swollen. There is no stridor or urticaria. She does not improve after intramuscular epinephrine, IV diphenhydramine and methylprednisolone.',
- labs:[['C4','Normal'],['C1 esterase inhibitor level','Normal'],['C1 esterase inhibitor function','Normal'],['Tryptase','Normal']],
- ask:'Accumulation of which mediator most likely caused this swelling?',
+ id:'sk19', s:'Skin', d:'Microbiology',
+ q:'A 9-year-old girl is brought to the clinic because of several rough, raised bumps on the backs of her fingers and around her nails that have slowly increased in number over 8 months. They are painless. Her younger brother has similar lesions on his knees. She bites her nails. On examination, there are seven firm, skin-colored, 3–6-mm papules with a rough, cauliflower-like surface on the dorsal fingers and nail folds. Paring the surface of one lesion with a blade reveals tiny black dots, and the normal skin lines do not pass through the lesions. She has no other skin findings and is otherwise healthy.',
+ ask:'Which statement about the cause of these lesions is most accurate?',
  c:[
-  ['Prostaglandin E2', 'This is not the main mediator.'],
-  ['IgE-mediated release of leukotrienes', 'An allergic reaction would respond to epinephrine and antihistamines.'],
-  ['Histamine released from mast cells', 'Histamine-mediated swelling usually has hives and itching, normal tryptase argues against mast cell activation, and treatment would help.'],
-  ['C3a and C5a from complement consumption', 'Complement levels are normal.'],
-  ['Bradykinin, because the drug inhibits its breakdown', 'Correct. ACE (kininase II) degrades bradykinin. ACE inhibitors raise bradykinin, causing angioedema without urticaria or itching that does not respond to antihistamines or epinephrine; it is more common in Black patients. Normal C4 and C1 inhibitor exclude hereditary angioedema.'],
-  ['Substance P alone', 'ACE also degrades substance P, but bradykinin is the main mediator.'],
-  ['Angiotensin II', 'Angiotensin II levels fall with ACE inhibition.']
+  ['They are squamous cell carcinomas requiring excision', 'Multiple slowly growing papules in a child with a sibling affected point to warts.'],
+  ['They are corns caused by repeated pressure, without infection', 'Corns preserve skin lines and lack thrombosed capillaries.'],
+  ['They are molluscum contagiosum, caused by a poxvirus with cytoplasmic inclusions', 'Molluscum papules are smooth, dome-shaped and umbilicated.'],
+  ['They are seborrheic keratoses from benign proliferation of basal cells', 'Seborrheic keratoses occur in older adults and look stuck on.'],
+  ['They are common warts (verruca vulgaris) caused by low-risk human papillomavirus types (such as HPV 2 and 4) infecting basal keratinocytes through small breaks in the skin; the black dots are thrombosed capillaries', 'Correct. Cutaneous HPV infects basal keratinocytes through microtrauma and replicates as cells differentiate, producing papillomatosis, hyperkeratosis and koilocytes (keratinocytes with perinuclear clearing and wrinkled nuclei). Warts spread by contact and autoinoculation (nail biting), interrupt skin lines and show thrombosed capillary loops. Many resolve spontaneously as cell-mediated immunity develops; treatments include salicylic acid and cryotherapy. Widespread warts suggest impaired T-cell immunity. Genital warts are caused by HPV 6 and 11; high-risk types 16 and 18 cause anogenital and oropharyngeal cancers.'],
+  ['They are a dermatophyte infection that needs oral terbinafine', 'Dermatophytes cause scaly annular plaques or nail infection, not verrucous papules.'],
+  ['They are caused by HPV 16 and 18, so she needs cancer screening', 'Common warts are caused by low-risk cutaneous HPV types.']
  ], a:4,
- k:'Bradykinin-mediated angioedema (no urticaria/itch, unresponsive to antihistamines/epinephrine): ACE inhibitors (more common in Black patients), hereditary angioedema (low C4, low C1-INH level or function). Treat HAE with C1-INH concentrate, icatibant, ecallantide.'
+ k:'Common warts: low-risk cutaneous HPV (2, 4) in basal keratinocytes; koilocytes, papillomatosis; black dots (thrombosed capillaries), interrupt skin lines; spread by contact; genital HPV 6/11.'
 },
 {
  id:'sk20', s:'Skin', d:'Pathology',

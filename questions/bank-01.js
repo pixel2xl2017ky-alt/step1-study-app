@@ -1096,19 +1096,19 @@ window.ORIGINAL_QUESTIONS.push(
 },
 {
  id:'gp32', s:'General principles', d:'Pharmacology',
- q:'A 46-year-old man with opioid use disorder who uses heroin daily comes to an addiction clinic for treatment. He last used heroin 6 hours ago and has mild yawning and sweating. The physician explains that she will wait until he is in moderate withdrawal before giving the first dose of a sublingual medication that binds μ-opioid receptors very tightly but activates them only partly. She shows him a graph from receptor studies that compares the maximal response of three drugs at μ receptors. She explains that this drug has a ceiling on respiratory depression, and that if it is given while heroin is still on the receptors it could make him feel worse.',
- ex:[{t:'line',title:'Dose-response at μ-opioid receptors',x:{label:'log dose',min:0,max:6,step:1},y:{label:'Response (% of maximum)',min:0,max:100,step:20},series:[{name:'Morphine',pts:[[0,2],[1,10],[2,40],[3,80],[4,97],[5,100],[6,100]]},{name:'Drug X',pts:[[0,5],[1,25],[2,40],[3,44],[4,45],[5,45],[6,45]],dash:true},{name:'Naloxone',pts:[[0,0],[2,0],[4,0],[6,0]]}]}],
- ask:'Which property of drug X explains why it can precipitate withdrawal in this patient?',
+ q:'Three patients are admitted to an intensive care unit after overdoses. Patient 1 took a large amount of lithium; patient 2 took a large amount of amitriptyline; patient 3 took a large amount of verapamil. The nephrologist considers emergency hemodialysis and reviews the properties of each drug.',
+ ex:[{t:'table',title:'Drug properties',head:['Drug','Molecular weight (Da)','Volume of distribution (L/kg)','Plasma protein binding'],rows:[['Lithium','7','0.7','0%'],['Amitriptyline','277','15','95%'],['Verapamil','455','4','90%']]}],
+ ask:'For which patient is hemodialysis most likely to remove a large fraction of the drug, and why?',
  c:[
-  ['It is a competitive antagonist with no intrinsic activity', 'Naloxone and naltrexone are antagonists; drug X produces a partial response.'],
-  ['It is a full agonist with low potency', 'A full agonist would reach 100% response.'],
-  ['It is a noncompetitive antagonist that binds an allosteric site', 'Drug X activates the receptor.'],
-  ['It is an inverse agonist', 'Inverse agonists reduce constitutive activity below baseline.'],
-  ['It has a short half-life, so levels fall quickly', 'Buprenorphine has a long half-life.'],
-  ['It is a full agonist that downregulates receptors', 'Downregulation develops over time and does not explain acute withdrawal.'],
-  ['It is a high-affinity partial agonist that displaces full agonists but produces less maximal effect', 'Correct. Buprenorphine binds tightly and has lower intrinsic activity than heroin, so it displaces heroin and net receptor activation falls, causing precipitated withdrawal if given too early.']
+  ['Patient 2, because amitriptyline has the largest volume of distribution and so is widely available for removal', 'A large Vd means most drug is in tissues, out of reach of dialysis.'],
+  ['Patient 3, because verapamil has the highest molecular weight', 'Higher molecular weight and protein binding both limit dialysis.'],
+  ['Patient 2, because protein binding speeds diffusion across the membrane', 'Protein-bound drug cannot cross the membrane.'],
+  ['All three equally, because dialysis removes any drug from the blood at the same rate', 'Removal depends on size, Vd and protein binding.'],
+  ['Patient 3, because calcium channel blockers are excreted unchanged by the kidney', 'Verapamil is cleared mainly by the liver and is highly protein bound.'],
+  ['None, because dialysis removes only urea and electrolytes', 'Dialysis removes many small, unbound drugs and toxins.'],
+  ['Patient 1, because lithium is small, water soluble, not protein bound and has a small volume of distribution, so most of the drug is in plasma where the dialyzer can reach it', 'Correct. Hemodialysis removes drugs that are small (under about 500 Da for conventional membranes), have a small volume of distribution (under about 1 L/kg), low protein binding and low endogenous clearance. Lithium, methanol, ethylene glycol, salicylates, metformin and theophylline fit these criteria. Drugs with a large volume of distribution (TCAs, digoxin) or high protein binding (verapamil, phenytoin to some extent) are poorly removed because little of the body load is in plasma.']
  ], a:6,
- k:'Partial agonists (buprenorphine) have lower maximal efficacy than full agonists and act as antagonists in the presence of a full agonist. Start buprenorphine only once moderate withdrawal has begun.'
+ k:'Dialyzable drugs: small, low Vd (<1 L/kg), low protein binding, water soluble (lithium, salicylate, methanol, ethylene glycol, metformin, theophylline); not TCAs, digoxin, CCBs.'
 },
 {
  id:'hm17', s:'Heme & onc', d:'Pathology',
@@ -1365,20 +1365,20 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Regulatory T cells (CD4+CD25+FOXP3+) suppress autoimmunity through IL-10, TGF-β and CTLA-4. FOXP3 loss causes IPEX: X-linked infant enteropathy, type 1 diabetes, eczema, other autoimmunity and high IgE.'
 },
 {
- id:'mu22', s:'Multisystem', d:'Microbiology',
- q:'A 34-year-old man is brought to the emergency department 10 hours after the onset of fever, chills and vomiting. He had a splenectomy 6 years ago after a motorcycle crash. He did not receive any vaccines after the surgery and does not take any medications. He felt well yesterday. Temperature is 39.8°C, pulse is 136/min, respirations are 28/min and blood pressure is 78/42 mm Hg. He is confused. His skin is mottled and there are purpuric patches on the legs that are spreading. Neck is supple. Lungs have crackles at the right base. A midline laparotomy scar is present. Blood smear shows Howell-Jolly bodies and gram-positive lancet-shaped diplococci inside neutrophils. He is given IV fluids, vasopressors and broad-spectrum antibiotics and admitted to the intensive care unit.',
- labs:[['Leukocyte count','2,400/mm³ with 30% bands'],['Platelet count','38,000/mm³'],['INR','2.4'],['Fibrinogen','80 mg/dL'],['D-dimer','Very high'],['Lactate','7.2 mmol/L'],['Creatinine','2.6 mg/dL'],['Blood culture','Gram-positive diplococci, α-hemolytic, optochin sensitive']],
- ask:'Which function lost with the spleen most directly increased his risk of this infection?',
+ id:'mu22', s:'Multisystem', d:'Pathology',
+ q:'A 54-year-old man is brought to the emergency department 2 hours after collapsing at work. For the past 3 days he has had fatigue, a dry cough and poor appetite, which he blamed on long shifts. He has type 2 diabetes. Temperature is 38.9°C, pulse is 126/min, respirations are 28/min and blood pressure is 86/48 mm Hg; it rises only to 94/54 mm Hg after 3 L of IV crystalloid. His skin is warm and flushed with brisk capillary refill. Chest x-ray shows a right lower lobe consolidation. A central line is placed, blood cultures are drawn and broad-spectrum antibiotics are started.',
+ ex:[{t:'table',title:'Hemodynamic measurements',head:['Measure','Patient','Normal'],rows:[['Cardiac index','4.6 L/min/m²','2.5–4.0'],['Systemic vascular resistance','520 dyn·s/cm⁵','800–1,200'],['Pulmonary capillary wedge pressure','9 mm Hg','6–12'],['Central venous oxygen saturation','79%','65–75%'],['Lactate','5.4 mmol/L','<2']]}],
+ ask:'Which mechanism best explains why his tissues remain oxygen starved despite a high cardiac output and high venous oxygen saturation?',
  c:[
-  ['Generation of cytotoxic T cells against viruses', 'This does not explain bacterial sepsis with an encapsulated organism.'],
-  ['Production of complement proteins', 'Complement is mainly made in the liver.'],
-  ['T-cell maturation', 'This occurs in the thymus.'],
-  ['Clearance of opsonized and encapsulated bacteria by splenic macrophages and production of antibodies to polysaccharide antigens by marginal zone B cells', 'Correct. Asplenia impairs removal of encapsulated organisms (Streptococcus pneumoniae, Haemophilus influenzae type b, Neisseria meningitidis) and IgM responses to their capsules, leading to overwhelming sepsis. Vaccinate before or after splenectomy.'],
-  ['Production of neutrophils', 'Neutrophils are made in the marrow.'],
-  ['Storage of iron for hemoglobin synthesis', 'Iron handling does not explain infection risk.'],
-  ['Production of IgA at mucosal surfaces', 'IgA is made in mucosal lymphoid tissue.']
+  ['Massive pulmonary embolism obstructs the right ventricular outflow', 'That causes low cardiac output with high right-sided pressures.'],
+  ['Pressure around the heart prevents diastolic filling', 'Tamponade raises filling pressures and lowers cardiac output.'],
+  ['Intravascular volume loss has reduced preload', 'Wedge pressure is normal after fluids, and resistance is low.'],
+  ['Cytokine- and nitric oxide-driven vasodilation with capillary leak causes maldistribution of flow and microvascular shunting, and mitochondrial dysfunction impairs oxygen use, so tissues extract less oxygen', 'Correct. In septic shock, PAMPs such as lipid A activate macrophages to release TNF-α, IL-1 and IL-6, inducing inducible nitric oxide synthase. Profound vasodilation lowers systemic vascular resistance and blood pressure despite a raised cardiac output ("warm shock"), while capillary leak lowers effective volume. Blood bypasses capillary beds and mitochondria use oxygen poorly, so extraction falls and central venous oxygen saturation is high even as lactate rises. Treatment is early antibiotics, fluids and norepinephrine.'],
+  ['The heart cannot generate enough output, so forward flow fails', 'Cardiac index is high; wedge pressure is normal.'],
+  ['Loss of sympathetic tone below a spinal injury', 'Neurogenic shock causes bradycardia after trauma, not fever and consolidation.'],
+  ['Hemoglobin cannot release oxygen because of a left-shifted dissociation curve', 'Acidosis and fever shift the curve right, not left.']
  ], a:3,
- k:'Asplenia raises the risk of overwhelming sepsis from encapsulated bacteria (pneumococcus, Hib, meningococcus) because splenic macrophages and marginal zone B cells are lost. Howell-Jolly bodies are a clue. Vaccinate and give early antibiotics for fever.'
+ k:'Septic (distributive) shock: ↓SVR, ↑CO, normal/low wedge, ↑ScvO2 with ↑lactate (poor extraction, microvascular shunting, mitochondrial dysfunction); antibiotics, fluids, norepinephrine.'
 },
 {
  id:'mu23', s:'Multisystem', d:'Biochemistry',
