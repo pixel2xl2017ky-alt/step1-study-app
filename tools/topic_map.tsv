@@ -369,7 +369,7 @@ mu23	1	Multisystem	Biochemistry	Marasmus: total energy deficiency with severe wa
 mu24	1	Multisystem	Pathology	Septic shock: infection with organ dysfunction and hypotension needing vasopressors despite fluids, plus lacta
 mu25	1	Multisystem	Physiology	Heat stroke = core temperature above 40°C plus CNS dysfunction, with multiorgan injury (rhabdomyolysis, liver 
 mu26	1	Multisystem	Microbiology	Toxic shock syndrome: fever, hypotension, diffuse erythroderma with later desquamation and multiorgan involvem
-mu27	1	Multisystem	Biochemistry	Scurvy (vitamin C deficiency): impaired prolyl/lysyl hydroxylation of collagen causes swollen bleeding gums, p
+mu27	1	Multisystem	Microbiology	Hantavirus cardiopulmonary syndrome: rodent-excreta aerosols, febrile myalgic prodrome, then capillary leak pu
 ms16	1	Musculoskeletal	Pathology	Osteoarthritis: pain worse with use, under 30 minutes of morning stiffness, Heberden (DIP) and Bouchard (PIP) 
 ms17	1	Musculoskeletal	Anatomy	Suprascapular nerve: supraspinatus (first 15° of abduction) and infraspinatus (external rotation). Entrapment 
 ms18	1	Musculoskeletal	Pharmacology	COX-1: gastric protection and platelet thromboxane. COX-2: inflammation and endothelial prostacyclin. Selectiv
@@ -799,7 +799,7 @@ im33	4	Immunology	Immunology	C5–C9 (MAC) deficiency → recurrent Neisseria. L
 im34	4	Immunology	Pharmacology	Azathioprine → 6-MP (purine antimetabolite). Inactivated by TPMT and xanthine oxidase: low TPMT or allopurinol
 mu40	4	Multisystem	Physiology	Malignant hyperthermia: RYR1 (AD), triggered by volatile anesthetics/succinylcholine; ↑ETCO2, rigidity, tachyc
 mu41	4	Multisystem	Physiology	Thyrotoxic periodic paralysis: Asian men, hyperthyroid; carbs/rest after exercise → ↑Na⁺/K⁺-ATPase shift → hyp
-mu42	4	Multisystem	Microbiology	Leptospirosis: animal urine in water (tropics, flooding, rafting); fever, conjunctival suffusion, calf myalgia
+mu42	4	Multisystem	Immunology	Behçet disease: recurrent painful oral and genital aphthous ulcers, uveitis with hypopyon, erythema nodosum an
 mu43	4	Multisystem	Pathology	HLH: defective cytotoxic lymphocyte killing (perforin) or triggers (EBV, malignancy) → IFN-gamma-driven macrop
 mu44	4	Multisystem	Biochemistry	After gastric bypass: deficiencies in B12 (less IF/acid), iron (duodenal bypass), calcium/vitamin D, folate, t
 ms40	4	Musculoskeletal	Anatomy	"Unhappy triad": lateral blow to planted knee → ACL (Lachman/anterior drawer), MCL (valgus laxity), meniscus t
@@ -1176,7 +1176,7 @@ en75	7	Endocrine	Biochemistry	Insulin → receptor tyrosine kinase → IRS-1 →
 en76	7	Endocrine	Physiology	Cerebral salt wasting vs SIADH: both high urine Na and osm; CSW is hypovolemic (treat with saline), SIADH euvo
 en77	7	Endocrine	Pharmacology	Fludrocortisone: mineralocorticoid agonist (↑ENaC, Na/K-ATPase) for primary adrenal insufficiency and orthosta
 en78	7	Endocrine	Pathology	Glucagonoma: necrolytic migratory erythema, diabetes, DVT, depression, weight loss, low amino acids; pancreati
-en79	7	Endocrine	Physiology	Water deprivation test: central DI → dilute urine that concentrates with desmopressin; nephrogenic DI → no res
+en79	7	Endocrine	Pathology	Pheochromocytoma is screened with plasma free or urinary fractionated metanephrines; elevations over threefold
 en80	7	Endocrine	Pathology	VIPoma: WDHA (watery diarrhea, hypokalemia, achlorhydria); VIP ↑cAMP → Cl⁻ secretion; secretory diarrhea, low 
 en81	7	Endocrine	Physiology	Hungry bone syndrome: after parathyroidectomy for severe HPT bone disease → rapid bone uptake of Ca, phosphate
 en82	7	Endocrine	Physiology	Vitamin D: skin/diet → liver 25-hydroxylation → kidney 1α-hydroxylation (↑PTH, ↓phosphate, ↓FGF-23). CKD: ↓cal
@@ -1350,7 +1350,7 @@ gi105	8	Gastrointestinal	Microbiology	Giardia: untreated water (campers), cysts;
 gi106	8	Gastrointestinal	Physiology	Dumping syndrome: early (15–30 min) = hyperosmolar chyme → fluid shift + vasoactive peptides; late (1–3 h) = i
 gi107	8	Gastrointestinal	Pathology	HCC: cirrhosis (HBV, HCV, alcohol, MASLD), HBV even without cirrhosis, aflatoxin; arterial enhancement + washo
 gp103	8	General principles	Pathology	Inflammatory mediators: histamine (permeability, itch), bradykinin (pain, permeability; ACE breaks down), chem
-gp104	8	General principles	Microbiology	Prions: PrPc (α-helix) → PrPsc (β-sheet), protease resistant; spongiform encephalopathy, no inflammation; CJD:
+gp104	8	General principles	Microbiology	Aminoglycosides kill in a concentration-dependent way with a long post-antibiotic effect (once-daily dosing, p
 gp105	8	General principles	Pharmacology	Azoles: inhibit fungal 14α-demethylase (lanosterol → ergosterol); inhibit human CYP3A4 (statin myopathy, warfa
 gp106	8	General principles	Histology	Axonal transport on microtubules: kinesin anterograde (+ end, to terminal); dynein retrograde (− end; rabies, 
 gp107	8	General principles	Pathology	Granulomas: IL-12 → Th1 → IFN-γ → epithelioid macrophages/giant cells; TNF-α maintains (anti-TNF reactivates T
@@ -1377,7 +1377,7 @@ im54	8	Immunology	Immunology	HLA: B27 (spondyloarthropathies, PAIR), DR4 (RA, T1
 im55	8	Immunology	Pharmacology	Belatacept: CTLA-4-Ig binds CD80/86 → blocks CD28 costimulation; avoids CNI nephrotoxicity; PTLD risk, contrai
 mu63	8	Multisystem	Physiology	Infants: high body water and turnover, high surface area, immature concentrating ability, depend on caregivers
 mu64	8	Multisystem	Microbiology	Plague: Y. pestis, fleas from rodents (SW US prairie dogs); painful bubo, septicemic and pneumonic forms; bipo
-mu65	8	Multisystem	Pathology	GPA: PR3-ANCA (c-ANCA); necrotizing granulomas of upper/lower airways (saddle nose, cavitating nodules) + pauc
+mu65	8	Multisystem	Microbiology	Needle-stick with HIV-positive source: start 4 weeks of three-drug antiretroviral prophylaxis within hours; no
 mu66	8	Multisystem	Genetics	Homocystinuria (CBS deficiency, AR): marfanoid, downward lens dislocation, ID, thrombosis, osteoporosis; B6, ↓
 mu67	8	Multisystem	Biochemistry	High-dose zinc blocks copper absorption: copper deficiency causes a B12-like myeloneuropathy with dorsal colum
 ms72	8	Musculoskeletal	Histology	Sliding filaments: A band (myosin length) constant; H zone, I band and Z–Z distance shorten during contraction

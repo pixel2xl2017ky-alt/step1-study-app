@@ -1141,19 +1141,18 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Thyrotoxic periodic paralysis: Asian men, hyperthyroid; carbs/rest after exercise → ↑Na⁺/K⁺-ATPase shift → hypokalemic paralysis; cautious K⁺, propranolol, treat thyroid.'
 },
 {
- id:'mu42', s:'Multisystem', d:'Microbiology',
- q:'A 30-year-old man has fever, headache, severe calf pain and red eyes 10 days after a whitewater rafting trip in Hawaii after heavy rains. Over the next week he develops jaundice, a decreasing urine output, and cough with blood-streaked sputum. His conjunctivae are suffused without discharge. His calves are tender. Dark-field microscopy of blood is attempted and serology is sent.',
- labs:[['Total bilirubin','14 mg/dL'],['AST','140 U/L'],['ALT','120 U/L'],['Creatinine','4.2 mg/dL'],['Creatine kinase','2,800 U/L'],['Platelets','45,000/μL'],['Urinalysis','Protein 2+, red cells']],
- ask:'Which organism most likely caused his illness?',
+ id:'mu42', s:'Multisystem', d:'Immunology',
+ q:'A 27-year-old man from Turkey has had painful mouth sores for 3 years, appearing in crops of three to six shallow ulcers that heal over 2 weeks without scarring. He has also had recurrent painful scrotal ulcers that heal with scars, and two episodes of blurred vision with eye pain diagnosed as uveitis with hypopyon. He has tender red nodules on both shins and painful swelling of the right knee. Two days after a venipuncture he noticed a 4-mm pustule at the needle site. Erythrocyte sedimentation rate is 54 mm/h, antinuclear antibody and ANCA are negative, HIV serology is negative, and herpes simplex polymerase chain reaction from an ulcer is negative.',
+ ask:'Which diagnosis is most likely?',
  c:[
-  ['A gram-negative rod transmitted by ticks', 'Rickettsial disease gives a rash and is tick-borne.'],
-  ['A flavivirus transmitted by Aedes mosquitoes', 'Dengue causes rash and retro-orbital pain, but not marked jaundice with kidney failure.'],
-  ['A gram-negative rod from oysters', 'Vibrio vulnificus causes bullous skin lesions and sepsis.'],
-  ['A thin spirochete with hooked ends spread through water contaminated with animal urine', 'Correct. Leptospira interrogans is acquired from water or soil contaminated by rat or other animal urine (flooding, freshwater sports, tropics). Features: fever, conjunctival suffusion, myalgia (calves). Severe form (Weil disease) has jaundice, acute kidney injury, bleeding and pulmonary hemorrhage. Treat with doxycycline or penicillin.'],
-  ['A hantavirus from rodent droppings', 'Hantavirus causes pulmonary syndrome but not prominent jaundice.'],
-  ['Hepatitis A virus', 'Hepatitis A does not cause kidney failure, high CK and conjunctival suffusion.']
+  ['Recurrent herpes simplex infection', 'Recurrent herpes causes grouped vesicles and a positive polymerase chain reaction, and does not cause hypopyon uveitis or pathergy.'],
+  ['Granulomatosis with polyangiitis', 'This affects the upper airway, lungs and kidneys with ANCA positivity, not recurrent genital ulcers with pathergy.'],
+  ['Systemic lupus erythematosus', 'Lupus oral ulcers are usually painless and antinuclear antibody would be expected to be positive.'],
+  ['Behçet disease', 'Behçet disease is a variable-vessel vasculitis marked by recurrent painful oral and genital aphthous ulcers with uveitis, erythema nodosum and arthritis. Pathergy, a pustule forming at a needle-stick site, is characteristic, and the condition is most common along the old Silk Road. Severe disease is treated with corticosteroids and immunosuppression.'],
+  ['Crohn disease', 'Crohn disease can cause oral ulcers and erythema nodosum but not pathergy, and he has no bowel symptoms.'],
+  ['Reactive arthritis', 'Reactive arthritis follows enteric or genital infection with conjunctivitis and urethritis rather than recurrent scarring genital ulcers.']
  ], a:3,
- k:'Leptospirosis: animal urine in water (tropics, flooding, rafting); fever, conjunctival suffusion, calf myalgia. Weil disease: jaundice, AKI, hemorrhage. Treat doxycycline or penicillin.'
+ k:'Behçet disease: recurrent painful oral and genital aphthous ulcers, uveitis with hypopyon, erythema nodosum and arthritis, with pathergy at needle-stick sites.'
 },
 {
  id:'mu43', s:'Multisystem', d:'Pathology',

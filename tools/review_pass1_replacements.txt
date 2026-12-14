@@ -40,3 +40,4 @@ et57 PHI breach notification | et58 out-of-hospital DNR | et47 ghost surgery | e
 # pass 2 fixes
 im31 AIRE/APECED | im32 intestinal lymphangiectasia | gp4 partial agonist | mu9 black widow envenomation | ms15 Dupuytren contracture
 mu82 electrical injury | mu60 vitamin A deficiency | mu67 copper deficiency from zinc excess
+mu42 Behcet disease | mu65 needlestick post-exposure prophylaxis | gp104 concentration- vs time-dependent killing | mu27 hantavirus cardiopulmonary syndrome | en79 pheochromocytoma biochemical diagnosis

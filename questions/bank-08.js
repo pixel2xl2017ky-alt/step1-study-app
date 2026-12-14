@@ -842,17 +842,17 @@ window.ORIGINAL_QUESTIONS.push(
 },
 {
  id:'gp104', s:'General principles', d:'Microbiology',
- q:'A 62-year-old woman has had rapidly worsening memory loss, personality change and unsteadiness for 4 months. Exam shows dementia, ataxia and sudden muscle jerks triggered by loud noises. EEG shows periodic sharp-wave complexes. MRI diffusion images show bright cortical ribbons and bright basal ganglia. CSF testing (RT-QuIC) is positive. She dies 3 months later. Autopsy shows many small vacuoles in the gray matter without inflammation.',
- ask:'Which statement best describes the infectious agent?',
+ q:'A laboratory tests two antibiotics against a bloodstream isolate of Pseudomonas aeruginosa. For drug 1, an aminoglycoside, the minimum inhibitory concentration is 2 µg/mL and the minimum bactericidal concentration is 2 µg/mL; killing curves show that raising the concentration to eight times the minimum inhibitory concentration kills bacteria much faster, and regrowth is delayed for several hours after the drug is removed. For drug 2, a beta-lactam, raising the concentration above four times the minimum inhibitory concentration does not speed killing further, and bacteria regrow promptly once the drug falls below the minimum inhibitory concentration.',
+ ask:'Which dosing strategy best fits these results?',
  c:[
-  ['A slow virus that persists after measles', 'This is subacute sclerosing panencephalitis.'],
-  ['Amyloid-β plaques and tau tangles', 'This is Alzheimer disease, which progresses slowly.'],
-  ['An RNA virus that integrates into neurons', 'Prions contain no nucleic acid.'],
-  ['A polyomavirus that destroys oligodendrocytes', 'This is JC virus (PML).'],
-  ['A misfolded protein rich in β-pleated sheets that converts the normal α-helical protein into the abnormal form', 'Correct. Creutzfeldt-Jakob disease is a prion disease. The normal prion protein (PrPc, mostly α-helical) is converted to a misfolded β-sheet form (PrPsc) that resists proteases and causes more misfolding, leading to spongiform encephalopathy without inflammation. It causes rapidly progressive dementia and startle myoclonus. Most cases are sporadic; others are inherited (PRNP mutations) or acquired (contaminated instruments, grafts; variant CJD from BSE-contaminated beef). Prions resist standard sterilization.'],
-  ['A bacterium that forms brain abscesses', 'There is no inflammation or abscess.']
+  ['Give both as a single large daily dose', 'The beta-lactam would spend too much of the interval below the MIC, allowing regrowth.'],
+  ['Choose drug 2 alone, since its minimum bactericidal concentration is lower', 'The data give no minimum bactericidal concentration for drug 2, and the comparison does not establish superiority.'],
+  ['Give both drugs as frequent small doses to keep levels just above the minimum inhibitory concentration', 'That wastes the concentration-dependent killing of the aminoglycoside and raises its toxicity risk.'],
+  ['Give drug 1 as a continuous infusion at twice the minimum inhibitory concentration', 'Continuous low-level aminoglycoside exposure maximizes toxicity while giving up peak-dependent killing.'],
+  ['Give drug 1 as a high once-daily dose and drug 2 as frequent doses or a prolonged infusion', 'Aminoglycosides show concentration-dependent killing and a long post-antibiotic effect, so efficacy tracks the peak-to-MIC ratio and once-daily dosing both works and limits toxicity. Beta-lactams kill in a time-dependent way with little post-antibiotic effect against gram-negative rods, so efficacy tracks the time above the MIC, favoring frequent or extended infusions.'],
+  ['Alternate the two drugs on different days to prevent resistance', 'Alternating days leaves intervals with no active drug and is not a recognized strategy.']
  ], a:4,
- k:'Prions: PrPc (α-helix) → PrPsc (β-sheet), protease resistant; spongiform encephalopathy, no inflammation; CJD: rapid dementia, startle myoclonus, periodic sharp waves, RT-QuIC; resists sterilization.'
+ k:'Aminoglycosides kill in a concentration-dependent way with a long post-antibiotic effect (once-daily dosing, peak/MIC), while beta-lactams are time-dependent (frequent dosing or extended infusion, time above MIC).'
 },
 {
  id:'gp105', s:'General principles', d:'Pharmacology',
@@ -1232,20 +1232,18 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Plague: Y. pestis, fleas from rodents (SW US prairie dogs); painful bubo, septicemic and pneumonic forms; bipolar "safety pin" rods; streptomycin/gentamicin.'
 },
 {
- id:'mu65', s:'Multisystem', d:'Pathology',
- q:'A 52-year-old man has had chronic sinusitis with bloody nasal discharge, a cough with blood-streaked sputum and joint aches for 2 months. Recently his urine has become dark. Exam shows nasal crusting and a saddle nose deformity. Chest CT shows multiple cavitating nodules. Urinalysis shows red cell casts.',
- ex:[{t:'table',title:'Biopsy findings',head:['Site','Finding'],rows:[['Nasal mucosa','Necrotizing granulomatous inflammation with vasculitis'],['Kidney','Pauci-immune crescentic glomerulonephritis']]}],
- labs:[['Creatinine','2.9 mg/dL'],['c-ANCA (anti-PR3)','Strongly positive'],['p-ANCA (anti-MPO)','Negative'],['Complement','Normal']],
- ask:'Which statement about this vasculitis is most accurate?',
+ id:'mu65', s:'Multisystem', d:'Microbiology',
+ q:'A third-year medical student sticks herself in the finger with a hollow-bore needle while drawing blood from a 44-year-old man admitted with pneumonia. The source patient is known to have HIV infection with a viral load of 85,000 copies/mL, hepatitis B surface antigen negative, and hepatitis C antibody positive with detectable RNA. The student completed the hepatitis B vaccine series in childhood and her hepatitis B surface antibody titer last year was protective. She washes the site with soap and water and reports to occupational health 40 minutes after the injury. Her own baseline HIV, hepatitis B and hepatitis C tests are drawn.',
+ ask:'Which is the most appropriate management?',
  c:[
-  ['It is a medium-vessel vasculitis linked to hepatitis B that spares the lungs', 'This is polyarteritis nodosa.'],
-  ['It is an IgA vasculitis of children with palpable purpura', 'This is IgA vasculitis (HSP).'],
-  ['It is a large-vessel vasculitis of older adults with jaw claudication', 'This is giant cell arteritis.'],
-  ['It is a small-vessel vasculitis with necrotizing granulomas of the upper and lower airways and pauci-immune glomerulonephritis', 'Correct. Granulomatosis with polyangiitis (formerly Wegener) affects small vessels and causes the triad of upper airway disease (sinusitis, nasal ulcers, saddle nose), lower airway disease (cavitating nodules, hemoptysis) and glomerulonephritis. It is associated with PR3-ANCA (c-ANCA) and shows granulomas. Microscopic polyangiitis (MPO-ANCA) lacks granulomas; EGPA has asthma and eosinophilia. Treat with glucocorticoids plus rituximab or cyclophosphamide.'],
-  ['It is an eosinophilic vasculitis with asthma', 'This is EGPA (Churg-Strauss).'],
-  ['It is an immune complex vasculitis with low complement', 'Complement is normal; GPA is pauci-immune.']
+  ['Give hepatitis B immune globulin and a vaccine booster, and begin antiretroviral prophylaxis', 'A documented protective surface antibody titer means neither immune globulin nor a booster is needed.'],
+  ['Observe only, because the risk after a needle-stick is too low to justify treatment', 'The risk from a hollow-bore needle with a high source viral load is high enough to warrant prophylaxis.'],
+  ['Give ribavirin and pegylated interferon to prevent hepatitis C', 'Prophylaxis against hepatitis C is not effective or recommended; monitoring with RNA testing is.'],
+  ['Start a three-drug antiretroviral regimen as soon as possible and continue it for 4 weeks, with no hepatitis C prophylaxis but scheduled follow-up testing for hepatitis C RNA', 'Post-exposure prophylaxis for HIV should begin within hours and runs for 4 weeks, usually with tenofovir-emtricitabine plus an integrase inhibitor. No prophylaxis exists for hepatitis C; the approach is serial RNA testing so that early infection can be treated. Her documented hepatitis B immunity means no further action for hepatitis B.'],
+  ['Give a single dose of antiretroviral therapy now and repeat it only if her 6-week HIV test is positive', 'A single dose does not prevent infection; a full 4-week course is required.'],
+  ['Wait for the student’s baseline HIV test to return before starting any prophylaxis', 'Delaying for baseline results lowers the effectiveness of prophylaxis, which is time-critical.']
  ], a:3,
- k:'GPA: PR3-ANCA (c-ANCA); necrotizing granulomas of upper/lower airways (saddle nose, cavitating nodules) + pauci-immune crescentic GN; steroids + rituximab/cyclophosphamide.'
+ k:'Needle-stick with HIV-positive source: start 4 weeks of three-drug antiretroviral prophylaxis within hours; no prophylaxis for hepatitis C (serial RNA testing instead), and nothing further for documented hepatitis B immunity.'
 },
 {
  id:'mu66', s:'Multisystem', d:'Genetics',

@@ -479,20 +479,18 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Glucagonoma: necrolytic migratory erythema, diabetes, DVT, depression, weight loss, low amino acids; pancreatic tail; octreotide.'
 },
 {
- id:'en79', s:'Endocrine', d:'Physiology',
- q:'A 29-year-old man has had extreme thirst and urinates about 8 L per day since a motorcycle accident with a head injury 3 months ago. He wakes several times a night to urinate. His serum sodium is high-normal. A water deprivation test is done under supervision, followed by a dose of desmopressin.',
- ex:[{t:'line',title:'Water deprivation test',x:{label:'Hours',min:0,max:10,step:2},y:{label:'Urine osmolality (mOsm/kg)',min:0,max:800},series:[{name:'Patient',pts:[[0,110],[2,120],[4,130],[6,140],[8,150],[10,620]],dots:true}],marks:[{x:8,label:'Desmopressin given'}]}],
- labs:[['Serum sodium (end of deprivation)','148 mEq/L'],['Serum osmolality (end of deprivation)','304 mOsm/kg']],
- ask:'Which condition is most likely?',
+ id:'en79', s:'Endocrine', d:'Pathology',
+ q:'A 44-year-old woman is referred after an abdominal CT for flank pain showed a 3.5-cm right adrenal mass with a precontrast attenuation of 38 Hounsfield units and delayed washout. For 2 years she has had episodes, two or three a month, of pounding headache, drenching sweats and palpitations lasting about 20 minutes, during which her home monitor has recorded pressures up to 210/118 mm Hg. Between episodes her blood pressure is 142/88 mm Hg on amlodipine. She takes no antidepressants or decongestants. Plasma free metanephrines drawn supine after 30 minutes of rest are 4.2 times the upper reference limit, and 24-hour urinary fractionated metanephrines are also markedly elevated. Serum potassium and morning cortisol after dexamethasone are normal.',
+ ask:'Which statement about her evaluation is most accurate?',
  c:[
-  ['Primary polydipsia', 'Urine would concentrate during water deprivation.'],
-  ['SIADH', 'SIADH causes concentrated urine and hyponatremia.'],
-  ['Central diabetes insipidus', 'Correct. In central DI the posterior pituitary does not release ADH. During water deprivation, urine stays dilute while serum osmolality rises. Desmopressin raises urine osmolality sharply (>50%) because the kidney responds normally. Head trauma, surgery and tumors are common causes. Treat with desmopressin.'],
-  ['Nephrogenic diabetes insipidus', 'Urine would stay dilute after desmopressin.'],
-  ['Partial nephrogenic DI from lithium', 'He takes no lithium and responds to desmopressin.'],
-  ['Osmotic diuresis from hyperglycemia', 'Urine osmolality would not be this low.']
+  ['Urinary vanillylmandelic acid is the preferred confirmatory test because it is the most sensitive', 'Vanillylmandelic acid is less sensitive and specific than fractionated metanephrines.'],
+  ['A beta blocker should be started first to control her tachycardia and palpitations', 'Beta blockade before alpha blockade leaves alpha-mediated vasoconstriction unopposed and can precipitate a crisis.'],
+  ['Metanephrine elevations above three times the upper limit are essentially diagnostic, so imaging-guided biochemical confirmation is complete and she should be prepared for surgery with alpha blockade before any beta blockade', 'Plasma free or urinary fractionated metanephrines are the screening tests of choice because catecholamines are metabolized continuously within the tumor. Elevations beyond about threefold are rarely false positives, so confirmatory testing is unnecessary. Preoperative alpha blockade must precede any beta blockade to avoid unopposed alpha vasoconstriction.'],
+  ['A percutaneous biopsy of the mass should be done to confirm the diagnosis before surgery', 'Biopsy of a suspected pheochromocytoma can precipitate a hypertensive crisis and is avoided.'],
+  ['Genetic testing should be deferred because tumors of this kind are rarely inherited', 'A substantial share of these tumors carry germline variants, so genetic testing is offered regardless of family history.'],
+  ['The imaging features suggest a lipid-rich adenoma, so the biochemical results are likely false positives', 'High precontrast attenuation with delayed washout argues against a lipid-rich adenoma.']
  ], a:2,
- k:'Water deprivation test: central DI → dilute urine that concentrates with desmopressin; nephrogenic DI → no response; primary polydipsia → concentrates with deprivation.'
+ k:'Pheochromocytoma is screened with plasma free or urinary fractionated metanephrines; elevations over threefold are essentially diagnostic, biopsy is avoided, and alpha blockade must precede beta blockade before surgery.'
 },
 {
  id:'en80', s:'Endocrine', d:'Pathology',
