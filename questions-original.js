@@ -5,6 +5,7 @@
 //   id    short unique ID, shown in the app (for example 'cv3')
 //   s     organ system, d  discipline
 //   q     the patient case
+//   ex    optional exhibits: graphs, EKG strips, patient charts, tables. See exhibits.js for the formats.
 //   labs  optional table of results: [['Sodium','134 mEq/L'], ...]
 //   ask   optional question line shown under the case and labs
 //   c     answer choices: [choice text, why it is right or wrong]. Put the choices in any order;
@@ -17,77 +18,89 @@
 window.ORIGINAL_QUESTIONS=[
 {
  id:'cv1', s:'Cardiovascular', d:'Pharmacology',
- q:'A 64-year-old man with heart failure with reduced ejection fraction takes lisinopril, carvedilol and furosemide. Spironolactone is added. Two weeks later his serum potassium is 6.0 mEq/L. Where does the newly added drug act to cause this finding?',
+ q:'A 64-year-old man comes to the clinic for a follow-up visit 2 weeks after a medication change. He has heart failure with reduced ejection fraction (ejection fraction 30%) from an anterior myocardial infarction 3 years ago. He gets short of breath after one flight of stairs and sleeps on two pillows. He takes lisinopril, carvedilol, furosemide and atorvastatin. At his last visit spironolactone was added to reduce his risk of death. He also has type 2 diabetes and takes metformin. He does not smoke and drinks alcohol rarely. Temperature is 36.8°C, pulse is 62/min, respirations are 16/min and blood pressure is 108/68 mm Hg. Jugular venous pressure is 7 cm H2O. There are faint crackles at both lung bases and trace ankle edema. An ECG shows sinus rhythm with old Q waves in V1–V4 and peaked T waves.',
+ labs:[['Sodium','136 mEq/L'], ['Potassium','6.0 mEq/L (was 4.6 before the change)'], ['Bicarbonate','21 mEq/L'], ['BUN','28 mg/dL'], ['Creatinine','1.4 mg/dL (was 1.2)'], ['Glucose','142 mg/dL']],
+ ask:'The newly added drug most likely caused the change in potassium by acting at which site?',
  c:[
-  ['Thick ascending limb, Na-K-2Cl cotransporter', 'Furosemide\'s site. Loop diuretics cause hypokalemia, not hyperkalemia.'],
-  ['Early distal tubule, Na-Cl cotransporter', 'The thiazide site. Thiazides also lower potassium.'],
   ['Collecting duct principal cells, mineralocorticoid receptor', 'Spironolactone blocks aldosterone at principal cells, reducing ENaC and ROMK activity, so less K+ is secreted. Added to an ACE inhibitor, hyperkalemia is a real risk.'],
+  ['Early distal tubule, Na-Cl cotransporter', 'The thiazide site. Thiazides also lower potassium.'],
+  ['Thick ascending limb, Na-K-2Cl cotransporter', 'Furosemide\'s site. Loop diuretics cause hypokalemia, not hyperkalemia.'],
   ['Proximal tubule, carbonic anhydrase', 'Acetazolamide\'s site. It causes hypokalemia and a metabolic acidosis.'],
   ['Collecting duct, V2 receptor', 'The ADH receptor. Vaptans block it and cause free-water loss, not hyperkalemia.']
  ],
- a:2,
+ a:0,
  k:'Potassium-sparing diuretics (spironolactone, eplerenone, amiloride, triamterene) plus an ACE inhibitor or ARB: monitor potassium.'
 },
 {
  id:'rn1', s:'Renal', d:'Pharmacology',
- q:'A 31-year-old woman with bipolar disorder treated with lithium for 6 years has polyuria and thirst. Serum sodium is 146 mEq/L and urine osmolality is 120 mOsm/kg. After water deprivation and desmopressin, urine osmolality rises only to 135 mOsm/kg. What is the most likely diagnosis?',
+ q:'A 31-year-old woman comes to the clinic because of 4 months of excessive thirst and urination. She now urinates every 1–2 hours, including several times a night, and carries a large water bottle everywhere. She has bipolar I disorder that has been stable on lithium for 6 years; her last lithium level was in the therapeutic range. She takes no other medications. She does not smoke or drink alcohol. Her mother has type 2 diabetes. She works as a dental hygienist and lives with her husband. She has had no headaches, vision changes, head injury or changes in her periods. She does not drink large amounts of coffee or tea. Her mood has been stable, and she has had no recent hospitalizations. Temperature is 37.0°C, pulse is 84/min and blood pressure is 118/74 mm Hg. Her mucous membranes are slightly dry. The rest of the examination, including a neurologic examination, is normal. Fingerstick glucose is 96 mg/dL. She is admitted for a supervised water deprivation test.',
+ ex:[
+  {"t":"table","title":"Water deprivation test","head":["Time","Serum sodium (mEq/L)","Serum osmolality (mOsm/kg)","Urine osmolality (mOsm/kg)"],"rows":[["Start","146","298","110"],["After 6 hours without water","149","306","120"],["1 hour after desmopressin","149","305","135"]]}
+ ],
+ ask:'Which is the most likely diagnosis?',
  c:[
   ['Central diabetes insipidus', 'Urine osmolality would rise by more than 50% after desmopressin.'],
   ['Nephrogenic diabetes insipidus', 'Little response to desmopressin means the collecting duct can\'t respond to ADH. Lithium enters principal cells through ENaC and downregulates aquaporin-2. Amiloride, which blocks lithium entry, and thiazides are used.'],
-  ['Primary polydipsia', 'Serum sodium would be low-normal and urine would concentrate with water deprivation.'],
+  ['Osmotic diuresis from hyperglycemia', 'Urine osmolality would be high, not dilute.'],
   ['SIADH', 'Causes concentrated urine and hyponatremia, the opposite picture.'],
-  ['Osmotic diuresis from hyperglycemia', 'Urine osmolality would be high, not dilute.']
+  ['Primary polydipsia', 'Serum sodium would be low-normal and urine would concentrate with water deprivation.']
  ],
  a:1,
  k:'After desmopressin, central DI concentrates urine and nephrogenic DI does not. Causes of nephrogenic DI: lithium, demeclocycline, hypercalcemia, hypokalemia.'
 },
 {
  id:'bc1', s:'Biochem & genetics', d:'Biochemistry',
- q:'A 4-month-old girl has a protruding abdomen and episodes of irritability and sweating 2–3 hours after feeds. The liver is enlarged. Glucose is 38 mg/dL, and lactate, uric acid and triglycerides are all elevated. Glucagon does not raise her blood glucose. Which enzyme is deficient?',
+ q:'A 4-month-old girl is brought to the emergency department because she was hard to wake this morning. Her parents say she has been irritable, sweaty and shaky about 2–3 hours after each feeding for several weeks, and she settles when fed. She was born at term after an uncomplicated pregnancy. She is breastfed every 3 hours during the day but slept 6 hours last night for the first time. Her weight is at the 15th percentile and her length at the 40th. She has full cheeks and a protruding abdomen. Temperature is 36.6°C, pulse is 168/min and respirations are 44/min. The liver edge is firm and palpable 6 cm below the right costal margin; the spleen is not enlarged. Muscle tone and heart examination are normal. A glucagon injection given in the emergency department does not raise her blood glucose.',
+ labs:[['Glucose','38 mg/dL'], ['Lactate','6.8 mmol/L (high)'], ['Uric acid','8.9 mg/dL (high)'], ['Triglycerides','520 mg/dL'], ['Urine ketones','Small'], ['AST / ALT','88 / 74 U/L'], ['Creatine kinase','Normal']],
+ ask:'A deficiency of which enzyme is the most likely cause?',
  c:[
-  ['Glucose-6-phosphatase', 'Von Gierke disease (glycogen storage disease type I). Glucose-6-phosphate can\'t be released as free glucose from glycogenolysis or gluconeogenesis, causing fasting hypoglycemia, lactic acidosis, hyperuricemia and hypertriglyceridemia. Treat with frequent feeds and cornstarch; avoid fructose and galactose.'],
-  ['Lysosomal acid α-glucosidase', 'Pompe disease (type II): cardiomegaly and hypotonia, with normal glucose.'],
-  ['Debranching enzyme', 'Cori disease (type III): milder, with normal lactate.'],
   ['Muscle glycogen phosphorylase', 'McArdle disease (type V): exercise cramps and myoglobinuria, no liver involvement.'],
-  ['Aldolase B', 'Hereditary fructose intolerance: symptoms start when fructose or sucrose enters the diet.']
+  ['Lysosomal acid α-glucosidase', 'Pompe disease (type II): cardiomegaly and hypotonia, with normal glucose.'],
+  ['Glucose-6-phosphatase', 'Von Gierke disease (glycogen storage disease type I). Glucose-6-phosphate can\'t be released as free glucose from glycogenolysis or gluconeogenesis, causing fasting hypoglycemia, lactic acidosis, hyperuricemia and hypertriglyceridemia. Treat with frequent feeds and cornstarch; avoid fructose and galactose.'],
+  ['Aldolase B', 'Hereditary fructose intolerance: symptoms start when fructose or sucrose enters the diet.'],
+  ['Debranching enzyme', 'Cori disease (type III): milder, with normal lactate.']
  ],
- a:0,
+ a:2,
  k:'Fasting hypoglycemia + high lactate + hepatomegaly → glucose-6-phosphatase deficiency.'
 },
 {
  id:'ne1', s:'Neurology', d:'Microbiology',
- q:'An 18-year-old college student living in a dormitory has fever, headache, neck stiffness and a petechial rash on the legs. CSF Gram stain shows gram-negative diplococci. What is the most appropriate prophylaxis for the student\'s roommate?',
+ q:'An 18-year-old college freshman is brought to the emergency department by his roommate because of fever, severe headache and confusion that began 10 hours ago. He lives in a crowded dormitory and his roommate says he seemed well yesterday. He has no medical problems and takes no medications. His immunizations were up to date through childhood, but he did not receive the vaccines recommended before college. Temperature is 39.8°C, pulse is 124/min, respirations are 24/min and blood pressure is 92/54 mm Hg. He is drowsy and oriented only to person. Flexing his neck causes his hips and knees to flex. There are scattered petechiae and small purpura on his legs and trunk. Lumbar puncture shows an opening pressure of 34 cm H2O, a white cell count of 2,400/mm³ (95% neutrophils), glucose of 18 mg/dL and protein of 240 mg/dL. Gram stain of the cerebrospinal fluid shows gram-negative diplococci. Empiric antibiotics and fluids are started.',
+ ask:'His roommate, who is well, asks what he should do. Which is the most appropriate prophylaxis for the roommate?',
  c:[
   ['Amoxicillin', 'Doesn\'t clear nasopharyngeal carriage of N. meningitidis.'],
-  ['Rifampin', 'Close contacts of meningococcal disease get rifampin, ciprofloxacin or one dose of ceftriaxone to clear carriage.'],
-  ['Vancomycin', 'Part of empiric treatment for meningitis (for resistant pneumococcus), not prophylaxis.'],
   ['Doxycycline', 'Not used for meningococcal prophylaxis.'],
+  ['Vancomycin', 'Part of empiric treatment for meningitis (for resistant pneumococcus), not prophylaxis.'],
+  ['Rifampin', 'Close contacts of meningococcal disease get rifampin, ciprofloxacin or one dose of ceftriaxone to clear carriage.'],
   ['Vaccination alone', 'A vaccine doesn\'t protect quickly enough. Close contacts need antibiotics.']
  ],
- a:1,
+ a:3,
  k:'Neisseria meningitidis: gram-negative diplococcus that ferments maltose and glucose; petechial rash; can cause Waterhouse-Friderichsen syndrome.'
 },
 {
  id:'ne2', s:'Neurology', d:'Pathology',
- q:'A 70-year-old right-handed man with atrial fibrillation suddenly develops weakness of the right face and arm, with the leg less affected. He understands speech, but his own speech is slow, effortful and halting. Occlusion of which artery is most likely?',
+ q:'A 70-year-old right-handed man is brought to the emergency department 50 minutes after his wife noticed that his face was drooping and he dropped his coffee cup. He has hypertension, hyperlipidemia and atrial fibrillation; he stopped taking apixaban 2 weeks ago because of nosebleeds. He takes amlodipine and atorvastatin. He smoked for 30 years and quit 10 years ago. Temperature is 36.9°C, pulse is 96/min and irregularly irregular, and blood pressure is 168/94 mm Hg. He follows commands and understands questions, but his speech is slow, effortful and broken into short phrases, and he is clearly frustrated by it. He cannot repeat a sentence. There is weakness of the lower right face, sparing the forehead. Right arm strength is 2/5 and right leg strength is 4/5. Sensation is mildly reduced on the right arm. Visual fields are full. A noncontrast head CT shows no bleeding.',
+ ask:'Occlusion of which artery best explains these findings?',
  c:[
-  ['Left anterior cerebral artery', 'Would cause leg weakness more than arm.'],
-  ['Left middle cerebral artery, superior division', 'Supplies the lateral motor cortex for the face and arm, and Broca area in the dominant hemisphere, causing expressive aphasia.'],
+  ['Basilar artery', 'Causes locked-in syndrome or bilateral brainstem signs.'],
   ['Right middle cerebral artery', 'Would affect the left side of the body.'],
   ['Left posterior cerebral artery', 'Causes contralateral homonymous hemianopia with macular sparing.'],
-  ['Basilar artery', 'Causes locked-in syndrome or bilateral brainstem signs.']
+  ['Left anterior cerebral artery', 'Would cause leg weakness more than arm.'],
+  ['Left middle cerebral artery, superior division', 'Supplies the lateral motor cortex for the face and arm, and Broca area in the dominant hemisphere, causing expressive aphasia.']
  ],
- a:1,
+ a:4,
  k:'MCA: face and arm. ACA: leg. Dominant MCA: aphasia. Non-dominant MCA: hemineglect.'
 },
 {
  id:'en1', s:'Endocrine', d:'Immunology',
- q:'A 32-year-old woman has weight loss, palpitations, heat intolerance and a diffusely enlarged, non-tender thyroid. She also has proptosis and thickened, raised skin on her shins. TSH is suppressed and free T4 is high. What is the mechanism of her disease?',
+ q:'A 32-year-old woman comes to the clinic because of 3 months of weight loss of 6 kg despite a good appetite, palpitations, frequent loose stools and feeling hot when others are comfortable. Her periods have become lighter. Her friends say her eyes look "staring", and her eyes feel gritty. She has no neck pain and has not been sick recently. She takes no medications or supplements. Her aunt has vitiligo. She works as a paralegal and has been sleeping poorly. She has had no recent iodine contrast studies, and she does not smoke. She is not pregnant; her last period was 2 weeks ago. Her grandmother had a goiter. She has noticed her hair is finer and falls out when she brushes it. Temperature is 37.4°C, pulse is 112/min and regular, and blood pressure is 138/62 mm Hg. Both eyes protrude, with lid retraction and lid lag. The thyroid is diffusely enlarged, smooth and non-tender, with a bruit. Her hands have a fine tremor. The skin over both shins is thickened, raised and orange-peel textured. Reflexes are brisk.',
+ labs:[['TSH','Under 0.01 µU/mL'], ['Free T4','4.1 ng/dL'], ['Radioactive iodine uptake','Diffusely increased']],
+ ask:'Which mechanism is responsible for her disease?',
  c:[
   ['Antibodies that stimulate the TSH receptor', 'Graves disease, a type II hypersensitivity. The same immune process activates fibroblasts behind the eyes and in the shins, causing ophthalmopathy and pretibial myxedema.'],
-  ['Antibodies against thyroid peroxidase destroying follicles', 'Hashimoto thyroiditis, which usually causes hypothyroidism.'],
   ['An autonomous hyperfunctioning nodule', 'Toxic adenoma: a single nodule and no eye or skin changes.'],
   ['Granulomatous inflammation after a viral infection', 'Subacute (de Quervain) thyroiditis: a painful, tender gland.'],
+  ['Antibodies against thyroid peroxidase destroying follicles', 'Hashimoto thyroiditis, which usually causes hypothyroidism.'],
   ['A TSH-secreting pituitary adenoma', 'TSH would be high, not suppressed.']
  ],
  a:0,
@@ -95,282 +108,3878 @@ window.ORIGINAL_QUESTIONS=[
 },
 {
  id:'hm1', s:'Heme & onc', d:'Biochemistry',
- q:'A 25-year-old man is treated with trimethoprim-sulfamethoxazole for a urinary tract infection. Three days later he has dark urine and jaundice. A peripheral smear shows bite cells, and supravital staining shows Heinz bodies. Reduced activity of which enzyme is most likely?',
+ q:'A 25-year-old man comes to the emergency department because his urine has turned dark brown and his eyes have become yellow over the past day. Three days ago he started trimethoprim-sulfamethoxazole for a urinary tract infection after a urethral catheter was placed for a knee operation. He feels tired and short of breath on stairs. He has had similar but milder episodes as a child after eating fava beans. His family emigrated from southern Italy. He works as a graduate student and runs several times a week. He has had no fever, back pain or rash, and he has not traveled recently. He takes no other medications and drinks alcohol occasionally. He received all routine childhood vaccines. Temperature is 37.2°C, pulse is 108/min and blood pressure is 122/70 mm Hg. His sclerae are icteric and his conjunctivae are pale. The spleen tip is palpable. A peripheral smear shows red cells with "bites" taken out of them, and a supravital stain shows small dark inclusions inside red cells.',
+ labs:[['Hemoglobin','8.4 g/dL'], ['Reticulocytes','7%'], ['LDH','780 U/L'], ['Haptoglobin','Undetectable'], ['Indirect bilirubin','4.6 mg/dL'], ['Direct Coombs test','Negative'], ['Urinalysis','Positive for blood, no red cells']],
+ ask:'Reduced activity of which enzyme is the most likely cause?',
  c:[
-  ['Pyruvate kinase', 'Causes hemolysis without Heinz bodies, and isn\'t triggered by oxidant drugs.'],
+  ['Uroporphyrinogen decarboxylase', 'Porphyria cutanea tarda: blistering photosensitivity.'],
   ['Glucose-6-phosphate dehydrogenase', 'G6PD makes NADPH in the pentose phosphate pathway. NADPH keeps glutathione reduced; without it, oxidant stress (sulfa drugs, primaquine, dapsone, fava beans, infection) denatures hemoglobin into Heinz bodies, which splenic macrophages bite out. X-linked recessive.'],
   ['Spectrin', 'Hereditary spherocytosis causes spherocytes, and spectrin is a structural protein, not an enzyme.'],
   ['Ferrochelatase', 'Inhibited in lead poisoning; linked to sideroblastic anemia.'],
-  ['Uroporphyrinogen decarboxylase', 'Porphyria cutanea tarda: blistering photosensitivity.']
+  ['Pyruvate kinase', 'Causes hemolysis without Heinz bodies, and isn\'t triggered by oxidant drugs.']
  ],
  a:1,
  k:'Oxidant drug → episodic hemolysis with bite cells and Heinz bodies → G6PD deficiency.'
 },
 {
  id:'rs1', s:'Respiratory', d:'Pathology',
- q:'A 66-year-old man with a 50 pack-year smoking history has progressive shortness of breath. Pulmonary function tests show FEV1/FVC of 0.55, increased total lung capacity and decreased diffusing capacity (DLCO). Which pattern of lung damage is most likely?',
+ q:'A 66-year-old man comes to the clinic because of shortness of breath that has slowly worsened over 3 years. He now stops to rest after walking one block. He has a mild cough with little sputum. He has smoked 1 pack a day for 50 years and still smokes. He worked as an accountant. He takes no medications. He is thin, with a BMI of 19, and sits leaning forward with his hands on his knees. Temperature is 36.7°C, pulse is 92/min, respirations are 22/min and oxygen saturation is 92% on room air. He breathes out through pursed lips. The chest is barrel-shaped and hyperresonant, and breath sounds are distant with a prolonged expiratory phase. There is no clubbing. Chest x-ray shows flattened diaphragms, hyperlucent lungs with fewer vascular markings in the upper zones, and a narrow heart shadow.',
+ ex:[
+  {"t":"table","title":"Pulmonary function tests","head":["Measure","Result (% predicted)"],"rows":[["FEV1","42%"],["FVC","78%"],["FEV1/FVC","0.55"],["Total lung capacity","128%"],["Residual volume","185%"],["DLCO","46%"],["FEV1 after bronchodilator","Improved 4%"]]}
+ ],
+ ask:'Which pattern of lung damage is most likely?',
  c:[
-  ['Centriacinar emphysema', 'Smoking destroys respiratory bronchioles, mostly in the upper lobes. Lost alveolar walls lower DLCO, and lost elastic recoil traps air, raising TLC.'],
-  ['Panacinar emphysema', 'Seen with alpha-1 antitrypsin deficiency: lower lobes, younger patients.'],
   ['Chronic bronchitis', 'Obstructive, but DLCO is usually normal.'],
+  ['Panacinar emphysema', 'Seen with alpha-1 antitrypsin deficiency: lower lobes, younger patients.'],
+  ['Centriacinar emphysema', 'Smoking destroys respiratory bronchioles, mostly in the upper lobes. Lost alveolar walls lower DLCO, and lost elastic recoil traps air, raising TLC.'],
   ['Idiopathic pulmonary fibrosis', 'Restrictive: FEV1/FVC normal or high and TLC decreased.'],
   ['Asthma', 'DLCO is normal or high, and the obstruction reverses with a bronchodilator.']
  ],
- a:0,
+ a:2,
  k:'Obstructive pattern + low DLCO → emphysema.'
 },
 {
  id:'gi1', s:'Gastrointestinal', d:'Immunology',
- q:'A 27-year-old woman has bloating, diarrhea and iron deficiency anemia. She also has an itchy, blistering rash on her elbows and knees. Duodenal biopsy shows villous atrophy, crypt hyperplasia and intraepithelial lymphocytes. Which HLA type is most strongly associated with her condition?',
+ q:'A 27-year-old woman comes to the clinic because of 1 year of bloating, gas and loose, bulky stools that float, along with fatigue. She has lost 4 kg without trying. Her periods are regular. For several months she has had an intensely itchy rash of small blisters on her elbows, knees and buttocks. She has autoimmune thyroiditis and takes levothyroxine. Her sister has type 1 diabetes. She does not smoke and drinks alcohol socially. She works as a software engineer and has been missing workouts because of fatigue. She has had no fever, night sweats or blood in her stool. Her last menstrual period was 2 weeks ago. Her mother has had iron deficiency anemia for years. A recent course of iron tablets did not raise her hemoglobin. Temperature is 36.8°C, pulse is 88/min and blood pressure is 106/68 mm Hg. Her conjunctivae are pale. The abdomen is mildly distended and soft, with active bowel sounds. There are grouped, excoriated vesicles on the extensor surfaces of both elbows and knees.',
+ labs:[['Hemoglobin','9.6 g/dL'], ['MCV','74 fL'], ['Ferritin','6 ng/mL'], ['Tissue transglutaminase IgA','Strongly positive'], ['Duodenal biopsy','Villous atrophy, crypt hyperplasia, many intraepithelial lymphocytes']],
+ ask:'Which HLA type is most strongly associated with her condition?',
  c:[
+  ['HLA-DR2 (DR15)', 'Multiple sclerosis and Goodpasture syndrome.'],
   ['HLA-B27', 'Seronegative spondyloarthropathies.'],
   ['HLA-DR4', 'Rheumatoid arthritis.'],
   ['HLA-DQ2 or DQ8', 'Celiac disease. Tissue transglutaminase modifies gliadin so it binds DQ2/DQ8 and activates T cells. The rash is dermatitis herpetiformis. Screen with IgA anti-tTG while the patient is eating gluten.'],
-  ['HLA-B51', 'Behçet disease.'],
-  ['HLA-DR2 (DR15)', 'Multiple sclerosis and Goodpasture syndrome.']
+  ['HLA-B51', 'Behçet disease.']
  ],
- a:2,
+ a:3,
  k:'Celiac disease affects the distal duodenum and proximal jejunum, so iron and folate are malabsorbed. Long-term risk: enteropathy-associated T-cell lymphoma.'
 },
 {
  id:'hm2', s:'Heme & onc', d:'Pharmacology',
- q:'A 58-year-old woman on stable warfarin for a mechanical heart valve is started on rifampin for latent tuberculosis. Her INR was 2.8. What will most likely happen to her INR, and why?',
+ q:'A 58-year-old woman comes to the anticoagulation clinic for a routine check. She has had a mechanical mitral valve for 8 years and takes warfarin. Her INR has been stable between 2.5 and 3.5 for the past year; at her last visit 4 weeks ago it was 2.8. Two weeks ago, after her grandson was diagnosed with tuberculosis, she had a positive interferon-gamma release assay and a normal chest x-ray. She was started on daily rifampin for latent tuberculosis. Her warfarin dose has not changed, and she has not changed her diet or missed doses. She also takes metoprolol. She feels well. She lives alone and is a retired schoolteacher. She has not had nosebleeds, dark stools or blood in her urine. She has not started any herbal products, and she has not been ill. Her liver tests were normal 6 months ago, and she drinks one glass of wine a week. Temperature is 36.7°C, pulse is 72/min and blood pressure is 124/76 mm Hg. A crisp mechanical click is heard. There is no bruising or bleeding.',
+ ask:'What will most likely happen to her INR, and why?',
  c:[
-  ['It rises, because rifampin inhibits CYP2C9', 'Rifampin induces these enzymes; it doesn\'t inhibit them.'],
-  ['It falls, because rifampin induces CYP enzymes', 'Rifampin strongly induces CYP2C9 and CYP3A4, speeding warfarin metabolism. The INR falls and the warfarin dose must go up, then back down when rifampin stops.'],
-  ['It rises, because rifampin displaces warfarin from albumin', 'Not the main mechanism; rifampin works through enzyme induction.'],
   ['It falls, because rifampin increases vitamin K absorption', 'Not a known effect.'],
-  ['It stays the same', 'This is a major, well-known interaction.']
+  ['It rises, because rifampin displaces warfarin from albumin', 'Not the main mechanism; rifampin works through enzyme induction.'],
+  ['It rises, because rifampin inhibits CYP2C9', 'Rifampin induces these enzymes; it doesn\'t inhibit them.'],
+  ['It stays the same', 'This is a major, well-known interaction.'],
+  ['It falls, because rifampin induces CYP enzymes', 'Rifampin strongly induces CYP2C9 and CYP3A4, speeding warfarin metabolism. The INR falls and the warfarin dose must go up, then back down when rifampin stops.']
  ],
- a:1,
+ a:4,
  k:'CYP inducers: rifampin, carbamazepine, phenytoin, St John\'s wort, chronic alcohol. Inhibitors: azole antifungals, macrolides (not azithromycin), amiodarone, grapefruit juice.'
 },
 {
- id:'im1', s:'Immunology', d:'Immunology',
- q:'A 9-month-old boy has had pneumonia twice and repeated ear infections from encapsulated bacteria since age 6 months. His tonsils are very small and no lymph nodes are palpable. IgG, IgA and IgM are all markedly low. Flow cytometry shows almost no CD19+ cells. Which defect is most likely?',
+ id:'bs1', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A health department pilots a new rapid blood test for hepatitis C in community clinics. To evaluate it, 1,000 adults attending the clinics are tested with the rapid test, and everyone also has the standard laboratory RNA test, which is treated as the reference. Staff running the rapid test do not know the RNA results. Of the 200 people with infection by the RNA test, 180 have a positive rapid test. Of the 800 people without infection, 760 have a negative rapid test. A clinic director wants to know how much to trust a positive rapid result when talking with patients.',
+ ask:'What is the positive predictive value of the rapid test in this population?',
  c:[
-  ['Bruton tyrosine kinase', 'X-linked agammaglobulinemia: B cells can\'t mature past the pre-B stage. Infections start once maternal IgG wanes at about 6 months. Treat with IVIG.'],
-  ['CD40 ligand', 'Hyper-IgM syndrome: IgM is normal or high and B cells are present.'],
-  ['Adenosine deaminase', 'SCID: both T and B cells are affected, with earlier onset and opportunistic infections.'],
-  ['Deletion at 22q11', 'DiGeorge syndrome: a T-cell problem with hypocalcemia and heart defects.'],
-  ['NADPH oxidase', 'Chronic granulomatous disease: catalase-positive infections with normal immunoglobulins.']
- ],
- a:0,
- k:'Boy, infections after 6 months, absent B cells, all antibody classes low → BTK defect.'
-},
-{
- id:'rp1', s:'Reproductive', d:'Genetics',
- q:'A 16-year-old girl has not started menstruating. She is short, with a broad chest, widely spaced nipples and a webbed neck. Breast development is minimal. FSH and LH are high. Which karyotype is most likely?',
- c:[
-  ['47,XXY', 'Klinefelter syndrome, in a phenotypic male.'],
-  ['45,X', 'Turner syndrome. Ovarian failure (streak ovaries) causes primary amenorrhea with high FSH and LH. Also linked to bicuspid aortic valve, coarctation of the aorta and horseshoe kidney.'],
-  ['46,XY with an androgen receptor defect', 'Androgen insensitivity: normal breast development, often tall, absent uterus, no webbed neck.'],
-  ['47,XXX', 'Usually tall with normal puberty and fertility.'],
-  ['46,XX with 21-hydroxylase deficiency', 'Presents with ambiguous genitalia at birth and salt wasting.']
- ],
- a:1,
- k:'Turner syndrome is the most common cause of primary amenorrhea from gonadal failure.'
-},
-{
- id:'ms1', s:'Musculoskeletal', d:'Pathology',
- q:'A 52-year-old man wakes with a red, hot, very painful right big toe after a weekend of heavy drinking. He takes hydrochlorothiazide. Joint aspiration is most likely to show which crystals?',
- c:[
-  ['Rhomboid, weakly positively birefringent', 'Calcium pyrophosphate (pseudogout), usually in the knee.'],
-  ['Needle-shaped, negatively birefringent', 'Monosodium urate (gout): yellow when parallel to the compensator. Alcohol and thiazides raise uric acid. Acute attacks: NSAIDs, colchicine or steroids. Long-term: allopurinol or febuxostat.'],
-  ['Envelope-shaped calcium oxalate', 'Found in urine with ethylene glycol poisoning.'],
-  ['Cholesterol crystals', 'Seen in chronic effusions, not this acute picture.'],
-  ['No crystals, gram-positive cocci in clusters', 'Septic arthritis must be excluded, but this history points to gout.']
- ],
- a:1,
- k:'Podagra (first MTP joint) is the classic first gout attack.'
-},
-{
- id:'bs1', s:'Biostats & ethics', d:'Biostatistics',
- q:'A new screening test is given to 1,000 people. Of the 200 who have the disease, 180 test positive. Of the 800 who don\'t, 760 test negative. What is the positive predictive value?',
- c:[
-  ['90%', 'That\'s sensitivity: 180 / 200.'],
-  ['95%', 'That\'s specificity: 760 / 800.'],
   ['About 82%', 'PPV = true positives / all positives = 180 / (180 + 40) = 81.8%.'],
   ['About 97%', 'That\'s the negative predictive value: 760 / (760 + 20) = 97.4%.'],
-  ['18%', 'Not a standard measure for these numbers.']
+  ['18%', 'Not a standard measure for these numbers.'],
+  ['95%', 'That\'s specificity: 760 / 800.'],
+  ['90%', 'That\'s sensitivity: 180 / 200.']
  ],
- a:2,
+ a:0,
  k:'PPV and NPV change with prevalence; sensitivity and specificity don\'t.'
 },
 {
- id:'bs2', s:'Biostats & ethics', d:'Ethics',
- q:'A 16-year-old girl asks her doctor for oral contraceptives. She is sexually active with one partner of the same age and asks that her parents not be told. What is the most appropriate response?',
+ id:'rn2', s:'Renal', d:'Pathology',
+ q:'A 5-year-old boy is brought to the clinic because his eyes have been puffy for a week, worst in the morning, and now his legs and scrotum are swollen. His shoes no longer fit. His urine looks foamy but not red. Two weeks ago he had a mild cold. He has no medical problems and takes no medications. His growth has been normal. He attends kindergarten, and his vaccinations are up to date. His appetite has been lower than usual, and his parents say he seems tired. He has had no fever, diarrhea, sore throat or decreased urination. His older sister has asthma. There is no family history of kidney disease. Temperature is 36.9°C, pulse is 96/min and blood pressure is 98/60 mm Hg. He has swelling around both eyes, pitting edema of the legs to the knees, scrotal swelling and shifting dullness of the abdomen. There is no rash or joint swelling.',
+ labs:[['Urine protein','4+, no blood'], ['Urine protein-to-creatinine ratio','6.2'], ['Serum albumin','1.6 g/dL'], ['Total cholesterol','390 mg/dL'], ['Creatinine','0.3 mg/dL'], ['C3','Normal']],
+ ask:'A kidney biopsy, if done, would most likely show normal glomeruli on light microscopy with effacement of podocyte foot processes on electron microscopy. Which is the most appropriate treatment?',
  c:[
-  ['Refuse until a parent gives consent', 'In the US, minors can consent to contraception without a parent.'],
-  ['Prescribe contraception and keep it confidential', 'Minors can consent to contraception, STI care and prenatal care. Encourage talking with a parent without requiring it, and counsel on condoms for STI prevention.'],
-  ['Call her parents to discuss it', 'Breaks confidentiality without a reason such as danger to her.'],
-  ['Report to child protective services', 'Consensual activity with a peer isn\'t reportable on its own; check state law on age gaps.'],
-  ['Require a pregnancy test and parental notice first', 'Neither is required.']
+  ['Cyclophosphamide as first-line', 'Reserved for frequent relapses or steroid resistance.'],
+  ['Corticosteroids', 'Minimal change disease, the most common nephrotic syndrome in children. It responds well to steroids, so children are usually treated without a biopsy.'],
+  ['Dialysis', 'Kidney function is usually preserved.'],
+  ['Antibiotics for post-streptococcal disease', 'That\'s a nephritic picture, with blood in the urine and low complement.'],
+  ['Plasma exchange', 'Used for anti-GBM disease.']
  ],
  a:1,
- k:'Minors can usually consent on their own for emergencies, contraception, STIs, pregnancy care and some substance use treatment (varies by state), and emancipated minors for everything.'
-},
-{
- id:'cv2', s:'Cardiovascular', d:'Pathology',
- q:'A 74-year-old man has fainted twice while climbing stairs. He has a harsh crescendo-decrescendo systolic murmur at the right upper sternal border radiating to the carotids, a soft single S2, and weak, delayed carotid pulses. What is the most likely diagnosis?',
- c:[
-  ['Aortic stenosis', 'Usually age-related calcification, or a bicuspid valve in younger people. Syncope, angina and dyspnea; once symptoms begin, survival is short without valve replacement.'],
-  ['Hypertrophic cardiomyopathy', 'Murmur at the left sternal border that gets louder with Valsalva; carotid upstroke is brisk.'],
-  ['Mitral regurgitation', 'Holosystolic, at the apex, radiating to the axilla.'],
-  ['Aortic regurgitation', 'A diastolic decrescendo murmur with wide pulse pressure.'],
-  ['Ventricular septal defect', 'Holosystolic at the left lower sternal border.']
- ],
- a:0,
- k:'Pulsus parvus et tardus (weak, late carotid pulse) is the pulse of aortic stenosis.'
-},
-{
- id:'rn2', s:'Renal', d:'Pathology',
- q:'A 5-year-old boy has puffy eyes and leg swelling. Urinalysis shows 4+ protein and no blood. Serum albumin is low and cholesterol is high. A kidney biopsy is normal on light microscopy; electron microscopy shows effacement of podocyte foot processes. What is the most appropriate treatment?',
- c:[
-  ['Corticosteroids', 'Minimal change disease, the most common nephrotic syndrome in children. It responds well to steroids, so children are usually treated without a biopsy.'],
-  ['Plasma exchange', 'Used for anti-GBM disease.'],
-  ['Cyclophosphamide as first-line', 'Reserved for frequent relapses or steroid resistance.'],
-  ['Antibiotics for post-streptococcal disease', 'That\'s a nephritic picture, with blood in the urine and low complement.'],
-  ['Dialysis', 'Kidney function is usually preserved.']
- ],
- a:0,
  k:'Child with nephrotic syndrome and normal light microscopy → minimal change disease → steroids.'
 },
 {
  id:'gi2', s:'Gastrointestinal', d:'Microbiology',
- q:'Four people develop nausea and vomiting 2 hours after sharing reheated fried rice at a restaurant. None has fever, and all recover within a day. Which organism is most likely responsible?',
+ q:'A local health department investigates an outbreak. Four coworkers ate lunch together at a restaurant at 12:30 PM. By 2:30 PM all four had sudden nausea, repeated vomiting and stomach cramps. Two had a few loose stools later. None had fever or bloody stools, and all felt well by the next morning. All four had fried rice; one also had chicken and one had a salad. The restaurant cooks large batches of rice in the morning, leaves it at room temperature, and stir-fries portions to order. The four coworkers are healthy adults aged 26 to 51 who work at an insurance office. None had traveled recently, and none had been in contact with sick children. They drank bottled water with lunch. One takes omeprazole for reflux, and one is pregnant. Similar illnesses have not occurred among people who ate at the restaurant without rice. The patients had normal vital signs when examined except for mild tachycardia, and stool cultures are pending.',
+ ask:'Which organism is most likely responsible?',
  c:[
+  ['Campylobacter jejuni', 'Undercooked poultry; bloody diarrhea after 2–5 days.'],
+  ['Vibrio parahaemolyticus', 'Raw or undercooked shellfish.'],
   ['Bacillus cereus', 'Spores survive cooking, then make a heat-stable emetic toxin while the rice sits warm. Preformed toxin means a short incubation.'],
   ['Clostridium perfringens', 'Reheated meats; watery diarrhea after 8–16 hours.'],
-  ['Salmonella enteritidis', 'Eggs and poultry; fever and diarrhea after 12–72 hours.'],
-  ['Campylobacter jejuni', 'Undercooked poultry; bloody diarrhea after 2–5 days.'],
-  ['Vibrio parahaemolyticus', 'Raw or undercooked shellfish.']
+  ['Salmonella enteritidis', 'Eggs and poultry; fever and diarrhea after 12–72 hours.']
  ],
- a:0,
+ a:2,
  k:'Vomiting 1–6 hours after eating (preformed toxin): Staphylococcus aureus (mayonnaise, custard) or Bacillus cereus (rice).'
 },
 {
  id:'ps1', s:'Psychiatry', d:'Pharmacology',
- q:'A 45-year-old woman taking phenelzine for depression goes to a wine tasting with aged cheeses. An hour later she has a severe occipital headache, sweating and blood pressure of 220/120 mm Hg. What is the mechanism?',
+ q:'A 45-year-old woman is brought to the emergency department because of a sudden, severe headache at the back of her head that began 1 hour ago at a wine tasting, where she ate several aged cheeses and cured sausage. She also has palpitations, sweating and nausea. She has major depressive disorder that did not improve with two SSRIs, and she started phenelzine 2 months ago with good effect. She takes no other medications. She does not smoke. She is a high school principal and lives with her husband. She has had migraines in the past, but they were never this severe and never came with palpitations. She has not used cocaine or amphetamines, and she does not take decongestants or herbal supplements. She has no history of high blood pressure. Temperature is 37.6°C, pulse is 118/min, respirations are 20/min and blood pressure is 220/120 mm Hg. She is anxious and sweating, with dilated pupils. There is no muscle rigidity, clonus or hyperthermia. Neurologic examination is otherwise normal. A noncontrast head CT shows no bleeding.',
+ ask:'Which mechanism best explains her symptoms?',
  c:[
-  ['Tyramine is not broken down and releases stored norepinephrine', 'MAO-A in the gut normally breaks down dietary tyramine. With MAO inhibited, tyramine reaches nerve terminals and displaces norepinephrine, causing a hypertensive crisis.'],
-  ['Excess serotonin from blocked reuptake', 'Serotonin syndrome needs another serotonergic drug, and causes clonus and hyperthermia.'],
+  ['Histamine release from mast cells', 'Scombroid poisoning causes flushing and is linked to fish.'],
   ['Dopamine receptor blockade', 'The mechanism of antipsychotics.'],
-  ['Alcohol inhibits phenelzine metabolism', 'Not the cause of this reaction.'],
-  ['Histamine release from mast cells', 'Scombroid poisoning causes flushing and is linked to fish.']
+  ['Excess serotonin from blocked reuptake', 'Serotonin syndrome needs another serotonergic drug, and causes clonus and hyperthermia.'],
+  ['Tyramine is not broken down and releases stored norepinephrine', 'MAO-A in the gut normally breaks down dietary tyramine. With MAO inhibited, tyramine reaches nerve terminals and displaces norepinephrine, causing a hypertensive crisis.'],
+  ['Alcohol inhibits phenelzine metabolism', 'Not the cause of this reaction.']
  ],
- a:0,
+ a:3,
  k:'MAOI + tyramine (aged cheese, cured meats, tap beer, some wines) → hypertensive crisis. Treat with phentolamine.'
 },
 {
  id:'ne3', s:'Neurology', d:'Pathology',
- q:'A 67-year-old man has a resting tremor of the right hand that disappears when he reaches for objects, slow movements, a shuffling gait and cogwheel rigidity. Which finding is expected at autopsy?',
+ q:'A 67-year-old man is brought to the clinic by his wife because over 18 months he has become slower and less steady. He takes a long time to button his shirt, his handwriting has become small, and his face shows little expression. His right hand shakes when it is resting in his lap, but the shaking stops when he reaches for a cup. He has constipation and has lost his sense of smell. His wife says he shouts and kicks in his sleep. He has hypertension treated with lisinopril and has never taken antipsychotic or antiemetic drugs. Vital signs are normal. He has a resting "pill-rolling" tremor of the right hand, rigidity of both arms with a ratchet-like quality when the wrist is moved, and slow finger tapping. He walks with small shuffling steps, reduced arm swing and turns slowly. Memory testing is normal.',
+ ask:'Which finding is most expected in his brain at autopsy?',
  c:[
-  ['Loss of pigmented neurons in the substantia nigra pars compacta, with Lewy bodies', 'Parkinson disease: dopaminergic neurons are lost, and Lewy bodies contain α-synuclein.'],
-  ['Atrophy of the caudate nucleus', 'Huntington disease: chorea, autosomal dominant CAG repeat.'],
   ['Neurofibrillary tangles and amyloid plaques in the hippocampus', 'Alzheimer disease.'],
   ['Pick bodies in the frontal and temporal lobes', 'Frontotemporal dementia.'],
-  ['Spongiform change in the cortex', 'Prion disease: rapidly progressive dementia with myoclonus.']
+  ['Atrophy of the caudate nucleus', 'Huntington disease: chorea, autosomal dominant CAG repeat.'],
+  ['Spongiform change in the cortex', 'Prion disease: rapidly progressive dementia with myoclonus.'],
+  ['Loss of pigmented neurons in the substantia nigra pars compacta, with Lewy bodies', 'Parkinson disease: dopaminergic neurons are lost, and Lewy bodies contain α-synuclein.']
  ],
- a:0,
+ a:4,
  k:'Parkinson disease, TRAP: tremor at rest, rigidity, akinesia or bradykinesia, postural instability.'
 },
 {
  id:'rs2', s:'Respiratory', d:'Microbiology',
- q:'A 38-year-old man with untreated HIV has 3 weeks of dry cough and worsening shortness of breath, and his oxygen saturation drops with exertion. CD4 count is 90/µL. Chest CT shows bilateral diffuse ground-glass opacities. Silver stain of bronchoalveolar lavage fluid shows disc-shaped cysts. Which organism is responsible?',
+ q:'A 38-year-old man comes to the emergency department because of 3 weeks of dry cough, low-grade fevers and shortness of breath that has worsened to the point that he is breathless walking across a room. He was diagnosed with HIV 2 years ago but stopped antiretroviral therapy and has not seen a doctor since. He has lost 7 kg. He smokes half a pack a day. He works as a line cook and lives with a roommate. He has had night sweats and poor appetite. He has not traveled outside the country and has no known tuberculosis exposure. His last CD4 count 2 years ago was 410/mm³. He has had unprotected sex with male partners. Temperature is 38.1°C, pulse is 110/min, respirations are 28/min and oxygen saturation is 91% at rest, falling to 82% after walking 20 meters. There is white plaque on his tongue that scrapes off. The lungs sound nearly clear. Chest x-ray shows faint bilateral haziness, and CT shows diffuse ground-glass opacities.',
+ labs:[['CD4 count','90/µL'], ['Arterial PaO2 on room air','62 mm Hg'], ['LDH','520 U/L'], ['Bronchoalveolar lavage, silver stain','Clusters of cup- and disc-shaped cysts']],
+ ask:'Which organism is responsible?',
  c:[
   ['Pneumocystis jirovecii', 'A fungus. Treat with TMP-SMX, adding steroids if the patient is hypoxic. Prophylaxis starts when CD4 is below 200.'],
   ['Mycobacterium avium complex', 'Usually CD4 below 50, with disseminated disease rather than this picture.'],
-  ['Histoplasma capsulatum', 'Small yeasts inside macrophages; Ohio and Mississippi River valleys.'],
   ['Cryptococcus neoformans', 'Usually meningitis; India ink shows a thick capsule.'],
-  ['Streptococcus pneumoniae', 'Lobar consolidation and a faster course.']
+  ['Streptococcus pneumoniae', 'Lobar consolidation and a faster course.'],
+  ['Histoplasma capsulatum', 'Small yeasts inside macrophages; Ohio and Mississippi River valleys.']
  ],
  a:0,
  k:'In HIV: CD4 below 200 → TMP-SMX to prevent Pneumocystis. CD4 below 100 with positive Toxoplasma IgG → TMP-SMX also covers Toxoplasma.'
 },
 {
  id:'en2', s:'Endocrine', d:'Physiology',
- q:'A 19-year-old woman with type 1 diabetes has vomiting, abdominal pain and deep, rapid breathing. Glucose is 540 mg/dL, pH 7.12, bicarbonate 9 mEq/L, serum ketones positive and potassium 5.4 mEq/L. Which statement about her potassium is correct?',
+ q:'A 19-year-old woman is brought to the emergency department because of 1 day of vomiting, abdominal pain and drowsiness. She has had type 1 diabetes since age 9. She had a stomach virus 3 days ago and stopped her insulin because she was not eating. She has been very thirsty and urinating often. She is a college sophomore living in a dormitory. She has had no diarrhea, urinary symptoms or cough. She does not drink alcohol or use drugs. Her last menstrual period was 1 week ago. Her most recent hemoglobin A1c, 3 months ago, was 8.4%. Temperature is 37.4°C, pulse is 124/min, respirations are 30/min and deep, and blood pressure is 94/58 mm Hg. Her breath smells fruity. Her mucous membranes are dry and capillary refill is slow. The abdomen is diffusely tender without rebound. She is drowsy but answers questions. An ECG shows sinus tachycardia with slightly peaked T waves.',
+ labs:[['Glucose','540 mg/dL'], ['Arterial pH','7.12'], ['Bicarbonate','9 mEq/L'], ['Sodium','131 mEq/L'], ['Potassium','5.4 mEq/L'], ['Chloride','95 mEq/L'], ['Serum β-hydroxybutyrate','Very high'], ['Creatinine','1.3 mg/dL']],
+ ask:'Which statement about her potassium is correct?',
  c:[
-  ['Total body potassium is depleted despite the high serum level', 'Without insulin, and with hyperosmolality, potassium shifts out of cells and is lost in the urine. Insulin drives it back in, so serum potassium falls fast. Add potassium to fluids once it is 3.3–5.2, and hold insulin if it is below 3.3.'],
-  ['Total body potassium is increased', 'The serum level is high, but body stores are low.'],
-  ['She needs a potassium binder', 'Potassium will fall once insulin starts.'],
   ['The high potassium comes from kidney failure', 'It comes from potassium shifting out of cells.'],
-  ['Insulin will raise her potassium further', 'Insulin lowers serum potassium.']
+  ['Total body potassium is depleted despite the high serum level', 'Without insulin, and with hyperosmolality, potassium shifts out of cells and is lost in the urine. Insulin drives it back in, so serum potassium falls fast. Add potassium to fluids once it is 3.3–5.2, and hold insulin if it is below 3.3.'],
+  ['Insulin will raise her potassium further', 'Insulin lowers serum potassium.'],
+  ['Total body potassium is increased', 'The serum level is high, but body stores are low.'],
+  ['She needs a potassium binder', 'Potassium will fall once insulin starts.']
  ],
- a:0,
+ a:1,
  k:'DKA: high serum potassium, low total body potassium. Replace it before it drops.'
 },
 {
  id:'hm3', s:'Heme & onc', d:'Pathology',
- q:'A 68-year-old man has back pain, fatigue and constipation. Calcium is 12.4 mg/dL, creatinine 2.1 mg/dL and hemoglobin 9.5 g/dL. The smear shows red cells stacked like coins. Skull x-ray shows punched-out lytic lesions. Which test result best supports the diagnosis?',
+ q:'A 68-year-old man comes to the clinic because of 3 months of low back pain that is worse at night, fatigue and constipation. He has also been thirsty and urinating more often. He had pneumonia twice this year. He has hypertension treated with amlodipine. He does not smoke. He is a retired truck driver who lives with his wife. He has had no fever, night sweats or urinary hesitancy. He has lost 3 kg over 3 months. His father died of colon cancer at 80. His last screening colonoscopy 4 years ago was normal. Temperature is 36.8°C, pulse is 90/min and blood pressure is 142/84 mm Hg. He is pale. There is point tenderness over the L2 and L3 vertebrae. The rest of the examination is normal. A peripheral smear shows red cells stacked in long chains like coins. An x-ray of the skull shows multiple small "punched-out" lytic lesions without surrounding sclerosis.',
+ labs:[['Hemoglobin','9.5 g/dL'], ['Calcium','12.4 mg/dL'], ['Creatinine','2.1 mg/dL'], ['Total protein','9.8 g/dL'], ['Albumin','3.2 g/dL'], ['Alkaline phosphatase','Normal'], ['Urine dipstick protein','Trace']],
+ ask:'Which test result would best support the diagnosis?',
  c:[
+  ['High PTH', 'The hypercalcemia of myeloma suppresses PTH.'],
+  ['A BCR-ABL fusion', 'Chronic myeloid leukemia.'],
   ['An M spike on serum protein electrophoresis', 'Multiple myeloma, a cancer of monoclonal plasma cells. CRAB: hypercalcemia, renal injury, anemia, bone lesions. Confirm with a bone marrow biopsy showing clonal plasma cells.'],
   ['High alkaline phosphatase with osteoblastic lesions', 'Fits prostate cancer metastases. Myeloma lesions are lytic, and alkaline phosphatase is often normal.'],
-  ['High PTH', 'The hypercalcemia of myeloma suppresses PTH.'],
-  ['A positive direct Coombs test', 'Autoimmune hemolytic anemia.'],
-  ['A BCR-ABL fusion', 'Chronic myeloid leukemia.']
+  ['A positive direct Coombs test', 'Autoimmune hemolytic anemia.']
  ],
- a:0,
+ a:2,
  k:'Rouleaux + CRAB features → multiple myeloma. Bence Jones protein = free light chains in urine.'
 },
 {
  id:'ms2', s:'Musculoskeletal', d:'Genetics',
- q:'A 20-year-old basketball player is tall, with long fingers, a sunken chest and hypermobile joints. Eye exam shows both lenses displaced upward and outward. Echocardiography shows aortic root dilation. A mutation in which gene is most likely?',
+ q:'A 20-year-old college basketball player is referred to the clinic after a preparticipation examination. He is 203 cm tall with an arm span of 215 cm. He has worn glasses since childhood for severe nearsightedness. He had a spontaneous pneumothorax at age 17. His father died suddenly at age 42 while shoveling snow. He takes no medications and does not use drugs. Pulse is 68/min and blood pressure is 124/64 mm Hg. He has long, thin fingers (he can overlap his thumb and fifth finger around his wrist), a sunken chest, flat feet, and joints that bend back further than normal. There is a soft early diastolic murmur at the left sternal border. Slit-lamp examination shows both lenses displaced upward and outward. Echocardiography shows dilation of the aortic root to 4.6 cm.',
+ ask:'A mutation in which gene is most likely?',
  c:[
-  ['FBN1 (fibrillin-1)', 'Marfan syndrome, autosomal dominant. The biggest risk is aortic dissection; beta-blockers or ARBs slow root dilation.'],
-  ['COL3A1', 'Vascular Ehlers-Danlos syndrome: fragile vessels and hollow organs.'],
   ['Cystathionine β-synthase', 'Homocystinuria: lenses displaced down and in, intellectual disability, blood clots.'],
+  ['COL3A1', 'Vascular Ehlers-Danlos syndrome: fragile vessels and hollow organs.'],
   ['FGFR3', 'Achondroplasia: short limbs.'],
+  ['FBN1 (fibrillin-1)', 'Marfan syndrome, autosomal dominant. The biggest risk is aortic dissection; beta-blockers or ARBs slow root dilation.'],
   ['COL1A1', 'Osteogenesis imperfecta: fractures and blue sclerae.']
  ],
- a:0,
+ a:3,
  k:'Lens dislocation: Marfan goes up and out; homocystinuria goes down and in.'
 },
 {
  id:'cv3', s:'Cardiovascular', d:'Pathology',
- q:'A 78-year-old man comes to the office after fainting while climbing the stairs to his apartment. For 6 months he has had chest tightness when walking uphill that goes away with rest. He has hypertension and hyperlipidemia. Blood pressure is 118/86 mm Hg and pulse is 76/min. A harsh crescendo-decrescendo systolic murmur is heard best at the right upper sternal border and radiates to both carotid arteries. Carotid pulses are weak and delayed. ECG shows left ventricular hypertrophy. Serum calcium is normal.',
+ q:'A 78-year-old man comes to the office after fainting while climbing the stairs to his third-floor apartment. He was unconscious for a few seconds and woke without confusion. For 6 months he has had chest tightness when walking uphill that goes away within minutes of rest, and he now stops after two blocks because of shortness of breath. He has hypertension and hyperlipidemia, treated with lisinopril and atorvastatin. He has never had rheumatic fever. He smoked for 20 years and quit 30 years ago. Temperature is 36.7°C, pulse is 76/min and blood pressure is 118/86 mm Hg. A harsh crescendo-decrescendo systolic murmur is heard best at the right upper sternal border and radiates to both carotid arteries; the second heart sound is soft and single. Carotid pulses are weak and delayed. There are no crackles or edema. ECG shows left ventricular hypertrophy. Serum calcium and phosphate are normal.',
  ask:'Which process most likely caused this patient\'s valve disease?',
  c:[
-  ['Commissural fusion after group A streptococcal infection', 'Rheumatic heart disease fuses commissures, but it nearly always involves the mitral valve and shows up at a younger age.'],
   ['Myxomatous degeneration of the valve leaflets', 'Causes mitral valve prolapse, with a midsystolic click.'],
+  ['Metastatic calcification from high serum calcium', 'Needs high serum calcium or phosphate, and affects normal tissue such as the kidneys and lungs.'],
+  ['Commissural fusion after group A streptococcal infection', 'Rheumatic heart disease fuses commissures, but it nearly always involves the mitral valve and shows up at a younger age.'],
   ['Destruction of the leaflets by bacterial vegetations', 'Endocarditis destroys leaflets and causes regurgitation, usually with fever.'],
-  ['Dystrophic calcification of a trileaflet valve', 'Calcium deposits in injured tissue while serum calcium stays normal. This is the usual cause of aortic stenosis after about age 70.'],
-  ['Metastatic calcification from high serum calcium', 'Needs high serum calcium or phosphate, and affects normal tissue such as the kidneys and lungs.']
+  ['Dystrophic calcification of a trileaflet valve', 'Calcium deposits in injured tissue while serum calcium stays normal. This is the usual cause of aortic stenosis after about age 70.']
  ],
- a:3,
+ a:4,
  x:'Exertional syncope and angina, a crescendo-decrescendo murmur radiating to the carotids, and weak, delayed carotid pulses point to aortic stenosis. In older adults the usual cause is age-related calcific disease: years of mechanical stress injure the cusps, lipid and inflammatory cells collect, and calcium deposits on the damaged tissue.',
  k:'Aortic stenosis in older adults comes from dystrophic calcification of a once-normal trileaflet valve. Look for syncope, angina and dyspnea on exertion, with weak, delayed carotid pulses.'
 },
 {
  id:'rn3', s:'Renal', d:'Physiology',
- q:'A 23-year-old man is brought to the emergency department with 1 day of nausea, vomiting and diffuse abdominal pain. He has had type 1 diabetes since age 10 and ran out of insulin 3 days ago. He is drowsy and breathing deeply and rapidly. Blood pressure is 96/60 mm Hg, pulse is 118/min and respirations are 30/min.',
+ q:'A 23-year-old man is brought to the emergency department by his roommate because of 1 day of nausea, vomiting and diffuse abdominal pain, and increasing drowsiness. He has had type 1 diabetes since age 10. He lost his job last month, his insurance lapsed, and he ran out of insulin 3 days ago. He has been very thirsty. He drinks alcohol on weekends but not in the past week, and he does not use drugs. He lives alone in an apartment. He has had no diarrhea, chest pain or cough. He has not taken any medications for the pain. His last hemoglobin A1c, 6 months ago, was 7.9%. He was hospitalized once at age 15 for a similar episode. Temperature is 37.2°C, pulse is 118/min, respirations are 30/min and deep, and blood pressure is 96/60 mm Hg. His breath smells fruity. Mucous membranes are dry. The abdomen is soft with mild diffuse tenderness. He is drowsy but follows commands. Serum β-hydroxybutyrate is very high and serum osmolality is 312 mOsm/kg.',
  labs:[['Sodium','134 mEq/L'], ['Potassium','5.4 mEq/L'], ['Chloride','98 mEq/L'], ['Bicarbonate','10 mEq/L'], ['Glucose','520 mg/dL'], ['Arterial pH','7.21'], ['PaCO2','24 mm Hg']],
  ask:'Which best describes this patient\'s acid-base status?',
  c:[
-  ['Non-anion gap metabolic acidosis with appropriate respiratory compensation', 'The anion gap is 26, not normal.'],
-  ['Anion gap metabolic acidosis with a second, respiratory acidosis', 'A second respiratory acidosis would leave PaCO2 above 25 mm Hg.'],
   ['Anion gap metabolic acidosis with appropriate respiratory compensation', 'The measured PaCO2 of 24 falls in the expected range of 21 to 25.'],
+  ['Non-anion gap metabolic acidosis with appropriate respiratory compensation', 'The anion gap is 26, not normal.'],
   ['Anion gap metabolic acidosis with a second, metabolic alkalosis', 'Vomiting can add a metabolic alkalosis, but the gap rose by 14 and bicarbonate fell by 14, so nothing is hiding.'],
-  ['Primary respiratory alkalosis with metabolic compensation', 'The patient is acidemic, so the primary process can\'t be an alkalosis.']
+  ['Primary respiratory alkalosis with metabolic compensation', 'The patient is acidemic, so the primary process can\'t be an alkalosis.'],
+  ['Anion gap metabolic acidosis with a second, respiratory acidosis', 'A second respiratory acidosis would leave PaCO2 above 25 mm Hg.']
  ],
- a:2,
+ a:0,
  x:'The pH and bicarbonate are both low, so the main problem is a metabolic acidosis. The anion gap is 134 − (98 + 10) = 26 mEq/L, from ketoacids in diabetic ketoacidosis. Winters formula gives the expected PaCO2: 1.5 × 10 + 8 = 23, give or take 2. The measured 24 mm Hg is in range, so breathing is compensating as expected.',
  k:'In a metabolic acidosis, expected PaCO2 = 1.5 × bicarbonate + 8 ± 2 (Winters formula). A measured PaCO2 outside that range means a second respiratory disorder.'
 },
 {
  id:'ne4', s:'Neurology', d:'Pharmacology',
- q:'A 46-year-old man has had numbness and burning in both feet for 3 weeks. Four months ago he had a positive interferon-gamma release assay at a work screening. His chest x-ray was normal and he started a 9-month course of a single oral drug. He drinks 4 or 5 beers a day. Pinprick and vibration sense are reduced in both feet up to the ankles, and ankle reflexes are absent.',
+ q:'A 46-year-old man comes to the clinic because of numbness and burning in both feet for 3 weeks. The burning is worse at night, and he says walking on the floor feels like walking on sand. Four months ago a work screening for his new job at a nursing home found a positive interferon-gamma release assay. His chest x-ray was normal, and he started a 9-month course of a single oral drug. He takes no other medications. He drinks 4 or 5 beers a day and eats one meal a day. He does not smoke. Temperature is 36.8°C, pulse is 78/min and blood pressure is 128/80 mm Hg. Pinprick and vibration sense are reduced in both feet up to the ankles, and ankle reflexes are absent. Strength is normal. Gait is steady. There is no ophthalmoplegia, nystagmus or confusion.',
+ labs:[['Hemoglobin','12.9 g/dL'], ['MCV','96 fL'], ['AST / ALT','52 / 48 U/L'], ['Vitamin B12','Normal'], ['HbA1c','5.4%']],
  ask:'The cofactor most likely depleted in this patient is needed for which reaction?',
  c:[
-  ['Methylation of homocysteine to methionine', 'Needs vitamin B12 and folate. B12 deficiency causes neuropathy too, but the timing fits the drug.'],
-  ['Transamination of alanine to pyruvate', 'Transaminases such as ALT use pyridoxal phosphate, the active form of vitamin B6.'],
   ['Oxidative decarboxylation of pyruvate to acetyl-CoA', 'Needs thiamine (B1). Heavy drinking is a distractor here.'],
-  ['Carboxylation of pyruvate to oxaloacetate', 'Needs biotin.'],
-  ['Conversion of methylmalonyl-CoA to succinyl-CoA', 'Needs vitamin B12.']
+  ['Transamination of alanine to pyruvate', 'Transaminases such as ALT use pyridoxal phosphate, the active form of vitamin B6.'],
+  ['Conversion of methylmalonyl-CoA to succinyl-CoA', 'Needs vitamin B12.'],
+  ['Methylation of homocysteine to methionine', 'Needs vitamin B12 and folate. B12 deficiency causes neuropathy too, but the timing fits the drug.'],
+  ['Carboxylation of pyruvate to oxaloacetate', 'Needs biotin.']
  ],
  a:1,
  x:'Nine months of a single drug for latent tuberculosis means isoniazid. Isoniazid binds pyridoxal and speeds its loss in urine, causing vitamin B6 deficiency and a stocking-pattern neuropathy. Pyridoxal phosphate is the cofactor for transaminases (ALT, AST), for ALA synthase in heme synthesis, and for making GABA, serotonin and the catecholamines.',
  k:'Isoniazid depletes vitamin B6 and causes peripheral neuropathy. Give pyridoxine with isoniazid, especially to people with alcohol use, diabetes, malnutrition, HIV or pregnancy.'
+},
+{
+ id:'cv4', s:'Cardiovascular', d:'Pharmacology',
+ q:'A 72-year-old woman comes to the clinic because of 2 weeks of intermittent palpitations, fatigue and mild shortness of breath when she walks her dog. She has had no chest pain or fainting. She has hypertension and type 2 diabetes, treated with lisinopril and metformin. She has no history of stroke, heart failure or bleeding. She drinks two glasses of wine on weekends and does not smoke. Temperature is 36.8°C, pulse is about 110/min and irregularly irregular, respirations are 16/min and blood pressure is 138/84 mm Hg. The first heart sound varies in intensity. The lungs are clear, and there is no edema. Thyroid examination is normal. TSH, electrolytes and kidney function are normal. Echocardiography shows a mildly enlarged left atrium and an ejection fraction of 60%. Her rhythm strip is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"afib","seed":11}
+ ],
+ ask:'In addition to controlling her heart rate, which treatment is most important to prevent the most serious complication of this rhythm?',
+ c:[
+  ['Amiodarone', 'A rhythm-control drug. It does not remove the need for anticoagulation.'],
+  ['Aspirin alone', 'Antiplatelet therapy alone prevents far fewer strokes in atrial fibrillation than anticoagulation and still causes bleeding.'],
+  ['Apixaban', 'Her CHA2DS2-VASc score is 4 (age 65–74, female sex, hypertension and diabetes). Atrial fibrillation lets blood stagnate in the left atrial appendage, and the clots that form can travel to the brain. A direct oral anticoagulant greatly lowers stroke risk.'],
+  ['Clopidogrel', 'Antiplatelet drugs are for arterial platelet-rich clots such as coronary stents, not the stasis clots of atrial fibrillation.'],
+  ['Digoxin', 'Controls rate at rest but does nothing to prevent clots.']
+ ],
+ a:2,
+ x:'The strip shows an irregularly irregular rhythm with no P waves and a wavy baseline: atrial fibrillation. Rate control relieves symptoms, but the main threat is a stroke from a left atrial thrombus. Risk is estimated with CHA2DS2-VASc (heart failure, hypertension, age 75 or older counts double, diabetes, prior stroke counts double, vascular disease, age 65–74, female sex).',
+ k:'Atrial fibrillation causes stasis in the left atrial appendage. Anticoagulate patients with an elevated CHA2DS2-VASc score to prevent embolic stroke.'
+},
+{
+ id:'cv5', s:'Cardiovascular', d:'Physiology',
+ q:'A 68-year-old man comes to the emergency department because he has had two episodes of lightheadedness this week; during one he fell in his kitchen and bruised his hip. He did not lose bladder control or bite his tongue and recovered right away. He has hypertension treated with hydrochlorothiazide and has never taken β-blockers, calcium channel blockers or digoxin. Two years ago an ECG showed right bundle branch block. He is a retired postal worker and still gardens daily. He has had no chest pain, palpitations or shortness of breath. He drinks one beer a day and quit smoking 25 years ago. His brother had a pacemaker placed at age 75. Temperature is 36.7°C, pulse is 48/min, respirations are 14/min and blood pressure is 124/70 mm Hg. He is alert. There is a bruise over the left hip. Heart sounds are regular with occasional pauses. Electrolytes, TSH and troponin are normal. His rhythm strip is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"mobitz2","rate":72}
+ ],
+ ask:'Where is the conduction block most likely located, and what is the best management?',
+ c:[
+  ['Sinoatrial node; atropine only', 'A sinus pause would drop the P wave as well. Here the P wave is present but not conducted.'],
+  ['Accessory pathway; catheter ablation', 'An accessory pathway shortens the PR interval and makes a delta wave; it does not drop beats.'],
+  ['AV node; stop a beta-blocker', 'He takes no AV nodal blocking drugs, and the pattern is not nodal.'],
+  ['Below the AV node in the His-Purkinje system; permanent pacemaker', 'The PR interval stays the same before the dropped beat and the QRS is wide, so the block is infranodal. It can progress suddenly to complete heart block.'],
+  ['AV node; observe, since it is usually benign', 'That describes Mobitz type I (Wenckebach), where the PR interval lengthens before a dropped beat.']
+ ],
+ a:3,
+ x:'The strip shows P waves at a regular rate, a constant PR interval in conducted beats, and some P waves with no QRS after them: second-degree AV block, Mobitz type II. The wide QRS points to disease in the His-Purkinje system. Atropine works on the AV node and helps little here.',
+ k:'Mobitz II: constant PR, then a sudden dropped QRS. The block is below the AV node, can progress to complete heart block, and needs a pacemaker.'
+},
+{
+ id:'cv6', s:'Cardiovascular', d:'Pathology',
+ q:'A 58-year-old man is brought to the emergency department 40 minutes after crushing pain began in the center of his chest while he was mowing the lawn. The pain spreads to his jaw, and he is nauseated and sweating. He has type 2 diabetes, hypertension and hyperlipidemia and smokes 1 pack a day. He takes metformin, lisinopril and atorvastatin. Temperature is 36.6°C, pulse is 54/min, respirations are 20/min, blood pressure is 92/60 mm Hg and oxygen saturation is 96% on room air. He is pale and clammy. The jugular venous pressure is 12 cm H2O and rises with inspiration. The lungs are clear. Heart sounds are soft with no murmur. The ECG shows ST elevation in leads II, III and aVF with ST depression in I and aVL; a right-sided lead V4R also shows ST elevation. Lead II is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"stemi","rate":56}
+ ],
+ ask:'Which artery is most likely occluded?',
+ c:[
+  ['Left main coronary artery', 'Usually causes widespread ST depression with ST elevation in aVR, and is often catastrophic.'],
+  ['Posterior descending artery from the left circumflex', 'In left-dominant circulation this is possible, but it would not explain the right ventricular signs and nodal bradycardia as well.'],
+  ['Left circumflex artery', 'Causes lateral changes in I, aVL, V5 and V6.'],
+  ['Left anterior descending artery', 'Causes ST elevation in V1–V4 (anterior wall).'],
+  ['Right coronary artery', 'Supplies the inferior wall in most people, and the SA and AV nodes. That explains the bradycardia, and right ventricular involvement explains low blood pressure with high neck veins and clear lungs.']
+ ],
+ a:4,
+ x:'ST elevation in II, III and aVF means an inferior infarction, usually from the right coronary artery. The RCA also supplies the AV node in most people (bradycardia, AV block) and the right ventricle. Right ventricular infarction causes hypotension with raised neck veins and clear lungs; such patients depend on preload, so nitrates can drop pressure sharply.',
+ k:'Inferior ST elevation (II, III, aVF) means right coronary artery occlusion. Watch for bradycardia and right ventricular infarction, and avoid nitrates when the right ventricle is involved.'
+},
+{
+ id:'cv7', s:'Cardiovascular', d:'Physiology',
+ q:'A 66-year-old man is brought to the emergency department by his daughter because of 1 day of generalized weakness and tingling around his mouth. He has end-stage kidney disease from diabetes and receives hemodialysis three times a week, but he missed his last two sessions because his ride fell through. He also takes lisinopril, insulin and calcium acetate. He ate a large plate of oranges and bananas yesterday. Temperature is 36.9°C, pulse is 70/min, respirations are 18/min and blood pressure is 150/90 mm Hg. He has a working arteriovenous fistula in the left forearm. There are faint crackles at both lung bases and 1+ ankle edema. Strength is 4/5 in all limbs. Serum potassium is 7.1 mEq/L, bicarbonate is 17 mEq/L and BUN is 98 mg/dL. His rhythm strip is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"peakedT","rate":70}
+ ],
+ ask:'Which treatment acts first to protect his heart?',
+ c:[
+  ['Intravenous calcium gluconate', 'Raises the threshold potential of cardiac cells, restoring the gap between resting and threshold potentials. It works within minutes but does not lower potassium.'],
+  ['Inhaled albuterol', 'Shifts potassium into cells through β2 receptors, also slower than calcium.'],
+  ['Intravenous insulin with glucose', 'Shifts potassium into cells within 15–30 minutes, but does not directly stabilize the membrane.'],
+  ['Sodium polystyrene sulfonate', 'Removes potassium through the gut over hours.'],
+  ['Urgent hemodialysis', 'Removes potassium definitively but takes time to arrange.']
+ ],
+ a:0,
+ x:'Tall, narrow, peaked T waves are an early ECG sign of hyperkalemia. As potassium rises further the P wave flattens, the QRS widens and a sine-wave pattern can lead to ventricular fibrillation. Calcium is given first to stabilize the myocardium, then insulin with glucose and albuterol to shift potassium into cells, then dialysis or binders to remove it.',
+ k:'Hyperkalemia with ECG changes: give IV calcium first to stabilize cardiac membranes, then shift potassium into cells, then remove it.'
+},
+{
+ id:'cv8', s:'Cardiovascular', d:'Pharmacology',
+ q:'A 24-year-old man comes to the clinic because of episodes of a racing heartbeat since his teens. The episodes start and stop suddenly, last 10–30 minutes and sometimes make him lightheaded. He can sometimes stop them by bearing down. He has never fainted. He takes no medications, drinks coffee daily and does not use drugs. His uncle had a "heart rhythm operation". Between episodes he feels well. He is a graduate student in engineering. He has no history of thyroid disease and has not lost weight. He has never had chest pain with exercise and plays recreational soccer. He drinks two cups of coffee and one energy drink a day. Episodes do not seem related to caffeine or exercise. Temperature is 36.8°C, pulse is 72/min and regular, and blood pressure is 122/76 mm Hg. Heart and lung examinations are normal. Echocardiography is normal. His resting rhythm strip is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"wpw","rate":70}
+ ],
+ ask:'If he develops atrial fibrillation, which drug should be avoided?',
+ c:[
+  ['Procainamide', 'Slows conduction in the accessory pathway, so it is a preferred drug for pre-excited atrial fibrillation.'],
+  ['Verapamil', 'Blocking the AV node sends more atrial impulses down the accessory pathway, which can cause a very fast ventricular rate and ventricular fibrillation.'],
+  ['Ibutilide', 'A class III drug that can be used for pre-excited atrial fibrillation.'],
+  ['Synchronized cardioversion', 'Appropriate if he is unstable.'],
+  ['Catheter ablation of the pathway', 'The definitive treatment.']
+ ],
+ a:1,
+ x:'A short PR interval and a slurred upstroke of the QRS (delta wave) show ventricular pre-excitation through an accessory pathway (bundle of Kent): Wolff-Parkinson-White pattern. The pathway has no decremental conduction like the AV node does. AV nodal blockers (adenosine, calcium channel blockers, beta-blockers, digoxin) must be avoided in pre-excited atrial fibrillation.',
+ k:'Wolff-Parkinson-White: short PR, delta wave. In atrial fibrillation, avoid AV nodal blockers; use procainamide or cardioversion.'
+},
+{
+ id:'cv9', s:'Cardiovascular', d:'Pharmacology',
+ q:'A 52-year-old woman is brought to the emergency department after fainting at home while watching television. Her husband says she slumped over for about 20 seconds and then woke without confusion. She has had palpitations twice since yesterday. Five days ago she started a new medication for a respiratory infection. She also takes hydrochlorothiazide for hypertension and has had diarrhea for 3 days. She has no history of heart disease, and there is no family history of sudden death. Temperature is 37.4°C, pulse is 62/min and blood pressure is 132/80 mm Hg. Examination shows a few crackles at the right lung base and is otherwise normal. Serum potassium is 3.4 mEq/L and magnesium is 1.4 mEq/L. Her rhythm strip between episodes is shown, and a monitor later captures the second strip during another brief episode.',
+ ex:[
+  {"t":"ecg","rhythm":"longqt","rate":62,"title":"Strip 1, between episodes (lead II)"},
+  {"t":"ecg","rhythm":"torsades","title":"Strip 2, during an episode (lead II)"}
+ ],
+ ask:'Which newly started drug most likely caused this?',
+ c:[
+  ['Levothyroxine', 'Can cause tachycardia or atrial fibrillation, not QT prolongation.'],
+  ['Lisinopril', 'Tends to raise potassium and does not prolong QT.'],
+  ['Azithromycin', 'Macrolides block cardiac potassium (IKr) channels, which lengthens repolarization and the QT interval. Low potassium and magnesium add to the risk of torsades de pointes.'],
+  ['Metformin', 'Not associated with QT prolongation.'],
+  ['Amlodipine', 'A dihydropyridine calcium channel blocker; it does not prolong the QT interval.']
+ ],
+ a:2,
+ x:'Strip 1 shows a long QT interval; strip 2 shows polymorphic ventricular tachycardia twisting around the baseline, torsades de pointes. Drugs that block IKr include class IA and III antiarrhythmics, macrolides, fluoroquinolones, antipsychotics such as haloperidol, methadone, ondansetron and some antidepressants. Treat with IV magnesium sulfate.',
+ k:'QT-prolonging drugs (antiarrhythmics, macrolides, fluoroquinolones, antipsychotics, methadone, ondansetron) plus low potassium or magnesium can trigger torsades de pointes. Treat with IV magnesium.'
+},
+{
+ id:'cv10', s:'Cardiovascular', d:'Physiology',
+ q:'A cardiology research group follows a 62-year-old man with an initially normal heart over 8 years using cardiac catheterization. Over that time he develops exertional chest pain and lightheadedness. His blood pressure in the arm stays near 125/80 mm Hg throughout, and his coronary arteries remain free of significant narrowing. A new murmur appears during the study. Left ventricular pressure-volume loops recorded at the start and end of the study are shown.',
+ ex:[
+  {"t":"line","title":"Left ventricular pressure-volume loops","x":{"label":"Left ventricular volume (mL)","min":0,"max":200,"step":25},"y":{"label":"Left ventricular pressure (mm Hg)","min":0,"max":240,"step":40},"series":[{"name":"Before","pts":[[50,6],[70,7],[100,9],[120,10],[120,80],[115,118],[100,124],[80,120],[55,100],[50,90],[50,6]]},{"name":"After","dash":true,"pts":[[55,10],[80,12],[105,15],[120,18],[120,110],[115,200],[100,215],[80,205],[62,180],[55,160],[55,10]]}]}
+ ],
+ ask:'Which condition most likely explains the change?',
+ c:[
+  ['Aortic regurgitation', 'Would greatly enlarge end-diastolic volume and remove the isovolumetric relaxation phase.'],
+  ['Mitral regurgitation', 'Blood leaks back to the atrium during systole, so there is no true isovolumetric contraction and end-diastolic volume increases.'],
+  ['Dilated cardiomyopathy', 'The loop shifts right with a larger volume and a smaller stroke volume, not a taller loop.'],
+  ['Aortic stenosis', 'The ventricle must generate a much higher pressure to open the stiff valve, so the loop gets taller with a similar stroke volume, and the hypertrophied wall raises diastolic pressure.'],
+  ['Mitral stenosis', 'Lowers left ventricular filling, so end-diastolic volume and pressure fall.']
+ ],
+ a:3,
+ x:'The new loop peaks above 200 mm Hg while stroke volume (width) stays about 65 mL. A high systolic pressure is needed to eject through a narrowed aortic valve (pressure overload). Concentric hypertrophy then stiffens the ventricle, raising diastolic pressures along the bottom of the loop.',
+ k:'Aortic stenosis makes the pressure-volume loop taller (high systolic pressure, similar stroke volume) with a raised diastolic limb from concentric hypertrophy.'
+},
+{
+ id:'cv11', s:'Cardiovascular', d:'Pathology',
+ q:'A 17-year-old boy is brought to the emergency department after collapsing during a basketball game. A coach used an automated defibrillator, which delivered one shock, and he regained consciousness. He has had chest pain and lightheadedness with hard exercise for a year but did not tell anyone. He takes no medications and denies using stimulants. His father died suddenly at age 35, and a cousin has a "thick heart". Temperature is 36.8°C, pulse is 88/min and blood pressure is 118/70 mm Hg. The carotid pulse rises briskly and has two peaks. There is a harsh crescendo-decrescendo systolic murmur at the left lower sternal border that does not radiate to the neck. The murmur gets louder when he stands up from squatting and during Valsalva, and softer with sustained handgrip. ECG shows left ventricular hypertrophy with deep, narrow Q waves in the lateral leads. Echocardiography shows a septum 24 mm thick.',
+ ask:'Which finding is most likely on cardiac biopsy?',
+ c:[
+  ['Granulomas with giant cells', 'Sarcoid or giant cell myocarditis.'],
+  ['Fibrofatty replacement of the right ventricle', 'Arrhythmogenic right ventricular cardiomyopathy, which does not cause this murmur.'],
+  ['Amyloid deposits', 'Restrictive cardiomyopathy in older adults.'],
+  ['Lymphocytic infiltrate with myocyte necrosis', 'Viral myocarditis, usually after a viral illness.'],
+  ['Myofiber disarray with interstitial fibrosis', 'Hypertrophic cardiomyopathy: disorganized, hypertrophied myocytes, usually from autosomal dominant mutations in sarcomere proteins such as β-myosin heavy chain or myosin-binding protein C.']
+ ],
+ a:4,
+ x:'Standing lowers venous return, so the left ventricle is smaller and the outflow tract narrows more against the thickened septum; the murmur grows louder. Handgrip raises afterload, keeps the ventricle fuller and softens the murmur. Hypertrophic cardiomyopathy is the classic cause of sudden cardiac death in young athletes.',
+ k:'Hypertrophic cardiomyopathy: autosomal dominant sarcomere mutations, myofiber disarray, and an outflow murmur that gets louder with less preload (standing, Valsalva).'
+},
+{
+ id:'cv12', s:'Cardiovascular', d:'Physiology',
+ q:'A 71-year-old woman comes to the emergency department because of 3 days of palpitations, fatigue and mild shortness of breath. She had rheumatic fever as a child and has mild mitral stenosis. She also has COPD and uses an albuterol inhaler. She does not drink alcohol. She lives with her daughter and walks to church every week. She has had no chest pain, fever or cough beyond her usual morning sputum. She has not missed any doses of her inhaler and has not been using it more than usual. She does not smoke now but smoked for 30 years. Temperature is 36.9°C, pulse is 150/min and regular, respirations are 20/min, blood pressure is 128/78 mm Hg and oxygen saturation is 94% on room air. Neck veins show rapid flutter-like pulsations. There is a soft low-pitched diastolic rumble at the apex. There are scattered wheezes. Carotid massage briefly slows the ventricular rate and reveals regular sawtooth waves. TSH is normal. Her rhythm strip is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"flutter","ratio":2}
+ ],
+ ask:'Where does the abnormal circuit driving this rhythm most commonly run?',
+ c:[
+  ['Around the tricuspid annulus in the right atrium', 'Typical atrial flutter is a macro-reentrant loop in the right atrium through the cavotricuspid isthmus, which is the target of ablation.'],
+  ['Through an accessory pathway', 'Causes AV reentrant tachycardia, without flutter waves.'],
+  ['In the ventricular septum', 'Ventricular tachycardia makes wide QRS complexes.'],
+  ['Within the AV node', 'AV nodal reentry causes a narrow-complex tachycardia with hidden P waves, not sawtooth waves.'],
+  ['Around the pulmonary veins in the left atrium', 'The usual trigger site for atrial fibrillation.']
+ ],
+ a:0,
+ x:'Sawtooth flutter waves at about 300/min with 2:1 conduction give a regular ventricular rate near 150/min. Typical flutter is a counterclockwise reentrant circuit in the right atrium that passes through the isthmus between the tricuspid valve and inferior vena cava.',
+ k:'Atrial flutter: sawtooth waves near 300/min, often 2:1 conduction (rate about 150). The circuit runs through the right atrial cavotricuspid isthmus.'
+},
+{
+ id:'cv13', s:'Cardiovascular', d:'Pathology',
+ q:'A 45-year-old man comes to the clinic because of 1 week of fatigue, lightheadedness when standing and shortness of breath when climbing stairs. He lives in Connecticut and hikes in the woods most weekends. Three weeks ago he had an expanding red patch with a clear center on his thigh, along with fever, muscle aches and headache, which went away without treatment. He has also had pain in his left knee. He takes no medications. Temperature is 37.6°C, pulse is 38/min and regular, and blood pressure is 108/66 mm Hg. Cannon a waves are seen in the jugular venous pulse. The first heart sound varies in loudness. The left knee has a small effusion. There is mild weakness of the left side of the face, including the forehead. His rhythm strip is shown.',
+ ex:[
+  {"t":"ecg","rhythm":"av3"}
+ ],
+ ask:'Which organism is most likely responsible?',
+ c:[
+  ['Coxsackievirus B', 'Causes myocarditis after a viral illness, without this rash.'],
+  ['Borrelia burgdorferi', 'Lyme disease. Erythema migrans is followed weeks later by early disseminated disease, which can cause AV block, facial nerve palsy and meningitis.'],
+  ['Rickettsia rickettsii', 'Rocky Mountain spotted fever: rash starting on the wrists and ankles, not a single expanding ring.'],
+  ['Corynebacterium diphtheriae', 'Its toxin can cause myocarditis, with a pharyngeal pseudomembrane.'],
+  ['Trypanosoma cruzi', 'Chagas disease causes cardiomyopathy and conduction disease, but in people from Latin America.']
+ ],
+ a:1,
+ x:'P waves and QRS complexes march at their own rates with no relationship: third-degree (complete) AV block with a slow, wide escape rhythm. After erythema migrans in a tick-endemic area, this points to Lyme carditis, which usually resolves with IV ceftriaxone and sometimes a temporary pacemaker.',
+ k:'Lyme carditis can cause any degree of AV block, including complete heart block, weeks after erythema migrans.'
+},
+{
+ id:'rs3', s:'Respiratory', d:'Physiology',
+ q:'A 26-year-old woman comes to the clinic because of episodes of wheezing, chest tightness and coughing over 6 months. Symptoms are worse at night, when she wakes about twice a week, and when she runs outdoors on cold mornings. She had eczema as a child, and she sneezes when near cats. She takes no medications. She has never smoked. Her mother has hay fever. Today she has had symptoms since a cold 1 week ago. Temperature is 36.9°C, pulse is 96/min, respirations are 22/min and oxygen saturation is 95% on room air. She speaks in full sentences. There are scattered high-pitched expiratory wheezes in both lungs and a prolonged expiratory phase. There is no clubbing. Her flow-volume loop at this visit is shown beside a normal loop. Repeat testing 15 minutes after inhaled albuterol shows FEV1 increased by 18%.',
+ ex:[
+  {"t":"line","title":"Flow-volume loops","x":{"label":"Volume exhaled from total lung capacity (L)","min":0,"max":6,"step":1},"y":{"label":"Flow (L/s)","min":-6,"max":10,"step":2},"series":[{"name":"Normal","pts":[[0,0],[0.3,8],[0.7,9],[1.5,7.5],[2.5,5.5],[3.5,3.2],[4.5,1],[4.8,0],[4.5,-3.5],[3.5,-5],[2.4,-5.2],[1.2,-4.6],[0.3,-2.5],[0,0]]},{"name":"Patient","dash":true,"pts":[[0.6,0],[0.8,5],[1.1,5.4],[1.6,3.6],[2.2,2.2],[3,1.1],[3.6,0.4],[3.8,0],[3.6,-3.2],[2.8,-4.6],[2,-4.8],[1.2,-4.2],[0.7,-2],[0.6,0]]}]}
+ ],
+ ask:'Which set of changes is most consistent with her loop?',
+ c:[
+  ['Normal FEV1/FVC, decreased total lung capacity', 'Restriction: the loop is narrow but tall with a normal shape.'],
+  ['Increased FEV1/FVC with decreased compliance', 'Seen with pulmonary fibrosis.'],
+  ['Decreased FEV1/FVC, increased residual volume', 'Obstruction: low peak flow, a scooped-out expiratory limb and air trapping that shifts the loop toward higher lung volumes.'],
+  ['Flattened inspiratory limb only', 'A variable extrathoracic obstruction such as vocal cord paralysis.'],
+  ['Flattened inspiratory and expiratory limbs', 'A fixed upper airway obstruction such as tracheal stenosis.']
+ ],
+ a:2,
+ x:'The patient loop has a low peak flow and a concave expiratory limb as small airways narrow during forced expiration. It starts and ends at higher lung volumes because air is trapped. Asthma is a reversible obstruction: FEV1 improves by at least 12% after a bronchodilator.',
+ k:'Obstructive disease: low FEV1/FVC, a scooped expiratory flow-volume curve, and air trapping (high residual volume).'
+},
+{
+ id:'rs4', s:'Respiratory', d:'Physiology',
+ q:'A 61-year-old woman develops sudden shortness of breath and sharp right-sided chest pain that worsens with breathing on day 5 after a right hip replacement. She has been mostly in bed because of pain. She has breast cancer treated with tamoxifen and is obese (BMI 34). She received a reduced dose of prophylactic heparin because of oozing from the wound. Before surgery she walked daily and had no lung disease. She has not traveled recently. Her mother had a stroke at 70. She has had no cough, fever before today or leg pain before surgery. She takes acetaminophen and oxycodone for pain. Temperature is 37.8°C, pulse is 112/min, respirations are 28/min, blood pressure is 118/74 mm Hg and oxygen saturation is 89% on room air. The lungs are clear. The right calf is swollen and tender. Heart sounds are normal. ECG shows sinus tachycardia. Arterial blood is drawn while she breathes room air at sea level.',
+ labs:[['Arterial pH','7.48'], ['PaCO2','32 mm Hg'], ['PaO2','62 mm Hg']],
+ ask:'What is her alveolar-arterial (A-a) oxygen gradient? (Assume FiO2 0.21, barometric pressure 760 mm Hg, water vapor 47 mm Hg and respiratory quotient 0.8.)',
+ c:[
+  ['About 150 mm Hg', 'This is the inspired oxygen pressure, not the gradient.'],
+  ['About 20 mm Hg', 'Roughly normal for her age; the calculation gives far more.'],
+  ['About 88 mm Hg', 'Results from forgetting to subtract PaCO2/0.8.'],
+  ['About 48 mm Hg', 'PAO2 = 0.21 × (760 − 47) − 32/0.8 = 150 − 40 = 110 mm Hg. A-a gradient = 110 − 62 = 48 mm Hg.'],
+  ['About 10 mm Hg', 'A normal value for a young adult; her gradient is much wider.']
+ ],
+ a:3,
+ x:'A raised A-a gradient means oxygen is not getting from alveoli into blood normally, as with V/Q mismatch, shunt or diffusion problems. In pulmonary embolism, blocked arteries create dead space and divert flow to other regions, causing V/Q mismatch. Hypoxemia drives hyperventilation, producing respiratory alkalosis.',
+ k:'A-a gradient = [FiO2 × (Patm − 47) − PaCO2/0.8] − PaO2. It is raised by V/Q mismatch (such as pulmonary embolism), shunt and diffusion defects, and normal in hypoventilation and high altitude.'
+},
+{
+ id:'rs5', s:'Respiratory', d:'Physiology',
+ q:'Three members of a family are brought to the emergency department on a cold January morning. They woke with headaches, nausea and confusion; the family dog was found lethargic. They heat their house with an old gas furnace that a technician called "overdue for service". The mother, age 38, has a throbbing headache and is drowsy but follows commands. She has no medical problems. The family moved into the house 4 months ago. The father and the 12-year-old son have similar but milder symptoms. The family ate dinner together at home last night. Nobody has had fever, cough, diarrhea or rash. The family smoke detector works, but there is no carbon monoxide detector. Temperature is 36.9°C, pulse is 112/min, respirations are 22/min and blood pressure is 128/80 mm Hg. Pulse oximetry reads 99% on room air. Her skin and lips are pink. Arterial PaO2 is 98 mm Hg. A blood sample is sent to a research laboratory, where its oxygen-hemoglobin dissociation curve is compared with a normal curve at the same hemoglobin concentration.',
+ ex:[
+  {"t":"line","title":"Oxygen content of blood vs PO2","x":{"label":"PO2 (mm Hg)","min":0,"max":100,"step":20},"y":{"label":"Oxygen content (mL O2/dL)","min":0,"max":22,"step":4},"series":[{"name":"Normal blood","pts":[[0,0],[10,3],[20,7],[27,10],[35,13],[40,15],[50,17],[60,18.4],[80,19.4],[100,19.8]]},{"name":"Patient","dash":true,"pts":[[0,0],[5,3],[10,6],[15,7.8],[20,8.6],[30,9.4],[40,9.7],[60,9.9],[100,10]]}]}
+ ],
+ ask:'Which best explains the patient curve?',
+ c:[
+  ['Lower hemoglobin concentration from anemia', 'Anemia lowers maximum content but does not shift the curve left.'],
+  ['Increased 2,3-bisphosphoglycerate', 'Shifts the curve right, helping oxygen release.'],
+  ['Methemoglobinemia from nitrates', 'Also shifts left and lowers content, but pulse oximetry tends to read about 85% and the blood is chocolate-colored.'],
+  ['Cyanide inhibiting cytochrome oxidase', 'Blocks oxygen use in mitochondria; the dissociation curve is normal and venous blood stays highly oxygenated.'],
+  ['Carbon monoxide bound to hemoglobin', 'CO occupies binding sites, lowering oxygen content, and keeps the remaining sites holding oxygen more tightly (left shift), so less is released in tissues. PaO2 and the standard pulse oximeter stay normal.']
+ ],
+ a:4,
+ x:'The patient curve reaches only half the normal oxygen content and is shifted to the left. Carbon monoxide binds hemoglobin about 240 times more avidly than oxygen. A standard pulse oximeter cannot tell carboxyhemoglobin from oxyhemoglobin; co-oximetry is needed. Treat with 100% oxygen, or hyperbaric oxygen if severe.',
+ k:'Carbon monoxide lowers oxygen content and shifts the dissociation curve left, while PaO2 and standard pulse oximetry stay normal.'
+},
+{
+ id:'rs6', s:'Respiratory', d:'Pathology',
+ q:'A 34-year-old woman comes to the clinic because of 2 months of dry cough, fatigue, mild shortness of breath and aching in her ankles. Three weeks ago tender red bumps appeared on both shins. She also has blurred vision and redness in her right eye. She is a schoolteacher, has never smoked, has not traveled and has no known exposure to tuberculosis. She has had no night sweats, hemoptysis or weight loss. She has no pets or birds at home and no exposure to farm dust, molds or industrial chemicals. Her sister has lupus. She takes no medications and has no allergies. She is of African American descent. Temperature is 37.6°C, pulse is 84/min and oxygen saturation is 96% on room air. There are tender, warm, red nodules on both shins. The right eye is red with cells in the anterior chamber. The lungs are clear. Chest x-ray shows bilateral hilar lymphadenopathy with clear lung fields. An interferon-gamma release assay is negative.',
+ labs:[['Calcium','11.3 mg/dL'], ['PTH','8 pg/mL (low)'], ['1,25-dihydroxyvitamin D','High'], ['Angiotensin-converting enzyme','High']],
+ ask:'A transbronchial biopsy is most likely to show which finding?',
+ c:[
+  ['Noncaseating granulomas', 'Sarcoidosis. Activated macrophages in granulomas express 1α-hydroxylase, making calcitriol and raising calcium, which suppresses PTH.'],
+  ['Caseating granulomas with acid-fast bacilli', 'Tuberculosis. Its granulomas have central caseous necrosis.'],
+  ['Ferruginous bodies', 'Asbestosis, with lower-lobe fibrosis and pleural plaques.'],
+  ['Eosinophils with Charcot-Leyden crystals', 'Asthma or eosinophilic lung disease.'],
+  ['Small round blue cells', 'Small cell carcinoma, a central mass in a smoker.']
+ ],
+ a:0,
+ x:'Bilateral hilar lymphadenopathy, erythema nodosum and hypercalcemia in a young Black woman are classic for sarcoidosis. Other features include uveitis, a raised ACE level and restrictive lung disease. Many cases resolve; steroids are used for organ-threatening disease.',
+ k:'Sarcoidosis: noncaseating granulomas, bilateral hilar lymphadenopathy, erythema nodosum, and hypercalcemia from granuloma 1α-hydroxylase making calcitriol.'
+},
+{
+ id:'rs7', s:'Respiratory', d:'Pathology',
+ q:'A 63-year-old man is brought to the clinic by his wife because of 1 month of confusion, poor appetite, nausea and headache. He has a chronic cough and has lost 6 kg over 3 months, and recently noticed swelling of his face and neck in the morning. He has smoked 1.5 packs a day for 30 years (45 pack-years). He takes no medications and drinks alcohol rarely. Temperature is 36.8°C, pulse is 80/min and blood pressure is 126/80 mm Hg without changes on standing. He is oriented to person and place only. Mucous membranes are moist, neck veins are flat and there is no edema. The lungs have reduced breath sounds near the right hilum. A chest CT shows a large central mass near the right hilum with enlarged mediastinal lymph nodes.',
+ labs:[['Serum sodium','121 mEq/L'], ['Serum osmolality','255 mOsm/kg'], ['Urine osmolality','610 mOsm/kg'], ['Urine sodium','58 mEq/L']],
+ ask:'A biopsy of the mass is most likely to show which features?',
+ c:[
+  ['Keratin pearls and intercellular bridges', 'Squamous cell carcinoma, also central in smokers, but it makes PTH-related peptide (hypercalcemia), not ADH.'],
+  ['Small cells with scant cytoplasm and neuroendocrine markers such as chromogranin', 'Small cell carcinoma, which can secrete ADH (SIADH) or ACTH and cause Lambert-Eaton syndrome.'],
+  ['Glands with mucin and TTF-1 staining', 'Adenocarcinoma, usually peripheral and the most common lung cancer in nonsmokers.'],
+  ['Large pleomorphic cells without differentiation', 'Large cell carcinoma, peripheral, sometimes producing hCG.'],
+  ['Uniform cells in nests with salt-and-pepper chromatin', 'Bronchial carcinoid, in younger patients, sometimes causing flushing and diarrhea.']
+ ],
+ a:1,
+ x:'Low serum sodium and osmolality with inappropriately concentrated urine and high urine sodium in a euvolemic patient is SIADH. In a heavy smoker with a central mass, the source is small cell carcinoma, a neuroendocrine tumor of Kulchitsky cells.',
+ k:'Small cell lung cancer: central, smokers, neuroendocrine markers, and paraneoplastic SIADH, ACTH (Cushing) or Lambert-Eaton syndrome.'
+},
+{
+ id:'rs8', s:'Respiratory', d:'Genetics',
+ q:'A 3-year-old boy is brought to the clinic because of his fourth pneumonia in 18 months and a cough that produces thick sputum most mornings. His parents say his stools are bulky, greasy and very foul-smelling, and they float. He had a bowel blockage at birth that needed surgery. He eats well but is below the 5th percentile for weight and the 25th for height. His parents notice he tastes salty when they kiss him. He attends preschool three mornings a week, and his vaccinations are up to date. His parents are healthy and are not related. An older sister is healthy. He has had no rashes. His parents say he coughs more after colds, and he has needed antibiotics many times. Temperature is 37.9°C, pulse is 120/min, respirations are 34/min and oxygen saturation is 93% on room air. There is clubbing of the fingers. Coarse crackles are heard over both upper lobes. Nasal polyps are seen. Sputum culture grows Pseudomonas aeruginosa. Sweat chloride is 82 mmol/L on two tests.',
+ ask:'The most common mutation in his disease causes which defect?',
+ c:[
+  ['Absent dynein arms in cilia', 'Primary ciliary dyskinesia: infections and infertility, sometimes situs inversus, with normal sweat chloride.'],
+  ['Lack of α1-antitrypsin secretion', 'Causes emphysema and liver disease in adults.'],
+  ['A misfolded protein that is broken down before it reaches the cell surface', 'The ΔF508 deletion in CFTR causes misfolding; the protein is retained in the endoplasmic reticulum and degraded.'],
+  ['Deficient surfactant production', 'Neonatal respiratory distress in premature infants.'],
+  ['A channel that reaches the surface but cannot open', 'A gating mutation, such as G551D, which responds to ivacaftor. Less common than ΔF508.']
+ ],
+ a:2,
+ x:'Cystic fibrosis is autosomal recessive. CFTR is a chloride channel; in sweat glands it reabsorbs chloride, so sweat chloride is high. In airways and the pancreas, less chloride and water secretion makes thick mucus, leading to infections (Pseudomonas, S. aureus) and pancreatic insufficiency with fat malabsorption.',
+ k:'Cystic fibrosis: autosomal recessive CFTR defect, most often ΔF508 misfolding and degradation. Sweat chloride above 60 mmol/L.'
+},
+{
+ id:'rs9', s:'Respiratory', d:'Pathology',
+ q:'A 42-year-old man comes to the clinic because of shortness of breath that has slowly worsened for 2 years; he now has trouble climbing a flight of stairs. He has never smoked and works as an office manager. He takes no medications. His brother developed cirrhosis in his 30s without drinking alcohol, and his father died of "emphysema" at 50. Temperature is 36.8°C, pulse is 88/min and oxygen saturation is 93% on room air. He has a barrel chest and diminished breath sounds, most marked at the bases. The liver edge is firm and palpable 2 cm below the costal margin. Pulmonary function tests show an FEV1/FVC of 0.52 with a high total lung capacity and low DLCO. Chest CT shows hyperinflation with loss of lung tissue that is worst in the lower lobes. Liver biopsy shows round pink globules in hepatocytes that stain with PAS after diastase.',
+ ask:'Which mechanism best explains his lung disease?',
+ c:[
+  ['Permanent bronchial dilation after infection', 'Bronchiectasis, with large volumes of foul sputum.'],
+  ['Mucous gland hyperplasia from irritants', 'Chronic bronchitis, a productive cough in smokers.'],
+  ['Collagen deposition in the interstitium', 'Pulmonary fibrosis, a restrictive pattern.'],
+  ['Unopposed neutrophil elastase destroying alveolar walls', 'α1-antitrypsin deficiency. Without this protease inhibitor, elastase breaks down elastin throughout the acinus, causing panacinar emphysema in the lower lobes at a young age.'],
+  ['Thickened bronchial walls with eosinophils', 'Asthma, which is reversible and episodic.']
+ ],
+ a:3,
+ x:'Misfolded α1-antitrypsin (PiZZ) builds up in hepatocytes, causing PAS-positive globules and cirrhosis, and too little reaches the lungs to block elastase. Smoking speeds the damage. Smoking-related emphysema, in contrast, is centriacinar and worst in the upper lobes.',
+ k:'α1-antitrypsin deficiency: panacinar emphysema of the lower lobes in young adults plus liver disease from retained misfolded protein.'
+},
+{
+ id:'rs10', s:'Respiratory', d:'Physiology',
+ q:'A healthy 30-year-old man who lives at sea level flies to a mountain city at 4,000 m (about 13,000 ft) to begin a 3-week research project. He exercises regularly and takes no medications. On the evening he arrives he has a mild headache and trouble sleeping. Arterial blood gas measurements are taken 1 hour after arrival and again after 3 weeks at the same altitude, along with other measurements of acclimatization.',
+ ex:[
+  {"t":"table","title":"Arterial blood measurements","head":["Measure","1 hour after arrival","After 3 weeks"],"rows":[["PaO2 (mm Hg)","48","55"],["PaCO2 (mm Hg)","32","27"],["Arterial pH","7.50","7.45"],["Bicarbonate (mEq/L)","24","18"]]}
+ ],
+ ask:'Which other change is expected after 3 weeks compared with the first hour after arrival?',
+ c:[
+  ['Lower minute ventilation', 'Ventilation keeps rising over the first days (ventilatory acclimatization) as the kidneys correct the alkalosis that was holding it back.'],
+  ['Higher arterial pH', 'pH is highest right after arrival, from hyperventilation. Over days the kidneys excrete bicarbonate, so pH falls back toward normal.'],
+  ['Lower red cell 2,3-BPG', '2,3-BPG rises, helping oxygen unload.'],
+  ['Lower hematocrit', 'Erythropoietin from the kidney raises hematocrit over weeks.'],
+  ['Higher pulmonary artery pressure', 'Hypoxic vasoconstriction of pulmonary arteries raises pulmonary pressure, which persists and can cause right ventricular hypertrophy.']
+ ],
+ a:4,
+ x:'Low inspired oxygen drives peripheral chemoreceptors and ventilation, causing respiratory alkalosis. Acclimatization brings renal bicarbonate loss (pH falls toward normal), more 2,3-BPG, more erythropoietin and red cells, more capillaries and mitochondria. Hypoxic pulmonary vasoconstriction is sustained, so pulmonary artery pressure stays high.',
+ k:'High altitude: hyperventilation and respiratory alkalosis, renal bicarbonate loss, more 2,3-BPG and red cells, and sustained hypoxic pulmonary vasoconstriction.'
+},
+{
+ id:'rs11', s:'Respiratory', d:'Pathology',
+ q:'A female infant is born at 29 weeks\' gestation by emergency cesarean delivery because of maternal preeclampsia with severe features. The mother is 34, has type 1 diabetes with poor glucose control during pregnancy, and was not in labor. The mother had received routine prenatal care since 10 weeks\' gestation. She did not smoke or use drugs, and her group B streptococcus status was unknown. Her membranes were intact until delivery, and the amniotic fluid was clear. There was no maternal fever. Delivery was performed within 6 hours of the decision, and no medications were given to the mother before delivery other than magnesium sulfate and antihypertensives. The infant weighs 1,250 g. Apgar scores are 5 and 7. Within an hour she has grunting, nasal flaring, intercostal retractions and a respiratory rate of 72/min, with cyanosis that improves only partly with oxygen. Breath sounds are decreased in both lungs. Chest x-ray shows diffuse fine ground-glass opacities with air bronchograms and low lung volumes.',
+ ask:'Which treatment given to the mother 48 hours before delivery would most likely have reduced the risk of this condition?',
+ c:[
+  ['Betamethasone', 'Antenatal corticosteroids speed type II pneumocyte maturation and surfactant production.'],
+  ['Indomethacin', 'A tocolytic that can close the fetal ductus arteriosus.'],
+  ['Insulin', 'Maternal diabetes delays surfactant production; insulin given to the mother does not cross the placenta.'],
+  ['Thyroxine', 'Not used to promote lung maturation.'],
+  ['Magnesium sulfate', 'Given before early preterm birth to protect the fetal brain, not the lungs.']
+ ],
+ a:0,
+ x:'Neonatal respiratory distress syndrome comes from too little surfactant (dipalmitoylphosphatidylcholine) from type II pneumocytes. Without it, surface tension collapses alveoli at the end of expiration. Risk is higher with prematurity, maternal diabetes (fetal insulin suppresses surfactant) and cesarean delivery without labor. A lecithin-sphingomyelin ratio below 1.5 in amniotic fluid predicts it.',
+ k:'Neonatal respiratory distress syndrome: surfactant deficiency in premature infants. Antenatal steroids speed lung maturity.'
+},
+{
+ id:'rs12', s:'Respiratory', d:'Pathology',
+ q:'A 68-year-old man comes to the clinic because of 3 years of slowly worsening shortness of breath and a dry cough. He worked for 30 years as a pipe fitter in a navy shipyard, where he cut and fitted insulation around boilers and pipes. He smoked a pack a day for 20 years and quit 15 years ago. Temperature is 36.8°C, pulse is 86/min and oxygen saturation is 92% on room air. There is clubbing of the fingers. Fine "Velcro" crackles are heard at both lung bases. Pulmonary function tests show a restrictive pattern with a low DLCO. Chest CT shows interstitial fibrosis in the lower lobes and calcified plaques on the diaphragmatic and lateral pleura. A biopsy shows golden-brown, beaded rods in the interstitium that stain with Prussian blue.',
+ ask:'Which tumor is he at greatest risk of developing?',
+ c:[
+  ['Hepatic angiosarcoma', 'Linked to vinyl chloride and arsenic.'],
+  ['Bronchogenic carcinoma', 'Lung cancer is the most common cancer in asbestos-exposed people, and smoking multiplies the risk.'],
+  ['Bladder urothelial carcinoma', 'Linked to aromatic amines and smoking.'],
+  ['Nasopharyngeal carcinoma', 'Linked to Epstein-Barr virus.'],
+  ['Malignant mesothelioma', 'Strongly linked to asbestos, but rarer than lung carcinoma even in exposed workers.']
+ ],
+ a:1,
+ x:'Asbestosis causes lower-lobe fibrosis and calcified pleural plaques; biopsy may show ferruginous (asbestos) bodies, golden-brown rods with a beaded look. Mesothelioma is the tumor most specific to asbestos, but bronchogenic carcinoma is more common.',
+ k:'Asbestos exposure: lower-lobe fibrosis and pleural plaques. Lung carcinoma is the most common resulting cancer; mesothelioma is the most specific.'
+},
+{
+ id:'rs13', s:'Respiratory', d:'Physiology',
+ q:'A 24-year-old man is brought to the emergency department 20 minutes after being stabbed in the right side of his chest. He is very short of breath and anxious. He takes no medications. He was stabbed during an argument outside a bar. He has no medical problems, and his friend says he had been drinking. He has no known allergies. He has no other wounds on his back, abdomen or limbs. Temperature is 36.4°C, pulse is 136/min, respirations are 34/min, blood pressure is 78/50 mm Hg and oxygen saturation is 84% on a non-rebreather mask. There is a 2-cm wound in the right fifth intercostal space at the midaxillary line. Breath sounds are absent on the right, and the right chest is hyperresonant and moves poorly with breathing. The trachea is shifted to the left and the neck veins are distended. Heart sounds are normal and not muffled. The abdomen is soft. A bedside ultrasound shows no fluid around the heart.',
+ ask:'Which mechanism best explains his low blood pressure?',
+ c:[
+  ['Septic vasodilation', 'Too soon after injury and does not explain the chest findings.'],
+  ['Loss of blood volume from a lacerated lung', 'Hemorrhage would flatten the neck veins.'],
+  ['Rising intrathoracic pressure compressing the great veins and lowering venous return', 'Tension pneumothorax: a one-way valve lets air into the pleural space on each breath. Pressure builds, shifts the mediastinum and kinks and compresses the venae cavae, so preload and cardiac output fall.'],
+  ['Pericardial blood compressing the ventricles', 'Cardiac tamponade also causes hypotension and distended neck veins, but breath sounds would be present and the trachea midline.'],
+  ['Vagal reflex from pain', 'Would cause bradycardia, not tachycardia.']
+ ],
+ a:2,
+ x:'Absent breath sounds, hyperresonance and tracheal deviation away from the injured side, with shock and distended neck veins, are tension pneumothorax. Treat right away with needle decompression and then a chest tube, without waiting for imaging.',
+ k:'Tension pneumothorax: tracheal shift away, hyperresonance, absent breath sounds and obstructive shock from reduced venous return. Decompress immediately.'
+},
+{
+ id:'rs14', s:'Respiratory', d:'Microbiology',
+ q:'A 58-year-old man is brought to the emergency department because of 3 days of high fever, dry cough and shortness of breath, along with watery diarrhea and increasing confusion. He returned 5 days ago from a convention at a large hotel with a pool and hot tub. He smokes a pack a day, drinks 4 beers a night and has type 2 diabetes. He works as a sales manager. His colleagues at the convention have not been ill. He has had no recent contact with sick children, birds or farm animals. He received an influenza vaccine this year. He has had mild muscle aches and a headache. Temperature is 40.1°C, pulse is 92/min, respirations are 26/min, blood pressure is 118/70 mm Hg and oxygen saturation is 89% on room air. He is oriented to person only. Crackles are heard over the right lower lobe. The abdomen is soft. Chest x-ray shows consolidation of the right lower lobe. Sputum Gram stain shows many neutrophils but few organisms.',
+ labs:[['Sodium','128 mEq/L'], ['AST / ALT','96 / 84 U/L'], ['Creatinine','1.6 mg/dL'], ['Phosphorus','1.9 mg/dL']],
+ ask:'Which test is best to confirm the most likely cause?',
+ c:[
+  ['Acid-fast stain of sputum', 'For tuberculosis.'],
+  ['Cold agglutinin titer', 'Suggests Mycoplasma, usually milder walking pneumonia in young people.'],
+  ['India ink stain of sputum', 'Detects Cryptococcus.'],
+  ['Urine antigen test', 'Legionella pneumophila: an intracellular gram-negative rod spread by aerosolized water. The urine antigen detects serogroup 1, the most common.'],
+  ['Growth on blood agar', 'Legionella needs buffered charcoal yeast extract agar with cysteine and iron.']
+ ],
+ a:3,
+ x:'Pneumonia with high fever, diarrhea, confusion and hyponatremia after exposure to water systems suggests Legionnaires disease. It stains poorly on Gram stain (silver stain shows it). Treat with a macrolide such as azithromycin or a fluoroquinolone.',
+ k:'Legionella: pneumonia with diarrhea, confusion and hyponatremia after contaminated water aerosols. Urine antigen; grows on charcoal yeast extract agar.'
+},
+{
+ id:'rs15', s:'Respiratory', d:'Physiology',
+ q:'In a physiology study, a healthy 25-year-old volunteer breathes normally while seated upright. Researchers use inhaled and injected radioactive tracers to measure regional ventilation and blood flow, along with alveolar gas, in slices of lung from the base to the apex. The volunteer then lies flat and the measurements are repeated; in this position the differences between the top and bottom of the lung become much smaller.',
+ ask:'In the upright position, which is true at the apex of the lung compared with the base?',
+ c:[
+  ['Higher alveolar PCO2', 'PCO2 is lower at the apex.'],
+  ['Higher ventilation per unit volume', 'Basal alveoli are smaller and on a steeper part of the compliance curve, so they are ventilated more.'],
+  ['Higher blood flow per unit volume', 'Gravity sends more blood to the base.'],
+  ['Lower alveolar PO2', 'A high V/Q makes alveolar PO2 higher at the apex.'],
+  ['Higher ventilation-perfusion ratio', 'Both fall toward the apex, but blood flow falls more, so V/Q is highest at the apex (about 3) and lowest at the base (about 0.6).']
+ ],
+ a:4,
+ x:'Because the apex is ventilated well relative to its blood flow, alveolar gas there has a higher PO2 and lower PCO2. That oxygen-rich environment is one reason reactivated tuberculosis favors the apices.',
+ k:'In the upright lung, ventilation and perfusion both rise toward the base, but perfusion rises more, so V/Q is highest at the apex.'
+},
+{
+ id:'rs16', s:'Respiratory', d:'Pathology',
+ q:'A 52-year-old woman comes to the clinic because of a cough for 2 months and a 3-kg weight loss. She has never smoked and does not live with smokers. She is a schoolteacher and has no occupational exposures. Her home has tested normal for radon. She takes no medications. Temperature is 36.8°C, pulse is 80/min and oxygen saturation is 97% on room air. Examination is normal. Chest CT shows a 3-cm spiculated mass in the periphery of the left upper lobe and no enlarged lymph nodes. PET-CT later shows spread to the right lung and bones. Biopsy shows malignant glands that make mucin and stain for TTF-1 and napsin A. Molecular testing finds a deletion in exon 19 of a receptor tyrosine kinase gene; ALK, ROS1 and BRAF testing is negative.',
+ ask:'Which targeted drug is most appropriate?',
+ c:[
+  ['Osimertinib', 'An EGFR tyrosine kinase inhibitor. EGFR mutations are common in lung adenocarcinoma, especially in nonsmokers and women.'],
+  ['Vemurafenib', 'Targets BRAF V600E, as in melanoma.'],
+  ['Trastuzumab', 'Targets HER2, used mainly in breast and gastric cancer.'],
+  ['Imatinib', 'Targets BCR-ABL and c-KIT.'],
+  ['Rituximab', 'An anti-CD20 antibody for B-cell lymphomas.']
+ ],
+ a:0,
+ x:'Adenocarcinoma is the most common lung cancer overall and in people who never smoked; it is usually peripheral. Testing for driver mutations (EGFR, ALK, ROS1, KRAS, BRAF) guides therapy. ALK rearrangements respond to drugs such as alectinib.',
+ k:'Lung adenocarcinoma: peripheral, most common in nonsmokers, TTF-1 and mucin positive. EGFR mutations respond to EGFR tyrosine kinase inhibitors.'
+},
+{
+ id:'rs17', s:'Respiratory', d:'Pathology',
+ q:'A 48-year-old man is admitted to the intensive care unit with severe acute pancreatitis after a weekend of heavy drinking. He has severe epigastric pain radiating to the back, and his lipase is 12 times normal. He receives large volumes of IV fluids. On day 2 he becomes severely short of breath. He has no history of heart disease. He has no history of lung disease and has never smoked. Before this illness he walked his dog daily without difficulty. His fluid balance over 24 hours is positive by 6 L. He has had no aspiration events witnessed by the nursing staff. Temperature is 38.4°C, pulse is 122/min, respirations are 34/min and blood pressure is 102/64 mm Hg. Oxygen saturation is 86% on a non-rebreather mask. Diffuse crackles are heard in both lungs. Jugular venous pressure is not raised. He is intubated; PaO2 is 58 mm Hg on 60% oxygen. Chest x-ray shows bilateral patchy opacities. Echocardiography shows normal left ventricular size and function and no valve disease. BNP is normal.',
+ ask:'Which finding would most likely be seen in his lungs at this stage?',
+ c:[
+  ['Thickened arterioles with plexiform lesions', 'Pulmonary arterial hypertension.'],
+  ['Hyaline membranes lining the alveoli', 'Acute respiratory distress syndrome. Endothelial and epithelial injury lets protein-rich fluid leak in, and fibrin and necrotic cells form hyaline membranes.'],
+  ['Neutrophils filling one lobe', 'Lobar pneumonia.'],
+  ['Collapsed alveoli from a plugged bronchus', 'Atelectasis from mucus.'],
+  ['Hemosiderin-laden macrophages', 'Seen in chronic left heart failure.']
+ ],
+ a:1,
+ x:'ARDS is acute hypoxemic respiratory failure with bilateral opacities not explained by heart failure. Triggers include sepsis, pneumonia, aspiration, pancreatitis and trauma. Neutrophils release proteases and free radicals that damage the alveolar-capillary membrane (diffuse alveolar damage). Low tidal volume ventilation improves survival.',
+ k:'ARDS: diffuse alveolar damage with hyaline membranes and protein-rich edema after injuries such as sepsis or pancreatitis, with normal heart function.'
+},
+{
+ id:'ms3', s:'Musculoskeletal', d:'Pathology',
+ q:'A 56-year-old man comes to the emergency department at 4 AM because he woke with severe pain in his right big toe; even the bed sheet touching it is unbearable. He had a similar but milder episode in the same toe 2 years ago that went away in a week. He drinks 6 beers a day and ate a large steak dinner last night. He has hypertension, and his doctor started a new blood pressure pill 2 weeks ago in addition to amlodipine. He also has obesity (BMI 33) and takes no other drugs. Temperature is 37.9°C, pulse is 98/min and blood pressure is 146/90 mm Hg. The first metatarsophalangeal joint of the right foot is red, hot, swollen and exquisitely tender. There are no skin breaks or other affected joints. Serum uric acid is 9.4 mg/dL and creatinine is 1.0 mg/dL. The joint is aspirated.',
+ ex:[
+  {"t":"table","title":"Synovial fluid analysis","head":["Test","Result"],"rows":[["Appearance","Cloudy, yellow"],["White cells","28,000/mm³, 85% neutrophils"],["Gram stain","No organisms"],["Polarized light microscopy","Needle-shaped crystals, yellow when parallel to the compensator axis"]]}
+ ],
+ ask:'Which new drug most likely triggered this attack?',
+ c:[
+  ['Losartan', 'Losartan slightly increases uric acid excretion.'],
+  ['Spironolactone', 'Not a usual cause of hyperuricemia.'],
+  ['Hydrochlorothiazide', 'Thiazides reduce uric acid excretion by competing for the same proximal tubule transporters, raising serum urate.'],
+  ['Doxazosin', 'An α1 blocker that does not change urate.'],
+  ['Amlodipine', 'Not linked to gout.']
+ ],
+ a:2,
+ x:'Needle-shaped crystals that are negatively birefringent (yellow when parallel to the compensator) are monosodium urate: gout. Alcohol (especially beer, which also has purines) and thiazide or loop diuretics raise urate. Treat the attack with an NSAID, colchicine or a steroid; lower urate long-term with allopurinol or febuxostat.',
+ k:'Gout: negatively birefringent needle-shaped urate crystals. Thiazide and loop diuretics, alcohol and cell turnover raise urate.'
+},
+{
+ id:'ms4', s:'Musculoskeletal', d:'Pathology',
+ q:'A 74-year-old woman comes to the emergency department because her right knee became hot, swollen and painful over 2 days, and she can barely walk. She has had no injury or fever. She has primary hyperparathyroidism and is waiting for surgery, as well as osteoarthritis of both knees and hypothyroidism treated with levothyroxine. Temperature is 37.8°C, pulse is 90/min and blood pressure is 136/82 mm Hg. The right knee is warm, red and has a large effusion; movement is painful. The other joints are normal. Serum calcium is 11.2 mg/dL, and the white cell count is 11,800/mm³. An x-ray of the knee shows joint space narrowing and a thin line of calcium within the cartilage. Synovial fluid has 22,000 white cells/mm³, mostly neutrophils, with a negative Gram stain. Polarized microscopy shows rhomboid crystals that are blue when parallel to the compensator axis.',
+ ask:'Which crystal is most likely present?',
+ c:[
+  ['Basic calcium phosphate', 'Causes calcific tendinitis; not birefringent on routine microscopy.'],
+  ['Cholesterol', 'Flat plates with notched corners in chronic effusions.'],
+  ['Monosodium urate', 'Needle-shaped and negatively birefringent.'],
+  ['Calcium pyrophosphate dihydrate', 'Rhomboid, weakly positively birefringent crystals (blue when parallel). The cartilage calcification is chondrocalcinosis.'],
+  ['Calcium oxalate', 'Seen in kidney stones and ethylene glycol poisoning.']
+ ],
+ a:3,
+ x:'Pseudogout (calcium pyrophosphate deposition disease) usually affects the knee or wrist of older adults. It is associated with hyperparathyroidism, hemochromatosis, hypothyroidism and hypomagnesemia.',
+ k:'Pseudogout: rhomboid, positively birefringent calcium pyrophosphate crystals and chondrocalcinosis, often in the knee. Linked to hyperparathyroidism and hemochromatosis.'
+},
+{
+ id:'ms5', s:'Musculoskeletal', d:'Immunology',
+ q:'A 45-year-old woman comes to the clinic because of painful swelling of the small joints of both hands and both wrists for 4 months. Each morning her hands are stiff for about 2 hours before loosening up, and she has trouble opening jars. She is tired and has lost 2 kg. She has smoked a pack a day for 20 years. She takes ibuprofen as needed. Her mother had "arthritis that deformed her hands". Temperature is 37.3°C and other vital signs are normal. The second and third metacarpophalangeal joints and the proximal interphalangeal joints of both hands, and both wrists, are swollen, warm and tender. Squeezing across the knuckles is painful. The distal interphalangeal joints are spared. There is a firm, non-tender nodule over the right olecranon. Hand x-rays show soft tissue swelling and early erosions at the edges of the MCP joints.',
+ labs:[['ESR','52 mm/h'], ['C-reactive protein','3.8 mg/dL'], ['Rheumatoid factor','Positive'], ['Anti-cyclic citrullinated peptide','Strongly positive'], ['Hemoglobin','11.2 g/dL']],
+ ask:'Which structure drives the joint destruction in her disease?',
+ c:[
+  ['Enthesitis at tendon insertions', 'Seronegative spondyloarthritis.'],
+  ['Neutrophils digesting cartilage after bacterial infection', 'Septic arthritis, usually one joint.'],
+  ['Osteophytes at the joint margin', 'Osteoarthritis, affecting distal and proximal interphalangeal joints (Heberden and Bouchard nodes).'],
+  ['Urate tophi', 'Chronic gout.'],
+  ['Pannus of inflamed, proliferating synovium', 'Rheumatoid arthritis. Synovial fibroblasts, macrophages and lymphocytes form pannus, which releases TNF-α, IL-1, IL-6 and enzymes that erode cartilage and bone.']
+ ],
+ a:4,
+ x:'Symmetric small-joint arthritis of the hands with long morning stiffness and anti-CCP antibodies (highly specific) is rheumatoid arthritis, associated with HLA-DR4. Methotrexate is first-line; TNF inhibitors are added when needed (screen for latent TB first).',
+ k:'Rheumatoid arthritis: symmetric MCP, PIP and wrist synovitis sparing the DIP joints; anti-CCP is specific; pannus erodes cartilage and bone.'
+},
+{
+ id:'ms6', s:'Musculoskeletal', d:'Immunology',
+ q:'A 24-year-old man comes to the clinic because of 1 year of low back pain and stiffness in his lower back and buttocks. The stiffness is worst when he wakes and after sitting for long periods, lasts more than an hour each morning, and improves with exercise and a hot shower; rest makes it worse. Ibuprofen helps a lot. Six months ago he had a painful red left eye with sensitivity to light and blurred vision that an ophthalmologist treated with steroid drops. He has no diarrhea, rash or urinary symptoms. He takes no other medications. He works as a warehouse supervisor and plays recreational basketball. He has had no recent infections and is in a monogamous relationship. He has no history of psoriasis. His father has had back problems for years. He has had no fever or weight loss. Vital signs are normal. There is tenderness over both sacroiliac joints and the left Achilles tendon insertion. His clinic chart is shown.',
+ ex:[
+  {"t":"record","title":"Clinic chart","sections":[{"h":"Examination","rows":[["Modified Schober test","2 cm increase (normal at least 5 cm)"],["Chest expansion","2 cm (normal at least 5 cm)"],["Sacroiliac joints","Tender on both sides"]]},{"h":"Results","rows":[["Pelvic x-ray","Erosions and sclerosis of both sacroiliac joints"],["ESR","38 mm/h"],["Rheumatoid factor","Negative"]]}]}
+ ],
+ ask:'Which gene is most strongly associated with his disease?',
+ c:[
+  ['HLA-B27', 'Ankylosing spondylitis and the other seronegative spondyloarthritides (reactive, psoriatic and inflammatory bowel disease arthritis).'],
+  ['HLA-DR3', 'Type 1 diabetes, SLE, Graves disease.'],
+  ['HLA-DR4', 'Rheumatoid arthritis.'],
+  ['HLA-B51', 'Behçet disease.'],
+  ['HLA-DQ2', 'Celiac disease.']
+ ],
+ a:0,
+ x:'Inflammatory back pain in a young man (better with activity, worse with rest), limited spinal motion, bilateral sacroiliitis and anterior uveitis are ankylosing spondylitis. Late changes include a fused "bamboo spine". NSAIDs are first-line, then TNF or IL-17 inhibitors.',
+ k:'Ankylosing spondylitis: HLA-B27, inflammatory back pain, bilateral sacroiliitis, reduced spinal mobility and anterior uveitis.'
+},
+{
+ id:'ms7', s:'Musculoskeletal', d:'Genetics',
+ q:'A 5-year-old boy is brought to the clinic because his kindergarten teacher noticed that he falls more than other children and can\'t keep up on the playground. He walked at 18 months and has always run awkwardly. He walks on his toes. His parents say he pushes on his thighs with his hands to stand up from the floor. He has mild learning difficulties. His mother\'s brother used a wheelchair by age 12 and died at 19 of heart and breathing problems. He was born at term after an uncomplicated pregnancy and had no problems as a newborn. His vaccinations are up to date. His hearing and vision screens were normal. He has no seizures. His 2-year-old sister is developing normally. Vital signs are normal. He has weakness of the hips and shoulders, a waddling gait and an exaggerated lower back curve. His calves are large and firm. Reflexes are reduced at the knees. Sensation is normal.',
+ labs:[['Creatine kinase','15,000 U/L'], ['AST / ALT','210 / 180 U/L']],
+ ask:'Which mutation is most likely?',
+ c:[
+  ['A CTG repeat expansion in DMPK', 'Myotonic dystrophy: grip that cannot release, cataracts, frontal balding.'],
+  ['A frameshift deletion in the dystrophin gene', 'Duchenne muscular dystrophy. Frameshift deletions produce no functional dystrophin, which links the cytoskeleton to the extracellular matrix, so fibers tear and are replaced by fat and fibrous tissue (pseudohypertrophy).'],
+  ['A GAA repeat in frataxin', 'Friedreich ataxia.'],
+  ['Deletion of SMN1', 'Spinal muscular atrophy: a floppy infant with tongue fasciculations and normal CK.'],
+  ['An in-frame deletion in the dystrophin gene', 'Becker dystrophy: a shorter but partly working protein, milder and later onset.']
+ ],
+ a:1,
+ x:'Using the hands to climb up the legs (Gowers sign) shows proximal weakness. Duchenne is X-linked recessive, so it affects boys and passes through carrier mothers. Dilated cardiomyopathy and respiratory failure are common causes of death.',
+ k:'Duchenne muscular dystrophy: X-linked frameshift deletion in dystrophin, Gowers sign, calf pseudohypertrophy and very high CK.'
+},
+{
+ id:'ms8', s:'Musculoskeletal', d:'Immunology',
+ q:'A 31-year-old woman comes to the clinic because of drooping eyelids and double vision for 2 months. Both get worse toward the evening and after reading, and improve after rest. Lately her jaw tires when chewing steak, and her voice becomes nasal after talking for a long time. She has had no numbness. She has hypothyroidism treated with levothyroxine. She works as a graphic designer and spends long hours at a computer screen. She has had no fever, weight loss or recent infection. She does not drink alcohol or use drugs. She has noticed her arms tire when she blow-dries her hair. Her symptoms do not change with heat or cold. Vital signs are normal. She has bilateral ptosis that worsens after she looks upward for 60 seconds, and an ice pack placed over her eyelids for 2 minutes improves it. Eye movements are weak in several directions without a pattern of a single nerve. Neck flexion is weak. Reflexes and sensation are normal. Chest CT shows an enlarged anterior mediastinal mass. Repetitive nerve stimulation is performed.',
+ ex:[
+  {"t":"bar","title":"Compound muscle action potential amplitude with repeated nerve stimulation at 3 per second","cats":["1st","2nd","3rd","4th","5th"],"series":[{"name":"Patient","vals":[100,82,70,64,62]}],"y":{"label":"Amplitude (% of first response)","min":0,"max":120,"step":20},"x":{"label":"Stimulus"}}
+ ],
+ ask:'What is the target of the antibodies causing her disease?',
+ c:[
+  ['Presynaptic voltage-gated calcium channels', 'Lambert-Eaton syndrome: strength improves with repeated use and the response increases with fast stimulation.'],
+  ['Acetylcholinesterase', 'Blocking the enzyme would increase, not decrease, acetylcholine signaling.'],
+  ['Postsynaptic nicotinic acetylcholine receptors', 'Myasthenia gravis. Fewer working receptors mean that, as acetylcholine release falls with repeated stimuli, more endplates fail to reach threshold, so the response decreases.'],
+  ['Myelin of peripheral nerves', 'Guillain-Barré syndrome: ascending weakness and lost reflexes.'],
+  ['Synaptobrevin', 'The target of botulinum toxin, not antibodies.']
+ ],
+ a:2,
+ x:'Fatigable weakness of eye, bulbar and limb muscles with a decrementing response to repeated stimulation is myasthenia gravis. Many patients have a thymoma or thymic hyperplasia. Treat with pyridostigmine, immunosuppression and sometimes thymectomy.',
+ k:'Myasthenia gravis: antibodies to postsynaptic nicotinic ACh receptors, fatigable ptosis and diplopia, and a decremental response on repetitive stimulation.'
+},
+{
+ id:'ms9', s:'Musculoskeletal', d:'Pathology',
+ q:'A 15-year-old boy is brought to the clinic because of 2 months of deep, aching pain above his left knee that now wakes him at night and does not improve with ibuprofen. He noticed swelling in the same area 2 weeks ago. He plays soccer but recalls no injury. He had surgery for a malignant eye tumor in infancy, and his father had the same eye tumor. Temperature is 37.0°C. There is a firm, tender, fixed mass over the lower thigh just above the knee, with warm skin and dilated veins over it. Knee motion is slightly limited. Alkaline phosphatase is 420 U/L and LDH is raised. An x-ray of the distal femur shows a destructive lesion in the metaphysis with a sunburst pattern of new bone and lifting of the periosteum.',
+ ask:'Which condition increases the risk of this tumor?',
+ c:[
+  ['Long-term steroid use', 'Causes avascular necrosis and osteoporosis.'],
+  ['Neurofibromatosis type 2', 'Associated with schwannomas and meningiomas.'],
+  ['Multiple hereditary exostoses', 'Raises the risk of chondrosarcoma.'],
+  ['Hereditary retinoblastoma', 'Germline RB1 mutation raises the risk of osteosarcoma. Paget disease of bone and prior radiation are other risk factors.'],
+  ['EWS-FLI1 translocation', 'The t(11;22) of Ewing sarcoma, which arises in the diaphysis with onion-skin layering.']
+ ],
+ a:3,
+ x:'Osteosarcoma is the most common primary bone cancer in teenagers. It occurs in the metaphysis of long bones near the knee, and lifts the periosteum (Codman triangle) with a sunburst pattern of new bone. Tumor cells make osteoid.',
+ k:'Osteosarcoma: teenagers, metaphysis near the knee, Codman triangle and sunburst pattern. Risks include hereditary retinoblastoma, Li-Fraumeni, Paget disease and radiation.'
+},
+{
+ id:'ms10', s:'Musculoskeletal', d:'Pathology',
+ q:'A 70-year-old man comes to the clinic because of 1 year of aching pain in his pelvis and right thigh, worse at night. He says his hats no longer fit and his wife has noticed he is turning up the television. He has had no weight loss, fever or night sweats. He takes no medications. He is a retired carpenter who lives with his wife. He has had no fever, cough or urinary symptoms. He has no history of cancer. His father had similar bone problems in old age. He does not smoke and drinks a glass of wine with dinner. Vital signs are normal. His forehead is prominent. His right thigh bone feels bowed and the overlying skin is warm. Hearing is reduced on both sides, with a conductive and sensorineural pattern. An x-ray of the pelvis shows thickened, coarse trabeculae and cortical thickening of the right femur and pelvis; a skull x-ray shows patchy, cotton-wool areas of increased density.',
+ labs:[['Calcium','9.6 mg/dL'], ['Phosphorus','3.7 mg/dL'], ['Alkaline phosphatase','610 U/L'], ['PTH','42 pg/mL']],
+ ask:'Bone biopsy would most likely show which feature?',
+ c:[
+  ['Brown tumors with osteoclasts and hemorrhage', 'Hyperparathyroidism, with high calcium and PTH.'],
+  ['Wide unmineralized osteoid seams', 'Osteomalacia, with low calcium or phosphate.'],
+  ['Sheets of plasma cells', 'Multiple myeloma, with hypercalcemia and normal alkaline phosphatase.'],
+  ['Thin trabeculae with otherwise normal mineralization', 'Osteoporosis, with normal labs.'],
+  ['Mosaic pattern of lamellar bone with irregular cement lines', 'Paget disease of bone: cycles of overactive osteoclasts then disorganized osteoblast activity create thick but weak bone.']
+ ],
+ a:4,
+ x:'Isolated high alkaline phosphatase with normal calcium, phosphate and PTH in an older adult with an enlarging skull and hearing loss (from nerve compression) points to Paget disease. Complications include high-output heart failure from bone arteriovenous shunts and osteosarcoma. Bisphosphonates are the treatment.',
+ k:'Paget disease of bone: isolated high alkaline phosphatase, enlarging skull, hearing loss, and a mosaic bone pattern. Treat with bisphosphonates.'
+},
+{
+ id:'ms11', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 38-year-old man is brought to the emergency department after falling 2 meters off a ladder onto his outstretched right arm. He has severe pain in the middle of his upper arm. He works as a roofer and is right-handed. He has no medical problems and takes no medications. He did not hit his head or lose consciousness. He has no neck or back pain. He has had a tetanus vaccine within the past 5 years. Temperature is 36.8°C, pulse is 104/min and blood pressure is 138/84 mm Hg. The right upper arm is swollen and deformed midway between the shoulder and elbow. Radial pulse is normal. He cannot extend his wrist or fingers at the metacarpophalangeal joints, and the wrist hangs down when the forearm is held out palm down. Elbow extension is strong. Finger abduction and thumb opposition are normal. He has numbness over the back of his hand between the thumb and index finger. An x-ray shows a displaced fracture of the middle of the humeral shaft.',
+ ask:'Which nerve is injured?',
+ c:[
+  ['Radial nerve', 'Runs in the radial groove along the mid-shaft of the humerus and supplies the wrist and finger extensors.'],
+  ['Axillary nerve', 'Injured in surgical neck fractures or shoulder dislocation; weak deltoid.'],
+  ['Musculocutaneous nerve', 'Weak elbow flexion and numbness of the lateral forearm.'],
+  ['Median nerve', 'Weak thumb opposition and lateral finger flexion, injured in supracondylar fractures.'],
+  ['Ulnar nerve', 'Claw hand, injured at the medial epicondyle.']
+ ],
+ a:0,
+ x:'Wrist drop with numbness over the first dorsal web space after a mid-shaft humeral fracture is radial nerve injury. Triceps is often spared because its branches leave above the groove.',
+ k:'Mid-shaft humeral fracture injures the radial nerve: wrist drop and numbness of the dorsal first web space.'
+},
+{
+ id:'ms12', s:'Musculoskeletal', d:'Immunology',
+ q:'A 52-year-old woman comes to the clinic because of 3 months of increasing weakness. She now has trouble climbing stairs, getting out of low chairs and lifting her arms to brush her hair. She has no double vision or trouble swallowing. She has noticed a purple rash on her upper eyelids and a red rash over her upper chest that worsens in the sun. She has lost 5 kg and has felt bloated. She takes no medications, including statins. Vital signs are normal. There is a violet rash on both upper eyelids with mild swelling, a red rash on the upper chest in a V shape, and scaly red-purple bumps over the knuckles. Hip and shoulder strength is 3/5; hand grip and reflexes are normal. Pelvic examination shows a firm, fixed right adnexal mass.',
+ labs:[['Creatine kinase','4,200 U/L'], ['Aldolase','High'], ['ANA','Positive'], ['Anti-Mi-2','Positive'], ['Muscle biopsy','Inflammation around fascicles with atrophy at the edges of fascicles']],
+ ask:'Which cancer is she most likely to have?',
+ c:[
+  ['Small cell lung cancer only', 'Linked to Lambert-Eaton syndrome; dermatomyositis has a broader list.'],
+  ['Ovarian cancer', 'Dermatomyositis is a paraneoplastic syndrome in some adults, most often with ovarian, lung, stomach and colon cancers, so age-appropriate cancer screening is done.'],
+  ['Renal cell carcinoma', 'Linked to polycythemia and hypercalcemia.'],
+  ['Pheochromocytoma', 'Linked to MEN 2.'],
+  ['Thymoma', 'Associated with myasthenia gravis.']
+ ],
+ a:1,
+ x:'Heliotrope rash and Gottron papules with symmetric proximal weakness and a high CK are dermatomyositis. Biopsy shows perimysial inflammation and perifascicular atrophy (CD4 T cells and complement against capillaries). Antibodies include anti-Jo-1 (with interstitial lung disease) and anti-Mi-2.',
+ k:'Dermatomyositis: heliotrope rash, Gottron papules, proximal weakness, perifascicular atrophy. Screen for cancer, especially ovarian.'
+},
+{
+ id:'ms13', s:'Musculoskeletal', d:'Pathology',
+ q:'A 22-year-old man is brought to the emergency department by friends who found him on the floor of his bedroom after a night of heavy drinking and cocaine use. He had been lying on his left side for an estimated 14 hours. He now has severe aching in his left thigh and arm. He takes no medications. He is a college student studying business. He has no medical problems and no family history of muscle disease. He did not have a seizure that friends saw. He has had no fever or recent illness. He does not take statins or other drugs regularly. Temperature is 37.4°C, pulse is 112/min and blood pressure is 108/66 mm Hg. Mucous membranes are dry. The left thigh and arm are swollen, firm and tender; distal pulses are present. His urine is dark brown. Urinalysis is strongly positive for blood, but microscopy shows no red cells; there are pigmented granular casts.',
+ labs:[['Creatine kinase','48,000 U/L'], ['Potassium','6.2 mEq/L'], ['Calcium','7.4 mg/dL'], ['Phosphorus','6.8 mg/dL'], ['Creatinine','2.4 mg/dL'], ['Urine dipstick','Large blood']],
+ ask:'What most directly causes the kidney injury?',
+ c:[
+  ['Calcium oxalate crystals from ethylene glycol', 'Would cause an anion gap acidosis and envelope-shaped crystals.'],
+  ['Hemoglobin from intravascular hemolysis', 'Serum would be pink and CK normal.'],
+  ['Myoglobin precipitating in tubules and damaging tubular cells', 'Rhabdomyolysis. Myoglobin forms casts and its heme iron causes oxidative injury, worsened by low blood volume and acidic urine.'],
+  ['Immune complexes in the glomeruli', 'Glomerulonephritis would show red cells and casts in the urine.'],
+  ['Uric acid crystals from tumor lysis', 'Seen after chemotherapy.']
+ ],
+ a:2,
+ x:'A positive dipstick for blood with no red cells means myoglobin or hemoglobin; the huge CK points to muscle breakdown. Injured muscle releases potassium and phosphate and binds calcium (early hypocalcemia). Treat with large volumes of IV fluid.',
+ k:'Rhabdomyolysis: very high CK, dipstick blood without red cells, high potassium and phosphate, low calcium, and acute tubular injury from myoglobin. Give aggressive IV fluids.'
+},
+{
+ id:'ms14', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 58-year-old house painter comes to the clinic because of 3 months of aching pain on the outside of his right shoulder. The pain is worse when he reaches overhead to paint ceilings and when he lies on that side at night. He has had no injury. He takes ibuprofen. He has painted houses for 30 years and is right-handed. He has had no numbness, tingling or neck pain. He has not had fever or weight loss. He has hypertension treated with amlodipine. He does not smoke. Vital signs are normal. There is tenderness over the front of the shoulder below the acromion. Pain occurs when he raises his arm out to the side between 60 and 120 degrees, but not below or above that range. He has trouble starting abduction from his side against resistance. External and internal rotation strength are normal. Holding his arm in abduction with the thumb pointing down and pressing it downward reproduces his pain. Sensation and reflexes are normal.',
+ ask:'Which muscle is most likely injured?',
+ c:[
+  ['Deltoid', 'Abducts from 15 to 90 degrees; supplied by the axillary nerve.'],
+  ['Teres minor', 'Externally rotates and adducts.'],
+  ['Infraspinatus', 'Externally rotates the arm.'],
+  ['Supraspinatus', 'Starts the first 15 degrees of abduction and is the rotator cuff muscle most often injured, impinged under the acromion.'],
+  ['Subscapularis', 'Internally rotates.']
+ ],
+ a:3,
+ x:'A painful arc and weak initiation of abduction suggest supraspinatus tendinopathy or tear from impingement, common in people who work overhead. The supraspinatus is supplied by the suprascapular nerve.',
+ k:'Supraspinatus starts abduction (first 15 degrees) and is the rotator cuff muscle most often injured.'
+},
+{
+ id:'sk1', s:'Skin', d:'Immunology',
+ q:'A 52-year-old woman comes to the clinic because of painful sores in her mouth for 6 weeks that make eating difficult, and, more recently, blisters on her chest and back. The blisters are fragile, break easily and leave raw, painful areas that crust over. She has lost 3 kg. She takes no new medications. Temperature is 37.2°C and other vital signs are normal. There are shallow, painful erosions on the gums, palate and inner cheeks. On the trunk there are flaccid blisters and several large, raw eroded patches. Gently rubbing normal-looking skin next to a blister makes the top layer slide off. A biopsy from the edge of a blister shows separation of keratinocytes just above the basal layer, with a single row of basal cells remaining attached to the basement membrane.',
+ ask:'Direct immunofluorescence of a skin biopsy would most likely show which pattern?',
+ c:[
+  ['Granular IgA at the tips of dermal papillae', 'Dermatitis herpetiformis, linked to celiac disease.'],
+  ['IgG and C3 in a line along the basement membrane', 'Bullous pemphigoid: tense blisters, usually in older adults, sparing the mouth.'],
+  ['IgM in vessel walls', 'Seen in some vasculitis.'],
+  ['No immunoglobulin deposits', 'Seen with non-immune blistering such as erythema multiforme.'],
+  ['IgG in a net-like pattern around epidermal cells', 'Pemphigus vulgaris: antibodies against desmoglein 3 (and 1) separate keratinocytes from each other (acantholysis), making flaccid intraepidermal blisters.']
+ ],
+ a:4,
+ x:'Mouth involvement, flaccid blisters and a positive Nikolsky sign are pemphigus vulgaris, a type II hypersensitivity. Biopsy shows a split just above the basal layer, with basal cells still attached like a row of tombstones.',
+ k:'Pemphigus vulgaris: anti-desmoglein IgG, flaccid intraepidermal blisters with mouth involvement, Nikolsky sign, net-like immunofluorescence.'
+},
+{
+ id:'sk2', s:'Skin', d:'Immunology',
+ q:'An 81-year-old man in a nursing home is evaluated because of 1 month of intense itching followed by blisters on his thighs, groin and lower abdomen. Before the blisters appeared he had itchy, hive-like red patches. He has Parkinson disease, dementia and hypertension and takes carbidopa-levodopa and amlodipine. He has needed help with bathing and dressing for 2 years. His family says he has not started any new medications in the past year. He has had no fever, weight loss or diarrhea. The staff use the same soap and laundry detergent as always, and no other residents have a rash. Vital signs are normal. There are many tense, dome-shaped blisters 1–3 cm across filled with clear fluid, some on red, swollen skin and some on normal-appearing skin, on the inner thighs, groin and lower abdomen. A few have broken and are crusted but heal without scars. His mouth is not affected. Rubbing nearby skin does not separate it. Biopsy shows a blister beneath the epidermis with many eosinophils, and immunofluorescence shows linear IgG and C3 along the basement membrane.',
+ ask:'What does the autoantibody in his disease target?',
+ c:[
+  ['Hemidesmosome protein BP180 (type XVII collagen)', 'Bullous pemphigoid: antibodies at the dermal-epidermal junction activate complement and eosinophils, separating the whole epidermis to form a tense subepidermal blister.'],
+  ['Desmoglein 3', 'Pemphigus vulgaris, with fragile blisters and mouth sores.'],
+  ['Type VII collagen', 'Epidermolysis bullosa acquisita.'],
+  ['Tissue transglutaminase', 'Celiac disease and dermatitis herpetiformis.'],
+  ['Double-stranded DNA', 'Systemic lupus erythematosus.']
+ ],
+ a:0,
+ x:'Bullous pemphigoid is the most common autoimmune blistering disease in older adults. Immunofluorescence shows linear IgG and C3 along the basement membrane. Blisters are tense because the whole epidermis forms the roof.',
+ k:'Bullous pemphigoid: antibodies to hemidesmosomes (BP180, BP230), tense subepidermal blisters in older adults, little mouth involvement, linear basement membrane staining.'
+},
+{
+ id:'sk3', s:'Skin', d:'Pathology',
+ q:'A 33-year-old man comes to the clinic because of a rash on his elbows, knees and scalp that has come and gone for 3 years and worsened after a stressful job change. It itches mildly. Over the past few months his fingers have become swollen and painful, especially the end joints. He drinks 4 beers a day and smokes. His father had a similar rash. He takes no medications. Vital signs are normal. There are sharply outlined, thick, red plaques with silvery-white scale on the elbows, knees, lower back and behind the ears and scalp margin. Scraping a plaque produces tiny bleeding points. Several fingernails have small pits and one has yellow-brown discoloration lifting from the nail bed. The right third finger is diffusely swollen. A skin biopsy is performed.',
+ ask:'Which histologic finding is most expected?',
+ c:[
+  ['Interface dermatitis with dead keratinocytes', 'Lichen planus or erythema multiforme.'],
+  ['Thickened epidermis with parakeratosis and neutrophil collections in the stratum corneum', 'Psoriasis: rapid keratinocyte turnover keeps nuclei in the scale (parakeratosis), the granular layer thins, and neutrophils collect as Munro microabscesses.'],
+  ['Atypical melanocytes in the dermis', 'Melanoma.'],
+  ['Acantholysis above the basal layer', 'Pemphigus vulgaris.'],
+  ['Spongiosis with eosinophils', 'Eczema or contact dermatitis.']
+ ],
+ a:1,
+ x:'Silvery-scaled plaques on extensor surfaces with nail pitting and bleeding points when scale is removed (Auspitz sign) are psoriasis. It is driven by Th17 and Th1 cytokines (IL-17, IL-23, TNF-α), which are targets for biologic drugs. Some patients develop psoriatic arthritis.',
+ k:'Psoriasis: silvery plaques on extensor surfaces, nail pitting, epidermal thickening with parakeratosis and Munro microabscesses; IL-17 and IL-23 drive it.'
+},
+{
+ id:'sk4', s:'Skin', d:'Pathology',
+ q:'A 47-year-old man comes to the clinic because his wife noticed a new mole on his upper back that has grown over 6 months. It sometimes itches and bled once. He has fair skin, red hair and freckles, had several blistering sunburns as a teenager, and works outdoors as a landscaper. His sister had a melanoma removed. He takes no medications. He has had no weight loss, cough, headache or bone pain. He has not used tanning beds. He has two other small moles on his chest that have not changed. He drinks two beers on weekends and does not smoke. Vital signs are normal. On the upper back there is a 9-mm asymmetric lesion with irregular, notched borders and several shades of brown, black and blue-gray, with a small raised area. There are no palpable lymph nodes in the armpits or neck. The lesion is removed with a narrow margin and sent to pathology.',
+ ex:[
+  {"t":"table","title":"Pathology report","head":["Feature","Finding"],"rows":[["Diagnosis","Atypical melanocytes invading the dermis"],["Thickness from granular layer (Breslow depth)","2.6 mm"],["Ulceration","Present"],["Margins","Clear"]]}
+ ],
+ ask:'Which feature in the report best predicts his prognosis?',
+ c:[
+  ['Diameter on the skin surface', 'Size helps raise suspicion but does not set the prognosis.'],
+  ['Age at diagnosis', 'Less important than the depth of the tumor.'],
+  ['Breslow depth', 'The depth of invasion is the most important predictor of spread to lymph nodes and survival.'],
+  ['Clear margins', 'Shows the excision removed the visible tumor, not its metastatic risk.'],
+  ['Color variation', 'A warning sign for diagnosis, not prognosis.']
+ ],
+ a:2,
+ x:'The ABCDE warning signs (asymmetry, border irregularity, color variation, diameter over 6 mm, evolution) suggest melanoma. Once the diagnosis is made, the depth of invasion (and ulceration) determines the stage. Melanomas with a BRAF V600E mutation can be treated with BRAF inhibitors.',
+ k:'Melanoma prognosis depends mainly on Breslow depth (thickness of invasion), with ulceration also worsening outlook.'
+},
+{
+ id:'sk5', s:'Skin', d:'Pathology',
+ q:'A 70-year-old retired farmer comes to the clinic because of a slowly growing bump on the side of his nose that he first noticed a year ago. It recently started bleeding in the center and doesn\'t heal. He did not use sunscreen for most of his life. He had a kidney transplant 10 years ago and takes tacrolimus and prednisone. Vital signs are normal. On the left side of his nose there is a 9-mm pearly, translucent papule with rolled edges, small branching blood vessels over its surface, and a central crusted ulcer. There are no palpable lymph nodes. He has many rough, scaly patches on his forehead and the backs of his hands. A biopsy of the nose lesion shows nests of dark-staining basaloid cells with a palisading row of nuclei at the edges.',
+ ask:'How is this tumor most likely to behave?',
+ c:[
+  ['It often spreads early to lymph nodes', 'Typical of melanoma.'],
+  ['It usually regresses on its own', 'Keratoacanthoma can regress.'],
+  ['It arises from actinic keratosis and often metastasizes', 'Squamous cell carcinoma can arise from actinic keratosis; its metastatic rate is low but higher than basal cell.'],
+  ['It invades locally but rarely spreads to distant sites', 'Basal cell carcinoma: the most common skin cancer. It can destroy nearby tissue but almost never metastasizes.'],
+  ['It produces keratin pearls', 'A feature of squamous cell carcinoma.']
+ ],
+ a:3,
+ x:'A pearly papule with rolled borders and telangiectasias on sun-exposed skin of the upper face is basal cell carcinoma. Histology shows nests of basaloid cells with peripheral palisading. Hedgehog pathway mutations (PTCH1) are common.',
+ k:'Basal cell carcinoma: pearly papule with rolled edges and telangiectasias, palisading nests; invades locally, rarely metastasizes.'
+},
+{
+ id:'sk6', s:'Skin', d:'Immunology',
+ q:'A 29-year-old woman comes to the clinic because of an itchy rash on her left wrist for 2 days. It began as redness and has developed small, weeping blisters. Three days before the rash started, she began wearing a new costume-jewelry bracelet. Last year she had a similar itchy rash under the metal button of her jeans. She has seasonal allergies but no asthma and takes no medications. She works as a hair stylist and wears gloves when using hair dye. She has not started new soaps, lotions or medications. She has had no fever. Her husband has no rash, and there are no pets at home. Vital signs are normal. There is a sharply outlined band of red, swollen skin with tiny vesicles and crusting around the left wrist exactly where the bracelet sits. The rest of her skin is normal. A biopsy is not needed, but patch testing later shows a reaction to nickel at 72 hours.',
+ ask:'Which mechanism causes this reaction?',
+ c:[
+  ['Direct toxic damage from the metal', 'An irritant reaction would not need prior sensitization or take days.'],
+  ['IgG against skin cell surface proteins', 'Type II hypersensitivity.'],
+  ['IgE on mast cells releasing histamine within minutes', 'Type I hypersensitivity, like hives.'],
+  ['Immune complexes in vessel walls', 'Type III hypersensitivity.'],
+  ['Sensitized T cells releasing cytokines 48–72 hours after contact', 'Type IV (delayed) hypersensitivity: nickel acts as a hapten; Langerhans cells present it to T cells, which return on re-exposure.']
+ ],
+ a:4,
+ x:'Allergic contact dermatitis to nickel, poison ivy (urushiol) or other agents is a type IV reaction, appearing 1–3 days after contact. Skin shows spongiosis (fluid between keratinocytes). Patch testing confirms the trigger.',
+ k:'Allergic contact dermatitis (nickel, poison ivy) is a type IV delayed hypersensitivity mediated by T cells, appearing 48–72 hours after exposure.'
+},
+{
+ id:'sk7', s:'Skin', d:'Microbiology',
+ q:'A 22-year-old woman comes to the clinic because of a rash that appeared 2 days ago on her hands and forearms. The spots are mildly itchy and burning. She feels otherwise well. A week ago she had a painful cluster of blisters on her upper lip, as she gets a few times a year. She takes no medications, including antibiotics or seizure drugs. Temperature is 37.1°C. On the palms, backs of the hands, forearms and soles there are round, raised spots 1–2 cm across, each with a dusky center, a paler middle ring and a red outer ring. Her lips have a healing crust at the corner, but her mouth, eyes and genitals have no erosions. There are no blisters or skin peeling, and rubbing the skin does not detach it.',
+ ask:'What is the most likely trigger of her rash?',
+ c:[
+  ['Herpes simplex virus', 'The most common trigger of erythema multiforme, an immune reaction to the virus.'],
+  ['Streptococcus pyogenes', 'Causes scarlet fever or erysipelas.'],
+  ['Borrelia burgdorferi', 'Causes erythema migrans, a single expanding ring.'],
+  ['Sulfonamide antibiotic', 'Drugs more often cause Stevens-Johnson syndrome, with mucosal involvement and skin peeling.'],
+  ['Parvovirus B19', 'Causes a slapped-cheek rash.']
+ ],
+ a:0,
+ x:'Erythema multiforme minor: targetoid lesions on the extremities, including palms and soles, after HSV infection (or Mycoplasma). Stevens-Johnson syndrome and toxic epidermal necrolysis are separate, drug-induced conditions with mucosal involvement and epidermal detachment.',
+ k:'Erythema multiforme: target lesions on the extremities, most often triggered by herpes simplex virus.'
+},
+{
+ id:'sk8', s:'Skin', d:'Pathology',
+ q:'A 16-year-old girl comes to the clinic with her mother because of dark, velvety patches on the back of her neck and in her armpits that have spread over a year. Her mother thinks it is dirt that won\'t wash off. Her periods have been irregular since they began at age 12, coming every 2–3 months, and she has acne. Her father has type 2 diabetes. She drinks several sodas a day. BMI is 34. She is in 11th grade and plays clarinet in the school band. She does not smoke or drink alcohol. She has had no headaches, vision changes or milky discharge from her breasts. She takes no medications or supplements. Her mother has hypothyroidism. Blood pressure is 132/84 mm Hg. There is thick, dark, velvety skin with small skin tags on the back and sides of the neck and in both armpits. There is mild coarse hair on the upper lip and chin. The thyroid is normal.',
+ ask:'Which finding is most likely on further testing?',
+ c:[
+  ['Low TSH', 'Hyperthyroidism does not cause this.'],
+  ['High fasting insulin', 'Acanthosis nigricans in a young person usually reflects insulin resistance; high insulin activates IGF-1 receptors on keratinocytes and fibroblasts.'],
+  ['High serum iron', 'Hemochromatosis gives a bronze color.'],
+  ['Positive ANA', 'Seen in lupus and other autoimmune diseases.'],
+  ['Low cortisol', 'Addison disease darkens skin creases and scars, without velvety thickening.']
+ ],
+ a:1,
+ x:'Acanthosis nigricans is linked to obesity, type 2 diabetes and polycystic ovary syndrome. In an older adult with sudden widespread lesions, a hidden gastric adenocarcinoma should be considered.',
+ k:'Acanthosis nigricans: velvety dark skin in folds, usually from insulin resistance; sudden onset in an older adult may signal visceral cancer.'
+},
+{
+ id:'sk9', s:'Skin', d:'Immunology',
+ q:'A 26-year-old man comes to the clinic because of an extremely itchy rash on his elbows, knees, upper back and buttocks for 6 months. The itching is so intense he scratches until he bleeds. He also has bloating, gas and loose stools for about a year and has lost 3 kg. He has type 1 diabetes. He takes insulin. He works as an accountant and lives with his partner. He has had no fever, joint pain or mouth sores. Over-the-counter hydrocortisone cream has not helped. His partner has no rash, and nobody at home has scabies. His mother has autoimmune thyroid disease. Vital signs are normal. There are groups of small blisters and many scratched, crusted papules on the outer elbows, knees and buttocks. He is mildly pale. A skin biopsy shows small collections of neutrophils at the tips of the dermal papillae, and immunofluorescence shows granular IgA in the same location. Hemoglobin is 11.4 g/dL with a low ferritin, and tissue transglutaminase IgA is positive.',
+ ask:'Which treatment will control both his rash and gut symptoms over time?',
+ c:[
+  ['Valacyclovir', 'The name sounds herpes-like, but no virus is involved.'],
+  ['Oral prednisone', 'Not the main treatment.'],
+  ['A gluten-free diet', 'Dermatitis herpetiformis is the skin form of celiac disease: IgA against transglutaminase deposits in the papillae. Removing gluten treats both.'],
+  ['A lactose-free diet', 'Would ease secondary lactose intolerance but not the cause.'],
+  ['Topical antifungal cream', 'Not fungal.']
+ ],
+ a:2,
+ x:'Dapsone relieves the itch quickly, but a strict gluten-free diet is the long-term treatment. Celiac disease is associated with HLA-DQ2 and DQ8 and an increased risk of enteropathy-associated T-cell lymphoma.',
+ k:'Dermatitis herpetiformis: itchy grouped vesicles on extensor surfaces, granular IgA in dermal papillae, linked to celiac disease. Treat with a gluten-free diet (and dapsone).'
+},
+{
+ id:'sk10', s:'Skin', d:'Pathology',
+ q:'A 66-year-old man comes to the clinic for a skin check. He worked outdoors as a roofer for 40 years and rarely used sunscreen. He has fair skin. He takes lisinopril for hypertension. He lives with his wife and now does woodworking as a hobby. He has never had skin cancer. He has had no weight loss or new lumps. He smoked a pack a day for 20 years and quit 15 years ago. He drinks alcohol rarely. Vital signs are normal. On his forehead, bald scalp, ears and the backs of his hands there are many rough, scaly, pink-brown patches 3–10 mm across that feel like sandpaper and are easier to feel than see. None are tender, bleeding or thick. His skin shows diffuse wrinkling and blotchy pigmentation. A biopsy of one patch shows atypical keratinocytes in the lower part of the epidermis with overlying parakeratosis, without invasion of the dermis.',
+ ask:'Which cancer can these lesions progress to?',
+ c:[
+  ['Melanoma', 'Arises from melanocytes.'],
+  ['Basal cell carcinoma', 'Arises on its own, not from these lesions.'],
+  ['Merkel cell carcinoma', 'A rare neuroendocrine skin cancer linked to polyomavirus.'],
+  ['Squamous cell carcinoma', 'Actinic keratoses are precancerous lesions with atypical keratinocytes; a small share progress to squamous cell carcinoma.'],
+  ['Kaposi sarcoma', 'Caused by HHV-8, mostly in immunosuppressed people.']
+ ],
+ a:3,
+ x:'Actinic keratosis comes from UV damage (UVB causes pyrimidine dimers and TP53 mutations). Treat with cryotherapy or topical 5-fluorouracil. Squamous cell carcinoma is also linked to immunosuppression, arsenic and chronic wounds (Marjolin ulcer).',
+ k:'Actinic keratosis: rough, scaly sun-damaged patches that can progress to squamous cell carcinoma.'
+},
+{
+ id:'rp2', s:'Reproductive', d:'Physiology',
+ q:'A 21-year-old woman comes to the clinic because her periods have been irregular since they started at age 13, coming every 2–3 months, and she has not had one in 4 months. She is not sexually active. She has acne on her face and back that has not improved with topical treatments, and she shaves dark hair on her chin every few days. She has gained 10 kg over 2 years. Her mother has type 2 diabetes. She takes no medications. BMI is 33 and blood pressure is 134/86 mm Hg. There is coarse dark hair on the upper lip, chin, chest and lower abdomen, and dark velvety skin in the armpits. There is no clitoral enlargement or deepening of the voice. A urine pregnancy test is negative. Pelvic ultrasound shows enlarged ovaries with more than 20 small follicles arranged around the edge of each ovary.',
+ ex:[
+  {"t":"table","title":"Hormone results","head":["Test","Result","Reference"],"rows":[["LH","22 mIU/mL","2–15"],["FSH","6 mIU/mL","3–10"],["Total testosterone","78 ng/dL","15–70"],["Prolactin","12 ng/mL","under 25"],["17-hydroxyprogesterone","Normal",""],["TSH","2.1 µU/mL","0.4–4.0"]]}
+ ],
+ ask:'Which long-term risk is most increased if she does not ovulate for years?',
+ c:[
+  ['Cervical squamous cell carcinoma', 'Caused by HPV.'],
+  ['Osteoporosis', 'Estrogen levels are normal or high in this condition, which protects bone.'],
+  ['Ovarian germ cell tumor', 'Not linked to polycystic ovary syndrome.'],
+  ['Breast fibroadenoma', 'Not linked to this condition.'],
+  ['Endometrial carcinoma', 'Without ovulation there is no progesterone, so estrogen stimulates the endometrium unopposed, causing hyperplasia and raising cancer risk.']
+ ],
+ a:4,
+ x:'Polycystic ovary syndrome: anovulation, androgen excess and polycystic ovaries, often with a high LH-to-FSH ratio and insulin resistance. Androgens are converted to estrone in fat. Treatment includes weight loss, combined oral contraceptives (protect the endometrium), metformin, and letrozole or clomiphene for fertility.',
+ k:'Polycystic ovary syndrome: anovulation, hyperandrogenism, high LH-to-FSH ratio and insulin resistance. Unopposed estrogen raises endometrial cancer risk.'
+},
+{
+ id:'rp3', s:'Reproductive', d:'Physiology',
+ q:'As part of a fertility research study, a healthy 28-year-old woman with regular 28-day cycles has blood drawn every day for one cycle. She is not using hormonal contraception and is not pregnant. Her basal body temperature, measured each morning, rises by about 0.4°C after day 14 and stays up until day 27. An endometrial biopsy on day 22 shows coiled glands filled with secretions. Serum levels of three hormones, P, Q and R, are shown, with day 1 as the first day of menstruation.',
+ ex:[
+  {"t":"line","title":"Serum hormones across one menstrual cycle (relative units)","x":{"label":"Day of cycle","min":1,"max":28,"step":3},"y":{"label":"Relative level","min":0,"max":10,"step":2},"series":[{"name":"Hormone P","pts":[[1,1.2],[4,1.6],[7,2.2],[10,3.6],[12,5.8],[13,4.6],[14,3],[16,2.4],[19,3.6],[22,4.6],[25,3.4],[28,1.3]]},{"name":"Hormone Q","dash":true,"pts":[[1,0.3],[10,0.3],[13,0.5],[15,1.5],[18,5.2],[21,8.4],[23,7.8],[26,3.4],[28,0.6]]},{"name":"Hormone R","pts":[[1,1.2],[10,1.4],[12,2.2],[13,8.8],[14,9.4],[15,4],[17,1.2],[28,1]]}],"marks":[{"x":21,"y":8.4,"label":"X"}]}
+ ],
+ ask:'Hormone Q peaks at point X. Which structure is the main source of hormone Q at that time?',
+ c:[
+  ['Corpus luteum', 'After ovulation the corpus luteum makes progesterone, which peaks about a week after ovulation (day 21).'],
+  ['Anterior pituitary gonadotrophs', 'Make LH (hormone R, which surges just before ovulation) and FSH.'],
+  ['Granulosa cells of the dominant follicle', 'Make estradiol in the follicular phase (hormone P).'],
+  ['Placental syncytiotrophoblast', 'Makes hCG and later progesterone only in pregnancy.'],
+  ['Adrenal cortex', 'Makes small amounts of sex steroids, without a cyclic peak.']
+ ],
+ a:0,
+ x:'Hormone P is estradiol (rises with follicle growth, peaks just before ovulation, small second rise in the luteal phase). Hormone R is LH (surge on day 13–14 triggers ovulation). Hormone Q is progesterone from the corpus luteum, which keeps the endometrium secretory. Without hCG from a pregnancy, the corpus luteum regresses and progesterone falls, bringing menstruation.',
+ k:'Progesterone from the corpus luteum peaks about 7 days after ovulation (day 21 of a 28-day cycle). Measuring it then confirms ovulation.'
+},
+{
+ id:'rp4', s:'Reproductive', d:'Genetics',
+ q:'A 16-year-old girl is brought to the clinic because she has not started menstruating. She has always been the shortest in her class and does not have breast development. She had swelling of the hands and feet as a newborn. She does well in school but has trouble with math and spatial tasks. She takes no medications. She is 142 cm tall (below the 3rd percentile). She lives with her parents and an older brother who went through puberty normally. She has had no headaches, vision changes or change in her sense of smell. She is on the school chess team. She has had no previous surgeries. She had frequent ear infections as a young child. Blood pressure is 122/76 mm Hg. She has a broad chest with widely spaced nipples, folds of skin on the sides of her neck, a low hairline at the back, and short fourth metacarpals. There is no breast tissue; pubic hair is sparse. FSH and LH are very high and estradiol is low. Pelvic ultrasound shows a small uterus and streak-like ovaries.',
+ ask:'Which cardiovascular finding is she most likely to have?',
+ c:[
+  ['Mitral valve prolapse with aortic root dilation', 'Typical of Marfan syndrome.'],
+  ['Bicuspid aortic valve or coarctation of the aorta', 'Turner syndrome (45,X) is linked to these left-sided defects; coarctation may show as stronger arm pulses than leg pulses.'],
+  ['Endocardial cushion defect', 'Down syndrome.'],
+  ['Tetralogy of Fallot', 'Associated with 22q11 deletion.'],
+  ['Supravalvular aortic stenosis', 'Williams syndrome.']
+ ],
+ a:1,
+ x:'Turner syndrome: short stature, lack of puberty from streak ovaries (high FSH and LH, low estrogen), webbed neck, lymphedema at birth and horseshoe kidney. Most commonly from nondisjunction in the father. Growth hormone and estrogen replacement are used.',
+ k:'Turner syndrome (45,X): short stature, primary amenorrhea with high FSH, and bicuspid aortic valve or coarctation of the aorta.'
+},
+{
+ id:'rp5', s:'Reproductive', d:'Genetics',
+ q:'A 32-year-old man comes to the clinic with his wife because they have been unable to conceive after 2 years of regular intercourse without contraception. She has had a normal evaluation. He has a low sex drive and occasional trouble keeping an erection. He needed extra help in school with reading. He takes no medications and does not use anabolic steroids. He works as a high school history teacher. He has had no testicular injury, mumps or radiation. He has never had surgery on his scrotum. He does not smoke and drinks socially. He has no headaches or vision problems. He is 191 cm tall with long legs relative to his trunk (arm span exceeds height). He has sparse facial and body hair, mild breast enlargement on both sides, and a female pattern of fat distribution. Both testes are small (about 3 mL) and firm. The penis is normal. Semen analysis on two occasions shows no sperm.',
+ ex:[
+  {"t":"table","title":"Hormone results","head":["Test","Result","Reference"],"rows":[["Testosterone","180 ng/dL","300–1,000"],["LH","28 mIU/mL","2–9"],["FSH","45 mIU/mL","2–10"],["Inhibin B","Undetectable",""]]}
+ ],
+ ask:'Which karyotype is most likely?',
+ c:[
+  ['46,XY with a Y microdeletion', 'Causes low sperm count but normal hormones and body shape.'],
+  ['46,XX with SRY translocation', 'A male with a similar picture but usually short.'],
+  ['47,XXY', 'Klinefelter syndrome: seminiferous tubules scar, so inhibin falls and FSH rises; Leydig cells fail, so testosterone falls and LH rises.'],
+  ['45,X', 'Turner syndrome, in phenotypic females.'],
+  ['47,XYY', 'Tall but with normal fertility and hormones.']
+ ],
+ a:2,
+ x:'Primary hypogonadism (high LH and FSH, low testosterone) with tall stature, gynecomastia and small firm testes is Klinefelter syndrome. Extra X chromosomes form Barr bodies. Risks include breast cancer, osteoporosis and some learning difficulties.',
+ k:'Klinefelter syndrome (47,XXY): small firm testes, infertility, gynecomastia, tall stature; low testosterone with high LH and FSH.'
+},
+{
+ id:'rp6', s:'Reproductive', d:'Pathology',
+ q:'A 27-year-old man comes to the clinic because he noticed a firm, painless lump in his left testis while showering 3 weeks ago. He has had a dull ache in his lower abdomen recently. He had surgery as a toddler to bring his left testis down into the scrotum. He takes no medications. He works as a firefighter and exercises daily. He has no fever, urinary symptoms or penile discharge, and he has had one sexual partner for 4 years. He has not had any recent injury to the scrotum. He has not noticed any breast changes. His father had prostate cancer at 72. Vital signs are normal. There is a 2-cm hard, nontender mass in the lower pole of the left testis that cannot be separated from it. It does not light up when a flashlight is held against the scrotum. The right testis is normal. There are no enlarged lymph nodes in the groin. Scrotal ultrasound shows a solid, irregular mass within the testis. CT of the abdomen shows enlarged lymph nodes beside the aorta.',
+ ex:[
+  {"t":"table","title":"Serum tumor markers","head":["Marker","Result","Reference"],"rows":[["α-fetoprotein (AFP)","1,850 ng/mL","under 10"],["β-hCG","Under 2 mIU/mL","under 2"],["Lactate dehydrogenase","Mildly raised",""]]}
+ ],
+ ask:'Which tumor type is most likely?',
+ c:[
+  ['Choriocarcinoma', 'Makes very high hCG, sometimes causing hyperthyroidism or gynecomastia.'],
+  ['Classic seminoma', 'AFP is never raised in pure seminoma.'],
+  ['Leydig cell tumor', 'A sex cord-stromal tumor that makes androgens or estrogens; Reinke crystals.'],
+  ['Yolk sac tumor', 'Makes AFP. Histology shows Schiller-Duval bodies, which look like primitive glomeruli. Often part of a mixed germ cell tumor in adults.'],
+  ['Testicular lymphoma', 'Most common in men over 60.']
+ ],
+ a:3,
+ x:'A painless testicular mass that does not transilluminate is cancer until proven otherwise, and is removed through the groin. A raised AFP means a nonseminomatous component, such as yolk sac tumor or embryonal carcinoma. Do not biopsy through the scrotum.',
+ k:'Testicular germ cell tumors: AFP points to yolk sac tumor (Schiller-Duval bodies); very high hCG points to choriocarcinoma; pure seminoma does not raise AFP.'
+},
+{
+ id:'rp7', s:'Reproductive', d:'Genetics',
+ q:'A 24-year-old woman comes to the emergency department at 11 weeks\' gestation by her last period because of vaginal bleeding for 2 days. She has had severe nausea and vomiting for 3 weeks and cannot keep food down; she has lost 4 kg. She also has palpitations and heat intolerance. This is her first pregnancy. Temperature is 37.3°C, pulse is 114/min and blood pressure is 152/96 mm Hg. Her uterus is soft and enlarged to the size expected at 16 weeks. No fetal heart tones are heard. Speculum examination shows dark blood from the cervical opening and a few grape-like cysts. Urine shows 2+ protein. Serum β-hCG is 250,000 mIU/mL; TSH is low and free T4 is mildly high. Ultrasound shows a "snowstorm" pattern filling the uterus with no fetus or amniotic sac, and large cysts on both ovaries. The uterine contents are removed by suction.',
+ ask:'Which genetic finding is most likely in the tissue?',
+ c:[
+  ['45,X', 'A common cause of miscarriage, not a molar pregnancy.'],
+  ['69,XXY with chromosomes from both parents', 'A partial mole: two sperm fertilize one normal egg; some fetal parts are present.'],
+  ['46,XX with chromosomes from both parents', 'A normal female conceptus.'],
+  ['47,XX,+21', 'Down syndrome; not a mole.'],
+  ['46,XX with all chromosomes from the father', 'Complete hydatidiform mole: one sperm fertilizes an egg that lost its own nucleus, then duplicates. There is no fetal tissue and villi are swollen with diffuse trophoblast growth.']
+ ],
+ a:4,
+ x:'Complete moles make very high hCG, which causes severe vomiting and can stimulate the TSH receptor (hyperthyroidism) and theca lutein cysts. After removal, hCG is followed to zero because complete moles carry a 15–20% risk of persistent disease and a small risk of choriocarcinoma.',
+ k:'Complete hydatidiform mole: 46,XX all paternal, no fetus, very high hCG, snowstorm ultrasound. Follow hCG after evacuation.'
+},
+{
+ id:'rp8', s:'Reproductive', d:'Pathology',
+ q:'A 31-year-old woman at 34 weeks\' gestation in her first pregnancy comes to the clinic because of a headache for 1 day that did not improve with acetaminophen, along with spots in her vision and pain under her right ribs. Her face and hands have become swollen over a week. She works as a bank teller and has been on leave for a week. Her pregnancy has been uncomplicated until now, and her glucose screen was normal. She has noticed decreased urination over 2 days. She has had no vaginal bleeding, leakage of fluid or contractions. She takes a prenatal vitamin. Her blood pressure was normal at her first prenatal visit. She has no history of kidney disease or hypertension. Temperature is 36.9°C, pulse is 92/min and blood pressure is 164/108 mm Hg, and 166/110 mm Hg 4 hours later. There is swelling of the face, hands and legs. Reflexes are brisk with 2 beats of clonus. The right upper abdomen is tender. Fetal heart rate is 140/min, and ultrasound shows a fetus small for its age.',
+ labs:[['Urine protein-to-creatinine ratio','0.9'], ['Platelets','92,000/mm³'], ['AST','140 U/L'], ['ALT','128 U/L'], ['LDH','620 U/L'], ['Creatinine','1.1 mg/dL'], ['Smear','A few schistocytes']],
+ ask:'What is the underlying cause of her condition?',
+ c:[
+  ['Abnormal remodeling of maternal spiral arteries by trophoblasts', 'Preeclampsia: shallow trophoblast invasion leaves narrow spiral arteries, the placenta becomes ischemic and releases antiangiogenic factors such as soluble FLT-1 that damage maternal endothelium.'],
+  ['Cardiomyopathy of pregnancy', 'Causes heart failure, usually near or after delivery.'],
+  ['Autoimmune destruction of platelets', 'Would not cause hypertension and liver injury.'],
+  ['Excess catecholamines from an adrenal tumor', 'Pheochromocytoma is rare and causes episodic symptoms.'],
+  ['Pre-existing kidney disease', 'She would have had protein in the urine or high blood pressure earlier.']
+ ],
+ a:0,
+ x:'New hypertension after 20 weeks with proteinuria or organ damage is preeclampsia; with severe features (pressure 160/110 or more, low platelets, liver injury, headache) delivery is planned. HELLP (hemolysis, elevated liver enzymes, low platelets) may develop. Magnesium sulfate prevents seizures (eclampsia).',
+ k:'Preeclampsia: abnormal spiral artery remodeling, placental ischemia and maternal endothelial injury. Give magnesium to prevent seizures; delivery is the cure.'
+},
+{
+ id:'rp9', s:'Reproductive', d:'Pathology',
+ q:'A 28-year-old woman is brought to the emergency department because of sudden, severe pain in her lower abdomen that began 2 hours ago and now also hurts in her right shoulder. She has had light vaginal spotting for 3 days. Her last period was 7 weeks ago; her cycles are usually regular. She had pelvic inflammatory disease from chlamydia 3 years ago that was treated with antibiotics. She has been trying to conceive for a year. She does not use contraception. Temperature is 37.1°C, pulse is 124/min, respirations are 22/min and blood pressure is 88/56 mm Hg. She is pale and sweating. The abdomen is distended and diffusely tender with guarding and rebound. Pelvic examination shows a small amount of blood in the vagina, a closed cervical opening, and marked tenderness when the cervix is moved and in the left adnexa. β-hCG is 3,400 mIU/mL and hemoglobin is 9.2 g/dL. Transvaginal ultrasound shows an empty uterus and a large amount of free fluid in the pelvis.',
+ ask:'What is the most likely site of the pregnancy?',
+ c:[
+  ['Inside the uterus, too early to see', 'At an hCG of 3,400, an intrauterine pregnancy should be visible on transvaginal ultrasound.'],
+  ['Ampulla of the fallopian tube', 'The most common site of ectopic pregnancy. Scarring from earlier infection slows the embryo, which implants in the tube and can rupture.'],
+  ['Ovary', 'A rare site.'],
+  ['Cervix', 'A rare site.'],
+  ['Abdominal cavity', 'Very rare.']
+ ],
+ a:1,
+ x:'Pain, bleeding, a positive pregnancy test, an empty uterus and signs of bleeding into the abdomen point to a ruptured ectopic pregnancy, which needs urgent surgery. Risk factors include past pelvic inflammatory disease (Chlamydia), previous ectopic pregnancy, tubal surgery and IVF. A stable, unruptured ectopic can be treated with methotrexate.',
+ k:'Ectopic pregnancy usually occurs in the ampulla of the fallopian tube. Pelvic inflammatory disease scarring is a major risk factor.'
+},
+{
+ id:'rp10', s:'Reproductive', d:'Pathology',
+ q:'A 30-year-old woman comes to the clinic because she and her husband have been unable to conceive for 2 years. She has had severe cramping pain that starts a few days before each period and lasts through it, getting worse over 5 years and no longer helped by ibuprofen. She also has deep pain during intercourse and painful bowel movements during her periods. Her cycles are regular. Her husband\'s semen analysis is normal. She takes no medications. Vital signs are normal. On pelvic examination the uterus is fixed and tilted backward, and there are tender nodules along the ligaments behind the uterus; a tender, enlarged left ovary is felt. Ultrasound shows a 5-cm cyst with uniform low-level echoes on the left ovary and a smaller one on the right. At laparoscopy, both ovaries have cysts filled with thick, dark brown fluid, and there are dark "powder-burn" spots and scarring on the lining of the pelvis.',
+ ask:'What is the most likely diagnosis?',
+ c:[
+  ['Pelvic inflammatory disease', 'Fever and cervical motion tenderness, without chocolate cysts.'],
+  ['Ovarian serous cystadenoma', 'A clear, fluid-filled tumor, not cyclical pain.'],
+  ['Endometriosis', 'Endometrial glands and stroma outside the uterus bleed cyclically. Ovarian "chocolate cysts" are endometriomas.'],
+  ['Leiomyomas', 'Benign smooth muscle tumors causing heavy bleeding and an irregular uterus.'],
+  ['Adenomyosis', 'Endometrial tissue inside the uterine muscle, causing an enlarged, soft uterus.']
+ ],
+ a:2,
+ x:'Retrograde menstruation is the leading theory. Cyclic pain, painful intercourse and bowel symptoms, and infertility are typical. Treat with NSAIDs and hormonal suppression (continuous contraceptives, progestins, GnRH analogs) or surgery.',
+ k:'Endometriosis: ectopic endometrial tissue causing cyclic pelvic pain, dyspareunia, infertility and ovarian chocolate cysts.'
+},
+{
+ id:'rp11', s:'Reproductive', d:'Physiology',
+ q:'A 16-year-old is brought to the clinic because she has not had a menstrual period. She has always been raised as a girl and identifies as female. Breast development began at age 11 and is now complete. She has had surgery as a child for what was thought to be bilateral inguinal hernias. She takes no medications. She is 175 cm tall. She plays volleyball for her high school team. She has no headaches, vision changes or problems with her sense of smell. Her mother\'s sister never had periods and was unable to have children. She has had no abdominal pain. She has acne that is mild. Vital signs are normal. Breasts are fully developed (Tanner stage 5), but pubic and armpit hair is very sparse (Tanner stage 1). External genitalia are female. The vagina is short and ends blindly; no cervix is seen. Firm, oval masses are felt in both inguinal canals. Pelvic ultrasound shows no uterus or ovaries.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["Karyotype","46,XY"],["Testosterone","Above the normal male range"],["LH","High"],["Estradiol","Normal female range"]]}
+ ],
+ ask:'What is the most likely cause?',
+ c:[
+  ['5α-reductase deficiency', 'Ambiguous genitalia at birth that virilize at puberty; no breast development.'],
+  ['Müllerian agenesis', '46,XX with normal pubic hair and ovaries.'],
+  ['Turner syndrome', '45,X, short stature and no breast development.'],
+  ['Androgen receptor defect', 'Androgen insensitivity: the testes make testosterone and anti-Müllerian hormone, so there is no uterus, but tissues cannot respond to androgens. Testosterone is converted to estrogen, causing breast development.'],
+  ['21-hydroxylase deficiency', 'Virilizes 46,XX females.']
+ ],
+ a:3,
+ x:'Androgen insensitivity syndrome is X-linked. The undescended testes carry a risk of cancer and are removed after puberty.',
+ k:'Androgen insensitivity (46,XY): female appearance with breasts, little body hair, blind vagina, no uterus, inguinal testes, and high testosterone.'
+},
+{
+ id:'rp12', s:'Reproductive', d:'Pharmacology',
+ q:'A 66-year-old man comes to the clinic because of 2 years of urinary symptoms that are getting worse. He has to strain to start urinating, his stream is weak and stops and starts, and he feels his bladder isn\'t empty afterward. He gets up three times a night to urinate. He has had no blood in his urine, bone pain or weight loss. He has hypertension treated with lisinopril. Vital signs are normal. The bladder is not palpable. Rectal examination shows a smooth, rubbery, symmetrically enlarged prostate without nodules or tenderness. Urinalysis is normal and creatinine is 1.0 mg/dL. PSA is 4.6 ng/mL (it was 3.9 two years ago). Ultrasound after voiding shows 120 mL left in the bladder. He would like a medication that will make the prostate smaller over time and lower his risk of needing surgery.',
+ ask:'Which drug works by blocking conversion of testosterone to its more potent form, shrinking the prostate over months?',
+ c:[
+  ['Leuprolide', 'A GnRH agonist used for prostate cancer.'],
+  ['Tamsulosin', 'An α1A blocker that relaxes prostate smooth muscle within days, without shrinking the gland.'],
+  ['Tadalafil', 'A PDE-5 inhibitor that helps urinary symptoms modestly.'],
+  ['Flutamide', 'An androgen receptor blocker used in prostate cancer.'],
+  ['Finasteride', 'Inhibits 5α-reductase type 2, lowering dihydrotestosterone, the main driver of prostate growth. Also lowers PSA by about half.']
+ ],
+ a:4,
+ x:'Benign prostatic hyperplasia arises in the transition zone around the urethra. Dihydrotestosterone drives growth of stromal and glandular cells. Combining an α1 blocker and a 5α-reductase inhibitor works better than either alone.',
+ k:'BPH: transition-zone nodular growth driven by DHT. 5α-reductase inhibitors (finasteride) shrink the gland; α1 blockers (tamsulosin) relax smooth muscle.'
+},
+{
+ id:'rp13', s:'Reproductive', d:'Pharmacology',
+ q:'A 48-year-old woman comes to the clinic because she found a lump in her left breast while showering 1 month ago. She has had no nipple discharge or skin changes. Her periods are still regular. Her mother had breast cancer at 60. She takes no medications. She works as an accountant and has two children, whom she breastfed. Her first period was at age 12, and her first child was born when she was 31. She does not take hormone therapy. She has had no bone pain, headaches or cough. She drinks alcohol occasionally and does not smoke. Vital signs are normal. There is a 2.5-cm hard, irregular, nontender mass in the upper outer left breast and a 1-cm firm lymph node in the left armpit. Mammography shows a spiculated mass with microcalcifications. Core biopsy shows invasive ductal carcinoma that is estrogen receptor negative and progesterone receptor negative; HER2 is amplified on in situ hybridization. A baseline echocardiogram shows an ejection fraction of 62%. Her oncologist plans chemotherapy combined with a monoclonal antibody against the amplified receptor.',
+ ask:'Which serious adverse effect of that antibody should be monitored during treatment?',
+ c:[
+  ['Decline in left ventricular function', 'Trastuzumab blocks HER2 signaling that heart muscle cells use to survive stress, causing a usually reversible cardiomyopathy. Echocardiograms are done during treatment.'],
+  ['Pulmonary fibrosis', 'Linked to bleomycin and busulfan.'],
+  ['Peripheral neuropathy', 'Linked to vincristine, taxanes and platinum drugs.'],
+  ['Hyperglycemia', 'Not a typical effect of trastuzumab.'],
+  ['Hemorrhagic cystitis', 'Linked to cyclophosphamide and ifosfamide.']
+ ],
+ a:0,
+ x:'HER2 (ERBB2) is a receptor tyrosine kinase; amplification predicts response to trastuzumab, a monoclonal antibody. Unlike anthracycline cardiotoxicity, trastuzumab cardiotoxicity is not dose-dependent and often recovers when the drug is stopped.',
+ k:'HER2-positive breast cancer is treated with trastuzumab, which can cause reversible cardiomyopathy; monitor heart function.'
+},
+{
+ id:'rp14', s:'Reproductive', d:'Microbiology',
+ q:'A 38-year-old woman comes to the clinic because of vaginal bleeding after intercourse for 3 months and a watery, blood-tinged discharge. She has not had cervical cancer screening in 15 years and never received the HPV vaccine. She has had 8 lifetime sexual partners. She smokes a pack a day and has HIV that is well controlled with antiretroviral therapy. She works as a cashier. She has had no fever, weight loss or pelvic pain. Her last menstrual period was 1 week ago. She was treated for chlamydia 10 years ago. Her latest CD4 count is 560/mm³ and her viral load is undetectable. Vital signs are normal. Speculum examination shows a 3-cm friable, ulcerated mass on the cervix that bleeds when touched. The rest of the pelvic examination is normal, with no spread to the pelvic side walls. Biopsy of the mass shows invasive squamous cell carcinoma, and testing of the tumor detects HPV type 16 DNA.',
+ ask:'Which viral proteins most directly drove this cancer?',
+ c:[
+  ['HBx from hepatitis B virus', 'Linked to liver cancer.'],
+  ['E6 and E7 from HPV 16 or 18', 'E6 helps degrade p53 and E7 inactivates Rb, removing two key brakes on the cell cycle.'],
+  ['Tax from HTLV-1', 'Linked to adult T-cell leukemia.'],
+  ['Large T antigen from polyomavirus', 'Linked to Merkel cell carcinoma.'],
+  ['LMP-1 from Epstein-Barr virus', 'Linked to nasopharyngeal carcinoma and some lymphomas.']
+ ],
+ a:1,
+ x:'High-risk HPV infects the transformation zone of the cervix. Precancerous lesions (cervical intraepithelial neoplasia) are found by Pap smears and HPV testing and can be treated before cancer forms. The HPV vaccine prevents infection. Advanced cervical cancer can block the ureters and cause kidney failure.',
+ k:'High-risk HPV (16, 18) causes cervical cancer: E6 inactivates p53 and E7 inactivates Rb. Screening and vaccination prevent it.'
+},
+{
+ id:'rp15', s:'Reproductive', d:'Physiology',
+ q:'A 17-year-old boy is brought to the clinic because he has not gone through puberty. His friends shave and their voices have deepened, but he has no facial or body hair and his voice is high-pitched. He is otherwise healthy and does well in school. He says he has never been able to smell coffee or perfume. He had surgery for a cleft lip as an infant. His maternal uncle had a similar problem. He takes no medications. He plays on his school\'s soccer team and is in 11th grade. His parents are of average height. He has had no headaches, vision changes or head injury. He does not use anabolic steroids, and he has never had mumps. He is 175 cm tall with long arms and legs. There is no facial, armpit or pubic hair. Testes are 3 mL each, and the penis is small. There is no breast enlargement. Visual fields are normal.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["Testosterone","Low"],["LH","Low"],["FSH","Low"],["MRI of the brain","Olfactory bulbs not seen; pituitary normal"]]}
+ ],
+ ask:'Which process failed during his embryonic development?',
+ c:[
+  ['Descent of the testes', 'Cryptorchidism does not cause low LH and FSH or anosmia.'],
+  ['Development of the anterior pituitary from Rathke pouch', 'Would affect several pituitary hormones.'],
+  ['Migration of GnRH neurons from the olfactory placode to the hypothalamus', 'Kallmann syndrome: GnRH neurons start in the nose area and travel with olfactory nerves; when migration fails, the patient lacks both smell and GnRH.'],
+  ['SRY expression', 'Would cause a female appearance.'],
+  ['Seminiferous tubule formation', 'Would cause primary hypogonadism with high LH and FSH.']
+ ],
+ a:2,
+ x:'Low testosterone with low LH and FSH is hypogonadotropic (secondary) hypogonadism. With anosmia, it is Kallmann syndrome, most often from KAL1 (ANOS1) mutations. Treatment is testosterone, or pulsatile GnRH or gonadotropins for fertility.',
+ k:'Kallmann syndrome: failed migration of GnRH neurons with olfactory neurons, causing anosmia and hypogonadotropic hypogonadism (low LH, FSH and sex hormones).'
+},
+{
+ id:'rp16', s:'Reproductive', d:'Physiology',
+ q:'A 29-year-old woman comes to the clinic 3 months after the vaginal delivery of her second child. Her delivery was complicated by a retained placenta and severe bleeding; she lost about 2.5 L of blood and received 6 units of red cells. Since then she has been unable to breastfeed because no milk came in, and her periods have not returned. She feels very tired, cold all the time and lightheaded when standing, and has gained 3 kg. Her pubic and armpit hair is thinning. She is a high school English teacher on maternity leave. She has had no headaches or vision changes. She has had no fever, vaginal discharge or pelvic pain. She has felt down since the birth but enjoys her children. She takes a prenatal vitamin and iron tablets. Temperature is 36.1°C, pulse is 58/min and blood pressure is 96/60 mm Hg, falling to 84/52 mm Hg when she stands. Her skin is pale and dry, and her reflexes relax slowly. She urinates a normal amount.',
+ labs:[['Sodium','131 mEq/L'], ['Potassium','4.2 mEq/L'], ['Glucose','64 mg/dL'], ['Free T4','Low'], ['TSH','Low-normal'], ['8 AM cortisol','2.4 µg/dL'], ['Prolactin','Low']],
+ ask:'Which structure was damaged?',
+ c:[
+  ['Hypothalamus', 'Not typically injured by blood loss.'],
+  ['Posterior pituitary', 'Would cause diabetes insipidus, which is less common here.'],
+  ['Ovaries', 'Would not explain lack of milk and fatigue.'],
+  ['Anterior pituitary', 'Sheehan syndrome: the pituitary enlarges in pregnancy and, with severe blood loss, can infarct. Prolactin, gonadotropins, TSH and ACTH fall.'],
+  ['Adrenal cortex', 'Would not explain failure of lactation.']
+ ],
+ a:3,
+ x:'Failure to lactate is often the first sign. Hypothyroidism explains feeling cold and tired, and loss of ACTH can cause adrenal insufficiency. Replace cortisol before thyroid hormone to avoid adrenal crisis.',
+ k:'Sheehan syndrome: postpartum pituitary infarction after severe bleeding; failure to lactate and amenorrhea are early signs.'
+},
+{
+ id:'rn4', s:'Renal', d:'Physiology',
+ q:'In a renal physiology laboratory, a healthy 24-year-old male volunteer receives a priming dose and then a steady IV infusion of inulin and para-aminohippuric acid (PAH). He drinks water to keep urine flow steady. After 1 hour of equilibration, urine is collected through a catheter over 20 minutes, and blood is drawn at the midpoint of the collection. Neither substance is bound to plasma proteins at these doses.',
+ ex:[
+  {"t":"table","title":"Measurements","head":["Measurement","Value"],"rows":[["Urine flow","2 mL/min"],["Plasma inulin","1 mg/mL"],["Urine inulin","60 mg/mL"],["Plasma PAH","0.02 mg/mL"],["Urine PAH","6 mg/mL"],["Hematocrit","40%"]]}
+ ],
+ ask:'What is the filtration fraction?',
+ c:[
+  ['0.10', 'Would need a renal plasma flow of 1,200 mL/min.'],
+  ['0.40', 'Would need a GFR of 240 mL/min.'],
+  ['0.12', 'Results from using renal blood flow (1,000 mL/min) instead of plasma flow.'],
+  ['0.25', 'Results from dividing by renal blood flow incorrectly.'],
+  ['0.20', 'GFR = (60 × 2)/1 = 120 mL/min. Renal plasma flow = (6 × 2)/0.02 = 600 mL/min. Filtration fraction = 120/600 = 0.20.']
+ ],
+ a:4,
+ x:'Inulin is filtered but neither reabsorbed nor secreted, so its clearance equals GFR. PAH is filtered and secreted so completely that its clearance estimates renal plasma flow. Renal blood flow = RPF/(1 − hematocrit) = 600/0.6 = 1,000 mL/min.',
+ k:'Clearance = (urine concentration × urine flow)/plasma concentration. Inulin clearance is GFR, PAH clearance is renal plasma flow, and filtration fraction = GFR/RPF (normally about 20%).'
+},
+{
+ id:'rn5', s:'Renal', d:'Immunology',
+ q:'An 8-year-old boy is brought to the clinic because his urine has looked like cola for 2 days and his eyes are puffy in the mornings. He has also had a headache. Three weeks ago he had a sore throat with fever that went away without antibiotics. He takes no medications. He is in third grade and his vaccinations are up to date. He has had no diarrhea, abdominal pain or joint pain. He has not been taking ibuprofen. His older brother had a sore throat at the same time and is now well. There is no family history of kidney disease or deafness. Temperature is 37.0°C, pulse is 90/min and blood pressure is 138/90 mm Hg, high for his age. There is swelling around both eyes and mild ankle edema. The throat is normal. There is no rash or joint swelling. He is urinating less than usual.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["Urinalysis","Red cell casts, 2+ protein"],["Serum C3","Low"],["Anti-streptolysin O and anti-DNase B","Raised"],["Creatinine","1.1 mg/dL"]]}
+ ],
+ ask:'Which finding is expected on electron microscopy of a kidney biopsy?',
+ c:[
+  ['Subepithelial immune complex "humps"', 'Poststreptococcal glomerulonephritis: immune complexes deposit on the outer side of the basement membrane and activate complement.'],
+  ['Mesangial IgA deposits', 'IgA nephropathy, with blood in the urine during or within days of an infection.'],
+  ['Linear IgG along the basement membrane', 'Anti-GBM disease, often with lung bleeding.'],
+  ['Effacement of podocyte foot processes only', 'Minimal change disease, a nephrotic syndrome without red cell casts.'],
+  ['Splitting of the basement membrane', 'Alport syndrome, with hearing loss and eye problems.']
+ ],
+ a:0,
+ x:'Nephritic syndrome (blood and red cell casts, hypertension, edema, mild proteinuria) 2–4 weeks after a group A streptococcal throat or skin infection is poststreptococcal glomerulonephritis, a type III hypersensitivity. Light microscopy shows enlarged, hypercellular glomeruli. Most children recover fully.',
+ k:'Poststreptococcal glomerulonephritis: nephritic syndrome weeks after strep infection, low C3, and subepithelial humps on electron microscopy.'
+},
+{
+ id:'rn6', s:'Renal', d:'Pharmacology',
+ q:'A 68-year-old man comes to the clinic for follow-up of high blood pressure that has been hard to control despite amlodipine and hydrochlorothiazide. His pressure was normal until 2 years ago. He has smoked a pack a day for 45 years and has peripheral artery disease with leg pain when walking. He has had two episodes of sudden shortness of breath from fluid in his lungs, despite a normal ejection fraction. Blood pressure is 172/98 mm Hg. A whooshing bruit is heard on both sides of the upper abdomen. Femoral pulses are weak. Two weeks ago lisinopril was added, and his blood pressure is now 148/88 mm Hg. Serum creatinine has risen from 1.1 to 2.0 mg/dL, and potassium from 4.3 to 5.3 mEq/L. Urinalysis shows no blood or protein. Ultrasound shows both kidneys small, the right 8.9 cm and the left 9.2 cm.',
+ ask:'What best explains the rise in creatinine?',
+ c:[
+  ['Allergic interstitial nephritis', 'Would cause fever, rash and eosinophils in the urine.'],
+  ['Loss of angiotensin II constriction of the efferent arterioles', 'With bilateral renal artery stenosis, GFR depends on angiotensin II squeezing the efferent arteriole to keep glomerular pressure up. Blocking it lowers GFR.'],
+  ['Constriction of the afferent arterioles', 'ACE inhibitors do not do this; NSAIDs reduce afferent dilation.'],
+  ['Tubular necrosis from drug toxicity', 'ACE inhibitors are not directly toxic to tubules.'],
+  ['Bladder outlet obstruction', 'Unrelated to the new drug.']
+ ],
+ a:1,
+ x:'Renal artery stenosis (atherosclerotic in older adults, fibromuscular dysplasia in younger women) lowers kidney perfusion and activates renin. ACE inhibitors and ARBs can cause acute kidney injury when both kidneys are affected.',
+ k:'In bilateral renal artery stenosis, ACE inhibitors or ARBs can sharply lower GFR by removing angiotensin II constriction of efferent arterioles.'
+},
+{
+ id:'rn7', s:'Renal', d:'Physiology',
+ q:'A 35-year-old woman comes to the clinic because of left flank pain and blood in her urine from a kidney stone she passed last week, her third stone in 2 years. She has dry eyes and a dry mouth that have made it hard to eat crackers without water, and she has had swelling of the glands in front of her ears. She has also felt weak with muscle cramps. She takes no medications. She works as a librarian. She has had no fever and no joint swelling. She drinks about 2 L of water a day. She has had no diarrhea, and she does not take laxatives or diuretics. Her mother has rheumatoid arthritis. Vital signs are normal. Her eyes are red, with reduced tear production on testing. Strength is 4/5 in her legs. Anti-Ro (SSA) and anti-La (SSB) antibodies are positive. Abdominal x-ray shows small calcifications in both kidneys. Urine pH is 6.5, and remains above 5.5 after a dose of ammonium chloride.',
+ labs:[['Sodium','138 mEq/L'], ['Potassium','2.9 mEq/L'], ['Chloride','114 mEq/L'], ['Bicarbonate','15 mEq/L'], ['Arterial pH','7.30']],
+ ask:'Which nephron segment is defective?',
+ c:[
+  ['Aldosterone action in principal cells', 'Type 4 RTA, with high potassium.'],
+  ['Distal convoluted tubule Na-Cl cotransport', 'Gitelman syndrome, also an alkalosis.'],
+  ['α-intercalated cells of the collecting duct secreting H+', 'Type 1 (distal) RTA: the kidney cannot acidify urine, so urine pH stays above 5.5, potassium is wasted and calcium phosphate stones form.'],
+  ['Proximal tubule bicarbonate reabsorption', 'Type 2 RTA: urine can still be acidified below 5.5 once serum bicarbonate falls.'],
+  ['Thick ascending limb Na-K-2Cl cotransport', 'Bartter syndrome, which causes metabolic alkalosis.']
+ ],
+ a:2,
+ x:'The anion gap is 138 − (114 + 15) = 9: a normal anion gap (hyperchloremic) acidosis. Distal RTA is linked to autoimmune diseases such as Sjögren and lupus, amphotericin B and obstructive uropathy. Alkaline urine and high urine calcium favor calcium phosphate stones.',
+ k:'Type 1 (distal) RTA: normal anion gap acidosis, urine pH above 5.5, hypokalemia and calcium phosphate stones. Associated with Sjögren syndrome and amphotericin B.'
+},
+{
+ id:'rn8', s:'Renal', d:'Genetics',
+ q:'A 38-year-old man comes to the clinic because of dull pain in both flanks for several months and an episode of red urine last week after playing basketball. He has had headaches. He takes no medications. His mother needed dialysis at age 55, and his maternal uncle died suddenly of a brain hemorrhage at age 46. He works as a high school basketball coach. He has had no fever, rash or recent sore throat. He has had no hearing or vision problems. He takes ibuprofen occasionally for headaches. He drinks two beers on weekends and does not smoke. Blood pressure is 158/96 mm Hg. Both flanks are full and lumpy, and both kidneys are easily felt. A soft midsystolic click is heard at the apex. The liver edge is palpable. Urinalysis shows red cells and 1+ protein. Serum creatinine is 1.5 mg/dL. Ultrasound shows enlarged kidneys, each with many cysts of various sizes.',
+ ask:'Which other finding is most likely in this patient?',
+ c:[
+  ['Angiomyolipomas with seizures', 'Tuberous sclerosis.'],
+  ['Hearing loss', 'Alport syndrome.'],
+  ['Pancreatic insufficiency', 'Cystic fibrosis.'],
+  ['Liver cysts', 'Autosomal dominant polycystic kidney disease (PKD1 or PKD2) often causes liver cysts. Other associations are berry aneurysms and mitral valve prolapse.'],
+  ['Retinal hemangioblastomas', 'Von Hippel-Lindau disease.']
+ ],
+ a:3,
+ x:'Enlarged kidneys with many cysts, hypertension (from renin), blood in the urine and a family history of kidney failure and brain hemorrhage point to ADPKD. Polycystin defects alter ciliary signaling. Tolvaptan slows cyst growth.',
+ k:'ADPKD: bilateral enlarged cystic kidneys, hypertension, liver cysts, berry aneurysms and mitral valve prolapse.'
+},
+{
+ id:'en3', s:'Endocrine', d:'Physiology',
+ q:'A 44-year-old woman comes to the clinic because her blood pressure remains high despite taking lisinopril, amlodipine and chlorthalidone at full doses; she says she takes them every day. She has had muscle weakness, cramps in her legs and frequent urination at night for several months. She does not use licorice, decongestants or NSAIDs. Her pressure was first found to be high at age 36. She works as an office manager. She has had no headaches, palpitations or sweating episodes. She has gained no weight and has no easy bruising. She drinks one cup of coffee daily, and she does not drink alcohol. Her mother had high blood pressure starting at age 60. Blood pressure is 168/102 mm Hg in both arms, and pulse is 76/min. There is no edema, abdominal bruit, moon face or stretch marks. ECG shows U waves. Her chlorthalidone was stopped and replaced with another drug 4 weeks before the tests below were drawn. CT shows a 1.5-cm nodule in the left adrenal gland.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Result","Reference"],"rows":[["Potassium","2.8 mEq/L","3.5–5.0"],["Bicarbonate","31 mEq/L","22–28"],["Sodium","143 mEq/L","136–146"],["Plasma aldosterone","34 ng/dL","under 15"],["Plasma renin activity","Suppressed",""]]}
+ ],
+ ask:'Which finding is expected?',
+ c:[
+  ['Marked peripheral edema', 'Escape from sodium retention (aldosterone escape) prevents edema.'],
+  ['Low urine potassium', 'Potassium is wasted in the urine.'],
+  ['High plasma renin', 'Renin is suppressed in primary disease; high renin suggests renal artery stenosis.'],
+  ['Hyponatremia', 'Sodium is normal or high.'],
+  ['Hypertension that improves with spironolactone', 'Blocking mineralocorticoid receptors corrects the potassium and lowers pressure. Primary hyperaldosteronism (Conn syndrome) is often from an adrenal adenoma or bilateral hyperplasia.']
+ ],
+ a:4,
+ x:'High aldosterone with low renin means the adrenal is making aldosterone on its own. Aldosterone increases ENaC and potassium and hydrogen secretion, causing hypertension, hypokalemia and metabolic alkalosis. An adenoma is removed; bilateral hyperplasia is treated with spironolactone or eplerenone.',
+ k:'Primary hyperaldosteronism: hypertension, hypokalemia, metabolic alkalosis, high aldosterone with suppressed renin, no edema.'
+},
+{
+ id:'en4', s:'Endocrine', d:'Physiology',
+ q:'A 39-year-old woman comes to the clinic because of weight gain of 12 kg over a year, mostly around her abdomen and face, along with easy bruising, weakness climbing stairs and irregular periods. She has had acne and some new facial hair. She feels depressed and sleeps poorly. She takes no medications, including steroid creams, inhalers or injections. She works as a realtor and has two children. She has had no headaches or vision changes. She does not drink alcohol. Her mother has type 2 diabetes. She has had no kidney stones. She has not taken any weight loss products. Blood pressure is 158/96 mm Hg. Her face is round and red, with a fat pad between the shoulder blades and above the collarbones. There are wide, purple stretch marks on the abdomen and thighs, and bruises on her arms. Her arms and legs are thin compared with her trunk, and her hip strength is 4/5. Fasting glucose is 138 mg/dL and potassium is 3.8 mEq/L. Tests are done in steps.',
+ ex:[
+  {"t":"table","title":"Test results","head":["Test","Result"],"rows":[["24-hour urine free cortisol","3 times the upper limit of normal"],["Plasma ACTH","High"],["Low-dose dexamethasone suppression","Cortisol not suppressed"],["High-dose dexamethasone suppression","Cortisol suppressed by more than 50%"]]}
+ ],
+ ask:'What is the most likely source of excess cortisol?',
+ c:[
+  ['Pituitary corticotroph adenoma', 'Cushing disease. ACTH is high and still partly responds to negative feedback, so high-dose dexamethasone suppresses it.'],
+  ['Adrenal carcinoma', 'ACTH would be low; often with androgen excess.'],
+  ['Exogenous glucocorticoid use', 'ACTH would be low, and she takes no medications.'],
+  ['Small cell lung cancer making ACTH', 'Ectopic ACTH is high but does not suppress with high-dose dexamethasone.'],
+  ['Adrenal adenoma', 'ACTH would be low.']
+ ],
+ a:0,
+ x:'Confirm hypercortisolism (urine cortisol, late-night salivary cortisol or low-dose dexamethasone test), then check ACTH. High ACTH means a pituitary or ectopic source; the high-dose test or pituitary MRI and petrosal sinus sampling separates them.',
+ k:'Cushing disease (pituitary ACTH adenoma): high ACTH that suppresses with high-dose dexamethasone. Ectopic ACTH does not suppress; adrenal sources have low ACTH.'
+},
+{
+ id:'en5', s:'Endocrine', d:'Pathology',
+ q:'A 41-year-old woman comes to the clinic because of episodes of pounding headache, heavy sweating, a racing heartbeat and anxiety that come on suddenly several times a week and last 15–30 minutes. She has lost 4 kg and has had tremors. She works as a nurse manager. She has had no chest pain with exercise. She does not drink coffee, and she has not used cocaine or amphetamines. Her sister had a parathyroid operation. She has had no diarrhea or flushing. Between episodes her blood pressure is about 150/94 mm Hg. During one episode in the clinic it is 220/124 mm Hg and her pulse is 132/min; she is pale and sweating. She takes no medications and does not use stimulants. Her father had a "thyroid cancer" and kidney stones. Fasting glucose is 128 mg/dL. Plasma free metanephrines are 6 times the upper limit of normal. CT shows a 4-cm mass in the right adrenal gland. Surgery is planned.',
+ ask:'Before surgery, which drug should be started first?',
+ c:[
+  ['Hydrochlorothiazide', 'Does not address catecholamine excess.'],
+  ['Phenoxybenzamine', 'An irreversible α-blocker given 1–2 weeks before surgery to control blood pressure; β-blockers are added afterward if needed.'],
+  ['Spironolactone', 'For aldosterone excess.'],
+  ['Octreotide', 'For carcinoid and acromegaly.'],
+  ['Propranolol', 'Starting a β-blocker first leaves α1 receptors unopposed, which can cause severe hypertension.']
+ ],
+ a:1,
+ x:'Pheochromocytoma is a catecholamine-secreting tumor of adrenal medulla chromaffin cells. It is linked to MEN 2A and 2B, von Hippel-Lindau disease and neurofibromatosis type 1. Histology shows nests of cells (zellballen) staining for chromogranin.',
+ k:'Pheochromocytoma: episodic headache, sweating, palpitations and hypertension with high metanephrines. Give an α-blocker (phenoxybenzamine) before any β-blocker.'
+},
+{
+ id:'en6', s:'Endocrine', d:'Genetics',
+ q:'A 34-year-old man comes to the clinic because of a hard lump in his neck that he noticed while shaving. He has had watery diarrhea several times a day for 6 months and occasional flushing. He has had episodes of headaches with sweating and palpitations. His father had a thyroid cancer removed at 40 and then had an adrenal tumor; his paternal aunt had a high calcium level that needed parathyroid surgery. He takes no medications. Blood pressure is 152/96 mm Hg. There is a 2.5-cm hard, nontender nodule in the right lobe of the thyroid and a firm lymph node beside it. Serum calcitonin and CEA are very high. Fine-needle aspiration shows spindle-shaped and polygonal cells in a pink, amorphous background that stains with Congo red, and the cells stain for calcitonin.',
+ ask:'Which gene is most likely mutated?',
+ c:[
+  ['VHL', 'Von Hippel-Lindau: hemangioblastomas, renal cell carcinoma, pheochromocytoma.'],
+  ['BRAF', 'Papillary thyroid carcinoma.'],
+  ['RET', 'MEN 2: medullary thyroid carcinoma, pheochromocytoma, and either hyperparathyroidism (2A) or mucosal neuromas with a marfanoid build (2B). Family members are tested, and carriers have the thyroid removed early.'],
+  ['MEN1 (menin)', 'MEN 1: parathyroid, pituitary and pancreatic tumors.'],
+  ['APC', 'Familial adenomatous polyposis.']
+ ],
+ a:2,
+ x:'Medullary thyroid carcinoma arises from parafollicular C cells, which make calcitonin. Its stroma contains amyloid made from calcitonin. RET is a receptor tyrosine kinase proto-oncogene.',
+ k:'Medullary thyroid carcinoma: C cells, calcitonin, amyloid stroma. With pheochromocytoma it suggests MEN 2 from a RET mutation.'
+},
+{
+ id:'en7', s:'Endocrine', d:'Physiology',
+ q:'Researchers studying risk for diabetes enroll three adults who have fasted overnight. Each drinks a solution containing 75 g of glucose, and plasma glucose is measured every 30 minutes for 2 hours; fasting insulin and C-peptide are also measured. Subject 1 is a 30-year-old woman with a normal BMI. Subject 2 is a 52-year-old man with a BMI of 34 and darkened skin folds on his neck. Subject 3 is a 24-year-old woman with a normal BMI who has lost 6 kg over 2 months and has been very thirsty; her sister has Hashimoto thyroiditis and she has positive antibodies against glutamic acid decarboxylase.',
+ ex:[
+  {"t":"line","title":"Plasma glucose after a 75-g oral glucose load","x":{"label":"Minutes after glucose","min":0,"max":120,"step":30},"y":{"label":"Plasma glucose (mg/dL)","min":50,"max":350,"step":50},"series":[{"name":"Subject 1","pts":[[0,85],[30,140],[60,125],[90,105],[120,95]],"dots":true},{"name":"Subject 2","dash":true,"pts":[[0,112],[30,190],[60,205],[90,185],[120,168]],"dots":true},{"name":"Subject 3","pts":[[0,160],[30,250],[60,300],[90,295],[120,280]],"dots":true}]},
+  {"t":"table","title":"Fasting insulin","head":["Subject","Fasting insulin"],"rows":[["1","Normal"],["2","High"],["3","Undetectable; C-peptide undetectable"]]}
+ ],
+ ask:'Which statement about subject 3 is most accurate?',
+ c:[
+  ['She is injecting insulin', 'Would give high insulin with low C-peptide.'],
+  ['She has insulin resistance with compensatory high insulin', 'That describes subject 2, who has prediabetes (impaired fasting glucose and impaired glucose tolerance).'],
+  ['Her results are normal', 'Fasting glucose of 126 mg/dL or more, or 200 or more at 2 hours, is diabetes.'],
+  ['She has an absolute lack of insulin from loss of β cells', 'No insulin or C-peptide with high glucose means β cells are gone, as in type 1 diabetes. She is at risk of ketoacidosis.'],
+  ['She has an insulinoma', 'Would cause low glucose with high insulin and C-peptide.']
+ ],
+ a:3,
+ x:'Subject 1 is normal. Subject 2 has a fasting glucose of 100–125 and a 2-hour value of 140–199: prediabetes with insulin resistance. Subject 3 meets diabetes criteria with no insulin or C-peptide, so the cause is β-cell destruction.',
+ k:'Diabetes: fasting glucose 126 mg/dL or more, or 2-hour OGTT 200 or more. Absent C-peptide shows no endogenous insulin (type 1); C-peptide also separates injected insulin from insulinoma.'
+},
+{
+ id:'en8', s:'Endocrine', d:'Pathology',
+ q:'A 36-year-old woman comes to the clinic because of 4 months of fatigue, weight loss of 6 kg, poor appetite, nausea and dizziness when she stands up. She craves salty chips. Her friends say she looks tanned, though she has not been in the sun. Her periods have become irregular. She has hypothyroidism from Hashimoto thyroiditis and takes levothyroxine. She has no history of tuberculosis and does not take steroids. She works as a high school counselor. She has had no fever, cough or night sweats, and she has not traveled. She has had no headaches or vision changes. She does not smoke or drink alcohol. Her sister has type 1 diabetes. Temperature is 36.8°C, pulse is 104/min and blood pressure is 88/56 mm Hg, falling to 76/48 mm Hg when she stands. Her skin is darker, especially in the creases of her palms, over the knuckles, in a recent scar and on her gums. There are white patches of vitiligo on her hands. Armpit and pubic hair is sparse.',
+ labs:[['Sodium','128 mEq/L'], ['Potassium','5.9 mEq/L'], ['Glucose','62 mg/dL'], ['8 AM cortisol','2 µg/dL'], ['ACTH','Very high']],
+ ask:'What is the most common cause of this condition in high-income countries?',
+ c:[
+  ['Stopping long-term steroids', 'Also lowers ACTH.'],
+  ['Tuberculosis of the adrenals', 'The most common cause worldwide.'],
+  ['Pituitary tumor', 'Secondary insufficiency: ACTH would be low and there would be no darkening or high potassium.'],
+  ['Meningococcal bleeding into the adrenals', 'Waterhouse-Friderichsen syndrome, sudden and severe.'],
+  ['Autoimmune destruction of the adrenal cortex', 'Primary adrenal insufficiency (Addison disease). Loss of cortisol and aldosterone causes low sodium, high potassium and low pressure; high ACTH (from POMC, which also makes MSH) darkens skin.']
+ ],
+ a:4,
+ x:'High potassium and skin darkening separate primary from secondary adrenal insufficiency. Treat with hydrocortisone and fludrocortisone, and increase the dose during illness.',
+ k:'Addison disease: autoimmune adrenal destruction, low cortisol and aldosterone, high ACTH with hyperpigmentation, low sodium and high potassium.'
+},
+{
+ id:'en9', s:'Endocrine', d:'Physiology',
+ q:'A 52-year-old woman comes to the clinic after passing a kidney stone last month, her second in 3 years. Over the past year she has also felt down and tired, had trouble concentrating, been constipated and been thirsty and urinating often. She has had aching in her bones. She takes no vitamin D, calcium supplements, lithium or thiazide diuretics. Her family has no history of high calcium. She works as a middle school principal and walks for exercise. Her periods stopped at age 50. She drinks two cups of coffee a day and does not smoke. She has had no fever, weight loss or cough. She has had no fractures. Her mother had osteoporosis and a hip fracture at age 80. She has never had neck surgery or radiation to the neck. Vital signs are normal. Examination is normal; no neck mass is felt. A bone density scan shows osteoporosis, worst at the forearm.',
+ labs:[['Calcium','11.8 mg/dL'], ['Phosphorus','2.2 mg/dL'], ['PTH','118 pg/mL'], ['24-hour urine calcium','High']],
+ ask:'Which cause is most likely?',
+ c:[
+  ['Parathyroid adenoma', 'Primary hyperparathyroidism, most often a single adenoma. High PTH raises calcium and lowers phosphate (less reabsorbed in the proximal tubule).'],
+  ['Vitamin D toxicity', 'Would suppress PTH and raise phosphate.'],
+  ['Chronic kidney disease', 'Causes secondary hyperparathyroidism with low or normal calcium and high phosphate.'],
+  ['Breast cancer metastases', 'Would suppress PTH.'],
+  ['Familial hypocalciuric hypercalcemia', 'Urine calcium would be low.']
+ ],
+ a:0,
+ x:'Symptoms of hypercalcemia: stones, bones, abdominal groans and psychiatric moans. Bone can show osteitis fibrosa cystica. Treat with surgery when symptoms or complications are present.',
+ k:'Primary hyperparathyroidism: high calcium, low phosphate, high (not suppressed) PTH, high urine calcium; usually a single adenoma.'
+},
+{
+ id:'hm4', s:'Heme & onc', d:'Pathology',
+ q:'Two women come to the same clinic on the same day because of fatigue and shortness of breath with exertion. Patient 1 is a 34-year-old woman with very heavy menstrual periods from uterine fibroids for 2 years; she craves ice and has brittle, spoon-shaped nails. Patient 2 is a 46-year-old woman with rheumatoid arthritis that has been poorly controlled for 3 years; she has swollen, tender hand joints and morning stiffness, and her periods stopped 2 years ago. Neither has blood in her stool or takes NSAIDs regularly. Patient 1 works as a nurse and eats meat several times a week; she has had no weight loss. Patient 2 works as a bookkeeper; she takes hydroxychloroquine and prednisone 5 mg daily, and she has lost 2 kg over 6 months. Neither woman has kidney disease, and neither drinks alcohol heavily. Both have normal-colored stools. Both have pale conjunctivae. Their blood results are shown.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Patient 1","Patient 2"],"rows":[["Hemoglobin (g/dL)","9.1","9.4"],["MCV (fL)","71","78"],["Serum iron","Low","Low"],["Total iron-binding capacity","High","Low"],["Ferritin","Low","High"],["Clinical setting","Heavy periods","Rheumatoid arthritis"]]}
+ ],
+ ask:'What mainly causes the anemia in patient 2?',
+ c:[
+  ['Vitamin B12 deficiency', 'Causes macrocytic anemia.'],
+  ['Hepcidin blocking iron release from macrophages and gut absorption', 'Anemia of chronic disease: IL-6 raises hepcidin, which degrades ferroportin and traps iron in storage (high ferritin).'],
+  ['Blood loss', 'Patient 1 fits iron deficiency from blood loss.'],
+  ['Lead inhibiting heme synthesis', 'Causes basophilic stippling and ringed sideroblasts.'],
+  ['Defective globin chain synthesis', 'Thalassemia: iron studies are normal or iron is high.']
+ ],
+ a:1,
+ x:'Iron deficiency: low iron, high TIBC (more transferrin), low ferritin. Anemia of chronic disease: low iron, low or normal TIBC, high ferritin (an acute-phase reactant). Iron is present but locked away.',
+ k:'Anemia of chronic disease: inflammation raises hepcidin, which blocks ferroportin; iron and TIBC are low and ferritin is high.'
+},
+{
+ id:'hm5', s:'Heme & onc', d:'Pathology',
+ q:'A 60-year-old woman comes to the clinic because of 6 months of tingling and numbness in her feet that has spread to her fingers, along with unsteadiness that is worst in the dark and when she closes her eyes in the shower. She also feels tired and short of breath on stairs, and her tongue is sore. She has hypothyroidism and patches of vitiligo. She eats meat and does not drink alcohol. She takes levothyroxine and no acid-reducing drugs. Pulse is 98/min. Her conjunctivae are pale and her sclerae slightly yellow. The tongue is smooth, red and shiny. Vibration and position sense are reduced in both feet. The Romberg test is positive. Knee reflexes are brisk, ankle reflexes are absent, and both toes point up when the soles are stroked.',
+ labs:[['Hemoglobin','8.9 g/dL'], ['MCV','118 fL'], ['Smear','Hypersegmented neutrophils'], ['Methylmalonic acid','High'], ['Homocysteine','High']],
+ ask:'What is the most likely cause?',
+ c:[
+  ['Alcohol-related liver disease', 'Causes macrocytosis without megaloblastic changes or high methylmalonic acid.'],
+  ['Hypothyroidism', 'Mild macrocytosis only.'],
+  ['Antibodies against intrinsic factor or parietal cells', 'Pernicious anemia: autoimmune gastritis destroys parietal cells, so vitamin B12 cannot be absorbed in the ileum.'],
+  ['Methotrexate', 'Blocks folate metabolism.'],
+  ['Low dietary folate', 'Folate deficiency causes megaloblastic anemia but normal methylmalonic acid and no nerve damage.']
+ ],
+ a:2,
+ x:'B12 is a cofactor for methylmalonyl-CoA mutase (raised MMA) and methionine synthase (raised homocysteine). Lack of B12 damages the dorsal columns and corticospinal tracts (subacute combined degeneration). Autoimmune disorders such as vitiligo and thyroiditis often coexist.',
+ k:'Pernicious anemia: B12 deficiency with high MMA and homocysteine, megaloblastic anemia and subacute combined degeneration of the spinal cord.'
+},
+{
+ id:'hm6', s:'Heme & onc', d:'Pharmacology',
+ q:'A 67-year-old man is on day 7 after a total knee replacement. He received IV unfractionated heparin starting on the day of surgery for clot prevention. He had heparin once before, during a heart catheterization 4 years ago. Today his left calf is swollen and painful, and a red, tender skin patch has developed around a heparin injection site. He has no bleeding. He is a retired electrician and was walking without help before surgery. He has had no chest pain or shortness of breath. He has no history of clots, and there is no family history of clots or bleeding. He takes amlodipine for hypertension. He has been walking in the hallway with physical therapy twice a day. Temperature is 37.4°C, pulse is 92/min and blood pressure is 134/78 mm Hg. The left calf is 3 cm larger around than the right. Ultrasound shows a clot in the left popliteal vein. His platelet count was 260,000/mm³ before surgery, 248,000/mm³ on day 2 and 95,000/mm³ today. PT and fibrinogen are normal. He has no signs of infection, and he has received no other new drugs.',
+ ask:'What is the mechanism of this complication?',
+ c:[
+  ['Direct inhibition of platelet production', 'Not how heparin acts.'],
+  ['Dilution from IV fluids', 'Would not cause clotting.'],
+  ['Antibodies against GPIIb/IIIa', 'Seen in immune thrombocytopenia, which causes bleeding.'],
+  ['IgG against heparin-platelet factor 4 complexes activating platelets', 'Heparin-induced thrombocytopenia type 2: antibodies activate platelets, which are then removed, and the activation causes clots.'],
+  ['Consumption of platelets by sepsis', 'No signs of infection.']
+ ],
+ a:3,
+ x:'A platelet fall of more than 50% 5–10 days after starting heparin, with new clots, is HIT. Stop all heparin, including flushes, and give a non-heparin anticoagulant such as argatroban, bivalirudin or fondaparinux.',
+ k:'Heparin-induced thrombocytopenia: antibodies to heparin-PF4 activate platelets, lowering the count 5–10 days in and causing clots. Stop heparin; use argatroban.'
+},
+{
+ id:'hm7', s:'Heme & onc', d:'Physiology',
+ q:'A 7-year-old boy is brought to the emergency department because his right knee became swollen and very painful after he fell from his bicycle onto grass this afternoon. He has had several similar episodes in the same knee and one in his left elbow. As a toddler he had a large bruise on his forehead after a minor bump, and he bled for a long time after a tooth was pulled. He does not have nosebleeds or bleeding gums. He takes no medications. His mother\'s brother has a "bleeding disorder" and walks with a limp. Temperature is 37.1°C, pulse is 110/min and blood pressure is 104/64 mm Hg. The right knee is warm, tense and swollen, held bent, and painful to move. There are a few large bruises on his legs but no petechiae. His coagulation results are shown.',
+ ex:[
+  {"t":"table","title":"Coagulation tests","head":["Test","Result","Reference"],"rows":[["Platelets","250,000/mm³","150,000–400,000"],["Bleeding time","Normal",""],["PT","12 s","11–15"],["PTT","62 s","25–40"],["PTT after mixing with normal plasma","33 s",""]]}
+ ],
+ ask:'Which factor is most likely deficient?',
+ c:[
+  ['Factor XII', 'Prolongs PTT without causing bleeding.'],
+  ['Von Willebrand factor', 'Would prolong the bleeding time and cause mucosal bleeding.'],
+  ['Factor VII', 'Would prolong the PT.'],
+  ['Fibrinogen', 'Would prolong PT, PTT and thrombin time.'],
+  ['Factor VIII', 'Hemophilia A, X-linked recessive: prolonged PTT that corrects with normal plasma, normal PT and platelets, and bleeding into joints and muscles.']
+ ],
+ a:4,
+ x:'Correction on mixing means a missing factor rather than an inhibitor. Hemophilia B (factor IX) looks the same; factor assays separate them. Treat with factor VIII concentrate or emicizumab; desmopressin helps mild cases.',
+ k:'Hemophilia A: X-linked factor VIII deficiency; long PTT that corrects with mixing, normal PT and bleeding time, and joint bleeds.'
+},
+{
+ id:'hm8', s:'Heme & onc', d:'Pathology',
+ q:'A 34-year-old woman is brought to the emergency department by her husband because of 2 days of fever, headache, and episodes of confusion and slurred speech that come and go. This morning she noticed purple spots on her legs. She has had no diarrhea. She takes an oral contraceptive. She had a similar but milder episode 2 years ago that resolved after a hospital treatment. She works as an elementary school teacher. She has had no recent travel, tick bites or sick contacts. She has had no nosebleeds or heavy periods. She does not drink alcohol or use drugs. Her urine has been slightly darker for a day. She has had no seizures. Temperature is 38.3°C, pulse is 108/min and blood pressure is 148/88 mm Hg. She is pale and her sclerae are slightly yellow. There are petechiae on her legs. She is oriented to person only, with mild weakness of the right hand that improves over an hour.',
+ labs:[['Hemoglobin','7.8 g/dL'], ['Platelets','18,000/mm³'], ['Smear','Many schistocytes'], ['LDH','1,450 U/L'], ['Creatinine','1.6 mg/dL'], ['PT and PTT','Normal']],
+ ask:'Which deficiency causes her disorder?',
+ c:[
+  ['ADAMTS13', 'Thrombotic thrombocytopenic purpura: without this protease, very large von Willebrand multimers build up and form platelet clots in small vessels. Usually autoantibodies against ADAMTS13.'],
+  ['Factor V Leiden', 'Causes venous clots.'],
+  ['Glycoprotein Ib', 'Bernard-Soulier syndrome, with large platelets and bleeding.'],
+  ['Protein C', 'Venous clots and warfarin skin necrosis.'],
+  ['Antithrombin', 'Causes venous clots, not hemolysis.']
+ ],
+ a:0,
+ x:'Microangiopathic hemolysis (schistocytes, high LDH) with low platelets and normal clotting times separates TTP from DIC. Fever, neurologic and kidney problems can occur. Treat urgently with plasma exchange, steroids and sometimes caplacizumab; platelet transfusion can worsen it.',
+ k:'TTP: ADAMTS13 deficiency, schistocytes, low platelets, normal PT and PTT, neurologic and kidney findings. Treat with plasma exchange.'
+},
+{
+ id:'hm9', s:'Heme & onc', d:'Pathology',
+ q:'A 29-year-old woman at 37 weeks\' gestation is admitted in labor. Two hours later she develops sudden severe abdominal pain and a rigid, tender uterus, with dark vaginal bleeding. She has used cocaine during the pregnancy. Fetal heart rate drops, and she has an emergency cesarean delivery. During surgery and afterward she bleeds from her IV sites, the incision and her gums, and blood oozes from a urinary catheter. She had little prenatal care. She had a normal blood count at 28 weeks. She has had no fever before labor, and her membranes ruptured 1 hour before the pain began. She has no personal or family history of bleeding problems. She smokes half a pack a day. Temperature is 37.4°C, pulse is 132/min and blood pressure is 84/52 mm Hg. There are bruises and petechiae over her arms and chest. Her coagulation results are shown.',
+ ex:[
+  {"t":"table","title":"Coagulation tests","head":["Test","Result"],"rows":[["Platelets","42,000/mm³"],["PT","24 s (long)"],["PTT","58 s (long)"],["Fibrinogen","Low"],["D-dimer","Very high"],["Smear","Schistocytes"]]}
+ ],
+ ask:'What is the underlying process?',
+ c:[
+  ['Dilution from transfusion', 'Possible, but does not explain the high D-dimer and schistocytes.'],
+  ['Widespread activation of clotting that uses up platelets and factors', 'Disseminated intravascular coagulation: tissue factor from the placenta triggers clotting throughout the body, consuming factors and platelets, while fibrinolysis raises D-dimer.'],
+  ['Vitamin K deficiency', 'Long PT first, normal platelets and D-dimer.'],
+  ['Liver failure', 'Low factors, but D-dimer is usually not this high.'],
+  ['Autoantibodies against ADAMTS13', 'TTP: normal PT and PTT.']
+ ],
+ a:1,
+ x:'DIC is triggered by obstetric complications, sepsis, trauma, cancer and acute promyelocytic leukemia. Treat the cause and replace what is missing (platelets, plasma, cryoprecipitate for fibrinogen).',
+ k:'DIC: low platelets and fibrinogen, long PT and PTT, high D-dimer and schistocytes; triggers include placental abruption, sepsis and APL.'
+},
+{
+ id:'im2', s:'Immunology', d:'Immunology',
+ q:'A 26-year-old woman comes to the clinic because of 3 months of painful, swollen finger joints and wrists, fatigue and low-grade fevers. She has had a red rash across her cheeks and nose that spares the folds beside her nose and worsens in the sun, as well as painless sores on the roof of her mouth. Over 2 weeks her ankles have become swollen and her urine foamy. She takes no medications. Her family is from Jamaica. Temperature is 37.9°C, pulse is 94/min and blood pressure is 152/96 mm Hg. There is a red rash over the cheeks and bridge of the nose, ulcers on the hard palate, and tender swelling of several finger joints and both wrists without deformity. There is a soft friction rub at the left sternal border and pitting edema of both ankles. Urine shows 3+ protein and red cell casts.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["ANA","Positive, 1:1,280"],["Anti-double-stranded DNA","Positive"],["C3 and C4","Low"],["Platelets","92,000/mm³"]]}
+ ],
+ ask:'What causes her kidney disease?',
+ c:[
+  ['IgA deposits in the mesangium', 'IgA nephropathy.'],
+  ['Amyloid deposits', 'Would cause nephrotic syndrome without red cell casts.'],
+  ['Immune complexes deposited in glomeruli', 'Lupus nephritis: complexes of DNA and antibody deposit and activate complement (type III hypersensitivity), lowering C3 and C4.'],
+  ['T cells attacking tubular cells', 'Acute interstitial nephritis.'],
+  ['Antibodies to glomerular basement membrane collagen', 'Goodpasture syndrome.']
+ ],
+ a:2,
+ x:'Systemic lupus erythematosus affects mostly young women. Anti-dsDNA titers track kidney disease activity and are specific; anti-Smith is the most specific antibody. Diffuse proliferative glomerulonephritis is the most common serious form.',
+ k:'SLE kidney disease is a type III hypersensitivity: immune complexes in glomeruli with low complement and anti-dsDNA antibodies.'
+},
+{
+ id:'im3', s:'Immunology', d:'Immunology',
+ q:'A 2-day-old girl in the newborn nursery has twitching of her arms and face followed by a 30-second seizure. She was born at term after an uncomplicated pregnancy. Her mother is 28, healthy, and took prenatal vitamins only. The parents are not related, and there is no family history of heart disease or seizures. The infant has fed poorly and tired quickly with each feeding. Her blood glucose is 72 mg/dL, and she has no fever. On examination she has widely spaced eyes, small low-set ears, a small jaw, a short groove above her lip, and an opening in the roof of her mouth. A loud harsh murmur is heard, and she becomes blue when crying. Echocardiography shows a single great artery leaving both ventricles. Serum calcium is 6.4 mg/dL, phosphorus is high, and PTH is undetectable. A chest x-ray shows no thymic shadow. Fluorescence in situ hybridization shows a small deletion on chromosome 22.',
+ ask:'Which infections is she most at risk of?',
+ c:[
+  ['None; immunity is normal', 'Missing thymus means T-cell deficiency.'],
+  ['Encapsulated bacteria from lack of antibodies only', 'X-linked agammaglobulinemia, which starts after 6 months.'],
+  ['Catalase-positive organisms from defective phagocyte killing', 'Chronic granulomatous disease.'],
+  ['Viral and fungal infections from lack of T cells', 'DiGeorge syndrome: the third and fourth pharyngeal pouches fail to develop, so the thymus and parathyroids are missing. Low T cells allow viral, fungal and Pneumocystis infections.'],
+  ['Neisseria from complement deficiency', 'Terminal complement (C5–C9) deficiency.']
+ ],
+ a:3,
+ x:'22q11.2 deletion syndrome: cardiac defects (truncus arteriosus, tetralogy of Fallot), abnormal face, thymic absence, cleft palate and low calcium from missing parathyroids. Severity of the immune defect varies.',
+ k:'DiGeorge (22q11.2 deletion): failed third and fourth pharyngeal pouches; no thymus (T-cell deficiency) and no parathyroids (hypocalcemia), plus heart defects.'
+},
+{
+ id:'im4', s:'Immunology', d:'Immunology',
+ q:'A 9-month-old boy is brought to the clinic because he has had three middle ear infections and a pneumonia since he was 6 months old. The pneumonia was caused by Streptococcus pneumoniae and needed hospital care. Last month he had giardia diarrhea. He was well for the first 6 months of life. He has received all routine vaccines except rotavirus. His mother\'s brother died of repeated infections as a child. He attends day care 5 days a week. He was born at term after an uncomplicated pregnancy and breastfed until 6 months. He has had no eczema, bloody stools or unusual bleeding. He has no problems with viral infections such as chickenpox. His 4-year-old sister is healthy. He is at the 10th percentile for weight. His tonsils are barely visible, and no lymph nodes can be felt in the neck, armpits or groin. Both eardrums are red and bulging. His laboratory results are shown.',
+ ex:[
+  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["IgG, IgA, IgM","All very low"],["CD19+ B cells","Almost absent"],["CD3+ T cells","Normal"]]}
+ ],
+ ask:'Which gene is most likely mutated?',
+ c:[
+  ['CD40 ligand', 'Hyper-IgM syndrome: high IgM, low others, with Pneumocystis risk.'],
+  ['WAS', 'Wiskott-Aldrich: eczema and low platelets.'],
+  ['Adenosine deaminase', 'Severe combined immunodeficiency: T cells also absent.'],
+  ['NADPH oxidase', 'Chronic granulomatous disease.'],
+  ['BTK (Bruton tyrosine kinase)', 'X-linked agammaglobulinemia: B cells fail to mature past the pre-B stage. Infections begin after maternal IgG fades at about 6 months.']
+ ],
+ a:4,
+ x:'Absent B cells, lymphoid tissue and all antibody classes in a boy, with an affected maternal uncle, point to X-linked agammaglobulinemia. Treat with regular IV immunoglobulin. Avoid live vaccines.',
+ k:'Bruton (X-linked) agammaglobulinemia: BTK mutation, absent B cells and all immunoglobulins, infections with encapsulated bacteria after 6 months.'
+},
+{
+ id:'im5', s:'Immunology', d:'Pharmacology',
+ q:'A 19-year-old man is brought to the emergency department by friends 15 minutes after he ate a cookie at a party that, unknown to him, contained peanuts. He has a known peanut allergy but did not bring his epinephrine autoinjector. Within 10 minutes he developed itchy hives, swelling of his lips and tongue, a hoarse voice, chest tightness and lightheadedness. He has asthma treated with inhaled fluticasone. He is a college sophomore studying biology. He had a similar but milder reaction at age 8. He has not had a recent illness. He takes no β-blockers or other medications besides his inhaler. He drank two beers at the party. He has no other known food or drug allergies. Temperature is 37.0°C, pulse is 132/min, respirations are 28/min, blood pressure is 74/40 mm Hg and oxygen saturation is 89% on room air. He is anxious and flushed with raised hives over his trunk. His lips and tongue are swollen, and there is inspiratory stridor and diffuse expiratory wheezing.',
+ ask:'Which drug should be given first, and how does it help?',
+ c:[
+  ['Intramuscular epinephrine, which constricts blood vessels and opens the airways', 'α1 effects raise blood pressure and reduce swelling; β2 effects relax bronchial smooth muscle and stabilize mast cells.'],
+  ['Oral diphenhydramine', 'Treats itching and hives but not shock or airway narrowing.'],
+  ['IV famotidine', 'An H2 blocker that adds little in the emergency.'],
+  ['Inhaled albuterol', 'Helps wheezing only.'],
+  ['IV methylprednisolone', 'Acts over hours.']
+ ],
+ a:0,
+ x:'Anaphylaxis is a type I hypersensitivity: allergen cross-links IgE on mast cells and basophils, releasing histamine, tryptase and leukotrienes. Serum tryptase may be raised. Patients should carry an epinephrine autoinjector.',
+ k:'Anaphylaxis: IgE-mediated mast cell release. Give IM epinephrine first.'
+},
+{
+ id:'im6', s:'Immunology', d:'Immunology',
+ q:'A 45-year-old man with kidney failure from IgA nephropathy receives a kidney transplant from a deceased donor. He had two blood transfusions and a failed first kidney transplant 8 years ago. He has been receiving hemodialysis three times a week for 6 years, and his dialysis access works well. He has hypertension treated with amlodipine. He has no history of diabetes or heart disease. He is blood type A, and the donor is blood type A. Because the organ became available urgently, the final crossmatch result was not yet available when surgery began. He received induction with antithymocyte globulin, tacrolimus and steroids. Within 10 minutes of the vascular clamps being removed, the transplanted kidney, initially pink and firm, turns blue, mottled and soft, and produces no urine. A biopsy taken in the operating room shows clots in small arteries and glomerular capillaries with neutrophils lining the vessel walls.',
+ ask:'What caused this rejection?',
+ c:[
+  ['Recipient CD8 T cells recognizing donor MHC class I', 'Acute cellular rejection, over weeks.'],
+  ['Preformed antibodies in the recipient against donor antigens', 'Hyperacute rejection: antibodies to ABO or HLA antigens bind endothelium, activate complement and cause clotting in the graft within minutes.'],
+  ['Calcineurin inhibitor toxicity', 'Damages kidneys over time.'],
+  ['Slow intimal thickening of graft arteries', 'Chronic rejection, over months to years.'],
+  ['Donor T cells attacking recipient tissues', 'Graft-versus-host disease, mainly after bone marrow transplants.']
+ ],
+ a:1,
+ x:'Hyperacute rejection is a type II hypersensitivity and is prevented by crossmatching. The graft must be removed.',
+ k:'Hyperacute rejection: preformed recipient antibodies (ABO or HLA) cause graft thrombosis within minutes; prevented by crossmatch.'
+},
+{
+ id:'im7', s:'Immunology', d:'Immunology',
+ q:'A 3-year-old boy is brought to the clinic for evaluation of repeated infections. At age 1 he had a skin abscess on his neck that grew Staphylococcus aureus; at 2 he had a liver abscess, also S. aureus; and this year he had pneumonia from Aspergillus. Each infection needed drainage and long courses of antibiotics. He has had no trouble with common colds or viral infections. His mother\'s brother died of a fungal infection as a child. He attends day care. He was born at term, and his vaccinations are up to date, including the BCG vaccine given in his birth country before the family moved. He has had no eczema, bleeding or chronic diarrhea. His older sister is healthy. His growth is at the 10th percentile. There are scars from previous abscesses and enlarged lymph nodes in his neck. His neutrophil count is normal, and immunoglobulin levels are normal. A dihydrorhodamine flow cytometry test is performed on him, his mother and a healthy control.',
+ ex:[
+  {"t":"bar","title":"Dihydrorhodamine (DHR) flow cytometry after neutrophil stimulation","cats":["Healthy control","Patient","Patient's mother"],"series":[{"name":"Neutrophils showing oxidative burst (%)","vals":[98,2,52]}],"y":{"label":"Neutrophils with oxidative burst (%)","min":0,"max":100,"step":20}}
+ ],
+ ask:'Which enzyme is defective?',
+ c:[
+  ['Lysosomal trafficking regulator', 'Chédiak-Higashi syndrome: albinism and giant granules.'],
+  ['Adenosine deaminase', 'Severe combined immunodeficiency.'],
+  ['NADPH oxidase', 'Chronic granulomatous disease: neutrophils cannot make superoxide to kill catalase-positive organisms (S. aureus, Aspergillus, Serratia, Burkholderia, Nocardia). The mother\'s half-normal result shows she is an X-linked carrier.'],
+  ['Myeloperoxidase', 'Usually mild, with Candida infections; the DHR test is normal.'],
+  ['LFA-1 integrin (CD18)', 'Leukocyte adhesion deficiency: very high neutrophil counts and delayed cord separation.']
+ ],
+ a:2,
+ x:'Catalase-positive organisms break down their own hydrogen peroxide, so neutrophils that cannot make their own reactive oxygen cannot kill them. The test of choice is the DHR flow cytometry assay (older: nitroblue tetrazolium). Prophylaxis uses TMP-SMX and itraconazole; interferon-γ helps.',
+ k:'Chronic granulomatous disease: NADPH oxidase defect, infections with catalase-positive organisms, abnormal DHR test; often X-linked.'
+},
+{
+ id:'bs3', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A biotechnology company develops a new blood test for pancreatic cancer that measures a panel of circulating proteins. To evaluate it, researchers enroll 1,000 adults aged 50–80 who were referred for a pancreatic mass or for unexplained weight loss and new diabetes. Each person has the blood test and then a biopsy or surgical specimen, which serves as the reference standard. Pathologists reading the biopsies do not know the blood test results. The results are shown.',
+ ex:[
+  {"t":"table","title":"Results","head":["","Cancer on biopsy","No cancer on biopsy"],"rows":[["Test positive","90","45"],["Test negative","10","855"]]}
+ ],
+ ask:'What is the specificity of the test?',
+ c:[
+  ['99%', 'That is the negative predictive value: 855/(855 + 10), about 98.8%.'],
+  ['67%', 'That is the positive predictive value: 90/(90 + 45).'],
+  ['90%', 'That is the sensitivity: 90/(90 + 10).'],
+  ['95%', 'Specificity = true negatives/(true negatives + false positives) = 855/(855 + 45) = 95%.'],
+  ['10%', 'That is the false-negative rate.']
+ ],
+ a:3,
+ x:'Sensitivity is about people with the disease (how many test positive); specificity is about people without it (how many test negative). A highly specific test rules a disease in when positive (SpPIn); a highly sensitive test rules it out when negative (SnNOut).',
+ k:'Specificity = TN/(TN + FP). Sensitivity = TP/(TP + FN). Predictive values depend on prevalence; sensitivity and specificity do not.'
+},
+{
+ id:'bs4', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'Investigators run a double-blind, placebo-controlled randomized trial of a new drug that lowers lipoprotein(a). They enroll 2,000 adults aged 55–75 who have diabetes or a previous heart attack and an LDL already below 100 mg/dL on statins. Participants are randomly assigned 1:1 to monthly injections of the drug or placebo and followed for 5 years. The primary outcome is the first heart attack or stroke. Fewer than 2% of participants are lost to follow-up, and the analysis is by intention to treat.',
+ ex:[
+  {"t":"bar","title":"Heart attack or stroke within 5 years","cats":["Placebo (n = 1,000)","New drug (n = 1,000)"],"series":[{"name":"Events (%)","vals":[10,6]}],"y":{"label":"Patients with an event (%)","min":0,"max":12,"step":2}}
+ ],
+ ask:'How many patients must be treated for 5 years to prevent one event?',
+ c:[
+  ['40', 'That is the relative risk reduction expressed as a percent.'],
+  ['4', 'That is the absolute risk reduction in percentage points, not the NNT.'],
+  ['17', 'Results from dividing by the treated group rate (1/0.06).'],
+  ['10', 'Results from using the control rate alone.'],
+  ['25', 'Absolute risk reduction = 10% − 6% = 4% = 0.04. Number needed to treat = 1/0.04 = 25.']
+ ],
+ a:4,
+ x:'Relative risk = 0.06/0.10 = 0.6, so the relative risk reduction is 40%. Absolute risk reduction is 4 percentage points. Number needed to treat = 1/ARR. A relative reduction can sound large even when the absolute benefit is small.',
+ k:'Number needed to treat = 1/absolute risk reduction. Relative risk reduction = 1 − relative risk.'
+},
+{
+ id:'bs5', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'Epidemiologists want to know whether working with aniline dyes raises the risk of bladder cancer. They identify 200 people with newly diagnosed bladder cancer from hospital records in an industrial region and 400 people without bladder cancer from the same hospitals\' outpatient clinics, matched for age, sex and smoking status. Trained interviewers ask every participant about their jobs over their lifetime and whether they worked with dyes. The results are shown.',
+ ex:[
+  {"t":"table","title":"Exposure to aniline dyes","head":["","Bladder cancer","No bladder cancer"],"rows":[["Exposed","60","40"],["Not exposed","140","360"]]}
+ ],
+ ask:'Which measure of association should be reported, and what is its value?',
+ c:[
+  ['Odds ratio of about 3.9', 'OR = (a × d)/(b × c) = (60 × 360)/(40 × 140) = 21,600/5,600 ≈ 3.9.'],
+  ['Attributable risk of 30%', 'Also needs incidence.'],
+  ['Odds ratio of about 0.26', 'The inverse, from mixing up the cells.'],
+  ['Prevalence ratio of 1.5', 'Not the right measure for this design.'],
+  ['Relative risk of 3.0', 'Relative risk needs incidence, which a case-control study cannot measure.']
+ ],
+ a:0,
+ x:'This is a case-control study: people are chosen by outcome and asked about past exposure. It is efficient for rare diseases but prone to recall bias. The odds ratio approximates the relative risk when the disease is rare.',
+ k:'Case-control studies report odds ratios: OR = ad/bc. Cohort studies and trials report relative risk.'
+},
+{
+ id:'bs6', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A country introduces a low-dose CT screening program for lung cancer in adults who smoke heavily. Ten years later, health officials compare outcomes with the 10 years before the program. Cancers are now found at an average of 2.5 years earlier than before. Five-year survival measured from the date of diagnosis has risen from 15% to 30%. However, the age-adjusted number of lung cancer deaths per 100,000 people in the screened age group has not changed, and smoking rates were stable over both periods.',
+ ask:'Which bias best explains the apparent improvement?',
+ c:[
+  ['Recall bias', 'Applies to questions about past exposures.'],
+  ['Lead-time bias', 'Screening finds the cancer earlier, so survival is measured from an earlier starting point even though death occurs at the same time.'],
+  ['Confounding', 'A third variable linked to both exposure and outcome.'],
+  ['Selection bias', 'Not supported here, since the whole population was compared.'],
+  ['Observer bias', 'Arises when outcome assessors know group assignment.']
+ ],
+ a:1,
+ x:'Survival from diagnosis can rise without anyone living longer. Comparing mortality rates in the whole population, ideally in a randomized trial, avoids lead-time bias. Length-time bias, a related problem, means screening picks up slower-growing tumors.',
+ k:'Lead-time bias: earlier diagnosis lengthens measured survival without delaying death. Use mortality rates to judge screening.'
+},
+{
+ id:'bs7', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A university group runs a randomized trial of a new non-opioid pain drug after knee surgery. They enroll 40 patients (20 per group), based on what they could recruit in 6 months, without a sample size calculation. The average pain score is 1.2 points lower (on a 10-point scale) with the drug than with placebo, but the difference is not statistically significant (p = 0.18). A pharmaceutical company then runs a larger trial of 600 patients with the same design and finds the drug lowers the pain score by 1.1 points (p < 0.001). Experts agree a 1-point difference matters to patients.',
+ ask:'Which best describes the first trial?',
+ c:[
+  ['It proved the drug does not work', 'Failing to reject the null hypothesis is not proof of no effect.'],
+  ['It had too high a specificity', 'Specificity describes tests, not trials.'],
+  ['It probably made a type II error because of low power', 'With a small sample, the study failed to detect a real effect.'],
+  ['Its p-value was too low', 'A p-value of 0.18 is above the usual 0.05 cutoff.'],
+  ['It made a type I error', 'A type I error is finding an effect that is not there.']
+ ],
+ a:2,
+ x:'Power = 1 − β, the chance of detecting a real effect. It rises with sample size, effect size and a higher α. Calculating sample size before a study keeps power at about 80% or more.',
+ k:'Type II error (β): missing a real effect, usually from too small a sample. Power = 1 − β.'
+},
+{
+ id:'bs8', s:'Ethics & communication', d:'Ethics',
+ q:'A 17-year-old girl comes to the clinic alone and asks for a prescription for oral contraceptives. She has had one sexual partner, her boyfriend of 6 months who is 18, and they use condoms most of the time. She says the relationship is consensual and she feels safe. She is a high school junior, plays on the softball team and works part-time at a grocery store. She has a learner\'s permit for driving. She has had no symptoms of sexually transmitted infections and was screened for chlamydia and gonorrhea 4 months ago with negative results. She completed the HPV vaccine series at age 12. She asks that her parents not be told because they would be very upset; her mother is the person who usually brings her to appointments and is listed on her insurance. She has no history of blood clots, migraines with aura or high blood pressure, and she does not smoke. Blood pressure is 112/70 mm Hg. A urine pregnancy test is negative. She lives in a state that follows standard US rules on minors\' consent.',
+ ask:'What should the doctor do?',
+ c:[
+  ['Tell her parents but prescribe the pill', 'Breaks confidentiality without a safety reason.'],
+  ['Refuse because she is a minor', 'Would deny appropriate care.'],
+  ['Refer her to an ethics committee', 'Not necessary for routine care.'],
+  ['Prescribe the contraceptive and keep her visit confidential', 'In most US states, minors can consent to contraception, sexually transmitted infection care and prenatal care without a parent, and their privacy should be protected.'],
+  ['Require a parent\'s consent first', 'Not needed for contraception in most states.']
+ ],
+ a:3,
+ x:'The doctor can encourage her to talk with her parents but should not require it. Confidentiality can be broken when there is a serious risk to the patient or others, such as suspected abuse or a plan for suicide.',
+ k:'Minors can consent to contraception, STI treatment, prenatal care and substance use treatment without parental consent; protect their confidentiality.'
+},
+{
+ id:'ph1', s:'General principles', d:'Pharmacology',
+ q:'In a pharmacology laboratory, a strip of guinea pig ileum is suspended in an oxygenated bath and attached to a force transducer. Increasing concentrations of acetylcholine are added and the contraction is recorded as a percentage of the maximum. The bath is washed, and the experiment is repeated twice more: once after adding a fixed concentration of drug X and once after adding a fixed concentration of drug Y. Each drug is left in the bath for 30 minutes before acetylcholine is added. When the bath is later washed repeatedly, the response to acetylcholine fully returns after drug X but not after drug Y.',
+ ex:[
+  {"t":"line","title":"Contraction of ileum vs acetylcholine concentration","x":{"label":"log [acetylcholine] (M)","min":-9,"max":-3,"step":1},"y":{"label":"Contraction (% of maximum)","min":0,"max":100,"step":20},"series":[{"name":"Acetylcholine alone","pts":[[-9,2],[-8,10],[-7.5,25],[-7,50],[-6.5,75],[-6,90],[-5,99],[-4,100],[-3,100]]},{"name":"With drug X","dash":true,"pts":[[-9,0],[-7,3],[-6,10],[-5.5,25],[-5,50],[-4.5,75],[-4,90],[-3,99]]},{"name":"With drug Y","pts":[[-9,1],[-8,5],[-7.5,12],[-7,25],[-6.5,38],[-6,45],[-5,49],[-4,50],[-3,50]]}]}
+ ],
+ ask:'Which drug could act like drug X?',
+ c:[
+  ['Phenoxybenzamine', 'An irreversible α antagonist; irreversible antagonists lower the maximum response, like drug Y.'],
+  ['A partial agonist', 'Would lower the maximum effect on its own.'],
+  ['Bethanechol', 'A muscarinic agonist.'],
+  ['Pyridostigmine', 'Blocks acetylcholinesterase, which would shift the curve left.'],
+  ['Atropine', 'A competitive (reversible) muscarinic antagonist: the curve shifts right (higher EC50) and enough acetylcholine still reaches the full response.']
+ ],
+ a:4,
+ x:'A competitive antagonist increases EC50 without changing efficacy (Emax). A noncompetitive or irreversible antagonist lowers Emax (drug Y). Potency is shown by EC50; efficacy by the maximum response.',
+ k:'Competitive antagonists shift the dose-response curve right with the same maximum; noncompetitive antagonists lower the maximum.'
+},
+{
+ id:'ph2', s:'General principles', d:'Pharmacology',
+ q:'In a phase 1 study, a healthy 70-kg volunteer receives a single IV bolus of 640 mg of a new antibiotic over 1 minute. Blood is sampled at intervals over 24 hours and plasma drug concentrations are measured. The drug distributes quickly, is not bound to plasma proteins and is eliminated by the kidneys. The concentrations are shown.',
+ ex:[
+  {"t":"line","title":"Plasma drug concentration after an IV dose","x":{"label":"Hours after dose","min":0,"max":24,"step":4},"y":{"label":"Plasma concentration (mg/L)","min":0,"max":40,"step":10},"series":[{"name":"Drug","dots":true,"pts":[[0,32],[2,26.9],[4,22.6],[6,19],[8,16],[12,11.3],[16,8],[20,5.7],[24,4]]}]}
+ ],
+ ask:'What are this drug\'s half-life and volume of distribution?',
+ c:[
+  ['Half-life 8 hours; volume of distribution 20 L', 'Concentration halves from 32 to 16 mg/L in 8 hours. Vd = dose/initial concentration = 640 mg/32 mg/L = 20 L.'],
+  ['Half-life 4 hours; volume of distribution 20 L', 'At 4 hours the level is about 22.6, not 16.'],
+  ['Half-life 12 hours; volume of distribution 20 L', 'At 12 hours it is 11.3, which is less than half.'],
+  ['Half-life 8 hours; volume of distribution 40 L', 'Would need an initial concentration of 16 mg/L.'],
+  ['Half-life 16 hours; volume of distribution 10 L', 'Doesn\'t fit the curve or the calculation.']
+ ],
+ a:0,
+ x:'The curve falls by the same fraction per unit time: first-order elimination. Clearance = 0.693 × Vd/half-life = 0.693 × 20/8 ≈ 1.7 L/h. With repeated dosing, steady state is reached after about 4–5 half-lives (here about 32–40 hours).',
+ k:'Vd = dose/initial plasma concentration. Half-life is the time for the level to halve. Steady state takes about 4–5 half-lives.'
+},
+{
+ id:'bc2', s:'Biochem & genetics', d:'Biochemistry',
+ q:'A biochemist studies a purified enzyme from human liver that converts a substrate S into product. The reaction rate is measured at several substrate concentrations with enzyme concentration held constant. The experiment is repeated with a fixed concentration of a drug that is structurally similar to S. The data are plotted as a double-reciprocal (Lineweaver-Burk) plot.',
+ ex:[
+  {"t":"line","title":"Lineweaver-Burk plot","x":{"label":"1/[S] (1/mM)","min":-2,"max":4,"step":1},"y":{"label":"1/V (min/µmol)","min":0,"max":3,"step":0.5},"series":[{"name":"No inhibitor","pts":[[-2,0],[0,0.5],[4,1.5]]},{"name":"With inhibitor","dash":true,"pts":[[-1,0],[0,0.5],[4,2.5]]}]}
+ ],
+ ask:'Which statement about the inhibitor is correct?',
+ c:[
+  ['It lowers both Km and Vmax', 'Uncompetitive inhibition: parallel lines.'],
+  ['It raises Km without changing Vmax', 'The y-intercept (1/Vmax) is unchanged and the x-intercept (−1/Km) moves toward zero: competitive inhibition. High substrate can overcome it.'],
+  ['It lowers Vmax without changing Km', 'That would raise the y-intercept with the same x-intercept (noncompetitive).'],
+  ['It binds irreversibly to the active site', 'Would lower Vmax.'],
+  ['It acts as an allosteric activator', 'Would lower Km or raise Vmax.']
+ ],
+ a:1,
+ x:'Without inhibitor, −1/Km = −2, so Km = 0.5 mM; with inhibitor −1/Km = −1, so Km = 1 mM. Vmax = 1/0.5 = 2 µmol/min in both. Competitive inhibitors look like the substrate (for example methotrexate and dihydrofolate).',
+ k:'Competitive inhibitors raise Km, leave Vmax unchanged, and their Lineweaver-Burk lines cross at the y-axis.'
+},
+{
+ id:'bc3', s:'Biochem & genetics', d:'Biochemistry',
+ q:'A 2-year-old boy is brought to the clinic because he bites his lips and fingers so badly that he has open sores, and his parents have padded his crib. He also has writhing, twisting movements of his arms and legs and still cannot sit without support. He seemed normal until about 6 months of age. He was born at term after an uncomplicated pregnancy. His newborn screening was normal. He has had no seizures. His vaccinations are up to date, and his hearing test was normal. His parents are healthy and not related, and his older sister is developing normally. His parents have seen orange, sand-like crystals in his diapers. His mother\'s brother had a similar condition. He takes no medications. Vital signs are normal. There are healing wounds on his lower lip and fingertips. Muscle tone is increased with brisk reflexes and slow, writhing movements. Serum uric acid is 11.8 mg/dL, and the urine uric acid-to-creatinine ratio is very high.',
+ ask:'Which enzyme is deficient?',
+ c:[
+  ['Phenylalanine hydroxylase', 'PKU: intellectual disability and musty odor.'],
+  ['Xanthine oxidase', 'Deficiency would lower uric acid.'],
+  ['Hypoxanthine-guanine phosphoribosyltransferase (HGPRT)', 'Lesch-Nyhan syndrome, X-linked recessive: purines cannot be salvaged, so de novo synthesis and uric acid rise, causing gout, self-injury and dystonia.'],
+  ['Ornithine transcarbamylase', 'High ammonia and orotic acid.'],
+  ['Adenosine deaminase', 'Causes severe combined immunodeficiency.']
+ ],
+ a:2,
+ x:'HGPRT converts hypoxanthine and guanine back into nucleotides. Without it, PRPP builds up and drives purine synthesis, and the excess purines become uric acid. Allopurinol lowers uric acid but does not prevent the neurologic disease.',
+ k:'Lesch-Nyhan syndrome: X-linked HGPRT deficiency; hyperuricemia, self-mutilation, dystonia and intellectual disability.'
+},
+{
+ id:'bc4', s:'Biochem & genetics', d:'Genetics',
+ q:'A couple comes to a genetics clinic before planning another pregnancy. Their 3-year-old daughter has phenylketonuria found on newborn screening; she follows a special diet and is developing normally. The mother is 31 years old, works as a pharmacist and takes a prenatal vitamin. The father is 34 and works as an electrician. The mother has had one previous miscarriage at 8 weeks. Both parents are of Irish descent. They have no other children together. Neither parent has the disease, and both have normal phenylalanine levels. They are not related to each other. There is no other family history of metabolic disease. The father has a son from a previous relationship who is healthy. The couple\'s daughter was confirmed to have two disease-causing variants in the phenylalanine hydroxylase gene, one inherited from each parent.',
+ ex:[
+  {"t":"table","title":"Family details","head":["Person","Status"],"rows":[["Mother","Unaffected"],["Father","Unaffected"],["First child (daughter)","Affected with PKU"]]}
+ ],
+ ask:'What is the chance their next child will be affected?',
+ c:[
+  ['1 in 8', 'Not correct for two carriers.'],
+  ['2 in 3', 'The chance that an unaffected sibling is a carrier.'],
+  ['Nearly zero', 'The risk is the same in every pregnancy.'],
+  ['1 in 4', 'Both parents must be carriers of this autosomal recessive disease, so each child has a 25% risk.'],
+  ['1 in 2', 'Autosomal dominant pattern, which does not fit unaffected parents.']
+ ],
+ a:3,
+ x:'PKU is from deficient phenylalanine hydroxylase (or its cofactor tetrahydrobiopterin). Phenylalanine builds up and tyrosine becomes essential. Newborn screening and a low-phenylalanine diet prevent intellectual disability. Avoid aspartame.',
+ k:'Two carrier parents of an autosomal recessive disease: 1 in 4 chance per child of being affected; an unaffected sibling has a 2 in 3 chance of being a carrier.'
+},
+{
+ id:'bc5', s:'Biochem & genetics', d:'Biochemistry',
+ q:'A 25-year-old woman of Ashkenazi Jewish descent comes to the clinic because of fatigue, easy bruising, nosebleeds and episodes of severe bone pain in her thighs for 2 years. She feels full after eating small amounts. She has no neurologic symptoms. Her cousin has a similar condition. She works as a graduate student in chemistry. She has had no fever, night sweats or weight loss. She has had no jaundice. She does not drink alcohol. Her parents are not related, but both families come from the same small region. She had normal development and has normal school performance. Temperature is 36.9°C. She has bruises on her arms and legs. The spleen is very large, reaching the pelvis, and the liver is enlarged. Hemoglobin is 9.8 g/dL, white cells 3,200/mm³ and platelets 54,000/mm³. An x-ray of the femur shows widening of the lower end in a flask shape. Bone marrow biopsy shows large macrophages with cytoplasm that looks like crinkled tissue paper.',
+ ask:'Which substance builds up in her cells?',
+ c:[
+  ['Galactocerebroside', 'Krabbe disease: globoid cells and nerve damage.'],
+  ['GM2 ganglioside', 'Tay-Sachs: cherry-red spot, no organ enlargement.'],
+  ['Dermatan and heparan sulfate', 'Hurler and Hunter syndromes.'],
+  ['Sphingomyelin', 'Niemann-Pick disease: foam cells, a cherry-red spot, infancy onset.'],
+  ['Glucocerebroside', 'Gaucher disease: β-glucocerebrosidase deficiency, the most common lysosomal storage disease. Treated with enzyme replacement.']
+ ],
+ a:4,
+ x:'Gaucher cells are lipid-laden macrophages. Features include hepatosplenomegaly, low blood counts, bone pain, avascular necrosis of the femur and an Erlenmeyer flask deformity of the distal femur.',
+ k:'Gaucher disease: glucocerebrosidase deficiency, hepatosplenomegaly, bone crises, and tissue-paper macrophages.'
+},
+{
+ id:'gi3', s:'Gastrointestinal', d:'Physiology',
+ q:'In a study of digestive physiology, healthy volunteers swallow a tube that collects duodenal fluid, and a gallbladder ultrasound is done. On the control day each volunteer eats a standard high-fat, high-protein meal, and gallbladder emptying and pancreatic secretions are measured over 2 hours. On a second day, the same volunteers receive an oral drug 1 hour before the same meal. The drug blocks a receptor found on gallbladder smooth muscle and pancreatic acinar cells. The results are shown.',
+ ex:[
+  {"t":"bar","title":"Response to a fatty meal (% of control)","cats":["Gallbladder contraction","Pancreatic enzyme output","Pancreatic bicarbonate output"],"series":[{"name":"Control","vals":[100,100,100]},{"name":"With drug","vals":[18,25,92]}],"y":{"label":"Response (% of control)","min":0,"max":120,"step":20}}
+ ],
+ ask:'Which hormone\'s receptor does the drug most likely block?',
+ c:[
+  ['Cholecystokinin', 'Made by I cells in the duodenum in response to fat and protein; contracts the gallbladder and stimulates pancreatic enzymes.'],
+  ['Secretin', 'Mainly drives pancreatic bicarbonate, which barely changed.'],
+  ['Gastrin', 'Stimulates stomach acid.'],
+  ['Motilin', 'Drives fasting gut contractions.'],
+  ['Somatostatin', 'Inhibits secretion broadly; blocking it would increase responses.']
+ ],
+ a:0,
+ x:'CCK also relaxes the sphincter of Oddi and slows gastric emptying. Secretin from S cells responds to acid in the duodenum and stimulates bicarbonate. Glucose-dependent insulinotropic peptide (GIP) from K cells raises insulin.',
+ k:'Cholecystokinin (I cells) responds to fat and protein: contracts the gallbladder and stimulates pancreatic enzymes. Secretin stimulates bicarbonate.'
+},
+{
+ id:'ne5', s:'Neurology', d:'Physiology',
+ q:'In a neurophysiology experiment, a squid giant axon is placed in seawater and impaled with a recording electrode. A brief stimulus is applied at 1 ms, and an action potential is recorded. A toxin isolated from a marine organism is then added to the bath and the stimulus is repeated. Resting membrane potential is unchanged by the toxin. The recordings before and after the toxin are shown.',
+ ex:[
+  {"t":"line","title":"Membrane potential after a stimulus at 1 ms","x":{"label":"Time (ms)","min":0,"max":8,"step":1},"y":{"label":"Membrane potential (mV)","min":-90,"max":40,"step":20},"series":[{"name":"Before toxin","pts":[[0,-70],[1,-70],[1.2,-55],[1.5,30],[1.8,10],[2.3,-60],[2.8,-80],[4,-74],[5,-70],[8,-70]]},{"name":"After toxin","dash":true,"pts":[[0,-70],[1,-70],[1.2,-55],[1.5,30],[2,25],[3,15],[4,5],[5,-10],[6,-35],[7,-55],[8,-65]]}]}
+ ],
+ ask:'Which channel does the toxin most likely block?',
+ c:[
+  ['Ligand-gated chloride channels', 'Would affect inhibitory input, not the action potential shape.'],
+  ['Voltage-gated potassium channels', 'Delayed rectifier K+ channels repolarize the cell. Blocking them (as with tetraethylammonium) prolongs the action potential and removes the after-hyperpolarization.'],
+  ['Voltage-gated sodium channels', 'Blocking them (as with tetrodotoxin) would prevent the upstroke entirely.'],
+  ['Voltage-gated calcium channels', 'Mainly trigger release at terminals.'],
+  ['Na+/K+-ATPase', 'Acts slowly to maintain gradients, not repolarization.']
+ ],
+ a:1,
+ x:'The upstroke is unchanged (sodium channels work), but repolarization is slow and there is no undershoot below resting potential. Potassium efflux through delayed rectifier channels normally causes both.',
+ k:'Sodium influx makes the action potential upstroke; potassium efflux repolarizes and causes the after-hyperpolarization. Potassium channel blockers prolong the action potential.'
+},
+{
+ id:'gi4', s:'Gastrointestinal', d:'Microbiology',
+ q:'A 44-year-old man comes to the clinic because of 2 months of burning pain in his upper abdomen. The pain comes 2–3 hours after meals and wakes him at night around 2 AM, and eating or taking an antacid relieves it. He has gained 2 kg. He has had no vomiting, black stools or trouble swallowing. He grew up in Guatemala and moved to the US 10 years ago. He takes no NSAIDs or aspirin, does not smoke and drinks alcohol rarely. Temperature is 36.8°C, pulse is 76/min and blood pressure is 124/78 mm Hg. There is mild tenderness in the upper abdomen without guarding. Stool is negative for blood. Hemoglobin is normal. Upper endoscopy shows a 1-cm clean-based ulcer in the first part of the duodenum. Biopsies of the stomach antrum show chronic inflammation with curved, rod-shaped organisms on the surface of the mucosa. A breath test after he drinks labeled urea shows labeled carbon dioxide.',
+ ask:'Which enzyme of the organism most directly allows it to survive in the stomach?',
+ c:[
+  ['β-lactamase', 'Breaks down penicillins; not needed to survive acid.'],
+  ['Catalase', 'Many bacteria make it, including H. pylori, but it protects against hydrogen peroxide from immune cells, not stomach acid.'],
+  ['Urease', 'Breaks urea into ammonia and carbon dioxide; the ammonia buffers acid around the bacterium. The same reaction is the basis of the urea breath test and the rapid urease test on biopsies.'],
+  ['IgA protease', 'Used by Neisseria, Haemophilus and Streptococcus pneumoniae to colonize mucosa.'],
+  ['Coagulase', 'A virulence factor of Staphylococcus aureus.']
+ ],
+ a:2,
+ x:'Pain that improves with eating and wakes him at night fits a duodenal ulcer, and the biopsy and breath test show Helicobacter pylori, a curved, flagellated gram-negative rod. It causes most duodenal ulcers by increasing gastrin and acid output. It also raises the risk of gastric adenocarcinoma and MALT lymphoma. Treat with a proton pump inhibitor plus antibiotics (for example bismuth quadruple therapy), then confirm eradication.',
+ k:'H. pylori survives stomach acid using urease, which makes ammonia; urease is the basis of the urea breath test. It causes most duodenal ulcers.'
+},
+{
+ id:'gi5', s:'Gastrointestinal', d:'Pathology',
+ q:'A 24-year-old woman comes to the clinic because of 8 months of crampy pain in her right lower abdomen, diarrhea 4–5 times a day without blood, and a 7-kg weight loss. She has had painful sores in her mouth and a painful opening near her anus that drains pus. She smokes half a pack a day. She takes no medications. Temperature is 37.8°C, pulse is 92/min and blood pressure is 108/68 mm Hg. There are shallow ulcers inside her lower lip. A tender, sausage-shaped mass is felt in the right lower abdomen. There is a draining tract next to the anus. Colonoscopy shows a normal rectum, scattered deep linear ulcers with a cobblestone pattern in the cecum and terminal ileum, and normal mucosa in between. Biopsies show inflammation through the full thickness of the bowel wall and noncaseating granulomas. CT shows thickening of the last 40 cm of the ileum.',
+ ask:'If her disease continues in its current location, which laboratory abnormality is most likely to develop?',
+ c:[
+  ['Positive p-ANCA with a high alkaline phosphatase', 'Suggests primary sclerosing cholangitis, which is much more common with ulcerative colitis.'],
+  ['Low serum iron from duodenal loss', 'Iron is absorbed in the duodenum, which is not affected here.'],
+  ['Low folate as the main deficiency', 'Folate is absorbed mostly in the jejunum.'],
+  ['Low vitamin B12 with high methylmalonic acid', 'The terminal ileum absorbs vitamin B12 bound to intrinsic factor. Inflammation or resection there causes B12 deficiency and megaloblastic anemia.'],
+  ['High serum gastrin', 'Seen with gastrinomas, PPI use or atrophic gastritis.']
+ ],
+ a:3,
+ x:'Skip lesions, cobblestoning, full-thickness inflammation, noncaseating granulomas, fistulas and mouth ulcers make this Crohn disease, which is worsened by smoking. Ileal disease also disrupts bile acid reabsorption, causing fat malabsorption, gallstones and calcium oxalate kidney stones.',
+ k:'Crohn disease of the terminal ileum causes vitamin B12 deficiency and bile acid loss (fat malabsorption, gallstones, oxalate stones).'
+},
+{
+ id:'gi6', s:'Gastrointestinal', d:'Pathology',
+ q:'A 52-year-old man comes to the clinic because of fatigue, joint pain in his hands and loss of sex drive for 2 years. Last year he was diagnosed with diabetes and now takes insulin. He drinks 2 beers a week. He takes no supplements or iron. His brother has "too much iron". Temperature is 36.8°C and blood pressure is 128/80 mm Hg. His skin has a gray-bronze tone even on areas not exposed to the sun. The second and third metacarpophalangeal joints of both hands are bony and tender. The liver edge is firm and palpable 4 cm below the costal margin. Testes are small. ALT is 68 U/L. Serum iron is 230 µg/dL, transferrin saturation is 78% and ferritin is 2,400 ng/mL. Liver biopsy shows heavy iron deposits in hepatocytes and early fibrosis. Genetic testing shows homozygosity for the C282Y mutation of HFE.',
+ ask:'Low levels of which protein best explain why he absorbs too much iron?',
+ c:[
+  ['Ceruloplasmin', 'Low in Wilson disease, a copper disorder.'],
+  ['Transferrin', 'Carries iron in the blood; it is highly saturated, not deficient.'],
+  ['Ferritin', 'The storage form of iron, which is very high here.'],
+  ['Erythropoietin', 'Controls red cell production, not iron absorption directly.'],
+  ['Hepcidin', 'Normally made by the liver when iron stores are full; it degrades ferroportin to limit iron absorption. HFE mutations lower hepcidin, so the gut keeps absorbing iron.']
+ ],
+ a:4,
+ x:'Hereditary hemochromatosis (autosomal recessive HFE C282Y) causes iron overload in the liver (cirrhosis and hepatocellular carcinoma), pancreas (diabetes), skin (bronzing), heart (cardiomyopathy), pituitary (hypogonadism) and joints. Treat with repeated phlebotomy.',
+ k:'Hemochromatosis: HFE mutation lowers hepcidin, increasing ferroportin and iron absorption. Very high transferrin saturation and ferritin; treat with phlebotomy.'
+},
+{
+ id:'ps2', s:'Psychiatry', d:'Pharmacology',
+ q:'A 34-year-old woman is brought to the emergency department because of 6 hours of agitation, sweating, diarrhea and shaking. She has major depressive disorder treated with sertraline for 2 years. After a dental extraction yesterday her dentist prescribed tramadol, and she took the maximum dose. She also takes sumatriptan for migraines and used it this morning. She does not use other drugs. Temperature is 39.4°C, pulse is 126/min, respirations are 22/min and blood pressure is 164/98 mm Hg. She is restless and confused. Her pupils are dilated, her skin is moist and flushed, and bowel sounds are hyperactive. Reflexes are brisk, especially in the legs, with sustained rhythmic jerking of the ankles when they are flexed and spontaneous jerking of the eyes. Muscle tone is increased in the legs more than the arms. Creatine kinase is mildly raised.',
+ ask:'If supportive care and benzodiazepines are not enough, which drug should be given, and how does it work?',
+ c:[
+  ['Cyproheptadine, a serotonin 5-HT2A receptor antagonist', 'Serotonin syndrome is treated by stopping serotonergic drugs, sedation with benzodiazepines, cooling, and cyproheptadine if needed.'],
+  ['Naloxone, an opioid receptor antagonist', 'Reverses opioid sedation; tramadol\'s serotonin effects are not opioid-mediated.'],
+  ['Dantrolene, which blocks calcium release from the sarcoplasmic reticulum', 'Used for malignant hyperthermia; not effective for serotonin syndrome.'],
+  ['Physostigmine, an acetylcholinesterase inhibitor', 'Reverses anticholinergic toxicity, which causes dry skin and absent bowel sounds.'],
+  ['Bromocriptine, a dopamine D2 agonist', 'Used for neuroleptic malignant syndrome; it can worsen serotonin toxicity.']
+ ],
+ a:0,
+ x:'Sertraline plus tramadol (which blocks serotonin reuptake) and a triptan caused serotonin syndrome: altered mental status, autonomic overactivity (fever, sweating, diarrhea, tachycardia) and neuromuscular hyperactivity with clonus, worst in the legs. It develops within hours, unlike neuroleptic malignant syndrome, which develops over days with "lead-pipe" rigidity and slow reflexes.',
+ k:'Serotonin syndrome: clonus, hyperreflexia, hyperthermia, diarrhea and agitation within hours of combining serotonergic drugs. Treat with cyproheptadine (5-HT2A antagonist).'
+},
+{
+ id:'ps3', s:'Psychiatry', d:'Pharmacology',
+ q:'A 22-year-old man is brought to the emergency department by his mother because his neck has been twisted to the left and his eyes have been stuck looking upward for 1 hour. He is frightened and in pain. Two days ago he was admitted for a first episode of psychosis, with 8 months of hearing voices, believing his neighbors were spying on him, and withdrawing from friends. He was started on haloperidol and discharged. He takes no other medications and his urine drug screen is negative. Temperature is 37.0°C, pulse is 104/min and blood pressure is 134/82 mm Hg. His head is turned and tilted to the left with sustained contraction of the right sternocleidomastoid muscle, and both eyes are deviated upward. He is alert and answers questions appropriately. There is no rigidity elsewhere and no fever.',
+ ask:'Which drug is most appropriate now, and what is its mechanism?',
+ c:[
+  ['Valbenazine, a VMAT2 inhibitor', 'Treats tardive dyskinesia, which appears after months to years.'],
+  ['Benztropine, a muscarinic receptor antagonist', 'Acute dystonia follows D2 blockade in the striatum, which leaves acetylcholine relatively unopposed. An anticholinergic (or diphenhydramine) relieves it within minutes.'],
+  ['Increasing the haloperidol dose', 'Would worsen the dystonia.'],
+  ['Dantrolene, a ryanodine receptor blocker', 'For malignant hyperthermia and sometimes neuroleptic malignant syndrome, which would bring fever and generalized rigidity.'],
+  ['Propranolol, a β-adrenergic antagonist', 'Treats akathisia (inner restlessness), which appears days to weeks after starting the drug.']
+ ],
+ a:1,
+ x:'Extrapyramidal effects of high-potency first-generation antipsychotics follow a typical timeline: acute dystonia within hours to days, akathisia and parkinsonism within days to weeks, and tardive dyskinesia after months. Young men are at highest risk of acute dystonia. Switching to a second-generation antipsychotic lowers the risk.',
+ k:'Acute dystonia (torticollis, oculogyric crisis) within days of starting a potent D2 blocker: treat with benztropine or diphenhydramine.'
+},
+{
+ id:'gp3', s:'General principles', d:'Pharmacology',
+ q:'A 34-year-old man comes to the clinic because of 3 days of unsteady walking, double vision and slurred speech. He has had focal seizures with impaired awareness since a motorcycle crash 6 years ago. His seizures were controlled with phenytoin 300 mg a day until 2 months ago, when he had two breakthrough seizures and his dose was raised to 400 mg a day. He has not missed doses, and he takes no other prescription drugs or supplements. He works as a warehouse clerk, drinks two beers on weekends and does not use drugs. He has had no fever, headache or recent illness. Temperature is 36.8°C, pulse is 74/min and blood pressure is 126/78 mm Hg. He has coarse horizontal nystagmus on looking to either side, a wide-based unsteady gait and poor finger-to-nose testing on both sides. His gums are thickened and overgrow his teeth. Strength and sensation are normal. Serum albumin and liver tests are normal. His serum phenytoin concentrations at steady state on each dose are shown.',
+ ex:[
+  {"t":"line","title":"Steady-state serum phenytoin concentration by daily dose","x":{"label":"Daily dose (mg)","min":0,"max":450,"step":50},"y":{"label":"Phenytoin (μg/mL)","min":0,"max":45,"step":5},"series":[{"name":"Patient","dots":true,"pts":[[200,6],[300,13],[400,38]]},{"name":"Upper end of usual range (20 μg/mL)","dash":true,"pts":[[0,20],[450,20]]}]}
+ ],
+ ask:'Which property of this drug best explains the change in his serum concentration?',
+ c:[
+  ['It induces its own metabolism over several weeks', 'Autoinduction (as with carbamazepine) would lower the concentration over time, not raise it out of proportion to the dose.'],
+  ['Displacement from albumin raises the free fraction', 'His albumin is normal and he takes no displacing drugs. Displacement raises the free fraction but does not explain a large rise in total concentration.'],
+  ['Its liver enzymes become saturated, so a fixed amount is removed per hour', 'Correct. Phenytoin follows first-order kinetics at low concentrations but zero-order (saturable) kinetics in the usual dose range. Once the enzymes are saturated, a small dose increase causes a large rise in concentration and toxicity: nystagmus, ataxia and slurred speech.'],
+  ['It is cleared mainly by the kidneys, and clearance falls at high doses', 'Phenytoin is cleared mainly by liver metabolism (CYP2C9 and CYP2C19), and his kidney and liver tests are normal.'],
+  ['Its volume of distribution falls as the dose rises', 'Volume of distribution does not depend on dose here; a smaller volume would also raise all concentrations in proportion, not just at the top dose.']
+ ],
+ a:2,
+ x:'Going from 200 to 300 mg raised the level by about 7 μg/mL, but going from 300 to 400 mg raised it by 25. That disproportionate rise is the signature of saturable (zero-order) elimination. Phenytoin, ethanol and high-dose aspirin are the classic drugs that switch to zero-order kinetics in the usual dose range. Half-life is not constant in zero-order kinetics; it lengthens as concentration rises.',
+ k:'Phenytoin, ethanol and high-dose aspirin follow zero-order kinetics: a constant amount is eliminated per unit time, so small dose increases can cause large rises in concentration.'
+},
+{
+ id:'gp4', s:'General principles', d:'Pharmacology',
+ q:'A pharmacology student studies an isolated strip of guinea pig ileum suspended in an oxygenated organ bath at 37°C. The strip is attached to a force transducer, and increasing concentrations of acetylcholine are added to the bath. The strength of contraction is recorded at each concentration and expressed as a percentage of the largest contraction the tissue can make. The bath is then washed out, the tissue is allowed to recover for 30 minutes, and the experiment is repeated after an unknown drug X is added to the bath at a fixed concentration. A third run is done with a higher fixed concentration of drug X. Between runs, contraction in response to a high concentration of potassium chloride stays the same, showing that the muscle itself is not damaged. The student notes that the effect of drug X disappears completely after the bath is washed several times. Tetrodotoxin, which blocks nerve conduction, does not change the response to acetylcholine. The results are shown.',
+ ex:[
+  {"t":"line","title":"Ileum contraction in response to acetylcholine","x":{"label":"log [acetylcholine] (M)","min":-9,"max":-3,"step":1},"y":{"label":"Contraction (% of maximum)","min":0,"max":100,"step":20},"series":[{"name":"Acetylcholine alone","pts":[[-9,2],[-8,10],[-7.5,30],[-7,55],[-6.5,80],[-6,93],[-5,99],[-4,100]]},{"name":"With drug X (low)","dash":true,"pts":[[-8,2],[-7,10],[-6.5,30],[-6,55],[-5.5,80],[-5,93],[-4,99],[-3,100]]},{"name":"With drug X (high)","dash":true,"pts":[[-7,2],[-6,10],[-5.5,30],[-5,55],[-4.5,80],[-4,93],[-3,99]]}]}
+ ],
+ ask:'Drug X is most likely which of the following?',
+ c:[
+  ['Neostigmine', 'A cholinesterase inhibitor that slows breakdown of acetylcholine. It would shift the curve to the left (more potent), not to the right.'],
+  ['Pancuronium', 'Blocks nicotinic receptors at the skeletal neuromuscular junction. Ileal smooth muscle contracts through M3 muscarinic receptors.'],
+  ['Phenoxybenzamine', 'An irreversible (noncompetitive) α-adrenergic antagonist. Irreversible antagonists lower the maximum response, and it acts on α receptors, not on muscarinic receptors in the ileum.'],
+  ['Atropine', 'Correct. Atropine is a reversible, competitive muscarinic antagonist. The curves shift to the right in parallel with the same maximum, and more antagonist shifts them further. Washing removes it.'],
+  ['Hexamethonium', 'Blocks nicotinic receptors in autonomic ganglia. Acetylcholine acts directly on muscarinic receptors on the smooth muscle, and tetrodotoxin showed nerves are not needed for the response.']
+ ],
+ a:3,
+ x:'A competitive antagonist binds the same site as the agonist reversibly. Enough agonist can outcompete it, so the maximum (efficacy) is unchanged while potency falls (higher EC50): a parallel rightward shift. A noncompetitive or irreversible antagonist lowers the maximum response. A partial agonist alone produces a lower maximum.',
+ k:'Competitive antagonists shift the dose-response curve to the right without lowering the maximum; noncompetitive antagonists lower the maximum.'
+},
+{
+ id:'gp5', s:'General principles', d:'Pathology',
+ q:'A 61-year-old man is admitted to the coronary care unit with crushing chest pain that began 6 hours earlier while he was shoveling snow. He has hypertension, hyperlipidemia and type 2 diabetes and smokes 1 pack a day. He takes lisinopril, metformin and atorvastatin. He works as a bus driver and lives with his wife. An ECG on arrival showed ST elevation in leads V1 through V4, and troponin I was 18 ng/mL. Reperfusion could not be performed because of a delay in transfer, and he was treated with aspirin, heparin, a β-blocker and a statin. His pain resolved over the first day. On day 3 he suddenly becomes short of breath and loses consciousness. Temperature before the event was 37.9°C, pulse was 98/min and blood pressure was 104/66 mm Hg. Resuscitation is unsuccessful. At autopsy, the anterior wall of the left ventricle is soft and yellow-tan with a red-brown rim, and there is a rupture of the interventricular septum. A section from the center of the infarct is examined under the microscope.',
+ ask:'Which of the following findings is most likely in this section?',
+ c:[
+  ['Cells dissolved into a liquid mass filled with foamy macrophages', 'This is liquefactive necrosis, typical of the brain after an infarct or of abscesses. Heart infarcts show coagulative necrosis.'],
+  ['Wavy myocyte fibers with no inflammatory cells', 'Wavy fibers appear in the first hours, before neutrophils arrive. By day 3 neutrophils are abundant.'],
+  ['Granulation tissue with new capillaries and fibroblasts', 'Granulation tissue fills in from about day 7 to 2 weeks.'],
+  ['Dense collagen scar with few cells', 'A mature scar forms after about 2 months.'],
+  ['Myocytes with preserved outlines but no nuclei, with many neutrophils between them', 'Correct. Days 1–3 after an infarct show coagulative necrosis (ghost cells that keep their shape but lose nuclei) with a dense neutrophil infiltrate. Neutrophil enzymes soften the wall, which is why rupture risk rises from about day 3.']
+ ],
+ a:4,
+ x:'Timeline of myocardial infarction: 0–4 hours, few changes (wavy fibers at the edge); 4–24 hours, coagulative necrosis begins with edema and early neutrophils; 1–3 days, extensive neutrophils; 3–7 days, macrophages clear the debris and the wall is softest (rupture of free wall, septum or papillary muscle); 1–2 weeks, granulation tissue; after 2 months, scar. Low-grade fever in the first days is common.',
+ k:'Ischemic injury in the heart causes coagulative necrosis. Neutrophils peak at 1–3 days, macrophages soften the wall at 3–7 days (rupture risk), and a scar forms by 2 months.'
+},
+{
+ id:'gp6', s:'General principles', d:'Pathology',
+ q:'A research group studies how a cancer drug kills cultured human lymphoma cells. Cells are grown in medium with or without the drug for 24 hours. Under the microscope, treated cells shrink, their chromatin clumps tightly against the nuclear membrane, and they break into small membrane-bound fragments that neighboring cells engulf. There is no swelling of the cells and no release of their contents into the medium. DNA from treated cells, run on an agarose gel, forms a ladder of fragments in multiples of about 180 base pairs. Further tests show that cytochrome c moves from the mitochondria into the cytoplasm within 4 hours of adding the drug. In a second set of experiments, the cells are first engineered to overproduce one protein, and the drug then has almost no effect on survival. Overproducing a different protein that blocks Fas ligand signaling does not protect the cells. The results are shown.',
+ ex:[
+  {"t":"bar","title":"Cell survival after 24 hours","cats":["No drug","Drug","Drug + overproduced protein","Drug + Fas pathway blocker"],"series":[{"name":"Living cells (%)","vals":[96,22,90,25]}],"y":{"label":"Living cells (%)","min":0,"max":100,"step":20}}
+ ],
+ ask:'The protective protein most likely acts by which of the following mechanisms?',
+ c:[
+  ['Preventing release of cytochrome c from mitochondria', 'Correct. BCL-2 (and BCL-xL) keep the outer mitochondrial membrane closed by blocking BAX and BAK. With BCL-2 overproduced, cytochrome c stays in the mitochondria, caspase 9 is not activated and the intrinsic pathway of apoptosis stops. Follicular lymphoma overexpresses BCL-2 through t(14;18).'],
+  ['Activating caspase 8', 'Caspase 8 starts the extrinsic pathway and would promote, not prevent, apoptosis.'],
+  ['Blocking binding of Fas ligand to its receptor', 'This would block the extrinsic pathway, which the experiment shows is not involved.'],
+  ['Phosphorylating the retinoblastoma protein', 'Rb phosphorylation by cyclin-dependent kinases moves cells from G1 to S. It controls division, not cell death.'],
+  ['Increasing production of p53', 'p53 promotes apoptosis by increasing BAX and other pro-death proteins, so more p53 would increase cell death.']
+ ],
+ a:0,
+ x:'Shrinkage, chromatin condensation, membrane-bound fragments (apoptotic bodies), no inflammation and a DNA ladder identify apoptosis. Cytochrome c release means the intrinsic (mitochondrial) pathway: DNA damage or loss of growth signals activate BAX and BAK, cytochrome c leaves the mitochondria and activates caspase 9 and then caspase 3. BCL-2 holds this pathway closed.',
+ k:'The intrinsic apoptosis pathway depends on cytochrome c release from mitochondria, which BCL-2 blocks; overexpression of BCL-2 (as in follicular lymphoma) lets damaged cells survive.'
+},
+{
+ id:'gp7', s:'General principles', d:'Biochemistry',
+ q:'A 67-year-old man is brought to the clinic by his daughter because of 2 months of fatigue, aching legs and bleeding gums when he brushes his teeth. Since his wife died 8 months ago he has lived alone and eats mostly white bread, canned meat, crackers and coffee. He has lost 5 kg. A cut on his hand from 6 weeks ago has not healed. He has hypertension treated with amlodipine and takes no supplements. He drinks two glasses of whiskey each evening and does not smoke. He has had no fever, nosebleeds, blood in his stool or dark urine. Temperature is 36.7°C, pulse is 88/min and blood pressure is 128/76 mm Hg. His gums are swollen, purple and bleed easily, and several teeth are loose. There are small bleeding spots around hair follicles on his legs, and many hairs are coiled. There are large bruises on his thighs. The cut on his hand is open with pale tissue. Hemoglobin is 11.2 g/dL with normal red cell size, platelets are 240,000/mm³, and PT and PTT are normal.',
+ ask:'The impaired wound healing is mainly caused by failure of which step?',
+ c:[
+  ['Cleavage of propeptides from procollagen outside the cell', 'Procollagen peptidase defects cause some forms of Ehlers-Danlos syndrome. This step does not need vitamin C.'],
+  ['Hydroxylation of proline and lysine residues in procollagen', 'Correct. Prolyl and lysyl hydroxylases need vitamin C (ascorbate). Without hydroxylation, collagen triple helices are unstable, so vessel walls, gums and healing wounds are weak. This is scurvy.'],
+  ['γ-Carboxylation of clotting factors', 'This needs vitamin K. His PT is normal, so clotting factor production is intact.'],
+  ['Glycosylation of hydroxylysine residues', 'This occurs after hydroxylation and does not need vitamin C.'],
+  ['Cross-linking of collagen by lysyl oxidase', 'Lysyl oxidase needs copper. Copper deficiency (or Menkes disease) impairs cross-linking.']
+ ],
+ a:1,
+ x:'Collagen synthesis: inside the cell, procollagen α chains are made, then proline and lysine are hydroxylated (needs vitamin C), hydroxylysine is glycosylated, and three chains form a triple helix. Outside the cell, propeptides are cleaved, and lysyl oxidase (needs copper) cross-links the fibrils. Scurvy causes bleeding gums, perifollicular hemorrhages, corkscrew hairs, bruising and poor wound healing, often in older adults with poor diets or people with alcohol use disorder.',
+ k:'Vitamin C is a cofactor for prolyl and lysyl hydroxylase; deficiency (scurvy) weakens collagen, causing bleeding gums, perifollicular hemorrhages, corkscrew hairs and poor wound healing.'
+},
+{
+ id:'gp8', s:'General principles', d:'Genetics',
+ q:'A 29-year-old woman comes to the clinic for genetic counseling after being diagnosed with invasive breast cancer. Her family history is shown. Her own medical history includes an osteosarcoma of the left femur treated with surgery and chemotherapy at age 14. She works as a veterinary technician, does not smoke and drinks alcohol rarely. She has never been pregnant. She takes no medications other than her cancer treatment. Temperature is 36.8°C, pulse is 76/min and blood pressure is 118/72 mm Hg. There is a 2-cm mass in the right breast and a healed surgical scar on the left thigh. There are no café-au-lait spots, skin tags or freckling in the armpits. Testing for BRCA1 and BRCA2 variants is negative. Germline sequencing finds a pathogenic variant in one copy of a gene; tumor tissue has lost the other copy.',
+ ex:[
+  {"t":"record","title":"Family history","sections":[{"h":"Relatives","rows":[["Mother","Adrenocortical carcinoma at 35, died at 36"],["Maternal uncle","Brain tumor (glioblastoma) at 30"],["Maternal grandfather","Leukemia at 41"],["Brother, 25","Soft-tissue sarcoma at 19, now in remission"],["Father","Healthy at 62"]]}]}
+ ],
+ ask:'The normal protein made by this gene does which of the following?',
+ c:[
+  ['Corrects base mismatches after DNA replication', 'Mismatch repair genes (MLH1, MSH2) cause Lynch syndrome: colon, endometrial and ovarian cancers.'],
+  ['Repairs double-strand DNA breaks by homologous recombination', 'This is the job of BRCA1 and BRCA2, which tested negative.'],
+  ['Stops the cell cycle at the G1/S checkpoint after DNA damage', 'Correct. This is Li-Fraumeni syndrome from a germline TP53 variant. p53 senses DNA damage, increases p21 to stop cells at G1/S so they can repair, and triggers apoptosis if the damage is too great.'],
+  ['Inactivates Ras by speeding up its GTP hydrolysis', 'Neurofibromin (NF1) does this. NF1 causes café-au-lait spots and neurofibromas, which she does not have.'],
+  ['Targets β-catenin for destruction', 'APC does this; germline APC variants cause familial adenomatous polyposis.']
+ ],
+ a:2,
+ x:'Li-Fraumeni syndrome (autosomal dominant, germline TP53) causes many cancers at young ages: sarcomas, breast cancer, brain tumors, adrenocortical carcinoma and leukemia (the SBLA cancers). Like other tumor suppressors, both copies must be lost (Knudson two-hit model); a germline variant supplies the first hit in every cell.',
+ k:'Germline TP53 variants cause Li-Fraumeni syndrome (sarcoma, breast, brain, leukemia, adrenal cancers at young ages); p53 halts the cell cycle at G1/S via p21 and triggers apoptosis.'
+},
+{
+ id:'gp9', s:'General principles', d:'Microbiology',
+ q:'An infection control team investigates a hospital outbreak. Over 3 months, carbapenem-resistant bacteria were grown from the blood or urine of 7 patients in the same intensive care unit. The patients were 54 to 81 years old and all had central venous or urinary catheters. None had traveled abroad. Isolates were identified as Klebsiella pneumoniae (4), Escherichia coli (2) and Enterobacter cloacae (1). Typing by whole-genome sequencing shows that the Klebsiella isolates are not closely related to one another, and neither are the E. coli isolates. However, every isolate carries the same 60-kilobase circular DNA molecule, separate from the chromosome, that contains a carbapenemase gene and genes needed to form a sex pilus. Resistance can be transferred in the laboratory by mixing a resistant isolate with a susceptible E. coli strain on a filter; transfer requires cell-to-cell contact, is not blocked by adding DNase to the medium, and does not occur when the two strains are separated by a membrane that bacteriophages can pass through. The isolate data are shown.',
+ ex:[
+  {"t":"table","title":"Outbreak isolates","head":["Patient","Organism","Source","Meropenem","Carbapenemase gene"],"rows":[["1","K. pneumoniae","Blood","Resistant","Present"],["2","E. coli","Urine","Resistant","Present"],["3","K. pneumoniae","Urine","Resistant","Present"],["4","E. cloacae","Blood","Resistant","Present"],["5","K. pneumoniae","Blood","Resistant","Present"],["6","E. coli","Urine","Resistant","Present"],["7","K. pneumoniae","Urine","Resistant","Present"]]}
+ ],
+ ask:'Which process most likely spread resistance among these organisms?',
+ c:[
+  ['Point mutation in a penicillin-binding protein', 'Mutations arise separately in each strain and would not give unrelated organisms the same 60-kb plasmid.'],
+  ['Generalized transduction', 'Transfer by a bacteriophage. Phages could pass through the membrane, yet no transfer occurred across it.'],
+  ['Transformation', 'Uptake of free DNA from the environment. DNase would destroy the free DNA and block it.'],
+  ['Conjugation', 'Correct. A self-transmissible plasmid carrying genes for a sex pilus is passed from one bacterium to another through direct contact. It is not affected by DNase and does not pass through a filter that only phages can cross.'],
+  ['Transposition alone', 'Transposons move genes within a cell (for example from a plasmid to the chromosome). They do not by themselves move DNA between cells.']
+ ],
+ a:3,
+ x:'Unrelated strains of different species sharing the same plasmid point to horizontal gene transfer of the plasmid, not spread of one clone. The three transfer mechanisms are told apart by simple tests: transformation is blocked by DNase; transduction passes through filters that let phages through but not bacteria; conjugation needs direct contact through a sex pilus. Carbapenemase plasmids (for example KPC) spread this way among Enterobacteriaceae.',
+ k:'Conjugation transfers plasmids, often carrying resistance genes, between bacteria through a sex pilus by direct contact; it is DNase-resistant and needs cell-to-cell contact.'
+},
+{
+ id:'gp10', s:'General principles', d:'Pharmacology',
+ q:'A 72-year-old woman is admitted to the hospital with fever and confusion. She lives in an assisted living facility and has hypertension, osteoarthritis and mild cognitive impairment. She takes amlodipine and acetaminophen. She weighs 60 kg. Temperature is 39.2°C, pulse is 112/min and blood pressure is 96/58 mm Hg. Blood cultures grow a gram-negative rod, and the infectious disease team chooses an IV antibiotic. The pharmacist reviews the drug\'s properties: its volume of distribution is 0.3 L/kg, its half-life is 2.5 hours in patients with normal kidney function, it is 10% bound to plasma proteins, and it is eliminated unchanged by the kidneys. The team wants to reach a peak plasma concentration of 20 mg/L as quickly as possible, without waiting for steady state, so a single loading dose is planned before regular dosing. Her serum creatinine is 1.4 mg/dL, and the estimated creatinine clearance is 35 mL/min. The pharmacist notes that her maintenance doses will need to be adjusted, but asks the team to calculate the first dose.',
+ ask:'What is the most appropriate loading dose?',
+ c:[
+  ['120 mg', 'This uses a wrong volume. It may come from adjusting the loading dose for kidney function, which is not needed.'],
+  ['180 mg', 'This is half the needed dose and would reach only about 10 mg/L.'],
+  ['72 mg', 'This divides rather than multiplies by the volume of distribution.'],
+  ['1,200 mg', 'This uses total body water rather than the drug\'s own volume of distribution.'],
+  ['360 mg', 'Correct. Loading dose = target concentration × volume of distribution ÷ bioavailability. Vd = 0.3 L/kg × 60 kg = 18 L; 20 mg/L × 18 L = 360 mg. IV bioavailability is 1.']
+ ],
+ a:4,
+ x:'The loading dose depends only on how much drug is needed to fill the volume of distribution, so it is not reduced in kidney failure. The maintenance dose depends on clearance (maintenance dose = target concentration × clearance × dosing interval ÷ bioavailability), so it must be lowered when kidney function is poor. Without a loading dose, it takes about 4–5 half-lives to reach steady state.',
+ k:'Loading dose = target concentration × Vd ÷ F and is not changed in kidney disease; maintenance dose depends on clearance and must be reduced when clearance falls.'
+},
+{
+ id:'gp11', s:'General principles', d:'Pathology',
+ q:'A 44-year-old man comes to the clinic because of 2 months of swelling of his legs and foamy urine. He has injected heroin for 15 years and has had repeated skin abscesses on his arms and legs that needed drainage, the most recent 1 month ago. He has chronic hepatitis C. He lives in a shelter, smokes a pack a day and drinks alcohol on most days. He has had no blood in his urine, rash or joint pain. Temperature is 37.3°C, pulse is 88/min and blood pressure is 124/78 mm Hg. There are scars and several draining sinus tracts over both forearms and thighs, pitting edema to the knees and a palpably enlarged liver. The tongue is normal in size. Serum albumin is 2.1 g/dL, cholesterol is 310 mg/dL and creatinine is 1.6 mg/dL. Urine protein is 8 g per 24 hours with no red cells. Serum and urine protein electrophoresis show no monoclonal band. A kidney biopsy shows pale pink, glassy material in the glomeruli and vessel walls that turns apple-green under polarized light after Congo red staining.',
+ ask:'The deposited material is most likely derived from which of the following?',
+ c:[
+  ['Serum amyloid A, an acute phase protein', 'Correct. Long-standing inflammation or infection (here, years of skin abscesses) raises serum amyloid A, which deposits as AA amyloid, mostly in the kidneys, liver and spleen.'],
+  ['Amyloid-β precursor protein', 'Forms plaques in the brain in Alzheimer disease.'],
+  ['Immunoglobulin light chains', 'AL amyloid comes from a plasma cell clone, such as myeloma. There is no monoclonal protein, and AL often enlarges the tongue.'],
+  ['Transthyretin', 'ATTR amyloid (normal or mutant transthyretin) mainly affects the heart and nerves of older adults.'],
+  ['β2-microglobulin', 'Deposits in joints and carpal tunnel in people on long-term dialysis.']
+ ],
+ a:0,
+ x:'Amyloid is misfolded protein in β-pleated sheets that stains with Congo red and shows apple-green birefringence under polarized light. Kidney amyloid presents as nephrotic syndrome. The precursor depends on the cause: chronic inflammation (rheumatoid arthritis, inflammatory bowel disease, chronic infections like skin-popping abscesses, osteomyelitis, familial Mediterranean fever) gives AA; plasma cell disorders give AL.',
+ k:'Chronic inflammatory conditions cause AA amyloidosis from serum amyloid A, often presenting as nephrotic syndrome; Congo red shows apple-green birefringence.'
+},
+{
+ id:'gp12', s:'General principles', d:'Histology',
+ q:'A 31-year-old man and his 30-year-old wife come to a fertility clinic because they have not conceived after 3 years of regular intercourse without contraception. Her evaluation is normal. He has had a wet cough with thick sputum nearly every day since childhood, repeated sinus infections that needed two sinus operations, and repeated middle ear infections as a child that caused mild hearing loss. He works as a high school chemistry teacher, has never smoked and drinks alcohol rarely. He takes no medications. Sweat chloride testing in childhood was normal. Temperature is 36.8°C, pulse is 70/min and blood pressure is 120/76 mm Hg. Crackles are heard over both lower lungs. The heart sounds are loudest on the right side of the chest. Testes are normal in size. Semen analysis shows a normal sperm count, but none of the sperm swim. Chest x-ray shows the heart and stomach bubble on the right side and thick-walled, dilated bronchi in the lower lobes. A nasal biopsy is examined with electron microscopy.',
+ ask:'Which structural defect is most likely seen?',
+ c:[
+  ['Loss of keratin intermediate filaments', 'Keratin defects cause skin blistering diseases such as epidermolysis bullosa simplex.'],
+  ['Missing dynein arms on the microtubule doublets of cilia', 'Correct. This is primary ciliary dyskinesia (Kartagener syndrome when situs inversus is present). Dynein is the motor protein that makes cilia and sperm tails beat. Without it, mucus is not cleared and sperm cannot swim.'],
+  ['Absent CFTR chloride channels in the epithelial membrane', 'Cystic fibrosis also causes bronchiectasis and male infertility, but through absent vas deferens (no sperm in semen), not immotile sperm. Sweat chloride was normal.'],
+  ['Defective tight junctions between epithelial cells', 'Tight junctions seal epithelia; their defects do not cause immotile cilia or situs inversus.'],
+  ['Absent microvilli on the epithelial surface', 'Microvilli are for absorption, not motility. Absent microvilli cause intestinal malabsorption (microvillus inclusion disease).']
+ ],
+ a:1,
+ x:'Motile cilia and sperm flagella share a 9+2 microtubule arrangement. Dynein arms use ATP to slide neighboring doublets past each other. Primary ciliary dyskinesia (usually autosomal recessive) causes chronic sinusitis, bronchiectasis, otitis media, male infertility with immotile sperm, reduced female fertility and ectopic pregnancy, and situs inversus in about half (cilia in the embryo set left-right orientation).',
+ k:'Primary ciliary dyskinesia is a dynein arm defect causing bronchiectasis, sinusitis, immotile sperm and, in Kartagener syndrome, situs inversus.'
+},
+{
+ id:'gp13', s:'General principles', d:'Pathology',
+ q:'A 57-year-old man comes to the clinic because of a cough that brings up white sputum most mornings for 3 years. He has smoked 1 pack a day for 40 years. He works as a long-haul truck driver and lives with his wife. He has had no blood in his sputum, weight loss, fever or night sweats. He takes no medications. His father died of lung cancer at 70. Temperature is 36.8°C, pulse is 80/min, respirations are 16/min and oxygen saturation is 95% on room air. There are scattered wheezes and rhonchi that clear with coughing. There is no clubbing or lymph node enlargement. Spirometry shows mild airflow obstruction. A chest CT shows thickened bronchial walls but no mass. Bronchoscopy is performed because of a small area of irregular mucosa in the right main bronchus. A biopsy shows that the normal lining of the bronchus has been replaced by mature stratified squamous epithelium. The cells are uniform with normal nuclei, and the basement membrane is intact. No cilia or goblet cells are seen in the biopsied area.',
+ ask:'Which statement best describes this change?',
+ c:[
+  ['It results from irreversible injury to the basal stem cells', 'Metaplasia comes from reprogramming of stem cells and is reversible when the stimulus is removed.'],
+  ['It is carcinoma in situ', 'Carcinoma in situ has full-thickness atypical cells. These cells are normal.'],
+  ['It is an adaptive change that can reverse if he stops smoking', 'Correct. This is squamous metaplasia: one mature cell type (ciliated columnar) is replaced by another (squamous) that better withstands smoke. It is reversible, but the new cells lose cilia, so mucus clearance falls, and persistent injury can lead to dysplasia and cancer.'],
+  ['It is hyperplasia of the normal bronchial lining', 'Hyperplasia is more cells of the same type. Here the cell type has changed.'],
+  ['It is dysplasia and will progress to invasive cancer within months', 'Dysplasia means disordered growth with atypical nuclei and loss of maturation. These cells are uniform and normal.']
+ ],
+ a:2,
+ x:'Cellular adaptations: hypertrophy (bigger cells), hyperplasia (more cells), atrophy (smaller cells) and metaplasia (one adult cell type replaced by another). Common metaplasias: bronchial squamous metaplasia in smokers, Barrett esophagus (squamous to intestinal columnar) with acid reflux, and cervical squamous metaplasia at the transformation zone. Vitamin A deficiency also causes squamous metaplasia. Metaplasia is a step on the path to dysplasia and cancer if the stimulus continues.',
+ k:'Metaplasia is a reversible replacement of one mature cell type by another (for example ciliated columnar to squamous in smokers); persistent injury can lead to dysplasia and carcinoma.'
+},
+{
+ id:'gp14', s:'General principles', d:'Microbiology',
+ q:'A 19-year-old college student is brought to the emergency department by his roommate because of 8 hours of fever, severe muscle aches, vomiting and a spreading rash. He lives in a dormitory, plays on the rugby team and had not been ill before today. He has not received any vaccines since age 11 because his family declined them. He takes no medications and does not use drugs. Temperature is 39.8°C, pulse is 136/min, respirations are 28/min and blood pressure is 76/40 mm Hg. He is drowsy but answers questions. His neck is mildly stiff. There are purple, nonblanching spots and larger patches of bleeding into the skin over his legs, trunk and arms. His hands and feet are cold and mottled. Platelets are 42,000/mm³, PT and PTT are prolonged, fibrinogen is low and D-dimer is very high. A Gram stain of a skin scraping shows gram-negative diplococci. Despite fluids and antibiotics, his blood pressure remains low and requires vasopressors.',
+ ask:'Which bacterial component is mainly responsible for his shock and abnormal clotting?',
+ c:[
+  ['Peptidoglycan', 'Gram-negative bacteria have a thin peptidoglycan layer. Lipoteichoic acid and peptidoglycan from gram-positive bacteria can cause shock, but endotoxin is the main driver here.'],
+  ['Polysaccharide capsule', 'The capsule helps the organism avoid phagocytosis and is the vaccine target, but it does not itself cause shock.'],
+  ['IgA protease', 'Helps colonize the mucosa by cleaving IgA. It does not cause shock.'],
+  ['Lipid A of lipooligosaccharide in the outer membrane', 'Correct. Neisseria meningitidis sheds large amounts of endotoxin. Lipid A binds Toll-like receptor 4 on macrophages, which release TNF-α, IL-1 and IL-6, causing fever, vasodilation, shock and tissue factor release that triggers disseminated intravascular coagulation.'],
+  ['A superantigen that links MHC II to T-cell receptors', 'Superantigens (from Staphylococcus aureus and Streptococcus pyogenes) cause toxic shock syndrome. Neisseria does not make them.']
+ ],
+ a:3,
+ x:'Meningococcemia can kill within hours. Endotoxin (lipid A) is part of the outer membrane of gram-negative bacteria and is released when they grow or die. It activates macrophages through TLR4 and CD14, activates the complement and clotting systems, and causes shock, DIC and purpura fulminans. Bleeding into the adrenal glands can cause adrenal failure (Waterhouse-Friderichsen syndrome). Close contacts need prophylaxis with rifampin, ciprofloxacin or ceftriaxone.',
+ k:'Endotoxin (lipid A) of gram-negative bacteria activates macrophages through TLR4, causing fever, septic shock and DIC, as in meningococcemia.'
+},
+{
+ id:'gp15', s:'General principles', d:'Pharmacology',
+ q:'A 63-year-old man comes to the emergency department because of 4 days of severe aching in his thighs and shoulders, weakness climbing stairs and dark urine. Ten days ago he was diagnosed with community-acquired pneumonia and started a 2-week course of an oral antibiotic. His cough has improved. He has hyperlipidemia, hypertension and gout. For 5 years he has taken simvastatin 40 mg, amlodipine and allopurinol without problems. He works as a pharmacist\'s assistant, drinks one beer a day and does not smoke. He has not exercised hard or fallen. Temperature is 37.1°C, pulse is 92/min and blood pressure is 134/82 mm Hg. His thigh and upper arm muscles are tender, and hip and shoulder strength is 4/5. Reflexes and sensation are normal. Creatine kinase is 24,000 U/L (normal under 200), creatinine is 1.9 mg/dL (it was 1.0 last year), and urine dipstick is positive for blood with no red cells on microscopy. TSH is normal.',
+ ask:'Which antibiotic did he most likely receive?',
+ c:[
+  ['Rifampin', 'Induces CYP3A4 and would lower simvastatin levels.'],
+  ['Azithromycin', 'A macrolide that, unlike clarithromycin and erythromycin, barely inhibits CYP3A4.'],
+  ['Doxycycline', 'Not a meaningful CYP3A4 inhibitor.'],
+  ['Amoxicillin', 'Not a CYP inhibitor and does not interact with statins.'],
+  ['Clarithromycin', 'Correct. Clarithromycin strongly inhibits CYP3A4, which breaks down simvastatin. Statin levels rise sharply, causing myopathy and rhabdomyolysis.']
+ ],
+ a:4,
+ x:'Simvastatin, lovastatin and atorvastatin are cleared by CYP3A4; pravastatin and rosuvastatin are not. Strong CYP3A4 inhibitors include clarithromycin, erythromycin, azole antifungals (ketoconazole, itraconazole), HIV protease inhibitors (ritonavir), grapefruit juice, and verapamil or diltiazem (moderate). Common inducers include rifampin, carbamazepine, phenytoin, phenobarbital and St John\'s wort.',
+ k:'Clarithromycin and erythromycin inhibit CYP3A4 and can raise simvastatin levels enough to cause rhabdomyolysis; azithromycin does not.'
+},
+{
+ id:'gp16', s:'General principles', d:'Microbiology',
+ q:'A microbiology laboratory tests how three antibiotics affect a clinical isolate of Enterococcus faecalis from a patient with infective endocarditis. The patient is a 74-year-old man with a prosthetic aortic valve who had a colonoscopy 6 weeks ago, has had fevers for 3 weeks and has a new murmur. Bacteria in the early log phase of growth are added to broth at about 1 million colony-forming units per milliliter, and each antibiotic is added at 4 times its minimum inhibitory concentration. A control tube receives no antibiotic. Samples are removed every 4 hours for 24 hours, diluted, and spread on agar plates, and colonies are counted the next day. The infectious disease team wants a regimen that actively kills the organism, because the immune system has little access to bacteria inside heart valve vegetations. The results are shown.',
+ ex:[
+  {"t":"line","title":"Living bacteria over 24 hours","x":{"label":"Hours","min":0,"max":24,"step":4},"y":{"label":"log10 CFU/mL","min":2,"max":10,"step":1},"series":[{"name":"No drug","pts":[[0,6],[4,7.2],[8,8.4],[12,9],[16,9.2],[20,9.2],[24,9.2]]},{"name":"Drug A","dash":true,"pts":[[0,6],[4,6.1],[8,6],[12,5.9],[16,5.9],[20,5.8],[24,5.8]]},{"name":"Drug B","dash":true,"pts":[[0,6],[4,6],[8,5.8],[12,5.7],[16,5.6],[20,5.6],[24,5.5]]},{"name":"Drug A + drug C","dots":true,"pts":[[0,6],[4,4.8],[8,3.8],[12,3],[16,2.6],[20,2.4],[24,2.2]]}]}
+ ],
+ ask:'Drug A is ampicillin. Which drug is most likely drug C?',
+ c:[
+  ['Gentamicin', 'Correct. Alone, ampicillin only inhibits enterococci (bacteriostatic). It damages the cell wall, letting the aminoglycoside get inside to the ribosome. Together they kill more than 99.9% (a fall of more than 3 log10) — synergy.'],
+  ['Erythromycin', 'Bacteriostatic and often antagonistic with cell wall drugs.'],
+  ['Ceftriaxone', 'Enterococci are naturally resistant to cephalosporins on their own (although ceftriaxone plus ampicillin is used for some strains, it acts by saturating different penicillin-binding proteins).'],
+  ['Vancomycin', 'Also a cell wall drug and bacteriostatic against enterococci alone; it does not produce this synergy with ampicillin.'],
+  ['Tetracycline', 'Bacteriostatic. Combining two bacteriostatic drugs does not produce killing like this.']
+ ],
+ a:0,
+ x:'Bactericidal activity is defined as a 3-log10 (99.9%) fall in viable bacteria within 24 hours. Enterococci are hard to kill: β-lactams and vancomycin alone are bacteriostatic against them. Aminoglycosides cannot cross the enterococcal cell wall on their own, but a cell wall-active drug opens the way. Killing matters most in endocarditis, meningitis and neutropenia, where host defenses are weak.',
+ k:'Against enterococci, a cell wall drug (ampicillin) plus an aminoglycoside (gentamicin) is synergistic and bactericidal; either alone is only bacteriostatic.'
+},
+{
+ id:'gp17', s:'General principles', d:'Pharmacology',
+ q:'A drug company tests a new sedative in animals before human trials. Groups of 20 mice each receive a single dose at one of several levels. At each dose, the researchers record the percentage of mice that lose their righting reflex within 30 minutes (the desired effect) and, in a separate set of groups, the percentage that die within 24 hours. The drug is given by the same route in both sets of experiments, and the animals are matched for age, weight and sex. A second compound, which the company is also considering, has a median effective dose of 5 mg/kg and a median lethal dose of 50 mg/kg. The company\'s safety committee asks for the therapeutic index of the new sedative so that the two compounds can be compared before a choice is made. The pharmacologist also notes that the dose-response curve for death is steep, so a small overdose could cause many deaths. The results for the new sedative are shown.',
+ ex:[
+  {"t":"line","title":"Quantal dose-response curves for the new sedative","x":{"label":"Dose (mg/kg)","min":0,"max":120,"step":20},"y":{"label":"Mice responding (%)","min":0,"max":100,"step":20},"series":[{"name":"Loss of righting reflex","pts":[[0,0],[5,10],[10,50],[15,80],[20,95],[30,100]]},{"name":"Death","dash":true,"pts":[[40,0],[60,10],[80,50],[90,75],[100,95],[110,100]]}]}
+ ],
+ ask:'Which statement about the new sedative is correct?',
+ c:[
+  ['Its therapeutic index is 70, the difference between the median lethal and effective doses', 'The index is a ratio, not a difference.'],
+  ['Its therapeutic index is 8, which is smaller than that of the second compound', 'Correct. Therapeutic index = TD50 (or LD50) ÷ ED50 = 80 ÷ 10 = 8. The second compound\'s index is 50 ÷ 5 = 10, so it has the wider margin.'],
+  ['Its therapeutic index cannot be calculated without knowing its efficacy', 'Quantal curves give ED50 and LD50 directly; efficacy (maximum effect) is not needed.'],
+  ['Its therapeutic index is 0.125, so it is unsafe', 'This divides ED50 by LD50, the reverse of the formula.'],
+  ['It is more potent than the second compound', 'Potency is judged by ED50. The new drug\'s ED50 (10 mg/kg) is higher than the second compound\'s (5 mg/kg), so it is less potent.']
+ ],
+ a:1,
+ x:'Quantal dose-response curves show the percentage of a population that reaches a defined effect at each dose. The median effective dose (ED50) and median toxic or lethal dose (TD50, LD50) are read at 50%. Therapeutic index = TD50 ÷ ED50; a higher index means a safer drug. Drugs with narrow indexes, such as digoxin, lithium, warfarin, phenytoin, theophylline and aminoglycosides, need drug level monitoring.',
+ k:'Therapeutic index = TD50 (or LD50) ÷ ED50; the larger the index, the safer the drug. Potency is compared by ED50.'
+},
+{
+ id:'gp18', s:'General principles', d:'Immunology',
+ q:'Researchers study how white cells leave blood vessels during inflammation. Using a microscope, they watch small venules in the thin mesentery of anesthetized mice. Two hours after a bacterial product is injected into the abdomen, they count the neutrophils that roll slowly along the vessel wall, the neutrophils that stick firmly and stop, and the neutrophils that have moved out of the vessel into the surrounding tissue. Before the injection, separate groups of mice receive one of three blocking antibodies or a control antibody. Blood neutrophil counts are the same in all groups, and blood flow speed in the venules does not differ between groups. The mice are the same strain, age and sex, and the bacterial product is from the same batch. Antibody X is directed against a molecule on endothelial cells. The results are shown.',
+ ex:[
+  {"t":"table","title":"Neutrophils per 100 μm of venule","head":["Group","Rolling","Firmly attached","In tissue"],"rows":[["Control antibody","42","18","30"],["Antibody X","3","1","2"],["Antibody Y","44","2","3"],["Antibody Z","40","24","3"]]}
+ ],
+ ask:'Antibody X most likely binds which of the following?',
+ c:[
+  ['Sialyl Lewis X', 'This ligand is on the neutrophil, not on endothelial cells.'],
+  ['Interleukin-8', 'A chemokine that guides neutrophils once they are out of the vessel. Blocking it would not stop rolling.'],
+  ['E-selectin', 'Correct. Selectins on activated endothelium (E-selectin, P-selectin) bind sialyl Lewis X on neutrophils and cause the first step, rolling. Without rolling, the later steps cannot happen.'],
+  ['ICAM-1', 'Binds the integrin LFA-1 (CD11a/CD18) for firm adhesion. Blocking it would leave rolling intact but stop firm attachment, like antibody Y.'],
+  ['PECAM-1 (CD31)', 'Needed for transmigration between endothelial cells. Blocking it would leave rolling and attachment intact but stop movement into tissue, like antibody Z.']
+ ],
+ a:2,
+ x:'Leukocyte extravasation: (1) margination and rolling, through selectins on endothelium binding sialyl Lewis X on leukocytes; (2) activation and tight binding, through integrins on leukocytes (LFA-1, Mac-1) binding ICAM-1 on endothelium; (3) transmigration (diapedesis), through PECAM-1; (4) migration toward chemokines and bacterial products (IL-8, C5a, LTB4, N-formyl peptides). Leukocyte adhesion deficiency type 1 (absent CD18) blocks step 2; type 2 (absent sialyl Lewis X) blocks step 1.',
+ k:'Rolling uses selectins binding sialyl Lewis X; firm adhesion uses integrins (LFA-1) binding ICAM-1; transmigration uses PECAM-1.'
+},
+{
+ id:'gp19', s:'General principles', d:'Pharmacology',
+ q:'In a physiology laboratory, an anesthetized dog has catheters in a femoral artery to record blood pressure and heart rate and in a femoral vein for giving drugs. The animal is breathing on a ventilator, and its temperature is kept at 37°C. After baseline readings, a single dose of drug 1 is given, and readings are recorded at peak effect. Once the readings return to baseline, a long-acting drug 2 is given, and 30 minutes later the same dose of drug 1 is repeated. Drug 2 alone causes a small fall in blood pressure and a slight rise in heart rate. The vagus nerves have been cut on both sides before the experiment to remove reflex changes in heart rate from the brainstem. The investigator notes that drug 1 is a naturally occurring hormone released from the adrenal medulla. The results are shown.',
+ ex:[
+  {"t":"table","title":"Responses to drug 1","head":["Measure","Baseline","Drug 1 alone","Drug 1 after drug 2"],"rows":[["Systolic blood pressure (mm Hg)","120","170","118"],["Diastolic blood pressure (mm Hg)","80","78","56"],["Mean arterial pressure (mm Hg)","93","109","77"],["Heart rate (/min)","90","140","150"]]}
+ ],
+ ask:'Drug 2 is most likely which of the following?',
+ c:[
+  ['Hexamethonium', 'A ganglionic blocker. Epinephrine acts directly on vascular receptors, so the ganglia are not involved.'],
+  ['Atropine', 'Blocks muscarinic receptors and would not change the vascular response to epinephrine; the vagi are already cut.'],
+  ['Metoprolol', 'Blocking β1 would stop the rise in heart rate, which did not happen.'],
+  ['Phenoxybenzamine', 'Correct. Drug 1 is epinephrine. An α-blocker removes its α1 vasoconstriction, leaving β2 vasodilation unopposed, so mean pressure falls (epinephrine reversal) while β1 still raises the heart rate.'],
+  ['Propranolol', 'Blocking β1 and β2 would leave α1 effects unopposed: blood pressure would rise more and heart rate would not rise.']
+ ],
+ a:3,
+ x:'Epinephrine acts on α1 (vasoconstriction), β1 (heart rate and contractility) and β2 (vasodilation in skeletal muscle). At moderate doses it raises systolic pressure and heart rate while diastolic pressure stays similar. After α-blockade, only β effects remain: β2 vasodilation lowers diastolic and mean pressure. Phenoxybenzamine (irreversible) or phentolamine (reversible) cause this. This is also why pheochromocytoma is treated with an α-blocker before a β-blocker.',
+ k:'After an α-blocker, epinephrine lowers blood pressure (epinephrine reversal) because unopposed β2 vasodilation remains, while β1 still raises heart rate.'
+},
+{
+ id:'bc6', s:'Biochem & genetics', d:'Biochemistry',
+ q:'A 14-month-old boy is brought to the emergency department because he was very hard to wake this morning and then had a seizure. For 2 days he has had vomiting and diarrhea from a stomach virus going around his day care and has eaten almost nothing. He had been healthy, with normal growth and development. His newborn screening results were never followed up after the family moved from another state. An older brother died suddenly at 18 months during a similar illness, and the death was thought to be sudden infant death. He is up to date on vaccinations. Temperature is 37.9°C, pulse is 150/min and respirations are 32/min. He is lethargic with dry mucous membranes. The liver edge is palpable 4 cm below the right costal margin. Muscle tone is low. His laboratory results are shown. An infusion of 10% dextrose is started, and he wakes up within 30 minutes.',
+ labs:[['Glucose','28 mg/dL'], ['Urine ketones','Negative'], ['Serum β-hydroxybutyrate','Low'], ['Ammonia','110 μmol/L (normal under 50)'], ['AST','140 U/L'], ['ALT','128 U/L'], ['Bicarbonate','17 mEq/L'], ['Plasma acylcarnitines','High octanoylcarnitine (C8)']],
+ ask:'Which process is deficient in this child?',
+ c:[
+  ['Conversion of ammonia to urea in the liver', 'A urea cycle defect raises ammonia much higher and does not cause severe hypoglycemia; his mild ammonia rise is from liver stress.'],
+  ['Use of ketones by the brain', 'Ketones are not being made in the first place, as shown by their absence in urine and blood.'],
+  ['Release of glucose from glycogen by glucose-6-phosphatase', 'Von Gierke disease causes fasting hypoglycemia with high lactate, uric acid and triglycerides, and ketones are usually present.'],
+  ['Transport of long-chain fatty acids into mitochondria by carnitine', 'Carnitine shuttle defects also cause hypoketotic hypoglycemia, but acylcarnitines would be low or show long-chain species, not C8.'],
+  ['Breakdown of medium-chain fatty acids in mitochondria', 'Correct. This is medium-chain acyl-CoA dehydrogenase (MCAD) deficiency. During fasting he cannot break fatty acids down to acetyl-CoA, so he makes no ketones and cannot power gluconeogenesis: hypoketotic hypoglycemia. C8 acylcarnitine builds up.']
+ ],
+ a:4,
+ x:'In fasting, the liver uses β-oxidation of fatty acids for energy and makes ketones from the acetyl-CoA. β-oxidation also supplies the ATP and NADH that gluconeogenesis needs. MCAD deficiency (autosomal recessive, the most common fatty acid oxidation disorder) is silent until a fast or illness, then causes vomiting, lethargy, hypoketotic hypoglycemia, liver dysfunction and sometimes sudden death. Treatment: avoid fasting and give glucose during illness.',
+ k:'MCAD deficiency causes hypoketotic hypoglycemia during fasting or illness, with high C8 acylcarnitine; it can mimic sudden infant death.'
+},
+{
+ id:'bc7', s:'Biochem & genetics', d:'Biochemistry',
+ q:'A 3-day-old boy in the newborn nursery is evaluated because he is breathing fast and has stopped feeding. He was born at term after an uncomplicated pregnancy and fed well for the first day. Since then he has become sleepy and vomited several feeds. His mother\'s two brothers died in the first week of life of an unknown illness. His mother is healthy but has always avoided meat, saying it gives her headaches. Temperature is 36.9°C, pulse is 164/min and respirations are 68/min. He is lethargic and responds only to painful stimuli. The fontanelle is flat. Lungs are clear and heart sounds are normal. Tone is reduced. Blood cultures and a lumbar puncture are normal. His laboratory results are shown.',
+ labs:[['Glucose','82 mg/dL'], ['Arterial pH','7.48'], ['PaCO2','28 mm Hg'], ['Bicarbonate','21 mEq/L'], ['Ammonia','620 μmol/L (normal under 50)'], ['BUN','2 mg/dL'], ['Plasma citrulline','Very low'], ['Urine orotic acid','Very high']],
+ ask:'Which enzyme is most likely deficient?',
+ c:[
+  ['Ornithine transcarbamylase', 'Correct. OTC deficiency is X-linked (affected uncles; a carrier mother who avoids protein). Carbamoyl phosphate cannot combine with ornithine, so it spills into pyrimidine synthesis and makes orotic acid. Citrulline is low and ammonia is very high.'],
+  ['Uridine monophosphate synthase', 'Hereditary orotic aciduria causes megaloblastic anemia and orotic acid in the urine, but no hyperammonemia.'],
+  ['Carbamoyl phosphate synthetase I', 'Also causes hyperammonemia with low citrulline, but orotic acid is low or normal because carbamoyl phosphate is not made. It is autosomal recessive.'],
+  ['Propionyl-CoA carboxylase', 'Propionic acidemia causes hyperammonemia with a severe metabolic acidosis and ketosis. This baby has respiratory alkalosis.'],
+  ['Argininosuccinate synthetase', 'Citrullinemia: citrulline is very high, not low.']
+ ],
+ a:0,
+ x:'Ammonia stimulates breathing, so urea cycle defects cause respiratory alkalosis, while organic acidemias cause metabolic acidosis. Urea is low. Orotic acid separates OTC deficiency (high) from CPS I deficiency (normal). Treatment: stop protein, give dextrose, ammonia scavengers (sodium benzoate, phenylbutyrate) and dialysis if severe.',
+ k:'Hyperammonemia with respiratory alkalosis, low BUN, low citrulline and high urine orotic acid means ornithine transcarbamylase deficiency, the most common urea cycle disorder (X-linked).'
+},
+{
+ id:'bc8', s:'Biochem & genetics', d:'Genetics',
+ q:'A 38-year-old man comes to the clinic because of 1 year of clumsiness, fidgety movements and irritability. His wife says he has become impulsive, has lost interest in his hobbies and was recently fired from his job as an accountant for making careless errors. He has dropped things and sometimes makes jerky, dance-like movements of his hands and face that he seems unaware of. His father had similar problems that began at age 48 and died in a nursing home at 61; his paternal grandmother was said to have become \'odd\' in her 60s. He has two children, ages 10 and 7. He takes no medications and does not use drugs. Vital signs are normal. He has brief, irregular, flowing movements of the fingers, face and trunk. He cannot keep his tongue out for more than a few seconds. Eye movements are slow to start. Memory is mildly impaired. MRI shows atrophy of the caudate nuclei. Genetic testing results for the family are shown.',
+ ex:[
+  {"t":"table","title":"CAG repeat number in the HTT gene","head":["Person","Age at symptom onset","Repeats on longer copy"],"rows":[["Paternal grandmother","About 62","41"],["Father","48","44"],["Patient","37","51"]]}
+ ],
+ ask:'Which phenomenon explains the pattern seen in this family?',
+ c:[
+  ['Incomplete penetrance', 'Means some people with the variant never get the disease. Every carrier here was affected.'],
+  ['Anticipation, from expansion of an unstable repeat when passed through the father', 'Correct. Huntington disease is autosomal dominant with a CAG repeat in HTT. The repeat tends to grow when passed on, especially through sperm, so symptoms start earlier and are more severe in each generation.'],
+  ['Variable expressivity from a mitochondrial variant', 'Mitochondrial disorders pass only from mothers. Here it passed from father to son.'],
+  ['Germline mosaicism', 'Means a parent carries the variant only in some of their eggs or sperm; it explains affected children of unaffected parents.'],
+  ['Genomic imprinting', 'Means only one parent\'s copy is expressed, as in Prader-Willi and Angelman syndromes; it does not explain earlier onset with growing repeat size.']
+ ],
+ a:1,
+ x:'Trinucleotide repeat disorders show anticipation. Huntington disease (CAG, chromosome 4, expands through fathers) causes chorea, behavior change and dementia with caudate atrophy and loss of GABA neurons. Other repeat diseases: fragile X (CGG, expands through mothers), myotonic dystrophy (CTG, expands through mothers, congenital form), Friedreich ataxia (GAA, autosomal recessive).',
+ k:'Huntington disease is an autosomal dominant CAG repeat disorder that shows anticipation, mainly when passed through the father; caudate atrophy and chorea are typical.'
+},
+{
+ id:'bc9', s:'Biochem & genetics', d:'Genetics',
+ q:'A 22-year-old man comes to the clinic because of painless loss of vision in his right eye over 2 weeks, followed 6 weeks later by the same in his left eye. He now cannot read or recognize faces but can see around the edges of his vision. He has no eye pain, and colors look washed out. He works as a delivery driver, smokes half a pack a day and drinks alcohol on weekends. He takes no medications. He has had no numbness, weakness or bladder problems. His mother\'s brother lost his vision in his 20s, and his mother\'s sister has a son with the same problem. His mother and his own sister have normal vision. Visual acuity is counting fingers in both eyes, with large central blind spots. The optic discs look swollen with small twisting blood vessels around them, and there is no leakage on dye testing. MRI of the brain and orbits is normal. Genetic testing finds a point variant in a gene for a subunit of complex I of the electron transport chain.',
+ ask:'Which statement about inheritance of this condition is correct?',
+ c:[
+  ['His sister\'s children cannot inherit the variant', 'His sister, like his mother, almost certainly carries the variant and can pass it to all her children.'],
+  ['Every person who carries the variant will lose vision', 'Penetrance in LHON is incomplete and higher in men; many carriers, like his mother and sister, never lose vision.'],
+  ['All of his children will be unaffected by his variant', 'Correct. This is Leber hereditary optic neuropathy, a mitochondrial disorder. Mitochondria pass only through the egg, so an affected man does not pass the variant on.'],
+  ['All of his daughters will be carriers', 'This describes X-linked recessive inheritance. A mitochondrial variant is not passed by men at all.'],
+  ['Half of his sons will be affected', 'This describes autosomal dominant inheritance, which would allow father-to-son transmission.']
+ ],
+ a:2,
+ x:'Mitochondrial inheritance: passed from a mother to all her children; never from a father. Disease severity varies because cells hold a mixture of normal and variant mitochondria (heteroplasmy). Examples: LHON (bilateral painless central vision loss in young men), MELAS (myopathy, lactic acidosis, stroke-like episodes) and MERRF (myoclonic epilepsy, ragged red fibers).',
+ k:'Mitochondrial disorders such as Leber hereditary optic neuropathy pass only from mothers to all their children; affected men do not transmit them. Severity varies with heteroplasmy.'
+},
+{
+ id:'bc10', s:'Biochem & genetics', d:'Biochemistry',
+ q:'A 10-day-old girl is brought to the emergency department because of vomiting after every feed for 4 days, yellow skin and poor weight gain. She is breastfed every 2–3 hours. She was born at term after an uncomplicated pregnancy and weighed 3.4 kg at birth; she now weighs 3.0 kg. Her newborn screening result has not come back yet because the family moved soon after birth. Her parents are healthy and have no other children. Temperature is 36.2°C, pulse is 172/min and respirations are 52/min. She is lethargic and jaundiced. The liver is firm and palpable 4 cm below the right costal margin. There are white opacities in the lenses of both eyes on red reflex testing. Blood glucose is 38 mg/dL, total bilirubin is 16 mg/dL with a direct fraction of 6 mg/dL, ALT is 210 U/L and PT is prolonged. Urine tests positive for reducing substances but negative for glucose on dipstick. Blood cultures grow Escherichia coli.',
+ ask:'Which enzyme is most likely deficient?',
+ c:[
+  ['Galactokinase', 'Galactokinase deficiency causes cataracts from galactitol, but babies are otherwise well, with no liver failure or sepsis.'],
+  ['Glucose-6-phosphatase', 'Von Gierke disease causes hypoglycemia and a large liver but no cataracts or reducing sugars in urine.'],
+  ['Aldolase B', 'Hereditary fructose intolerance causes similar liver injury and hypoglycemia, but only after fructose or sucrose is introduced, not in a breastfed newborn.'],
+  ['Galactose-1-phosphate uridyltransferase', 'Correct. Classic galactosemia: galactose from breast milk lactose builds up as galactose-1-phosphate, which damages the liver, kidneys and brain. Galactitol causes cataracts. These babies are prone to E. coli sepsis. Stop all lactose at once.'],
+  ['Lactase', 'Lactase deficiency causes diarrhea and bloating, not liver failure, cataracts or sepsis.']
+ ],
+ a:3,
+ x:'Reducing substances in urine with a negative glucose dipstick (which tests only glucose) point to another sugar, here galactose. Classic galactosemia is autosomal recessive and presents in the first weeks of milk feeding with vomiting, jaundice, liver failure, cataracts, hypoglycemia and E. coli sepsis. Even with a galactose-free diet, many have learning problems and ovarian failure later.',
+ k:'Classic galactosemia (GALT deficiency) causes vomiting, jaundice, liver failure, cataracts and E. coli sepsis in milk-fed newborns; remove all galactose and lactose.'
+},
+{
+ id:'bc11', s:'Biochem & genetics', d:'Genetics',
+ q:'A 34-year-old man comes to the clinic after his 58-year-old father had a heart attack. His father has had high cholesterol since his 30s, and his paternal uncle died of a heart attack at 46. The patient feels well and runs 3 times a week. He works as a firefighter, does not smoke and drinks alcohol rarely. He eats a diet that he describes as healthy. He takes no medications. His 6-year-old son is healthy. Temperature is 36.7°C, pulse is 62/min and blood pressure is 122/76 mm Hg. BMI is 24. There are firm, yellow nodules on the Achilles tendons and on the tendons over the knuckles of both hands, and gray-white rings at the edges of both corneas. Heart sounds are normal and there are no bruits. TSH, fasting glucose, liver tests and urine protein are normal. His fasting lipid panel is shown.',
+ labs:[['Total cholesterol','390 mg/dL'], ['LDL cholesterol','310 mg/dL'], ['HDL cholesterol','48 mg/dL'], ['Triglycerides','140 mg/dL'], ['Fasting plasma appearance','Clear']],
+ ask:'This condition most likely results from a defect in which of the following?',
+ c:[
+  ['Microsomal triglyceride transfer protein', 'Its absence causes abetalipoproteinemia with very low lipids and fat malabsorption.'],
+  ['Apolipoprotein E', 'ApoE2 homozygosity causes dysbetalipoproteinemia with high remnants and palmar xanthomas; cholesterol and triglycerides are both high.'],
+  ['Lipoprotein lipase', 'LPL deficiency raises chylomicrons and triglycerides (milky plasma) and causes pancreatitis, not high LDL.'],
+  ['HMG-CoA reductase overactivity', 'Overactive cholesterol synthesis is not the cause; statins inhibit this enzyme and are the first treatment.'],
+  ['The receptor that removes LDL from the blood', 'Correct. Familial hypercholesterolemia is usually caused by variants in the LDL receptor gene (autosomal dominant). The liver cannot take up LDL, so LDL rises from birth, causing tendon xanthomas and early coronary disease.']
+ ],
+ a:4,
+ x:'Familial hypercholesterolemia affects about 1 in 250 people in its heterozygous form (LDL often 190–400 mg/dL) and causes coronary disease in the 30s to 50s. Homozygotes have LDL above 500 and may have heart attacks in childhood. Variants in APOB (which binds the receptor) and gain-of-function variants in PCSK9 (which degrades the receptor) cause the same picture. Treatment: high-intensity statins, ezetimibe and PCSK9 inhibitors; test first-degree relatives, including children.',
+ k:'Familial hypercholesterolemia is an autosomal dominant LDL receptor defect causing very high LDL, tendon xanthomas, corneal arcus and early coronary disease.'
+},
+{
+ id:'bc12', s:'Biochem & genetics', d:'Genetics',
+ q:'A 4-year-old boy is brought to the clinic because he is always hungry. He sneaks food from the pantry and has taken food from the trash. He was very floppy and fed poorly as a newborn and needed tube feeding for 6 weeks. He walked at 2 years and spoke his first words at 2½ years. He has temper tantrums, especially around food, and picks at his skin. His parents are healthy and not related, and his older sister is developing normally. He is fully vaccinated. Weight is above the 97th percentile and height is at the 10th percentile. Temperature is 36.8°C, pulse is 98/min and blood pressure is 102/64 mm Hg. He has almond-shaped eyes, a narrow forehead, a thin upper lip, and small hands and feet. Both testes are undescended, and the penis and scrotum are small. Muscle tone is mildly low. Chromosome analysis shows a small deletion on chromosome 15q11–q13. Methylation testing confirms which parent\'s copy is missing.',
+ ask:'This deletion most likely involves the chromosome inherited from which parent, and why does it cause disease?',
+ c:[
+  ['The father; the mother\'s copy of this region is normally silenced', 'Correct. This is Prader-Willi syndrome. Genes in 15q11–q13 are imprinted: only the father\'s copy is active. Losing the father\'s copy (by deletion, or two maternal copies by uniparental disomy) leaves no working copy.'],
+  ['The father; the deletion is X-linked recessive', 'Chromosome 15 is an autosome.'],
+  ['The mother; the father\'s copy of this region is normally silenced', 'Loss of the mother\'s active copy (UBE3A) causes Angelman syndrome: happy demeanor, seizures, ataxia and severe speech delay.'],
+  ['Either parent; the region is needed in two copies (haploinsufficiency)', 'A deletion from the mother would cause Angelman syndrome, not Prader-Willi. The parent of origin matters.'],
+  ['The mother; mitochondrial DNA is passed only from mothers', 'Chromosome 15 is nuclear DNA, not mitochondrial.']
+ ],
+ a:0,
+ x:'Imprinting means a gene is expressed from only one parent\'s copy because the other is methylated and silenced. Prader-Willi syndrome (missing paternal 15q11–q13): neonatal hypotonia and poor feeding, then insatiable hunger and obesity, short stature, small hands and feet, hypogonadism and mild intellectual disability. About 70% are paternal deletions and 25% maternal uniparental disomy. Angelman syndrome is the mirror image (missing maternal UBE3A).',
+ k:'Prader-Willi syndrome results from loss of the paternal 15q11–q13 region (deletion or maternal uniparental disomy); losing the maternal copy causes Angelman syndrome.'
+},
+{
+ id:'ne6', s:'Neurology', d:'Anatomy',
+ q:'A 28-year-old woman comes to the clinic because of 5 days of double vision when she looks to either side. Eighteen months ago she had blurred vision and pain on moving her right eye that improved over 6 weeks without treatment. Last year she had numbness of her left leg for 3 weeks. She also says that bending her neck forward sends an electric feeling down her back. She works as a graphic designer, does not smoke and drinks alcohol socially. She takes an oral contraceptive. Her symptoms get worse after a hot shower. Temperature is 36.8°C, pulse is 72/min and blood pressure is 116/72 mm Hg. When she looks to the right, her left eye does not move inward past the midline, and her right eye shows jerking nystagmus as it moves outward. When she looks to the left, the opposite happens. Both eyes move inward normally when she focuses on a near object. The right pupil constricts less than the left when light is swung from the left eye to the right. Reflexes are brisk in the legs, and the toes point upward on plantar stimulation on both sides. MRI shows several oval white-matter lesions perpendicular to the lateral ventricles.',
+ ask:'Damage to which structure best explains her eye movement findings?',
+ c:[
+  ['Abducens nerve on both sides', 'Would stop each eye from moving outward. Here outward movement works, with nystagmus.'],
+  ['Medial longitudinal fasciculus on both sides', 'Correct. This is bilateral internuclear ophthalmoplegia. The MLF carries signals from the abducens nucleus on one side to the opposite oculomotor nucleus so that the eyes move together. A lesion stops the eye on the side of the lesion from moving inward on side gaze; convergence is spared because it uses a different pathway.'],
+  ['Paramedian pontine reticular formation', 'A lesion would stop both eyes from looking toward that side (horizontal gaze palsy).'],
+  ['Oculomotor nerve on both sides', 'Would also cause ptosis, dilated pupils, and loss of convergence. Convergence is normal.'],
+  ['Frontal eye fields', 'A lesion causes the eyes to deviate toward the side of the lesion, not this pattern.']
+ ],
+ a:1,
+ x:'Multiple sclerosis lesions are separated in time and space: optic neuritis, sensory symptoms, Lhermitte sign, Uhthoff phenomenon (worse with heat) and internuclear ophthalmoplegia. Bilateral INO in a young person strongly suggests MS; in older people a unilateral INO is more often a stroke. CSF shows oligoclonal bands.',
+ k:'Internuclear ophthalmoplegia comes from a lesion in the medial longitudinal fasciculus: the eye on the side of the lesion cannot adduct on lateral gaze, the other eye has nystagmus, and convergence is spared. Bilateral INO suggests multiple sclerosis.'
+},
+{
+ id:'ne7', s:'Neurology', d:'Anatomy',
+ q:'A 19-year-old man is brought to the emergency department 2 hours after he was hit on the right side of his head by a baseball during a game. He lost consciousness for about 1 minute, then woke, said he was fine, and walked to the dugout. Over the last 30 minutes he has developed a worsening headache, vomited twice and become very sleepy. He has no medical problems and takes no medications. He does not use alcohol or drugs. Temperature is 36.9°C, pulse is 52/min, respirations are 10/min and irregular, and blood pressure is 172/96 mm Hg. He opens his eyes only to pain and mumbles words. The right pupil is 6 mm and reacts sluggishly; the left is 3 mm and reactive. He moves his right arm and leg normally to pain, but his left arm and leg move weakly. There is a swollen bruise above and in front of the right ear. A noncontrast head CT shows a lens-shaped collection of blood next to the right temporal bone that does not cross the skull suture lines, and a fracture of the thin part of the temporal bone.',
+ ask:'Which vessel was most likely torn?',
+ c:[
+  ['Berry aneurysm of the circle of Willis', 'Causes subarachnoid bleeding with a sudden thunderclap headache, not a lens-shaped collection after trauma.'],
+  ['Lenticulostriate arteries', 'Rupture causes deep brain bleeds in the basal ganglia, usually from chronic hypertension.'],
+  ['Middle meningeal artery', 'Correct. This is an epidural hematoma. The artery runs under the pterion, where the skull is thin. Arterial bleeding strips the dura from the skull, forming a biconvex collection limited by sutures. The lucid interval is classic. The rising pressure is pushing the temporal lobe under the tentorium (dilated right pupil, Cushing reflex).'],
+  ['Superior sagittal sinus', 'A tear here would bleed along the midline, not over the temporal bone.'],
+  ['Bridging veins between the cortex and dural sinuses', 'These tear in subdural hematomas, which are crescent-shaped, cross sutures and are common in older adults and people who drink heavily.']
+ ],
+ a:2,
+ x:'Epidural hematoma: skull fracture at the pterion, middle meningeal artery (a branch of the maxillary artery), lucid interval, then rapid decline. Biconvex on CT and does not cross sutures. Needs urgent surgery. Uncal herniation compresses the oculomotor nerve on the same side (dilated pupil) and can compress the opposite cerebral peduncle against the tentorium.',
+ k:'Epidural hematoma is from a torn middle meningeal artery after temporal bone fracture: lens-shaped on CT, does not cross sutures, often with a lucid interval.'
+},
+{
+ id:'ne8', s:'Neurology', d:'Immunology',
+ q:'A 42-year-old man comes to the emergency department because of 5 days of tingling in his feet and hands followed by weakness that started in his legs and has spread upward. Today he cannot climb stairs and has trouble lifting his arms to comb his hair. He has had a dull ache in his lower back. Three weeks ago he had 4 days of bloody diarrhea after eating undercooked chicken at a barbecue. He works as a high school math teacher. He has hypertension treated with lisinopril. He received an influenza vaccine 4 months ago. Temperature is 37.0°C, pulse ranges from 58 to 122/min, respirations are 20/min and blood pressure swings from 98/60 to 168/100 mm Hg. Strength is 3/5 in the legs and 4/5 in the arms. Reflexes are absent everywhere. Sensation to vibration is mildly reduced in the toes. He has mild weakness of both sides of his face. Forced vital capacity is 2.1 L (55% of predicted). Cerebrospinal fluid results are shown.',
+ labs:[['CSF opening pressure','14 cm H2O'], ['CSF white cells','2/mm³'], ['CSF protein','182 mg/dL (normal 15–45)'], ['CSF glucose','64 mg/dL (serum 98 mg/dL)'], ['CSF Gram stain','No organisms']],
+ ask:'Which process is most likely responsible for his weakness?',
+ c:[
+  ['Antibodies against acetylcholine receptors at the neuromuscular junction', 'Myasthenia gravis causes fatigable weakness with normal reflexes and sensation, and the CSF is normal.'],
+  ['Direct viral invasion of anterior horn cells', 'Poliomyelitis causes asymmetric weakness without sensory symptoms, and the CSF shows many white cells.'],
+  ['T-cell attack on myelin in the central nervous system', 'Multiple sclerosis affects the brain and spinal cord, giving brisk reflexes, not absent ones.'],
+  ['Antibodies against bacterial sugars that cross-react with peripheral nerve gangliosides', 'Correct. This is Guillain-Barré syndrome after Campylobacter jejuni infection. Molecular mimicry causes immune attack on peripheral nerve myelin or axons: rising weakness, lost reflexes, autonomic swings and high CSF protein with few cells.'],
+  ['A toxin that blocks acetylcholine release', 'Botulism causes descending weakness starting with the eyes and throat, with dilated pupils and normal sensation.']
+ ],
+ a:3,
+ x:'Guillain-Barré syndrome: ascending symmetric weakness with areflexia over days to weeks, often 1–4 weeks after Campylobacter, cytomegalovirus, Epstein-Barr virus or Zika infection. CSF shows albuminocytologic dissociation (high protein, normal cell count). Danger signs: falling vital capacity and autonomic instability. Treatment: IV immunoglobulin or plasma exchange; steroids do not help.',
+ k:'Guillain-Barré syndrome follows infection (often Campylobacter) and causes ascending weakness, areflexia, autonomic instability and high CSF protein with normal cells; watch vital capacity.'
+},
+{
+ id:'ne9', s:'Neurology', d:'Biochemistry',
+ q:'A 51-year-old man is brought to the emergency department by police after he was found confused in a park. He is known to the staff from previous visits for alcohol intoxication. He says he is at a bus station and cannot say the date. He has been drinking about a liter of vodka a day for years and eats little. He has no known other medical conditions and takes no medications. Temperature is 36.2°C, pulse is 102/min and blood pressure is 112/70 mm Hg. He is thin. When he looks to either side, both eyes jerk, and he cannot move his right eye outward fully. He walks with a wide, staggering gait and cannot stand with his feet together. There is no asterixis. Fingerstick glucose is 64 mg/dL. Blood alcohol level is 40 mg/dL. Head CT shows no bleeding. The emergency physician plans to give an IV infusion of 5% dextrose for his low glucose and asks the nurse to give another drug first.',
+ ask:'The drug given first is a cofactor for which enzyme?',
+ c:[
+  ['Pyruvate carboxylase', 'Needs biotin.'],
+  ['Alanine aminotransferase', 'Needs pyridoxine (vitamin B6).'],
+  ['Lysyl oxidase', 'Needs copper, not thiamine.'],
+  ['Methylmalonyl-CoA mutase', 'Needs vitamin B12.'],
+  ['Pyruvate dehydrogenase', 'Correct. Thiamine (vitamin B1) as thiamine pyrophosphate is a cofactor for pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, branched-chain ketoacid dehydrogenase and transketolase. Giving glucose without thiamine can worsen Wernicke encephalopathy by pushing glucose metabolism through these thiamine-dependent steps.']
+ ],
+ a:4,
+ x:'Wernicke encephalopathy: confusion, ophthalmoplegia (often sixth nerve palsy and nystagmus) and ataxia from thiamine deficiency, usually in heavy drinkers or people with malnutrition or long vomiting. The mammillary bodies and areas around the third ventricle are damaged. Without treatment it can progress to Korsakoff syndrome, with permanent memory loss and confabulation. Give IV thiamine before or with glucose.',
+ k:'Give thiamine before glucose to people at risk of Wernicke encephalopathy; thiamine pyrophosphate is a cofactor for pyruvate dehydrogenase, α-ketoglutarate dehydrogenase and transketolase.'
+},
+{
+ id:'ne10', s:'Neurology', d:'Anatomy',
+ q:'A 24-year-old man is brought to the emergency department 1 hour after he was stabbed in the back during a fight outside a bar. He says he cannot move his right leg. He has no medical problems, takes no medications and drank four beers this evening. Temperature is 36.8°C, pulse is 98/min, respirations are 18/min and blood pressure is 128/80 mm Hg. There is a 2-cm stab wound just to the right of the midline over the 10th thoracic vertebra, with no active bleeding. Breath sounds are equal and the abdomen is soft. Arm strength is normal. His neurologic findings in the legs are shown. Rectal tone is normal. CT shows a knife track ending at the right side of the spinal canal at T10 with a small amount of blood in the canal.',
+ ex:[
+  {"t":"table","title":"Neurologic examination of the legs","head":["Finding","Right leg","Left leg"],"rows":[["Strength","0/5","5/5"],["Knee and ankle reflexes","Increased (on recheck at 3 days)","Normal"],["Plantar response","Toes go up","Toes go down"],["Vibration and joint position","Lost","Normal"],["Pain and temperature","Normal","Lost below the T12 level"]]}
+ ],
+ ask:'Which statement best explains the pattern of sensory loss?',
+ c:[
+  ['Pain and temperature fibers cross within 1–2 segments of entering the cord, while vibration and position fibers ascend on the same side', 'Correct. This is Brown-Séquard syndrome (hemisection of the cord). The dorsal columns and the corticospinal tract on the injured side are cut, giving same-side weakness and loss of vibration and position. The spinothalamic tract carries fibers from the opposite side, so pain and temperature are lost on the other side starting a little below the injury.'],
+  ['The injury damaged the anterior spinal artery', 'Anterior cord syndrome causes weakness and pain and temperature loss on both sides with vibration spared.'],
+  ['Both pain and position fibers cross in the medulla', 'Only the dorsal column pathway crosses in the medulla; spinothalamic fibers cross in the spinal cord.'],
+  ['The corticospinal tract carries pain fibers', 'The corticospinal tract carries motor commands.'],
+  ['The injury damaged only the dorsal root on the left', 'A dorsal root injury causes loss in one dermatome only, not everything below a level.']
+ ],
+ a:0,
+ x:'Spinal tracts: dorsal columns (fine touch, vibration, position) ascend on the same side and cross in the medulla; the lateral spinothalamic tract (pain and temperature) crosses in the anterior white commissure within 1–2 levels; the lateral corticospinal tract (motor) has already crossed in the medulla. Hemisection: same-side weakness and dorsal column loss below the lesion, opposite-side pain and temperature loss starting 1–2 levels below. Reflexes may be absent at first (spinal shock) and then become brisk.',
+ k:'Brown-Séquard syndrome: same-side weakness and loss of vibration and position, opposite-side loss of pain and temperature beginning 1–2 levels below the lesion.'
+},
+{
+ id:'ne11', s:'Neurology', d:'Microbiology',
+ q:'A 72-year-old man is brought to the emergency department by his wife because of 1 day of fever, severe headache and confusion. He has had a kidney transplant for 6 years and takes tacrolimus, mycophenolate and prednisone. Over the past week he has eaten soft cheese from a farmers\' market and deli turkey sandwiches. He has had no rash, cough or diarrhea, and he has not traveled. He received a pneumococcal vaccine 3 years ago. Temperature is 39.1°C, pulse is 112/min and blood pressure is 142/86 mm Hg. He is oriented to person only. His neck is stiff, and bending it causes his hips and knees to flex. There is no rash. Head CT shows no mass. Lumbar puncture results are shown. A Gram stain of the CSF shows a few short gram-positive rods, some in chains. Culture is pending, and the organism later shows tumbling movement in broth at room temperature.',
+ labs:[['CSF opening pressure','28 cm H2O'], ['CSF white cells','860/mm³ (70% neutrophils)'], ['CSF protein','164 mg/dL'], ['CSF glucose','30 mg/dL (serum 118 mg/dL)']],
+ ask:'Which antibiotic must be part of his treatment to cover this organism?',
+ c:[
+  ['Acyclovir alone', 'Treats herpes simplex encephalitis; this CSF shows bacterial meningitis (many neutrophils, low glucose).'],
+  ['Ampicillin', 'Correct. Listeria monocytogenes causes meningitis in people over 50, newborns, pregnant women and people with weak cell-mediated immunity. It is naturally resistant to cephalosporins, so ampicillin must be added.'],
+  ['Metronidazole', 'Covers anaerobes and Clostridioides difficile, not Listeria.'],
+  ['Vancomycin alone', 'Covers resistant pneumococcus, but it is not reliable against Listeria and would leave it untreated.'],
+  ['Ceftriaxone alone', 'Covers pneumococcus and meningococcus, but cephalosporins do not work against Listeria.']
+ ],
+ a:1,
+ x:'Bacterial meningitis CSF: high pressure, many neutrophils, high protein and low glucose. Listeria is a gram-positive rod with tumbling motility that grows in the cold (refrigerated deli meats, soft cheeses, unpasteurized milk) and lives inside cells, so T-cell immunity controls it. Empiric meningitis treatment in adults over 50 or with weak immunity: vancomycin plus ceftriaxone plus ampicillin.',
+ k:'Add ampicillin for meningitis in adults over 50, newborns, pregnant women and people with weak cell-mediated immunity, to cover Listeria, which resists cephalosporins.'
+},
+{
+ id:'ne12', s:'Neurology', d:'Pathology',
+ q:'A 58-year-old man comes to the clinic because of 8 months of weakness in his right hand. He has trouble turning keys and buttoning his shirt. More recently his left leg has become stiff and he trips on curbs. His wife says his speech has become slurred and he sometimes chokes on liquids. He has noticed muscle twitching in his arms. He has had no numbness, pain, bladder problems or double vision. He works as an electrician and has no family history of neurologic disease. He takes no medications. Vital signs are normal. There is wasting of the small muscles of the right hand and the tongue, with twitching of the tongue at rest. Strength is 3/5 in right hand muscles and 4/5 in the left leg. Reflexes are brisk in all four limbs, including the weak, wasted right arm, and the jaw jerk is brisk. The toes go up on both sides. Sensation is normal everywhere. Eye movements and bladder function are normal. MRI of the brain and cervical spine is normal.',
+ ask:'Which cells are most likely degenerating?',
+ c:[
+  ['Dopaminergic neurons in the substantia nigra', 'Their loss causes Parkinson disease, with rigidity, tremor and slowness but no weakness or wasting.'],
+  ['Oligodendrocytes in the brain and spinal cord', 'Demyelination in multiple sclerosis does not cause wasting and fasciculations.'],
+  ['Upper motor neurons in the motor cortex and lower motor neurons in the brainstem and spinal cord', 'Correct. This is amyotrophic lateral sclerosis. Signs of both upper motor neuron damage (brisk reflexes, upward toes, stiffness) and lower motor neuron damage (wasting, twitching) in several regions, with normal sensation.'],
+  ['Schwann cells', 'Peripheral nerve demyelination reduces reflexes and causes sensory symptoms.'],
+  ['Dorsal root ganglion cells', 'Damage would cause loss of sensation and reflexes, not brisk reflexes with normal sensation.']
+ ],
+ a:2,
+ x:'ALS combines upper and lower motor neuron signs. Sensation, eye movements and bladder function are spared. Some familial cases involve SOD1 or C9orf72 variants. Riluzole (reduces glutamate release) and edaravone modestly slow progression. Death is usually from respiratory failure within 3–5 years.',
+ k:'Amyotrophic lateral sclerosis destroys upper and lower motor neurons, giving wasting and fasciculations together with brisk reflexes and Babinski signs, with normal sensation.'
+},
+{
+ id:'ne13', s:'Neurology', d:'Pharmacology',
+ q:'A 7-year-old girl is brought to the clinic because her teacher has noticed that she \'zones out\' many times each day. During these spells, which last 5 to 10 seconds, she stops talking mid-sentence, stares and sometimes flutters her eyelids, then carries on as if nothing happened. She does not fall, and she is not confused afterward. Her grades have slipped this year. She was born at term, met developmental milestones on time and has had no head injury or febrile seizures. Her father had similar spells as a child that stopped in his teens. She takes no medications. Vital signs and neurologic examination are normal. During the visit she is asked to breathe quickly and deeply for 3 minutes; after 90 seconds she stops and stares, unresponsive, for 8 seconds. An EEG recorded at the same time shows generalized 3-per-second spike-and-wave discharges that start and stop suddenly. The family asks for the treatment with the fewest side effects for her condition.',
+ ask:'The drug most appropriate for her works by which mechanism?',
+ c:[
+  ['Binding the synaptic vesicle protein SV2A', 'Levetiracetam acts this way; it is not the first choice for absence seizures.'],
+  ['Increasing the frequency of chloride channel opening at GABAA receptors', 'Benzodiazepines act this way and are used for acute prolonged seizures, not long-term absence treatment.'],
+  ['Irreversibly inhibiting GABA transaminase', 'Vigabatrin acts this way and is used for infantile spasms; it can worsen absence seizures.'],
+  ['Blocking T-type calcium channels in thalamic neurons', 'Correct. This is childhood absence epilepsy. Ethosuximide blocks T-type calcium channels that drive the rhythmic thalamocortical firing behind the spike-and-wave pattern. It is the first choice for absence seizures alone.'],
+  ['Blocking voltage-gated sodium channels', 'Phenytoin and carbamazepine act this way; they do not help and can worsen absence seizures.']
+ ],
+ a:3,
+ x:'Absence seizures: brief staring spells many times a day in school-age children, triggered by hyperventilation, with 3-Hz spike-and-wave on EEG. Ethosuximide is first line; valproate also works and covers other generalized seizure types but has more side effects (liver injury, weight gain, birth defects). Carbamazepine, oxcarbazepine, phenytoin, gabapentin and vigabatrin can make absence seizures worse.',
+ k:'Childhood absence seizures (3-Hz spike and wave, triggered by hyperventilation) are treated with ethosuximide, which blocks thalamic T-type calcium channels.'
+},
+{
+ id:'ne14', s:'Neurology', d:'Anatomy',
+ q:'A 49-year-old woman comes to the emergency department because of a severe headache behind her left eye and drooping of her left eyelid that began 12 hours ago. She also has double vision that goes away when she covers one eye. She has hypertension treated with amlodipine and smokes a pack a day. She works as a hospital administrator. Her mother died suddenly of a \'brain bleed\' at 52. She does not have diabetes. Temperature is 36.9°C, pulse is 84/min and blood pressure is 158/94 mm Hg. Her left eyelid covers most of the pupil. When the lid is lifted, the left eye rests down and out. It cannot move up, down or inward. The left pupil is 7 mm and does not react to light; the right is 3 mm and reactive. The rest of the neurologic examination is normal, and there is no neck stiffness. A noncontrast head CT shows no bleeding.',
+ ask:'Which lesion most likely explains these findings?',
+ c:[
+  ['Horner syndrome from a carotid dissection', 'Horner syndrome causes mild ptosis with a small pupil, not a dilated one, and eye movements are normal.'],
+  ['A lesion of the medial longitudinal fasciculus', 'Causes failure of adduction only on side gaze, without ptosis or pupil changes.'],
+  ['Microvascular ischemia of the oculomotor nerve from diabetes', 'Ischemia damages the center of the nerve and usually spares the pupil. She also does not have diabetes.'],
+  ['A lesion of the trochlear nerve', 'Would cause trouble looking down and in, with vertical double vision, but no ptosis or dilated pupil.'],
+  ['An aneurysm of the posterior communicating artery pressing on the oculomotor nerve', 'Correct. The pupil-constricting fibers run on the outside of the oculomotor nerve, so compression from an aneurysm affects the pupil early. A painful third nerve palsy with a dilated pupil needs urgent vessel imaging; rupture would cause subarachnoid hemorrhage.']
+ ],
+ a:4,
+ x:'Oculomotor nerve palsy: eye down and out (unopposed lateral rectus and superior oblique), ptosis (levator palpebrae) and, if the outer parasympathetic fibers are involved, a dilated pupil that does not react. Compressive causes (posterior communicating artery aneurysm, uncal herniation) affect the pupil; ischemic causes (diabetes, hypertension) usually spare it. A family history of brain bleeds raises concern for aneurysms.',
+ k:'A painful oculomotor palsy with a dilated pupil suggests compression, classically a posterior communicating artery aneurysm; diabetic ischemic palsies usually spare the pupil.'
+},
+{
+ id:'ne15', s:'Neurology', d:'Pathology',
+ q:'A 76-year-old woman is brought to the clinic by her son because of 3 years of worsening memory. At first she repeated questions and misplaced her keys. Now she has gotten lost driving to her church, forgets to pay bills and recently left the stove on. She has trouble finding words and no longer cooks. She has no hallucinations, tremor or falls, and her personality is unchanged. She has hypertension treated with lisinopril. She retired as a bookkeeper. Her mother had \'senility\' in her 80s. She does not drink alcohol. Vital signs are normal. She scores 18 of 30 on a cognitive screening test, losing points mostly for recall of words and orientation to date. Gait, strength and reflexes are normal, with no rigidity. Vitamin B12, TSH and syphilis testing are normal. MRI shows diffuse brain atrophy, most marked in both hippocampi, with mild white-matter changes. She dies 6 years later of pneumonia, and her brain is examined at autopsy.',
+ ask:'Which finding is most likely at autopsy?',
+ c:[
+  ['Extracellular plaques of amyloid-β and intracellular tangles of hyperphosphorylated tau in the cortex and hippocampus', 'Correct. Alzheimer disease causes slowly progressive memory loss first, then language, visual-spatial and executive problems, with hippocampal atrophy. Plaques (amyloid-β from amyloid precursor protein) and neurofibrillary tangles (tau) are its hallmarks.'],
+  ['Multiple small infarcts with a stepwise history', 'Vascular dementia progresses in steps after strokes, with focal signs; her decline was steady.'],
+  ['Spongiform change with neuron loss and no inflammation', 'Prion disease (Creutzfeldt-Jakob) causes rapidly progressive dementia over months with myoclonus.'],
+  ['Round inclusions of tau (Pick bodies) in the frontal and temporal lobes', 'Frontotemporal dementia causes early personality and behavior change, with memory relatively spared at first.'],
+  ['Round intracytoplasmic inclusions of α-synuclein in cortical neurons', 'Lewy body dementia, with early visual hallucinations, fluctuating alertness and parkinsonism.']
+ ],
+ a:0,
+ x:'Alzheimer disease is the most common cause of dementia. Risk factors: age, family history, APOE ε4 and Down syndrome (APP on chromosome 21). Early-onset familial forms involve APP, presenilin 1 or presenilin 2. Loss of acetylcholine neurons in the nucleus basalis of Meynert explains the modest benefit from cholinesterase inhibitors such as donepezil.',
+ k:'Alzheimer disease causes gradual memory-first dementia with hippocampal atrophy; pathology shows extracellular amyloid-β plaques and intracellular tau neurofibrillary tangles.'
+},
+{
+ id:'ps4', s:'Psychiatry', d:'Pharmacology',
+ q:'A 26-year-old man is brought to the emergency department from a psychiatric unit because of fever and confusion. He was admitted 4 days ago with a first episode of psychosis, hearing voices and believing his neighbors were spying on him. He was agitated and received several intramuscular doses of haloperidol, and he was started on oral haloperidol. He has no other medical history and does not use drugs; his urine drug screen on admission was negative. Over the last day he has become stiff, sweaty and less responsive. Temperature is 40.4°C, pulse is 128/min, respirations are 24/min and blood pressure ranges from 150/96 to 186/110 mm Hg. He is mute and stares, responding only to pain. His limbs are rigid throughout, like a lead pipe, with no tremor. Reflexes are normal, and there is no clonus. Pupils are 4 mm and reactive. His skin is sweaty. Laboratory results are shown.',
+ labs:[['Creatine kinase','28,000 U/L'], ['White cells','16,800/mm³'], ['Creatinine','1.8 mg/dL'], ['Potassium','5.4 mEq/L'], ['Urine dipstick','Positive for blood, no red cells on microscopy']],
+ ask:'Which mechanism most directly caused this reaction?',
+ c:[
+  ['A defect in the skeletal muscle ryanodine receptor triggered by anesthetic gases', 'Malignant hyperthermia happens during anesthesia with volatile agents or succinylcholine.'],
+  ['Blockade of dopamine D2 receptors in the hypothalamus and basal ganglia', 'Correct. This is neuroleptic malignant syndrome. Strong D2 blockade disrupts temperature control in the hypothalamus and causes severe rigidity through the basal ganglia. High fever, lead-pipe rigidity, altered mental status, unstable blood pressure and very high creatine kinase are typical.'],
+  ['Excess serotonin activity in the brainstem', 'Serotonin syndrome causes clonus, hyperreflexia, diarrhea and dilated pupils, and comes on within hours of a serotonergic drug.'],
+  ['Withdrawal of GABA activity', 'Alcohol or benzodiazepine withdrawal causes tremor, agitation and seizures, not lead-pipe rigidity.'],
+  ['Blockade of muscarinic receptors', 'Anticholinergic toxicity causes dry, hot skin, dilated pupils and urinary retention, without severe rigidity.']
+ ],
+ a:1,
+ x:'Neuroleptic malignant syndrome usually starts within the first 2 weeks of a high-potency antipsychotic or a dose increase, and can also follow sudden withdrawal of levodopa. Treatment: stop the drug, cool, give fluids, and use dantrolene (blocks calcium release from the ryanodine receptor) and bromocriptine (a dopamine agonist).',
+ k:'Neuroleptic malignant syndrome from D2 blockade causes fever, lead-pipe rigidity, confusion, autonomic instability and very high creatine kinase; treat with dantrolene and bromocriptine.'
+},
+{
+ id:'ps5', s:'Psychiatry', d:'Pharmacology',
+ q:'A 31-year-old man comes to an addiction clinic asking for treatment of his opioid use disorder. He has used oxycodone pills bought on the street for 3 years, most recently about 120 mg a day, and his last dose was 3 hours ago. He wants to start treatment today because he was fired from his job as a warehouse manager. He has no other medical problems and takes no medications. He smokes cigarettes and drinks alcohol occasionally. He has never used injection drugs. Temperature is 36.8°C, pulse is 76/min and blood pressure is 124/78 mm Hg. Pupils are 2 mm. He is calm and alert, and he has no yawning, sweating, runny nose or goosebumps. A urine drug screen is positive for oxycodone only. The clinician gives a first dose of sublingual buprenorphine in the clinic. Thirty minutes later he has severe abdominal cramps, vomiting, sweating, yawning, a runny nose, goosebumps and dilated pupils. Pulse is 112/min and blood pressure is 152/94 mm Hg.',
+ ask:'What best explains his reaction?',
+ c:[
+  ['Buprenorphine is a pure μ antagonist like naloxone', 'Buprenorphine is a partial agonist, not a pure antagonist; that is why it treats withdrawal once withdrawal has started.'],
+  ['He had an allergic reaction to buprenorphine', 'An allergy would cause hives, swelling or wheezing, not the classic signs of opioid withdrawal.'],
+  ['Buprenorphine displaced oxycodone from μ receptors but activates them only partly', 'Correct. Buprenorphine is a partial μ agonist with very high receptor affinity. Given while a full agonist is still on the receptors, it pushes the full agonist off and provides less activation, causing precipitated withdrawal. It should be started only once mild to moderate withdrawal has begun.'],
+  ['His dose of buprenorphine was too high and caused overdose', 'Overdose causes small pupils and slow breathing. He has dilated pupils and fast heart rate.'],
+  ['Buprenorphine is metabolized to a stimulant', 'Buprenorphine has no stimulant metabolite.']
+ ],
+ a:2,
+ x:'Opioid withdrawal: yawning, tearing, runny nose, goosebumps, dilated pupils, cramps, diarrhea and vomiting; it is miserable but rarely dangerous. Buprenorphine has a ceiling effect on breathing suppression, making it safer than methadone (a full agonist). It is usually combined with naloxone to discourage injection. Naltrexone (an antagonist) is started only after full detoxification.',
+ k:'Buprenorphine is a high-affinity partial μ agonist; giving it while a full agonist is still on the receptors precipitates withdrawal, so start it once withdrawal has begun.'
+},
+{
+ id:'ps6', s:'Psychiatry', d:'Pharmacology',
+ q:'A 56-year-old man had surgery for a broken hip after a fall 2 days ago. Tonight he is shaking, sweating and pulling at his IV line. He says spiders are crawling on the walls. His wife says he drinks about 10 beers a day and has had \'the shakes\' in the morning for years. His last drink was the evening before his fall. He has cirrhosis from alcohol with ascites that is controlled with spironolactone. He takes no other medications. His nursing chart is shown. On examination he is agitated and disoriented to time and place. He has a coarse tremor of his hands, and his skin is sweaty. There is no asterixis. Fingerstick glucose is 102 mg/dL. Sodium, potassium and magnesium are normal. Head CT shows no bleeding. The team wants to give a sedative that will not build up in his body given his liver disease.',
+ ex:[
+  {"t":"record","title":"Nursing record since admission","sections":[{"h":"Vital signs","rows":[["Day 0, 8 PM","Temperature 37.0°C, pulse 84/min, blood pressure 132/80 mm Hg"],["Day 1, 8 AM","Temperature 37.3°C, pulse 98/min, blood pressure 146/88 mm Hg, mild tremor, anxious"],["Day 2, 10 PM","Temperature 38.4°C, pulse 128/min, blood pressure 172/104 mm Hg, confused, sees insects"]]},{"h":"Notes","rows":[["Day 1","Brief generalized seizure at 2 PM, lasting 1 minute"],["Day 2","Oriented to person only; pulled out IV twice"]]}]}
+ ],
+ ask:'Which drug is most appropriate?',
+ c:[
+  ['Haloperidol alone', 'Antipsychotics alone do not treat the underlying withdrawal and lower the seizure threshold.'],
+  ['Disulfiram', 'Causes unpleasant reactions to alcohol to discourage drinking. It has no role in withdrawal and is risky in liver disease.'],
+  ['Naltrexone', 'Reduces cravings for long-term treatment of alcohol use disorder; it does not treat withdrawal.'],
+  ['Lorazepam', 'Correct. This is alcohol withdrawal delirium (delirium tremens), which usually begins 48–96 hours after the last drink. Benzodiazepines treat it. Lorazepam (like oxazepam and temazepam) is cleared by glucuronidation without active metabolites, so it is preferred in liver disease and in older patients.'],
+  ['Chlordiazepoxide', 'A long-acting benzodiazepine with active metabolites made by liver oxidation; it builds up in cirrhosis.']
+ ],
+ a:3,
+ x:'Alcohol withdrawal timeline: tremor, anxiety and sweating within 6–24 hours; hallucinations with a clear mind at 12–48 hours; seizures at 12–48 hours; delirium tremens (confusion, fever, fast heart rate, high blood pressure) at 48–96 hours, which can be fatal. Give thiamine as well. Benzodiazepines work because alcohol and benzodiazepines both enhance GABAA receptors.',
+ k:'Alcohol withdrawal delirium starts 2–4 days after the last drink; treat with benzodiazepines, choosing lorazepam, oxazepam or temazepam in liver disease or older adults.'
+},
+{
+ id:'ps7', s:'Psychiatry', d:'Physiology',
+ q:'A 17-year-old girl is admitted to the hospital because of a weight of 38 kg (BMI 14.2), dizziness and fainting at school. For 18 months she has eaten fewer than 600 calories a day, runs 10 km daily and says she is \'still too big around the thighs\'. She has not had a period in 10 months. She does not make herself vomit or use laxatives. She is a top student and on the cross-country team. Temperature is 35.6°C, pulse is 42/min and blood pressure is 82/50 mm Hg. She has fine, soft hair on her arms and back, dry skin, and cold hands and feet. A nutrition plan is started with 1,800 calories a day by mouth. On day 3 she becomes weak, short of breath and confused, and her legs swell. Pulse is 118/min. There are crackles at both lung bases. Laboratory results from admission and day 3 are shown.',
+ ex:[
+  {"t":"table","title":"Laboratory results","head":["Test","Admission","Day 3"],"rows":[["Glucose (mg/dL)","64","142"],["Potassium (mEq/L)","3.6","2.8"],["Magnesium (mg/dL)","1.9","1.3"],["Phosphate (mg/dL)","3.1","0.9"],["Creatine kinase (U/L)","120","2,400"]]}
+ ],
+ ask:'Which process most directly explains the fall in her phosphate level?',
+ c:[
+  ['Phosphate is lost in diarrhea from the new diet', 'She has no diarrhea, and gut losses would not fit the pattern with potassium and magnesium shifting together.'],
+  ['Vitamin D toxicity from supplements', 'Vitamin D excess raises phosphate.'],
+  ['High parathyroid hormone increases phosphate loss in urine', 'Nothing suggests hyperparathyroidism, and her calcium is not noted to be high.'],
+  ['Her kidneys stopped reabsorbing phosphate from Fanconi syndrome', 'There is no glucose or amino acid loss to suggest Fanconi syndrome; the timing points to refeeding.'],
+  ['Insulin released with feeding moves phosphate into cells to make ATP and phosphorylated sugars', 'Correct. This is refeeding syndrome. Carbohydrate triggers insulin, which drives phosphate, potassium and magnesium into cells as metabolism restarts. Total body phosphate is already depleted, so serum levels crash, causing weakness, heart failure, breathing failure, rhabdomyolysis and confusion.']
+ ],
+ a:4,
+ x:'Anorexia nervosa: restricted eating, intense fear of weight gain, distorted body image and low weight. Complications include bradycardia, hypotension, hypothermia, amenorrhea from low GnRH, lanugo, osteoporosis and refeeding syndrome. To prevent refeeding syndrome, start calories low, increase slowly and check and replace phosphate, potassium and magnesium daily.',
+ k:'Refeeding syndrome: after starvation, insulin from new carbohydrate shifts phosphate, potassium and magnesium into cells, causing dangerous hypophosphatemia, heart failure and weakness.'
+},
+{
+ id:'ps8', s:'Psychiatry', d:'Pharmacology',
+ q:'A 47-year-old woman is brought to the emergency department by her husband because of 3 days of nausea, diarrhea, shaky hands and unsteady walking. Today she has become confused. She has had bipolar I disorder for 20 years, controlled with lithium. Her lithium level has been stable for years at 0.8 mEq/L. Two weeks ago her primary care physician started a new drug for high blood pressure. She also began taking over-the-counter ibuprofen 3 times a day for knee pain last week. She works as a florist and does not drink alcohol. Temperature is 37.1°C, pulse is 64/min and blood pressure is 128/80 mm Hg. She is disoriented to date. She has a coarse tremor of both hands, slurred speech and an unsteady, wide-based gait. Reflexes are brisk, and there is jerking of her arms when they are held out. Serum lithium is 2.6 mEq/L, sodium is 133 mEq/L and creatinine is 1.5 mg/dL (it was 0.9 six months ago). An ECG shows flattened T waves.',
+ ask:'Which blood pressure drug most likely contributed to her toxicity?',
+ c:[
+  ['Hydrochlorothiazide', 'Correct. Thiazides cause mild volume loss, so the proximal tubule reabsorbs more sodium and, with it, lithium. NSAIDs (ibuprofen) and ACE inhibitors also lower lithium clearance. Together they raised her level into the toxic range.'],
+  ['Doxazosin', 'An α1 blocker that does not change lithium clearance.'],
+  ['Amlodipine', 'Does not meaningfully change lithium clearance.'],
+  ['Hydralazine', 'Does not change lithium handling by the kidney.'],
+  ['Metoprolol', 'Does not raise lithium levels.']
+ ],
+ a:0,
+ x:'Lithium has a narrow therapeutic range (about 0.6–1.2 mEq/L) and is handled by the kidney like sodium. Anything that lowers sodium or volume, or lowers kidney blood flow, raises lithium: thiazides, NSAIDs, ACE inhibitors, angiotensin receptor blockers, dehydration and low-salt diets. Toxicity causes nausea, diarrhea, coarse tremor, ataxia, confusion, myoclonus and seizures. Severe toxicity is treated with hemodialysis. Long-term effects include nephrogenic diabetes insipidus and hypothyroidism.',
+ k:'Thiazides, NSAIDs and ACE inhibitors raise lithium levels by increasing proximal tubule reabsorption or lowering kidney blood flow; toxicity causes coarse tremor, ataxia and confusion.'
+},
+{
+ id:'ps9', s:'Psychiatry', d:'Pharmacology',
+ q:'A 34-year-old man with schizophrenia comes to the clinic for a follow-up visit. Since age 20 he has heard voices and believed that the government monitors him through his television. He has tried risperidone, olanzapine and haloperidol, each at full doses for at least 8 weeks, without relief. Four months ago he was started on a different antipsychotic, and for the first time the voices have faded. He now lives in a group home and volunteers at an animal shelter. He smokes a pack a day. Today he reports a sore throat and fever since yesterday. Temperature is 38.6°C, pulse is 104/min and blood pressure is 118/74 mm Hg. He has drooling at night that began with the new drug. There are white patches and ulcers on his tonsils and gums. The rest of the examination is normal. His white cell count is shown.',
+ labs:[['White cells','1,400/mm³'], ['Absolute neutrophil count','180/mm³'], ['Hemoglobin','14.1 g/dL'], ['Platelets','236,000/mm³'], ['Absolute neutrophil count 2 weeks ago','2,900/mm³']],
+ ask:'Which drug most likely caused this complication?',
+ c:[
+  ['Quetiapine', 'Causes sedation and weight gain but rarely agranulocytosis; it is not the choice for treatment-resistant schizophrenia.'],
+  ['Clozapine', 'Correct. Clozapine works for treatment-resistant schizophrenia but can cause agranulocytosis, so the neutrophil count must be checked regularly. Drooling, sedation, seizures, myocarditis, weight gain and constipation are other effects.'],
+  ['Lithium', 'Raises the white cell count rather than lowering it.'],
+  ['Ziprasidone', 'Known for QT prolongation, not agranulocytosis.'],
+  ['Aripiprazole', 'A partial D2 agonist with few metabolic effects; it does not cause agranulocytosis.']
+ ],
+ a:1,
+ x:'Treatment-resistant schizophrenia means no response to at least two antipsychotics at adequate doses for an adequate time; clozapine is the only drug proven better in this group and also lowers suicide risk. Its absolute neutrophil count must be monitored weekly at first, then less often. Agranulocytosis with fever needs the drug stopped at once and urgent evaluation for infection.',
+ k:'Clozapine is used for treatment-resistant schizophrenia and can cause agranulocytosis, requiring regular neutrophil count monitoring; it also causes drooling, seizures and myocarditis.'
+},
+{
+ id:'ps10', s:'Psychiatry', d:'Physiology',
+ q:'A 19-year-old college student comes to the clinic because she falls asleep during lectures and while studying, even after 9 hours of sleep at night. This has happened for 2 years and is getting worse. She sometimes falls asleep in the middle of a conversation. When she laughs hard, her knees buckle and her jaw goes slack for a few seconds, although she stays fully awake. She sometimes cannot move for a minute just after waking and has seen frightening shapes in her room as she falls asleep. She does not snore. She drinks two cups of coffee a day, takes no medications and does not use drugs. Her BMI is 22. Vital signs and examination are normal. An overnight sleep study shows no breathing pauses. The next day she takes five scheduled naps. Her results are shown.',
+ ex:[
+  {"t":"table","title":"Daytime nap test","head":["Nap","Time to fall asleep (minutes)","Reached REM sleep?"],"rows":[["1","3","Yes, after 4 minutes"],["2","2","Yes, after 6 minutes"],["3","5","No"],["4","2","Yes, after 3 minutes"],["5","4","Yes, after 5 minutes"]]}
+ ],
+ ask:'Her condition is most likely caused by loss of neurons that make which substance?',
+ c:[
+  ['Acetylcholine in the nucleus basalis of Meynert', 'Loss contributes to Alzheimer disease.'],
+  ['Serotonin in the raphe nuclei', 'Serotonin affects sleep and mood, but its loss is not the cause of narcolepsy.'],
+  ['Orexin (hypocretin) in the lateral hypothalamus', 'Correct. This is narcolepsy type 1 with cataplexy. Loss of orexin neurons, likely autoimmune and linked to HLA-DQB1*06:02, lets REM sleep intrude into wakefulness: sleep attacks, cataplexy, sleep paralysis and hallucinations at sleep onset.'],
+  ['Dopamine in the substantia nigra', 'Loss causes Parkinson disease.'],
+  ['Melatonin in the pineal gland', 'Melatonin helps set the sleep-wake clock; its loss does not cause cataplexy or REM sleep at sleep onset.']
+ ],
+ a:2,
+ x:'Narcolepsy: excessive daytime sleepiness plus REM intrusion. The nap test shows a mean sleep latency of 8 minutes or less and two or more naps with REM at sleep onset. CSF orexin is low in type 1. Treatment: scheduled naps, modafinil or stimulants for sleepiness, and sodium oxybate or antidepressants for cataplexy.',
+ k:'Narcolepsy with cataplexy results from loss of orexin (hypocretin) neurons in the lateral hypothalamus; nap testing shows short sleep latency with REM at sleep onset.'
+},
+{
+ id:'ps11', s:'Psychiatry', d:'Behavioral science',
+ q:'An 82-year-old woman is evaluated on the medical ward on day 3 of a hospital stay for pneumonia because the night nurse says she has been \'not herself\'. Last night she tried to climb out of bed, pulled at her oxygen tubing and talked to her dead husband. This morning she was calm and knew where she was, but by afternoon she cannot keep her attention on the conversation and falls asleep mid-sentence. Before admission she lived alone, managed her own bills and drove. She has hypertension and an overactive bladder. Her home medications are lisinopril and oxybutynin. In the hospital she started ceftriaxone and azithromycin, and she has received diphenhydramine each night for sleep. Temperature is 37.4°C, pulse is 94/min and blood pressure is 136/80 mm Hg. Her mouth is dry and her bladder is palpable. She cannot name the months backward. There are no focal neurologic signs. Glucose, sodium and calcium are normal.',
+ ask:'Which statement about her condition is most accurate?',
+ c:[
+  ['It rarely resolves once it starts', 'Delirium usually improves when its causes are treated, though it can last for weeks in older adults.'],
+  ['It is most likely the start of Alzheimer disease', 'Dementia comes on over months to years with intact attention early on. She was independent before admission.'],
+  ['Her alertness is usually normal, unlike in dementia', 'Alertness changes and fluctuates in delirium; it is usually normal in early dementia.'],
+  ['Its main feature is a fluctuating loss of attention, and her medications are a likely cause that can be removed', 'Correct. This is delirium: sudden onset, fluctuating attention and alertness, often worse at night. Diphenhydramine and oxybutynin are anticholinergic and commonly cause delirium in older adults, with dry mouth and urinary retention.'],
+  ['An antipsychotic should be given before looking for a cause', 'Treat the causes first. Antipsychotics are reserved for dangerous agitation.']
+ ],
+ a:3,
+ x:'Delirium is acute confusion with impaired attention and fluctuating course, caused by illness, drugs (anticholinergics, benzodiazepines, opioids), infections, metabolic problems, urinary retention, constipation, pain and sleep loss. Prevention: avoid harmful drugs, keep glasses and hearing aids on, maintain day-night cycles and encourage mobility. EEG shows diffuse slowing.',
+ k:'Delirium is an acute, fluctuating disturbance of attention and awareness; in older adults look for anticholinergic drugs (diphenhydramine, oxybutynin), infection and retention.'
+},
+{
+ id:'mu1', s:'Multisystem', d:'Pharmacology',
+ q:'A 19-year-old woman is brought to the emergency department by her roommate 10 hours after she swallowed most of a bottle of extra-strength acetaminophen following a breakup. The roommate found the empty bottle and a note. The patient says she took about 40 tablets of 500 mg each. She weighs 55 kg. She vomited twice but otherwise feels well. She has no medical problems, takes an oral contraceptive and drinks alcohol on weekends. She is a nursing student. Temperature is 36.9°C, pulse is 92/min and blood pressure is 118/72 mm Hg. She is alert and tearful. The abdomen is soft with mild tenderness under the right ribs. There is no jaundice or confusion. Her laboratory results are shown; the acetaminophen level is above the treatment line on the standard nomogram for the time since ingestion. A psychiatry consult is requested.',
+ labs:[['Acetaminophen','150 μg/mL (10 hours after ingestion)'], ['AST','86 U/L'], ['ALT','94 U/L'], ['Total bilirubin','1.0 mg/dL'], ['INR','1.2'], ['Creatinine','0.8 mg/dL'], ['Salicylate and ethanol','Not detected']],
+ ask:'The antidote she should receive works mainly by which mechanism?',
+ c:[
+  ['Speeding up kidney excretion of acetaminophen', 'Acetaminophen is cleared mainly by the liver; alkalinizing the urine helps salicylate, not acetaminophen.'],
+  ['Competing with acetaminophen at its receptor', 'Acetaminophen toxicity does not occur through a receptor.'],
+  ['Binding acetaminophen in the gut so it is not absorbed', 'Activated charcoal does this, but it is useful only within about 1–2 hours of ingestion.'],
+  ['Blocking CYP2E1 so that no toxic metabolite is formed', 'Fomepizole blocks alcohol dehydrogenase, not CYP2E1; N-acetylcysteine does not block CYP enzymes.'],
+  ['Replenishing glutathione, which binds the toxic metabolite NAPQI', 'Correct. N-acetylcysteine supplies cysteine to rebuild glutathione. Glutathione detoxifies NAPQI, the reactive product of CYP2E1 metabolism that destroys liver cells around the central veins.']
+ ],
+ a:4,
+ x:'Normally acetaminophen is conjugated by glucuronidation and sulfation; a small amount becomes NAPQI and is neutralized by glutathione. In overdose the conjugation pathways saturate, more NAPQI forms and glutathione runs out. Liver injury peaks at 72–96 hours, with very high transaminases and centrilobular (zone 3) necrosis. N-acetylcysteine works best within 8 hours but is still given later. Chronic alcohol use and fasting increase risk.',
+ k:'In acetaminophen overdose, NAPQI depletes glutathione and causes centrilobular liver necrosis; N-acetylcysteine restores glutathione and works best within 8 hours.'
+},
+{
+ id:'mu2', s:'Multisystem', d:'Biochemistry',
+ q:'A 45-year-old firefighter is brought to the emergency department after being trapped for 15 minutes in a burning apartment, where furniture, carpets and plastics were burning. He was wearing breathing equipment that ran out of air. He has a headache and is confused, and he vomited in the ambulance. He has no medical problems and takes no medications. Temperature is 37.2°C, pulse is 128/min, respirations are 30/min and blood pressure is 88/50 mm Hg. Pulse oximetry shows 98% on a non-rebreather mask. There is soot around his mouth and nose. His skin is flushed, with no burns. Venous blood in the line looks bright red. He has a brief generalized seizure. His laboratory results are shown.',
+ labs:[['Arterial pH','7.12'], ['PaO2','380 mm Hg on oxygen'], ['Bicarbonate','10 mEq/L'], ['Anion gap','26 mEq/L'], ['Lactate','14 mmol/L'], ['Carboxyhemoglobin','9%'], ['Venous oxygen saturation','88% (normal about 70%)']],
+ ask:'Which drug best treats the main toxic process?',
+ c:[
+  ['Hydroxocobalamin', 'Correct. Burning plastics release hydrogen cyanide. Cyanide blocks cytochrome c oxidase (complex IV), so cells cannot use oxygen: lactic acidosis, high venous oxygen saturation and bright red venous blood. Hydroxocobalamin binds cyanide to form cyanocobalamin, which is excreted.'],
+  ['Fomepizole', 'Treats methanol and ethylene glycol poisoning by blocking alcohol dehydrogenase.'],
+  ['Methylene blue', 'Treats methemoglobinemia by reducing iron back to the ferrous state.'],
+  ['Atropine', 'Treats organophosphate poisoning by blocking muscarinic receptors.'],
+  ['Deferoxamine', 'Chelates iron in iron overdose.']
+ ],
+ a:0,
+ x:'Smoke from burning synthetic materials contains both carbon monoxide and cyanide. His carboxyhemoglobin is only modestly high, but his lactate is very high and venous blood is nearly as saturated as arterial blood, meaning tissues are not taking up oxygen: cyanide. Another option is sodium thiosulfate (helps rhodanese convert cyanide to thiocyanate). Nitrites create methemoglobin, which binds cyanide, but worsen oxygen delivery in someone with CO poisoning.',
+ k:'Cyanide blocks complex IV (cytochrome c oxidase), causing severe lactic acidosis with high venous oxygen saturation; treat with hydroxocobalamin, especially in smoke inhalation.'
+},
+{
+ id:'mu3', s:'Multisystem', d:'Pharmacology',
+ q:'A 38-year-old farm worker is brought to the emergency department 1 hour after he was found confused in a field that had just been sprayed. He was working without gloves or a mask. His coworkers say he had been vomiting and sweating heavily, and he lost control of his bladder and bowels. He has no medical problems and takes no medications. Temperature is 37.0°C, pulse is 44/min, respirations are 28/min, blood pressure is 86/50 mm Hg and oxygen saturation is 86% on room air. His pupils are pinpoint. He is drooling, tearing and sweating, and his clothing is wet. Wheezes and crackles are heard throughout both lungs, with large amounts of secretions. There is twitching of the muscles of his arms and chest, and his grip is weak. Red cell cholinesterase activity is 18% of normal. His clothes are removed and his skin is washed.',
+ ask:'Which combination of drugs is most appropriate?',
+ c:[
+  ['Epinephrine and diphenhydramine', 'Used for anaphylaxis. They do not reverse cholinergic toxicity.'],
+  ['Atropine and pralidoxime', 'Correct. This is organophosphate poisoning, which irreversibly inhibits acetylcholinesterase. Atropine blocks the muscarinic effects (secretions, bronchospasm, bradycardia). Pralidoxime reactivates the enzyme before it \'ages\', which helps the nicotinic effects (muscle weakness) that atropine cannot reverse.'],
+  ['Naloxone and flumazenil', 'Reverse opioids and benzodiazepines; pinpoint pupils here are from excess acetylcholine, not opioids.'],
+  ['Neostigmine and glycopyrrolate', 'Neostigmine is another cholinesterase inhibitor and would worsen the poisoning.'],
+  ['Physostigmine and atropine', 'Physostigmine is a cholinesterase inhibitor and would worsen his condition.']
+ ],
+ a:1,
+ x:'Muscarinic excess (DUMBBELLS): diarrhea, urination, miosis, bradycardia, bronchospasm and bronchorrhea, emesis, lacrimation, salivation and sweating. Nicotinic excess: fasciculations and weakness, including the breathing muscles. Atropine is given in repeated doses until secretions dry; the goal is dry lungs, not a particular pupil size. Responders must avoid skin contact.',
+ k:'Organophosphate poisoning causes muscarinic and nicotinic excess; treat with atropine (muscarinic) and pralidoxime (reactivates acetylcholinesterase to reverse weakness).'
+},
+{
+ id:'mu4', s:'Multisystem', d:'Physiology',
+ q:'A 34-year-old woman is brought to the emergency department 5 hours after she swallowed a large number of tablets from a bottle of aspirin after an argument with her partner. She has ringing in her ears, nausea and has vomited several times. She feels hot and is breathing fast. She has migraines and takes no regular medications. She works as a dental assistant. Temperature is 38.2°C, pulse is 118/min, respirations are 32/min and deep, and blood pressure is 112/70 mm Hg. She is anxious but oriented. Her skin is flushed and sweaty. Lungs are clear. The rest of the examination is normal. Serum salicylate is 68 mg/dL. Her arterial blood gas and electrolytes are shown.',
+ labs:[['Arterial pH','7.47'], ['PaCO2','22 mm Hg'], ['Bicarbonate','15 mEq/L'], ['Sodium','140 mEq/L'], ['Chloride','104 mEq/L'], ['Lactate','4.2 mmol/L'], ['Glucose','88 mg/dL']],
+ ask:'Which best describes her acid-base status?',
+ c:[
+  ['Metabolic alkalosis from vomiting', 'Metabolic alkalosis would raise bicarbonate; hers is low.'],
+  ['Non-anion gap metabolic acidosis', 'Her anion gap is 140 − (104 + 15) = 21, which is high.'],
+  ['Respiratory alkalosis and anion gap metabolic acidosis', 'Correct. Salicylates stimulate the respiratory center directly (respiratory alkalosis) and uncouple oxidative phosphorylation, raising lactate and ketoacids (anion gap of 21 mEq/L). The expected PaCO2 for a bicarbonate of 15 would be about 30 mm Hg; hers is far lower, so a separate respiratory alkalosis is present.'],
+  ['Metabolic acidosis with appropriate respiratory compensation', 'Compensation never brings the pH above normal. Her pH is alkalemic and PaCO2 is lower than Winters formula predicts.'],
+  ['Respiratory acidosis', 'Her PaCO2 is low, not high.']
+ ],
+ a:2,
+ x:'Salicylate toxicity typically shows early respiratory alkalosis followed by an anion gap metabolic acidosis; adults often have both at once. Uncoupling also raises heat production (fever). Treatment: activated charcoal, sodium bicarbonate to alkalinize the blood and urine (traps the ionized salicylate and increases excretion), glucose, and hemodialysis if levels are very high, mental status is altered or there is kidney failure or pulmonary edema.',
+ k:'Salicylate poisoning causes a mixed respiratory alkalosis and anion gap metabolic acidosis, with tinnitus, fever and vomiting; urine alkalinization speeds its excretion.'
+},
+{
+ id:'mu5', s:'Multisystem', d:'Physiology',
+ q:'A 67-year-old man is admitted to the intensive care unit with fever, confusion and low blood pressure. He had a kidney stone removed 2 days ago and now has flank pain. He has type 2 diabetes and benign prostatic hyperplasia and takes metformin and tamsulosin. Temperature is 39.4°C, pulse is 124/min, respirations are 26/min and blood pressure is 78/38 mm Hg after 3 L of IV fluid. His hands and feet are warm and flushed, and capillary refill is brisk. He is oriented to person only. Urine output has been 15 mL/h for 3 hours. Urine and blood cultures grow Escherichia coli. Lactate is 5.8 mmol/L. A central venous catheter and an arterial line are placed, and hemodynamic measurements are taken. His values and those of three other ICU patients with low blood pressure are shown.',
+ ex:[
+  {"t":"table","title":"Hemodynamic measurements","head":["Patient","Cardiac output (L/min)","Systemic vascular resistance","Pulmonary capillary wedge pressure (mm Hg)"],"rows":[["A","2.4","High","26"],["B","2.6","High","4"],["C","8.6","Low","6"],["D","2.8","Low","5"]]}
+ ],
+ ask:'Which patient\'s values most likely belong to this man?',
+ c:[
+  ['Patient B', 'High resistance, low output and low wedge pressure mean hypovolemic shock, such as bleeding or severe dehydration.'],
+  ['Patient D', 'Low resistance with low output fits neurogenic shock (loss of sympathetic tone, often with bradycardia) or adrenal crisis, not this patient\'s high output state.'],
+  ['Patient A', 'High resistance, low output and high wedge pressure mean cardiogenic shock, such as after a large heart attack.'],
+  ['Patient C', 'Correct. Septic shock early on: vasodilation lowers systemic vascular resistance, cardiac output rises to compensate, and filling pressures are low or normal. Warm extremities fit this pattern.'],
+  ['None; septic shock always has high systemic vascular resistance', 'Sepsis lowers vascular resistance through nitric oxide and other mediators; high resistance is the compensatory pattern of cold shock.']
+ ],
+ a:3,
+ x:'Shock types by numbers: hypovolemic (low wedge, low output, high resistance); cardiogenic (high wedge, low output, high resistance); obstructive (tamponade, massive pulmonary embolus, tension pneumothorax: low output, high resistance, variable wedge); distributive (septic, anaphylactic, neurogenic: low resistance, output often high). Late sepsis can also depress heart function. Treatment of septic shock: early antibiotics, source control (here, relieve any obstruction), fluids and norepinephrine.',
+ k:'Septic (distributive) shock lowers systemic vascular resistance with high cardiac output and low wedge pressure; cardiogenic shock has high wedge pressure and low output.'
+},
+{
+ id:'mu6', s:'Multisystem', d:'Microbiology',
+ q:'A 9-year-old boy is brought to the emergency department in North Carolina in June because of 4 days of fever, severe headache and muscle aches, followed by a rash. The rash began on his wrists and ankles 2 days ago and has spread to his trunk, palms and soles. He went camping with his scout troop in the woods 10 days ago, and his mother removed a tick from his scalp afterward. He has no medical problems and his vaccinations are up to date. Temperature is 39.6°C, pulse is 128/min and blood pressure is 92/54 mm Hg. He is sleepy but answers questions. There are small red spots that do not fade with pressure on his wrists, ankles, palms, soles and trunk, and some have become purple. The hands and feet are swollen. There is no neck stiffness. Laboratory results show sodium 129 mEq/L, platelets 62,000/mm³ and AST 110 U/L. His parents ask whether the antibiotic chosen is safe for children.',
+ ask:'Which treatment is most appropriate?',
+ c:[
+  ['Amoxicillin', 'Treats early Lyme disease in children, but β-lactams do not work against Rickettsia, which lives inside cells.'],
+  ['Azithromycin', 'Not reliable against Rickettsia rickettsii.'],
+  ['Ceftriaxone', 'Would cover meningococcemia, which can look similar, but it does not treat Rickettsia.'],
+  ['Supportive care only, since the infection resolves on its own', 'Untreated Rocky Mountain spotted fever is often fatal.'],
+  ['Doxycycline', 'Correct. This is Rocky Mountain spotted fever from Rickettsia rickettsii, carried by Dermacentor ticks. Doxycycline is the drug of choice at any age; a short course does not cause meaningful tooth staining. Delay raises the risk of death.']
+ ],
+ a:4,
+ x:'Rocky Mountain spotted fever: fever, headache and a rash that begins on the wrists and ankles and spreads toward the trunk, including the palms and soles. Rickettsia infects endothelial cells, causing vasculitis, leakage (edema, low sodium), low platelets and organ damage. It is most common in the southeastern and south-central United States. Rashes on the palms and soles also occur with secondary syphilis, coxsackievirus A (hand-foot-mouth) and meningococcemia.',
+ k:'Rocky Mountain spotted fever (Rickettsia rickettsii) causes fever and a rash that spreads from wrists and ankles to the trunk, palms and soles; treat with doxycycline at any age.'
+},
+{
+ id:'mu7', s:'Multisystem', d:'Microbiology',
+ q:'A 17-year-old boy comes to the clinic because of 1 week of fever, sore throat and extreme tiredness. Two days ago an urgent care clinic prescribed amoxicillin for presumed strep throat, although the rapid strep test was negative. Yesterday he developed an itchy red rash over his trunk and arms. He plays on the high school football team and has a girlfriend. He has no medical problems and takes no other medications. Temperature is 38.6°C, pulse is 98/min and blood pressure is 116/70 mm Hg. His tonsils are large and covered with gray-white exudate, and there are small red spots on the soft palate. There are enlarged, tender lymph nodes at the back and front of his neck. The spleen tip is palpable 3 cm below the left costal margin. There is a red, flat and raised rash on his trunk and arms. Laboratory results are shown.',
+ labs:[['White cells','14,600/mm³ (62% lymphocytes, 18% atypical lymphocytes)'], ['Hemoglobin','14.2 g/dL'], ['Platelets','148,000/mm³'], ['AST','92 U/L'], ['ALT','118 U/L'], ['Heterophile antibody test','Positive']],
+ ask:'In addition to supportive care, which advice is most important?',
+ c:[
+  ['Avoid contact sports for at least 3–4 weeks because of the risk of splenic rupture', 'Correct. This is infectious mononucleosis from Epstein-Barr virus. The spleen enlarges and can rupture with minor trauma, usually in the first 3 weeks. The rash is a typical reaction to amoxicillin or ampicillin in this infection and is not a true penicillin allergy.'],
+  ['He is now allergic to all penicillins for life', 'The rash is caused by the interaction between EBV and the drug and usually does not mean lasting allergy.'],
+  ['Begin high-dose corticosteroids for all patients', 'Steroids are reserved for complications such as airway obstruction, severe hemolysis or low platelets.'],
+  ['Finish the full course of amoxicillin', 'The illness is viral; amoxicillin will not help and should be stopped.'],
+  ['Start acyclovir to shorten the illness', 'Antiviral drugs do not meaningfully change the course of mononucleosis.']
+ ],
+ a:0,
+ x:'EBV infects B cells through CD21. The atypical lymphocytes are cytotoxic T cells responding to infected B cells. Classic features: fever, exudative pharyngitis, posterior cervical lymph node swelling, splenomegaly, mild liver inflammation and fatigue. The heterophile (Monospot) test detects antibodies that clump sheep or horse red cells. EBV is linked to Burkitt lymphoma, Hodgkin lymphoma, nasopharyngeal carcinoma and post-transplant lymphoproliferative disease.',
+ k:'Infectious mononucleosis (EBV) causes fever, exudative pharyngitis, posterior neck lymph nodes, splenomegaly and atypical lymphocytes; avoid contact sports because of splenic rupture risk.'
+},
+{
+ id:'mu8', s:'Multisystem', d:'Biochemistry',
+ q:'A 52-year-old man is evaluated in the clinic because of 6 months of a rash, diarrhea and forgetfulness. The rash is on the backs of his hands, his forearms and a band around his neck, and it gets worse after he works outside. He has 4 to 6 loose stools a day. His wife says he has become irritable and forgets conversations. Eighteen months ago he had a small-bowel tumor removed, but he has since developed liver lesions. He has episodes of facial flushing several times a day, sometimes with wheezing. He takes no medications and drinks alcohol rarely. Temperature is 36.8°C, pulse is 92/min and blood pressure is 118/72 mm Hg. There is a dark, scaly, thickened rash on sun-exposed skin of the hands, forearms and neck with sharp borders. A soft systolic murmur is heard at the left lower sternal border that gets louder when he breathes in. The liver is enlarged and nodular. Urine 5-hydroxyindoleacetic acid is very high.',
+ ask:'His skin, bowel and memory symptoms are most likely caused by a deficiency of which substance?',
+ c:[
+  ['Vitamin C', 'Deficiency causes scurvy, with bleeding gums and perifollicular hemorrhages.'],
+  ['Niacin (vitamin B3)', 'Correct. A carcinoid tumor that has spread to the liver diverts tryptophan into serotonin. Tryptophan is also used to make niacin, so niacin runs short: pellagra, with dermatitis on sun-exposed skin, diarrhea and dementia.'],
+  ['Pyridoxine (vitamin B6)', 'Deficiency causes neuropathy, seizures and sideroblastic anemia.'],
+  ['Thiamine (vitamin B1)', 'Deficiency causes beriberi and Wernicke encephalopathy, not a sun-exposed rash.'],
+  ['Riboflavin (vitamin B2)', 'Deficiency causes cracks at the corners of the mouth and a red tongue.']
+ ],
+ a:1,
+ x:'Carcinoid syndrome appears when serotonin from liver metastases reaches the general circulation: flushing, diarrhea, wheezing and right-sided heart valve disease (tricuspid regurgitation, pulmonic stenosis). Niacin forms NAD and NADP. Pellagra causes the 3 Ds (dermatitis, diarrhea, dementia; a fourth D is death). Other causes: diets based on corn, Hartnup disease (loss of tryptophan transport), isoniazid and alcohol use disorder.',
+ k:'Pellagra (niacin deficiency) causes dermatitis on sun-exposed skin, diarrhea and dementia; carcinoid syndrome and Hartnup disease cause it by using up or losing tryptophan.'
+},
+{
+ id:'mu9', s:'Multisystem', d:'Biochemistry',
+ q:'A 2-year-old boy is brought to the clinic because of 2 months of crankiness, poor appetite, constipation and belly pain. He has stopped saying several words he used before. The family lives in a house built in 1925 that they are renovating; the boy plays on the floor where old paint is being sanded off windowsills, and he often puts things in his mouth. He was born at term and his growth has been normal. His vaccinations are up to date. Temperature is 36.8°C, pulse is 110/min and blood pressure is 96/60 mm Hg. He is pale. The abdomen is mildly tender. There are gray-blue lines along his gums. A peripheral blood smear shows small, microcytic red cells with fine blue dots throughout the cytoplasm. Laboratory results are shown. An x-ray of his knees shows dense bands at the ends of the long bones.',
+ labs:[['Hemoglobin','9.2 g/dL'], ['Mean corpuscular volume','68 fL'], ['Ferritin','Normal'], ['Blood lead','58 μg/dL (reference under 3.5)'], ['Zinc protoporphyrin','Very high'], ['Urine δ-aminolevulinic acid','High']],
+ ask:'Which two enzymes are inhibited to produce this anemia?',
+ c:[
+  ['Uroporphyrinogen decarboxylase and ferrochelatase', 'Uroporphyrinogen decarboxylase deficiency causes porphyria cutanea tarda, with blistering on sun-exposed skin.'],
+  ['Ribonucleotide reductase and thymidylate synthase', 'These are DNA synthesis enzymes; their inhibition causes megaloblastic anemia.'],
+  ['δ-Aminolevulinic acid dehydratase and ferrochelatase', 'Correct. Lead blocks ALA dehydratase (so ALA builds up) and ferrochelatase (so protoporphyrin cannot take up iron and binds zinc instead). Lead also blocks the enzyme that breaks down ribosomal RNA, causing basophilic stippling.'],
+  ['Glucose-6-phosphate dehydrogenase and pyruvate kinase', 'Their deficiencies cause hemolytic anemias, not microcytic anemia with high protoporphyrin.'],
+  ['δ-Aminolevulinic acid synthase and porphobilinogen deaminase', 'ALA synthase is reduced in pyridoxine deficiency, and porphobilinogen deaminase is low in acute intermittent porphyria.']
+ ],
+ a:2,
+ x:'Lead poisoning in children: belly pain, constipation, irritability, developmental regression, lead lines in the gums and bones, microcytic anemia with basophilic stippling, and in severe cases encephalopathy. Adults get wrist or foot drop from neuropathy and kidney damage. Sources: old paint, old pipes, some imported cosmetics and remedies. Treatment depends on level: remove the source, and chelate with succimer (oral) or, for very high levels, dimercaprol and calcium EDTA.',
+ k:'Lead inhibits ALA dehydratase and ferrochelatase, causing microcytic anemia with basophilic stippling, high zinc protoporphyrin and high urine ALA; old paint is the main source in children.'
+},
+{
+ id:'mu10', s:'Multisystem', d:'Microbiology',
+ q:'A 28-year-old man comes to the emergency department because of fever, shaking chills and headache for 3 days. The fevers come every day, with chills followed by heavy sweating. He returned 10 days ago from a 3-week trip to visit family in Nigeria. He did not take the antimalarial pills that were recommended. He works as an IT consultant and has no medical problems. Temperature is 40.1°C, pulse is 120/min and blood pressure is 102/64 mm Hg. He is drowsy but oriented. His sclerae are yellow. The spleen tip is palpable. Laboratory results show hemoglobin 9.8 g/dL, platelets 46,000/mm³, total bilirubin 4.2 mg/dL, creatinine 1.9 mg/dL and glucose 62 mg/dL. A thin blood smear shows that 8% of red cells contain small, delicate rings, some cells with two rings and some with two dots of chromatin in a ring. There are banana-shaped forms. Red cells are normal in size.',
+ ask:'Which feature of this parasite most directly explains its severity?',
+ c:[
+  ['It causes fevers every 72 hours', 'P. malariae has a 72-hour cycle and tends to be mild, sometimes causing nephrotic syndrome.'],
+  ['It infects only young red cells (reticulocytes)', 'This applies to P. vivax and limits the parasite level.'],
+  ['It enlarges infected red cells and creates Schüffner dots', 'Typical of P. vivax and P. ovale.'],
+  ['Infected red cells stick to blood vessel walls in the brain, kidneys and other organs', 'Correct. Plasmodium falciparum puts sticky proteins (PfEMP1) on red cells, which bind the endothelium and block small vessels, leading to cerebral malaria, kidney failure and acidosis. It can infect red cells of any age, so very high parasite levels occur.'],
+  ['It forms dormant liver stages (hypnozoites) that cause relapses', 'P. vivax and P. ovale form hypnozoites; P. falciparum does not.']
+ ],
+ a:3,
+ x:'P. falciparum: crescent (banana) gametocytes, multiple rings per cell, high parasite counts, and severe complications (cerebral malaria, severe anemia, kidney failure, low glucose, acute respiratory distress syndrome). Severe malaria is treated with IV artesunate. Sickle cell trait, G6PD deficiency and loss of the Duffy antigen (for P. vivax) give partial protection.',
+ k:'Plasmodium falciparum causes severe malaria because infected red cells adhere to vessel walls in organs; smears show multiple ring forms and banana-shaped gametocytes.'
+},
+{
+ id:'mu11', s:'Multisystem', d:'Microbiology',
+ q:'A 24-year-old man comes to the clinic because of 1 week of fever, sore throat, muscle aches, a rash on his trunk and painful sores in his mouth. He has had swollen glands in his neck. He has sex with men and has had three new partners in the past 2 months; he uses condoms sometimes. He had a negative HIV test 6 months ago. He has not taken pre-exposure prophylaxis. He works as a bartender and takes no medications. Temperature is 38.7°C, pulse is 104/min and blood pressure is 118/72 mm Hg. There are shallow ulcers on his gums and inner cheeks, enlarged lymph nodes in his neck and armpits, and a faint pink rash of flat and raised spots on his chest and back. The palms and soles are spared. The spleen is not enlarged. A rapid strep test and a heterophile antibody test are negative. His HIV test results are shown.',
+ labs:[['HIV-1/2 antigen/antibody combination test','Reactive'], ['HIV-1/HIV-2 antibody differentiation test','Negative'], ['HIV-1 RNA','2,400,000 copies/mL'], ['CD4 count','410/mm³'], ['Rapid plasma reagin','Nonreactive']],
+ ask:'Which statement best explains his test results?',
+ c:[
+  ['He has HIV-2 infection', 'HIV-2 would give a positive HIV-2 antibody result; HIV-1 RNA would be undetectable.'],
+  ['He has chronic HIV infection with AIDS', 'His CD4 count is above 200, and the antibody test would be positive in chronic infection.'],
+  ['The combination test is a false positive because the antibody test is negative', 'A very high HIV RNA level confirms the infection.'],
+  ['He has secondary syphilis', 'The syphilis test is negative, and the rash spares the palms and soles.'],
+  ['He has acute HIV infection, with p24 antigen and viral RNA present before antibodies have formed', 'Correct. In the first weeks of infection, viral levels are very high and p24 antigen is detectable, but antibodies have not yet formed. The combination test detects p24; the antibody test is still negative. He is highly infectious and should start antiretroviral therapy.']
+ ],
+ a:4,
+ x:'Acute retroviral syndrome looks like mononucleosis: fever, sore throat, mouth ulcers, lymph node swelling and rash, 2–4 weeks after exposure. The window period is shortest for RNA tests, then p24 antigen, then antibodies. Current testing starts with a 4th-generation antigen/antibody test; a reactive result is followed by an antibody differentiation test and, if that is negative, an RNA test.',
+ k:'Acute HIV infection causes a mononucleosis-like illness; p24 antigen and HIV RNA are positive before antibodies form, so a 4th-generation test can be reactive while antibody tests are negative.'
+},
+{
+ id:'mu12', s:'Multisystem', d:'Microbiology',
+ q:'A 29-year-old man comes to the clinic because of 2 weeks of a rash on his body, palms and soles, along with fatigue, low-grade fever and sore throat. He has also noticed patchy hair loss on his scalp. Two months ago he had a painless sore on his penis that healed on its own after about 3 weeks. He has had several male and female sexual partners in the past year. He works as a chef and takes no medications. Temperature is 37.9°C, pulse is 88/min and blood pressure is 122/78 mm Hg. There are copper-colored, scaly spots on his trunk, palms and soles. There are flat, moist, gray-white raised patches around his anus and white patches in his mouth. Lymph nodes are enlarged in his neck, armpits and groin. There are moth-eaten patches of hair loss on his scalp. Neurologic and eye examinations are normal. Laboratory results are shown.',
+ labs:[['Rapid plasma reagin','Reactive, 1:128'], ['Treponema pallidum particle agglutination','Reactive'], ['HIV antigen/antibody test','Negative'], ['ALT','64 U/L']],
+ ask:'Which is the most appropriate treatment, and what reaction may follow the first dose?',
+ c:[
+  ['Single intramuscular dose of benzathine penicillin G; fever, chills and muscle aches within 24 hours from release of bacterial products', 'Correct. This is secondary syphilis. Benzathine penicillin G treats primary, secondary and early latent syphilis. The Jarisch-Herxheimer reaction is caused by cytokines released when many spirochetes die; it is managed with fever reducers and does not mean allergy.'],
+  ['Oral doxycycline for 7 days; tooth staining', 'Doxycycline for 14 days is an option only for people with penicillin allergy.'],
+  ['Oral amoxicillin for 7 days; a rash from penicillin allergy', 'Oral amoxicillin is not the standard treatment for syphilis.'],
+  ['Ceftriaxone single dose; anaphylaxis', 'A single dose of ceftriaxone treats gonorrhea, not syphilis.'],
+  ['Intravenous penicillin G for 14 days; seizures', 'IV penicillin is needed for neurosyphilis and eye or ear syphilis, which he does not have.']
+ ],
+ a:0,
+ x:'Stages of syphilis: primary (painless chancre), secondary (weeks to months later: rash on palms and soles, condylomata lata, mucous patches, patchy hair loss, lymph node swelling, sometimes hepatitis or nephrotic syndrome), latent (no symptoms), tertiary (gummas, aortitis, tabes dorsalis, general paresis). Nontreponemal tests (RPR, VDRL) track activity; treponemal tests usually stay positive for life.',
+ k:'Secondary syphilis causes a rash on the palms and soles, condylomata lata and mucous patches; treat with one dose of IM benzathine penicillin G and warn about the Jarisch-Herxheimer reaction.'
+},
+{
+ id:'mu13', s:'Multisystem', d:'Genetics',
+ q:'A 17-year-old girl is brought to the clinic because of 6 months of worsening school performance, mood swings and a tremor that makes her handwriting messy. Her mother says she has become impulsive and cries easily. Over the past month her speech has become slurred and she drools. She had an episode of jaundice and tiredness at age 14 that was attributed to a viral hepatitis, although viral tests were negative. Her parents are healthy and are first cousins. She takes no medications, does not drink alcohol and does not use drugs. Temperature is 36.8°C, pulse is 86/min and blood pressure is 112/70 mm Hg. She has a coarse tremor of both arms that worsens when she holds them out, like the flapping of wings. Her face is fixed in a slight smile. There is a golden-brown ring at the edge of each cornea on slit-lamp examination. The spleen tip is palpable. Laboratory results are shown.',
+ labs:[['Hemoglobin','10.4 g/dL with a high reticulocyte count'], ['ALT','88 U/L'], ['AST','104 U/L'], ['Alkaline phosphatase','40 U/L (low)'], ['Serum ceruloplasmin','8 mg/dL (normal 20–40)'], ['24-hour urine copper','420 μg (normal under 40)']],
+ ask:'The underlying defect involves which process?',
+ c:[
+  ['Conjugation of bilirubin in the liver', 'Gilbert and Crigler-Najjar syndromes cause unconjugated bilirubin elevation without neurologic or copper findings.'],
+  ['Loading copper onto ceruloplasmin and excreting copper into bile by a liver transporter', 'Correct. This is Wilson disease, an autosomal recessive defect in ATP7B. Copper builds up in the liver and then spills into the brain (basal ganglia), cornea (Kayser-Fleischer rings) and red cells (hemolysis).'],
+  ['Breakdown of very long-chain fatty acids in peroxisomes', 'Adrenoleukodystrophy causes white matter disease and adrenal failure in boys.'],
+  ['Iron absorption regulated by hepcidin', 'Hemochromatosis causes iron overload with liver disease, diabetes and skin darkening, not Kayser-Fleischer rings.'],
+  ['Absorption of copper from the intestine', 'Defective intestinal absorption (ATP7A, Menkes disease) causes copper deficiency with kinky hair and poor growth in infant boys.']
+ ],
+ a:1,
+ x:'Wilson disease presents from childhood to young adulthood with liver disease, psychiatric symptoms or movement disorders (tremor, dystonia, parkinsonism, slurred speech). Ceruloplasmin is usually low and urine copper high. Treatment: chelation (penicillamine, trientine), zinc (blocks copper absorption) and liver transplantation for liver failure. Siblings should be screened.',
+ k:'Wilson disease (autosomal recessive ATP7B defect) causes copper buildup in the liver, brain and cornea, with low ceruloplasmin, high urine copper, Kayser-Fleischer rings and Coombs-negative hemolysis.'
+},
+{
+ id:'mu14', s:'Multisystem', d:'Pathology',
+ q:'A 2-year-old boy is brought to a field clinic in a region affected by a long drought. For 3 months his family has had very little food. He was breastfed until 6 months ago, when his younger sister was born, and since then he has eaten mostly thin maize porridge. He has had diarrhea on and off. His mother says he has become apathetic and irritable and no longer plays. His weight-for-height is below the 3rd percentile, but his mother says he looks \'fat\' because his legs and face are puffy. Temperature is 36.2°C, pulse is 118/min and respirations are 30/min. He has pitting edema of the feet, legs and face, a swollen abdomen and an enlarged, smooth liver. His hair is thin, dull, easily pulled out and has reddish stripes. There are patches of peeling, darkened skin on his legs, like flaking paint. Muscle mass is reduced. Serum albumin is 1.8 g/dL. Urine protein is negative.',
+ ask:'Which statement best explains his edema and enlarged liver?',
+ c:[
+  ['His heart is failing from thiamine deficiency', 'Wet beriberi causes high-output heart failure, not low albumin, skin and hair changes or fatty liver.'],
+  ['He has too few total calories, with muscle and fat wasting but no edema', 'This is marasmus. Marasmus causes severe wasting without edema.'],
+  ['Too little protein lowers albumin and the liver cannot make apolipoproteins to export fat', 'Correct. This is kwashiorkor: low protein with relatively more carbohydrate. Low albumin lowers plasma oncotic pressure (edema), and lack of apolipoproteins traps triglycerides in the liver (fatty liver).'],
+  ['He has a viral hepatitis', 'Hepatitis would not explain low albumin with edema, skin and hair changes in a child with protein-poor diet.'],
+  ['He has lost protein in his urine', 'His urine protein is negative, ruling out nephrotic syndrome.']
+ ],
+ a:2,
+ x:'Severe acute malnutrition has two classic forms. Marasmus is total calorie deficiency: severe wasting of muscle and fat, \'old man\' face, no edema. Kwashiorkor is protein deficiency with some carbohydrate: edema, swollen abdomen, fatty liver, skin rash with peeling, depigmented hair (flag sign), apathy. Both are prone to infections, low glucose, low temperature and refeeding syndrome.',
+ k:'Kwashiorkor (protein deficiency) causes edema from low albumin, fatty liver from lack of apolipoproteins, skin peeling and hair changes; marasmus (calorie deficiency) causes wasting without edema.'
+},
+{
+ id:'mu15', s:'Multisystem', d:'Biochemistry',
+ q:'A 46-year-old man is brought to the emergency department because he has blurred vision and says it looks like he is \'in a snowstorm\'. He has a headache, nausea and abdominal pain. His roommate says that 24 hours ago they ran out of vodka and the patient drank a bottle of windshield washer fluid from the garage. He has alcohol use disorder and has been treated for alcohol withdrawal twice. He takes no medications. Temperature is 36.9°C, pulse is 108/min, respirations are 30/min and deep, and blood pressure is 128/80 mm Hg. Pupils are dilated and react poorly. The optic discs are swollen. He is alert and oriented. There is no tremor. Laboratory results are shown.',
+ labs:[['Sodium','140 mEq/L'], ['Chloride','102 mEq/L'], ['Bicarbonate','8 mEq/L'], ['Glucose','90 mg/dL'], ['BUN','14 mg/dL'], ['Measured serum osmolality','330 mOsm/kg'], ['Serum ethanol','Not detected'], ['Lactate','2.0 mmol/L'], ['Urine','No crystals']],
+ ask:'Which drug best stops further toxicity, and how does it work?',
+ c:[
+  ['Thiamine, which is a cofactor for pyruvate dehydrogenase', 'Thiamine helps ethylene glycol metabolism and Wernicke encephalopathy, but it does not block methanol toxicity.'],
+  ['Naltrexone, which blocks opioid receptors', 'Used for long-term treatment of alcohol use disorder, not poisoning.'],
+  ['Disulfiram, which inhibits aldehyde dehydrogenase', 'Would trap toxic formaldehyde and worsen injury.'],
+  ['Fomepizole, which inhibits alcohol dehydrogenase', 'Correct. Methanol is converted by alcohol dehydrogenase to formaldehyde and then to formic acid, which damages the optic nerve and causes an anion gap acidosis. Fomepizole blocks the first step so methanol is cleared unchanged, often with hemodialysis.'],
+  ['N-acetylcysteine, which restores glutathione', 'Treats acetaminophen poisoning.']
+ ],
+ a:3,
+ x:'Calculated osmolality = 2 × 140 + 90/18 + 14/2.8 = 290 mOsm/kg. The osmolar gap is 40 mOsm/kg, meaning an unmeasured osmole. The anion gap is 140 − (102 + 8) = 30. Methanol (windshield fluid, solvents) damages the retina and optic nerve; ethylene glycol (antifreeze) forms oxalate crystals and causes kidney failure. Both are treated with fomepizole (or ethanol) and dialysis.',
+ k:'Methanol and ethylene glycol cause a high anion gap acidosis with an osmolar gap; methanol damages vision. Fomepizole inhibits alcohol dehydrogenase to stop toxic metabolites.'
+},
+{
+ id:'mu16', s:'Multisystem', d:'Physiology',
+ q:'An 18-month-old boy is brought to the clinic because he has not started walking and his legs look bowed. He was exclusively breastfed until 12 months and now drinks breast milk and eats some rice and vegetables. He has not received any vitamin supplements. The family moved from a sunny country 1 year ago to a northern city, and the boy spends most of his time indoors; his mother wears full-body covering. He was born at term after an uncomplicated pregnancy. His vaccinations are up to date. Temperature is 36.8°C, pulse is 112/min. He has bowed legs, thickened wrists and ankles, a row of bumps along both sides of his chest where the ribs meet the cartilage, and a soft skull that dents on pressure. His front fontanelle is still open and wide. Teeth are late to come in. An x-ray of the wrists shows widened, cupped and frayed growth plates. His laboratory results are shown.',
+ labs:[['Calcium','8.2 mg/dL'], ['Phosphate','2.4 mg/dL (low for age)'], ['Alkaline phosphatase','1,240 U/L (high)'], ['Parathyroid hormone','High'], ['25-hydroxyvitamin D','6 ng/mL (low)']],
+ ask:'Which process explains his low phosphate?',
+ c:[
+  ['A primary defect in kidney phosphate reabsorption', 'X-linked hypophosphatemic rickets causes low phosphate with normal PTH and normal 25-hydroxyvitamin D. His diet and sun exposure point to nutritional deficiency.'],
+  ['Low PTH reduces phosphate absorption', 'PTH is high in nutritional rickets, not low.'],
+  ['Fibroblast growth factor 23 is overproduced by a tumor', 'Tumor-induced osteomalacia causes low phosphate with normal vitamin D and occurs mainly in adults.'],
+  ['Phosphate is lost in diarrhea', 'He has no diarrhea, and gut losses would not explain the high PTH.'],
+  ['High parathyroid hormone increases phosphate excretion by the kidneys', 'Correct. In vitamin D deficiency, low calcium absorption triggers secondary hyperparathyroidism. PTH keeps calcium near normal by releasing bone and reducing proximal tubule phosphate reabsorption, so phosphate falls. Without enough calcium and phosphate, new bone is not mineralized (rickets).']
+ ],
+ a:4,
+ x:'Vitamin D (from the skin with sunlight or from diet) is hydroxylated in the liver to 25-hydroxyvitamin D (best measure of stores) and in the kidney to 1,25-dihydroxyvitamin D (active). Breast milk is low in vitamin D, so breastfed infants need supplements, especially with dark skin or little sun exposure. Rickets in children causes bowed legs, rachitic rosary, craniotabes and wide wrists; in adults, deficiency causes osteomalacia.',
+ k:'Nutritional rickets: vitamin D deficiency causes secondary hyperparathyroidism, which lowers phosphate, raises alkaline phosphatase and leaves new bone unmineralized.'
+},
+{
+ id:'mu17', s:'Multisystem', d:'Microbiology',
+ q:'A 64-year-old woman is brought to the emergency department because of 2 days of jaw stiffness and trouble swallowing. Today she has painful spasms of her back and abdomen that arch her body backward, triggered by noise or touch. Ten days ago she stepped on a rusty nail while gardening barefoot; she cleaned the wound herself. She grew up in a rural area abroad and is not sure about her childhood vaccines; she has not had a booster as an adult. She has hypertension treated with amlodipine. Temperature is 37.8°C, pulse is 118/min and blood pressure is 164/96 mm Hg. She cannot open her mouth more than 1 cm. Her face is fixed in a grimace with raised eyebrows. Her neck and abdominal muscles are rigid, and spasms occur when the room door slams. She is fully alert. There is a small, healing puncture wound on the sole of her right foot with some redness.',
+ ask:'The toxin responsible blocks the release of neurotransmitters from which cells?',
+ c:[
+  ['Inhibitory interneurons (Renshaw cells) in the spinal cord, which release glycine and GABA', 'Correct. Tetanospasmin from Clostridium tetani travels backward along motor nerves to the spinal cord and cleaves synaptobrevin in inhibitory interneurons. Without inhibition, motor neurons fire freely, causing rigidity and spasms.'],
+  ['Sensory neurons in the dorsal root ganglia', 'Tetanus toxin does not mainly affect sensory neurons; sensation is normal.'],
+  ['Purkinje cells of the cerebellum', 'Tetanus does not cause ataxia; the problem is lost inhibition in the spinal cord.'],
+  ['Sympathetic preganglionic neurons only', 'Autonomic instability does occur, but rigidity comes from loss of motor inhibition.'],
+  ['Motor neurons at the neuromuscular junction, which release acetylcholine', 'This is the action of botulinum toxin, which causes flaccid paralysis.']
+ ],
+ a:0,
+ x:'Tetanus: trismus (lockjaw), risus sardonicus, opisthotonos and painful spasms triggered by stimuli, with a clear mind. Treatment: human tetanus immune globulin (neutralizes unbound toxin), tetanus vaccine (the illness does not give immunity), wound cleaning, metronidazole, benzodiazepines for spasms, and airway support. Prevention: tetanus vaccine boosters every 10 years, and after dirty wounds if more than 5 years since the last dose.',
+ k:'Tetanus toxin blocks release of glycine and GABA from spinal inhibitory interneurons, causing lockjaw, rigidity and spasms; treat with tetanus immune globulin, vaccine, wound care and benzodiazepines.'
+},
+{
+ id:'mu18', s:'Multisystem', d:'Pharmacology',
+ q:'An 81-year-old woman is brought to the emergency department because of 3 days of nausea, vomiting, poor appetite and confusion. She told her daughter that lights have yellow-green halos around them. She has heart failure with reduced ejection fraction and atrial fibrillation and takes digoxin, furosemide, lisinopril, metoprolol and apixaban. One week ago her cardiologist added amiodarone to control her rhythm. She lives alone and has lost 3 kg this month. Temperature is 36.6°C, pulse is 48/min and irregular, and blood pressure is 108/64 mm Hg. She is oriented to person only. There are faint crackles at both lung bases. Laboratory results show creatinine 1.9 mg/dL (1.2 a month ago), potassium 6.1 mEq/L and digoxin level 3.8 ng/mL (target 0.5–0.9). An ECG shows a slow ventricular rate with frequent premature ventricular beats and scooped ST segments.',
+ ask:'Why is her potassium high?',
+ c:[
+  ['Amiodarone causes potassium to leave the kidneys', 'Amiodarone raised digoxin levels by blocking P-glycoprotein and reducing clearance. It does not directly raise potassium.'],
+  ['Digoxin blocks the sodium-potassium ATPase, so potassium stays outside cells', 'Correct. Digoxin\'s main action is inhibition of Na+/K+-ATPase in heart muscle, which raises calcium inside cells (stronger contraction). In toxicity, blocking the pump throughout the body leaves potassium in the blood. Hyperkalemia in digoxin toxicity signals severe poisoning and calls for digoxin-specific antibody fragments.'],
+  ['Apixaban causes hemolysis', 'Apixaban does not cause hemolysis.'],
+  ['Metoprolol moves potassium into cells', 'β-blockers can mildly raise potassium by blocking β2-driven uptake, but not to this degree in this setting.'],
+  ['Furosemide prevents potassium excretion', 'Loop diuretics lower potassium; low potassium makes digoxin toxicity worse.']
+ ],
+ a:1,
+ x:'Digoxin toxicity: nausea, vomiting, confusion, yellow vision, and almost any arrhythmia (bradycardia, atrial tachycardia with block, bidirectional ventricular tachycardia). Risk factors: kidney failure, older age, low potassium or magnesium, high calcium, and drugs that raise levels (amiodarone, verapamil, quinidine, macrolides). Treat severe toxicity with digoxin immune Fab. Digoxin immune Fab also corrects the hyperkalemia by restoring pump function.',
+ k:'Digoxin inhibits Na+/K+-ATPase; toxicity causes nausea, confusion, yellow vision, arrhythmias and hyperkalemia. Amiodarone and kidney failure raise levels; treat with digoxin immune Fab.'
+},
+{
+ id:'mu19', s:'Multisystem', d:'Pharmacology',
+ q:'A 26-year-old woman is brought to the emergency department 2 hours after her roommate found her drowsy with an empty bottle of pills. The bottle had been prescribed for nerve pain from a back injury. She has depression and back pain. She works as a dental hygienist. Temperature is 38.0°C, pulse is 132/min, respirations are 12/min and blood pressure is 82/48 mm Hg. She responds only to pain. Pupils are 7 mm. Her skin is warm, flushed and dry. Bowel sounds are absent and her bladder is distended. During the examination she has a brief generalized seizure. An ECG is shown in the table. Fingerstick glucose is 106 mg/dL. Serum acetaminophen and salicylate levels are undetectable.',
+ ex:[
+  {"t":"table","title":"ECG findings","head":["Measure","Patient","Normal"],"rows":[["Rhythm","Sinus tachycardia","Sinus"],["QRS duration","148 ms","Under 120 ms"],["QT interval","Prolonged","—"],["Lead aVR","Tall terminal R wave","Small or absent terminal R"]]}
+ ],
+ ask:'Which treatment should be given first for the wide QRS complex?',
+ c:[
+  ['Naloxone', 'Reverses opioids. Her dilated pupils and dry skin point to anticholinergic toxicity, not opioids.'],
+  ['Flumazenil', 'Reverses benzodiazepines and can trigger seizures in tricyclic poisoning.'],
+  ['Intravenous sodium bicarbonate', 'Correct. This is tricyclic antidepressant poisoning (amitriptyline is used for nerve pain). Tricyclics block fast sodium channels in the heart, widening the QRS and causing ventricular arrhythmias. Sodium bicarbonate provides sodium to overcome the block and raises pH, which reduces drug binding to the channels.'],
+  ['Physostigmine', 'Reverses anticholinergic effects but can cause asystole and seizures in tricyclic poisoning.'],
+  ['Amiodarone', 'Prolongs QT and can worsen sodium-channel toxicity.']
+ ],
+ a:2,
+ x:'Tricyclic overdose causes the 3 Cs: convulsions, coma and cardiotoxicity (wide QRS, tall R in aVR, ventricular arrhythmias), plus anticholinergic signs (hot, dry, flushed skin, dilated pupils, urinary retention, absent bowel sounds) and hypotension from α1 blockade. A QRS over 100 ms predicts seizures, and over 160 ms predicts ventricular arrhythmias. Treat with bicarbonate, benzodiazepines for seizures, and airway support.',
+ k:'Tricyclic antidepressant overdose blocks cardiac sodium channels (wide QRS, tall R in aVR) and causes anticholinergic signs and seizures; give IV sodium bicarbonate.'
+},
+{
+ id:'mu20', s:'Multisystem', d:'Genetics',
+ q:'A newborn boy is examined in the nursery. He was born at 38 weeks\' gestation to a 42-year-old woman whose prenatal care began late, at 26 weeks. The pregnancy was complicated by excess amniotic fluid. Since birth he has vomited every feeding, with green vomit. He has passed meconium. His mother has two healthy children, ages 12 and 10. Temperature is 36.8°C, pulse is 148/min and respirations are 48/min. He has low muscle tone, eyes that slant upward with skin folds at the inner corners, a flat face, small ears, a single crease across each palm and a wide gap between the first and second toes. There is a soft murmur at the left lower sternal border. The upper abdomen is full, and the lower abdomen is flat. An abdominal x-ray shows two large gas bubbles in the upper abdomen and no gas beyond them. Echocardiography shows a defect where the atrial and ventricular septa meet and a single common atrioventricular valve.',
+ ask:'Which mechanism is most likely responsible for his condition?',
+ c:[
+  ['A balanced Robertsonian translocation in his father', 'Translocation explains about 4% of cases and is not related to maternal age. It is possible but less likely here.'],
+  ['Uniparental disomy of chromosome 21', 'Uniparental disomy does not add an extra chromosome copy.'],
+  ['A new point variant in a gene on chromosome 21', 'Down syndrome is caused by an extra copy of chromosome 21 material, not a point variant.'],
+  ['Failure of chromosomes to separate during meiosis in his mother', 'Correct. This is Down syndrome (trisomy 21), most often from maternal meiotic nondisjunction, usually in meiosis I, and the risk rises with maternal age. Duodenal atresia (double-bubble sign) and atrioventricular septal defect are typical.'],
+  ['Mosaicism from an error after fertilization', 'Explains about 1–2% of cases and often causes milder features.']
+ ],
+ a:3,
+ x:'Down syndrome features: low tone, flat facial profile, upslanting eyes with epicanthal folds, single palmar crease, sandal gap, intellectual disability, heart defects (atrioventricular septal defect most typical), duodenal atresia, Hirschsprung disease, early Alzheimer disease, hypothyroidism, atlantoaxial instability and leukemia (ALL and AML). Prenatal screening: low PAPP-A and high hCG in the first trimester, with increased nuchal translucency; second-trimester quad screen shows low AFP, high hCG, low estriol and high inhibin A.',
+ k:'Down syndrome is usually caused by maternal meiotic nondisjunction (risk rises with maternal age); duodenal atresia and atrioventricular septal defects are typical.'
+},
+{
+ id:'et1', s:'Ethics & communication', d:'Ethics',
+ q:'A 34-year-old woman is admitted to the hospital with heavy vaginal bleeding from uterine fibroids. She has felt weak and short of breath for 2 days. She is a Jehovah\'s Witness and has signed a card, which she carries in her wallet, refusing blood transfusion. She is a lawyer, lives with her husband and has no children. She has no other medical problems. Temperature is 36.8°C, pulse is 118/min and blood pressure is 96/60 mm Hg. She is alert and oriented, answers questions clearly and can explain the risks of refusing blood, including death, in her own words. Hemoglobin is 5.8 g/dL. The gynecologist recommends a red cell transfusion before urgent surgery. The patient again declines transfusion but agrees to IV iron, erythropoietin and surgery using techniques that limit blood loss. Her husband, who is not a Jehovah\'s Witness, privately asks the team to give her blood \'if it comes to that\'. The team has spoken with her alone, without her husband or members of her congregation present.',
+ ask:'Which is the most appropriate action?',
+ c:[
+  ['Ask for an ethics consultation before respecting her refusal', 'An ethics consult can help in unclear cases, but a capable adult\'s clear refusal does not need one before being honored.'],
+  ['Transfuse her if she loses consciousness, since consent is then implied', 'Implied consent in emergencies applies only when the patient\'s wishes are unknown. Her refusal is known and documented.'],
+  ['Follow her husband\'s request because he is her legal next of kin', 'A surrogate decides only when the patient lacks capacity, and then must follow the patient\'s known wishes.'],
+  ['Seek a court order to allow transfusion', 'Courts generally do not override a capable adult\'s refusal of treatment (exceptions sometimes considered in pregnancy).'],
+  ['Respect her refusal and use all acceptable alternatives to transfusion', 'Correct. An adult with decision-making capacity can refuse any treatment, even lifesaving treatment. The team confirmed her choice was informed and voluntary. Her husband cannot override it.']
+ ],
+ a:4,
+ x:'Autonomy lets adults with capacity accept or refuse treatment. Capacity is decision-specific and assessed by the physician: the patient understands the information, appreciates how it applies to them, reasons about options and communicates a stable choice. Speaking with the patient alone helps make sure the choice is free of pressure.',
+ k:'A competent adult may refuse any treatment, including lifesaving blood transfusion; family members cannot override that decision.'
+},
+{
+ id:'et2', s:'Ethics & communication', d:'Ethics',
+ q:'A 7-year-old boy is brought to the emergency department after being hit by a car while riding his bicycle. He has a broken femur and a lacerated spleen. Temperature is 36.2°C, pulse is 152/min and blood pressure is 70/40 mm Hg despite 2 boluses of IV saline. Hemoglobin is 5.9 g/dL and falling. The surgeons plan an urgent operation and say he will likely die without a blood transfusion. His parents arrive and say that the family are Jehovah\'s Witnesses and refuse blood products for their son. They agree to the surgery and all other treatments. They are calm, loving and clearly understand that he could die. The boy is drowsy and cannot take part in the discussion. The hospital\'s legal office can be reached by phone, but a court hearing cannot be arranged for several hours. The surgeons ask what to do.',
+ ask:'Which is the most appropriate action?',
+ c:[
+  ['Give the transfusion needed to save his life, while respecting the parents\' wishes in all other ways', 'Correct. Parents may refuse treatment for their children only when it does not put the child at serious risk. In an emergency that threatens the child\'s life, physicians give lifesaving treatment and involve the legal process afterward, if needed.'],
+  ['Respect the parents\' refusal because parents make medical decisions for their children', 'Parents\' authority is limited by the child\'s best interest. Children cannot yet choose for themselves, so the law protects their life.'],
+  ['Transfer him to another hospital whose staff may agree with the parents', 'Transfer of an unstable child is unsafe and does not address the duty to treat.'],
+  ['Ask the boy what he wants', 'A drowsy 7-year-old cannot make this decision.'],
+  ['Wait for a court order before giving blood', 'Delay would likely cost the child his life. In true emergencies, treatment is given first.']
+ ],
+ a:0,
+ x:'Adults may refuse lifesaving treatment for themselves on religious grounds, but parents may not refuse it for their children. In non-emergencies (for example, a planned operation that may need blood), the team should seek a court order if the parents refuse. Physicians should still use blood-sparing techniques where possible and treat the family with respect.',
+ k:'Parents cannot refuse lifesaving treatment for a minor; in an emergency, give the treatment, and seek a court order when time allows.'
+},
+{
+ id:'et3', s:'Ethics & communication', d:'Ethics',
+ q:'A 29-year-old man comes for a scheduled psychotherapy visit with his psychiatrist. He has a history of depression and impulsive anger and was arrested 2 years ago for assault. He has been taking sertraline. During the visit he says he found out that his former girlfriend is dating his coworker. He says, calmly, that he has bought a gun, knows where she lives and plans to \'make her pay\' this weekend. He names her and her street. He refuses to agree to a safety plan or a voluntary admission and leaves before the session ends. He has not threatened anyone else and has no suicidal thoughts. He works as a car mechanic. The psychiatrist has his contact information and knows the former girlfriend\'s full name. The psychiatrist is concerned about confidentiality, since the patient did not agree to have any information shared.',
+ ask:'Which is the most appropriate next step?',
+ c:[
+  ['Increase his sertraline dose', 'Medication changes do not address the immediate danger.'],
+  ['Notify the police and take reasonable steps to warn his former girlfriend', 'Correct. When a patient makes a serious threat of violence against an identifiable person, the duty to protect that person outweighs confidentiality. The physician should warn the person and notify the police.'],
+  ['Schedule an earlier follow-up appointment and discuss it then', 'The threat is specific and imminent. Waiting could put the woman at serious risk.'],
+  ['Keep the information confidential, as he did not consent to disclosure', 'Confidentiality has limits. A serious, specific threat against a named person creates a duty to protect.'],
+  ['Call his employer to warn the coworker', 'There is no threat against the coworker, and disclosure should go only to those who need it to prevent harm.']
+ ],
+ a:1,
+ x:'Exceptions to confidentiality include serious risk of harm to others (duty to warn or protect), suicide risk, child and elder abuse, reportable infectious diseases, gunshot and stab wounds in many states, and impaired drivers in some states. Disclosure should be limited to what is needed to prevent harm. The patient may also be admitted involuntarily if they are a danger to others.',
+ k:'When a patient threatens serious harm to an identifiable person, the duty to protect requires warning that person and notifying the police, despite confidentiality.'
+},
+{
+ id:'et4', s:'Ethics & communication', d:'Behavioral science',
+ q:'A 68-year-old man is admitted to the hospital with pneumonia. On day 2, he is given a dose of IV ceftriaxone. A nurse then notices that his allergy band says \'cephalosporins: hives\'. The physician had missed this on the chart. The patient developed mild itching and a few hives on his chest, which resolved after a dose of diphenhydramine. He had no trouble breathing and his blood pressure remained normal. He is now comfortable and alert. He is a retired schoolteacher who reads his chart notes on the patient portal. His daughter is visiting. The physician considers how to discuss what happened. The hospital has a policy for reporting medication errors through its patient safety system.',
+ ask:'Which is the most appropriate statement by the physician to the patient?',
+ c:[
+  ['Say nothing because there was no lasting harm', 'Patients have a right to know about errors that affected their care, even without lasting harm.'],
+  ['\'You had a mild reaction to the antibiotic, which can happen to anyone.\'', 'This is misleading; it hides that the reaction was caused by an error.'],
+  ['\'I want to tell you about a mistake. You received an antibiotic you are allergic to, which caused your hives. I\'m sorry. Here\'s what we\'re doing to make sure it doesn\'t happen again.\'', 'Correct. Errors should be disclosed honestly and promptly, whether or not harm occurred, with an apology, an explanation of what happened and what is being done to prevent it. Reporting through the safety system is also appropriate.'],
+  ['\'Let\'s not talk about this until the risk management office has reviewed it.\'', 'Risk management should be informed, but delaying honest disclosure to the patient is not appropriate.'],
+  ['\'The nurse should have checked your allergy band before giving the medicine.\'', 'Blaming another team member is unprofessional and does not take responsibility.']
+ ],
+ a:2,
+ x:'Disclosing medical errors builds trust and is expected by professional guidelines. It should include what happened, the consequences, an apology, and what will be done to prevent it from happening again. Errors should also be reported through the institution\'s safety system to fix the underlying causes (systems approach, root cause analysis).',
+ k:'Disclose medical errors to patients promptly and honestly, with an apology and a plan to prevent recurrence, even when no lasting harm resulted.'
+},
+{
+ id:'et5', s:'Ethics & communication', d:'Ethics',
+ q:'An 84-year-old woman is in the intensive care unit after a large stroke 5 days ago. She is on a ventilator and does not respond to voice or pain. The neurologist expects that she will not regain consciousness. She has no advance directive and did not name a health care proxy. Her husband died 3 years ago. Her three adult children are at her bedside. The eldest son says his mother told him many times that she would \'never want to be kept alive by machines\'. Her daughter agrees. Her younger son, who lives abroad and has not seen her in years, insists that everything be done. Her niece, who lived with her and cared for her for the past 2 years, also says she would not want to be on machines. The team must decide how to proceed with treatment decisions.',
+ ask:'Whose input should guide the decision?',
+ c:[
+  ['The niece, because she knows the patient best', 'A niece ranks below adult children in the usual surrogate order, though her knowledge of the patient\'s wishes is valuable information.'],
+  ['A court-appointed guardian must be sought immediately', 'Court involvement is a last resort when surrogates cannot be identified or cannot agree after reasonable effort.'],
+  ['The younger son, because he wants all treatment continued', 'No single child outranks the others, and the guide is the patient\'s wishes, not a surrogate\'s preference.'],
+  ['The adult children, deciding together based on what their mother would have wanted', 'Correct. Without an advance directive or a named proxy, most states set an order of surrogates: spouse, then adult children, then parents, then siblings. The surrogates should use substituted judgment, choosing what the patient would have chosen. The team can help the children reach consensus; an ethics consult may help if they cannot agree.'],
+  ['The physician alone, since the family disagrees', 'Physicians guide and advise, but surrogates make decisions for patients who lack capacity.']
+ ],
+ a:3,
+ x:'Hierarchy of decision-makers: patient with capacity; advance directive (living will) or durable power of attorney for health care; then surrogates in order (spouse, adult children, parents, adult siblings, other relatives). Surrogates use substituted judgment (what the patient would have wanted). When the patient\'s wishes are unknown, the best-interest standard applies.',
+ k:'Without an advance directive or a named proxy, surrogates (spouse, then adult children, then parents, then siblings) decide based on what the patient would have wanted.'
+},
+{
+ id:'et6', s:'Ethics & communication', d:'Ethics',
+ q:'A 71-year-old man with metastatic pancreatic cancer is admitted to the hospital with severe pain. He has decided to stop chemotherapy and has chosen comfort care. He has decision-making capacity. Despite increasing doses of oral morphine, his pain remains 8 out of 10. The team plans to start IV morphine and increase the dose until his pain is controlled. His daughter worries that higher doses might slow his breathing and \'hasten his death\'. The patient says that being comfortable is his top priority, even if it shortens his life. His wife agrees with his decision. His respiratory rate is 16/min and oxygen saturation is 95% on room air. He has a signed do-not-resuscitate order.',
+ ask:'Which statement best describes the ethics of increasing his morphine?',
+ c:[
+  ['It is a form of physician-assisted suicide and should not be done', 'Physician-assisted suicide means providing the means for a patient to end their life on purpose. Treating pain is not this.'],
+  ['It should be avoided; the morphine dose should stay the same', 'Leaving severe pain untreated at the end of life violates beneficence.'],
+  ['It is euthanasia and is illegal in the United States', 'Euthanasia means intentionally ending life. Here the intent is pain relief.'],
+  ['It is acceptable only if the daughter agrees', 'The patient has capacity and has made his own decision.'],
+  ['It is appropriate because the intent is to relieve pain, even if it may shorten life', 'Correct. Under the principle of double effect, a treatment intended to relieve suffering is ethical even if a foreseen but unintended effect is earlier death. Opioids given carefully for pain at the end of life rarely shorten life.']
+ ],
+ a:4,
+ x:'Doctrine of double effect: an action with a good intended effect (pain relief) and a bad foreseen effect (possible earlier death) is acceptable if the bad effect is not the means to the good effect and the good outweighs the bad. Palliative care aims to relieve suffering for people with serious illness, and patients with capacity can choose comfort-focused care.',
+ k:'Giving opioids to relieve severe pain at the end of life is ethical under the principle of double effect, even if a foreseen effect is shortening life.'
+},
+{
+ id:'et7', s:'Ethics & communication', d:'Ethics',
+ q:'A 76-year-old man with type 2 diabetes is admitted with a foot ulcer that has become infected and has spread to the bone. The surgeon recommends a below-knee amputation to prevent spread of the infection and says he may die without it. The patient refuses. He lives alone, is a retired engineer, and has no history of dementia. He has had a fever for 2 days. On questioning, he says he understands that he has a bad infection and that the doctors want to take off his leg. When asked what might happen if he does not have the surgery, he says the infection \'will just go away with the antibiotics, as it always has\'. He cannot say why the doctors are worried. He answers the date correctly. His daughter believes he should have surgery. The team wonders whether his refusal can be accepted.',
+ ask:'Which element of decision-making capacity is most clearly missing?',
+ c:[
+  ['Appreciation of how the information applies to his own situation', 'Correct. He can repeat facts (understanding) but does not accept that his infection could kill him or need surgery. Capacity requires understanding, appreciation, reasoning and communication of a choice.'],
+  ['Age-appropriate memory', 'Age alone does not determine capacity.'],
+  ['Agreement with the physician\'s recommendation', 'Capacity does not require agreeing with the doctor. People with capacity can make choices others disagree with.'],
+  ['Ability to communicate a choice', 'He clearly states a choice: he refuses surgery.'],
+  ['Orientation to time and place', 'Orientation is not itself an element of capacity, and he is oriented.']
+ ],
+ a:0,
+ x:'Capacity is assessed for each decision and can change with illness, such as infection-related confusion. The four elements: understanding the relevant information; appreciating how it applies to oneself; reasoning about options and consequences; and expressing a consistent choice. If capacity is lacking, a surrogate decides using substituted judgment. Competence is a legal determination made by a court.',
+ k:'Decision-making capacity requires understanding, appreciation, reasoning and communicating a choice; a patient who repeats facts but denies they apply to them lacks appreciation.'
+},
+{
+ id:'et8', s:'Ethics & communication', d:'Behavioral science',
+ q:'A 54-year-old woman comes to the clinic to discuss the results of a biopsy of a lung mass. The biopsy shows small cell lung cancer, and staging scans show spread to the liver and bones. She has smoked for 35 years. She is a bank manager, married and has two adult children. She comes alone today. She has been anxious since the biopsy and slept poorly. She has no other medical problems. Before the physician begins, she says, \'I\'ve been dreading this all week.\' The physician has reserved enough time in a private room and wants to deliver the news well.',
+ ask:'Which is the most appropriate first statement by the physician?',
+ c:[
+  ['\'Don\'t worry, we have very good treatments.\'', 'False reassurance is inappropriate and dismisses her worry.'],
+  ['\'Before we go over the results, can you tell me what you understand so far about why we did the biopsy?\'', 'Correct. Breaking bad news starts with finding out what the patient already knows and how much she wants to know, after setting up a private setting. This guides how the news is delivered.'],
+  ['\'Would you like me to call your husband to share the results with him first?\'', 'Her information belongs to her. Disclosure to family requires her permission and should not come before telling her.'],
+  ['\'Let\'s talk about the results at your next visit when you are less anxious.\'', 'Delaying news she is expecting usually increases anxiety.'],
+  ['\'You have stage IV small cell lung cancer that has spread to the liver and bones.\'', 'Giving the full diagnosis without preparation or checking what she understands can overwhelm her.']
+ ],
+ a:1,
+ x:'A common framework for breaking bad news (SPIKES): Setting (private, enough time, sit down); Perception (what does the patient understand?); Invitation (how much do they want to know?); Knowledge (give a warning shot, then the news in plain language, in small pieces); Emotions (respond with empathy, allow silence); Strategy and Summary (next steps and follow-up).',
+ k:'When breaking bad news, first ask what the patient already understands and how much they want to know, then give information in plain language and respond to emotions.'
+},
+{
+ id:'et9', s:'Ethics & communication', d:'Ethics',
+ q:'A 41-year-old surgeon is scheduled to perform an operation at 8 AM. At 7:30 AM, a resident colleague notices that the surgeon smells strongly of alcohol, has slurred speech and is unsteady while scrubbing in. The resident has noticed the surgeon arriving late and smelling of alcohol several times in the past month. The surgeon has a reputation for excellent technical skills and is the resident\'s supervisor. The patient is already in the operating room under anesthesia. The resident is afraid of retaliation and asks a senior nurse what to do. The hospital has a confidential physician health program.',
+ ask:'Which is the most appropriate action?',
+ c:[
+  ['Say nothing because it is not the resident\'s place to question a supervisor', 'Physicians have a duty to report impaired colleagues, regardless of rank.'],
+  ['Call the patient\'s family to warn them', 'The immediate step is to stop the impaired surgeon from operating through the hospital\'s chain of command.'],
+  ['Prevent the surgeon from operating now by alerting the chief of surgery or person in charge, and report the concern through the proper channels', 'Correct. Patient safety comes first. An impaired physician must be stopped from caring for patients, and the concern should be reported to the appropriate authority (department chief, physician health program). This protects patients and helps the surgeon get treatment.'],
+  ['Report the surgeon directly to the police', 'This is not a criminal matter at this stage. Internal reporting and the state medical board are the right routes.'],
+  ['Confront the surgeon privately after the operation', 'Waiting would expose the patient to danger now.']
+ ],
+ a:2,
+ x:'Physician impairment from alcohol, drugs, or illness threatens patients. Steps: remove the physician from patient care right away, report through the appropriate channels (chief of service, physician health program; the state licensing board if required), and help the colleague get treatment. Most impaired physicians recover well with treatment and monitoring.',
+ k:'If a colleague appears impaired, protect patients first by stopping them from providing care, then report through the proper channels, such as the department chief or physician health program.'
+},
+{
+ id:'et10', s:'Ethics & communication', d:'Ethics',
+ q:'An 82-year-old woman is brought to the clinic by her son, who is her caregiver, for a routine follow-up. She has mild dementia and hypertension. She lives with her son, who has managed her finances since her husband died. Today she seems withdrawn and avoids eye contact. She has lost 5 kg since her last visit 3 months ago. When the son steps out to take a phone call, she quietly says she is \'afraid to make him angry\'. On examination, there are bruises of different colors on her upper arms in the shape of fingers, and a healing scrape on her forehead. Her son says she \'falls a lot\'. She has missed two previous appointments. Her blood pressure medicine bottle, brought to the visit, is still full though it should be nearly empty. Her mental status today is similar to her last visit.',
+ ask:'Which is the most appropriate next step?',
+ c:[
+  ['Wait for clearer evidence at the next visit', 'Reporting requires only reasonable suspicion, not proof. Delay could lead to more harm.'],
+  ['Confront the son about the bruises in front of her', 'This may put her at greater risk and is not the right way to investigate.'],
+  ['Increase the dose of her blood pressure medicine', 'Her blood pressure is not the main concern, and she is not taking her current medicine.'],
+  ['Report the concern to Adult Protective Services', 'Correct. Signs of physical abuse and neglect in an older adult (bruises of different ages in a grip pattern, weight loss, missed medicines, fear of the caregiver) must be reported. Physicians in most states are mandatory reporters of suspected elder abuse.'],
+  ['Ask her to decide whether to report, since she has mild dementia', 'Elder abuse reporting does not require the patient\'s permission in most states, and she may be too frightened to agree.']
+ ],
+ a:3,
+ x:'Elder abuse includes physical, emotional, sexual and financial abuse, and neglect. Risk factors: dementia, social isolation, a caregiver under strain or with substance use or financial dependence on the patient. Clues: unexplained injuries, delays in care, poor hygiene, weight loss, missed medicines and fear of the caregiver. Interview the patient alone when possible, document findings and report.',
+ k:'Report suspected elder abuse or neglect to Adult Protective Services; reasonable suspicion is enough, and patient consent is not required in most states.'
+},
+{
+ id:'et11', s:'Ethics & communication', d:'Behavioral science',
+ q:'A 58-year-old man who moved from Vietnam 2 years ago is admitted to the hospital with new heart failure. He speaks only Vietnamese. His 12-year-old granddaughter, who speaks English and Vietnamese, has been translating for him during the admission. The team needs to discuss his diagnosis, an upcoming procedure (cardiac catheterization), its risks and the need for informed consent. He also has a new finding on his chest x-ray that could be cancer, which needs to be discussed. The hospital has professional medical interpreters available in person and by phone or video at all hours. The patient says he trusts his granddaughter and prefers she translate.',
+ ask:'Which is the most appropriate way to communicate with the patient?',
+ c:[
+  ['Use a smartphone translation app', 'Apps are not reliable enough for medical consent discussions.'],
+  ['Speak slowly and loudly in English and use gestures', 'He does not speak English. This will not give him the information he needs.'],
+  ['Ask a nurse who speaks a little Vietnamese to interpret', 'Staff should interpret only if they are qualified as medical interpreters.'],
+  ['Continue with the granddaughter, since the patient prefers it', 'Family members, especially children, may misunderstand, leave things out or change difficult news. A professional interpreter is needed for consent.'],
+  ['Use a professional medical interpreter for the discussion', 'Correct. Professional interpreters are trained in medical terminology, accuracy and confidentiality. Children should not interpret, especially for consent or bad news, which can burden them and lead to errors or filtered information. The patient can have his granddaughter present for support.']
+ ],
+ a:4,
+ x:'Patients with limited English proficiency have a right to qualified interpreters, which improves understanding, safety and satisfaction. When using an interpreter, speak directly to the patient (not to the interpreter), use short sentences, and check understanding by asking the patient to explain back (teach-back).',
+ k:'Use a professional medical interpreter for patients with limited English proficiency, particularly for consent and serious news; avoid using family members, especially children.'
+},
+{
+ id:'et12', s:'Ethics & communication', d:'Behavioral science',
+ q:'A 36-year-old woman comes to the clinic because of 3 days of a runny nose, sore throat, mild cough and congestion. She has no fever or shortness of breath. Her two children had similar symptoms last week and have recovered. She has asthma that is well controlled with an inhaled steroid. She is an accountant and has a big deadline this week. She asks for an antibiotic, saying, \'Last time I had a cold, the antibiotic was the only thing that worked.\' Temperature is 37.2°C, pulse is 78/min, and oxygen saturation is 98% on room air. She has a red throat without exudate, clear nasal discharge and no sinus tenderness. Lungs are clear. There are no enlarged lymph nodes. The physician believes she has a viral upper respiratory infection.',
+ ask:'Which is the most appropriate response?',
+ c:[
+  ['\'It sounds like you really need to feel better this week. Can you tell me more about what worries you most about this illness?\'', 'Correct. Exploring her concerns and expectations helps the physician address what she really needs (feeling well enough for work) and explain why antibiotics won\'t help a viral infection, while offering symptom relief.'],
+  ['\'Antibiotics don\'t work for colds. There\'s nothing I can do.\'', 'This dismisses her concerns. Symptom relief and a plan for follow-up can be offered.'],
+  ['\'You should know better than to ask for antibiotics for a cold.\'', 'This is judgmental and harms the relationship.'],
+  ['\'Sure, I\'ll prescribe an antibiotic to be safe.\'', 'Antibiotics do not help viral infections and cause side effects and resistance.'],
+  ['\'I\'ll give you a prescription you can fill if you don\'t feel better in a week.\'', 'A delayed prescription can be reasonable for some conditions, such as some ear infections, but not for a typical cold.']
+ ],
+ a:0,
+ x:'When patients ask for treatments that are not indicated, the physician should explore their reasons and concerns (open-ended questions and empathy), explain the reasoning clearly, offer alternatives that help (symptom relief, a note for work, safety-net advice about when to return) and avoid prescribing unnecessary treatment.',
+ k:'When a patient requests an unnecessary treatment, explore their concerns, explain why it would not help, and offer alternatives rather than simply prescribing or refusing.'
+},
+{
+ id:'et13', s:'Ethics & communication', d:'Ethics',
+ q:'A 3-month-old boy is brought to the emergency department by his mother because he has been crying for hours and is not moving his right leg. She says he rolled off a couch yesterday. He was born at term and has had no medical problems. His vaccinations are up to date. His mother is 19 and lives with her boyfriend, who is not the child\'s father. Temperature is 36.8°C, pulse is 168/min. He is irritable and cries when his right thigh is touched. There are bruises on his ears and a small bruise on the left side of his chest. An x-ray shows a spiral fracture of the right femur and healing fractures of two ribs on the left. The mother says she does not know how the rib injuries happened. A skeletal survey is ordered.',
+ ask:'Which is the most appropriate next step?',
+ c:[
+  ['Confront the mother and ask her to admit to abuse', 'Accusatory questioning is not the physician\'s role and may make the situation worse.'],
+  ['Report suspected child abuse to child protective services', 'Correct. A spiral femur fracture in a non-walking infant, rib fractures of different ages, and bruises on the ears are highly suggestive of physical abuse. Physicians must report reasonable suspicion; proof is not needed. The child should be kept safe, often by admitting him while the evaluation continues.'],
+  ['Wait for the skeletal survey before deciding whether to report', 'The findings already justify reporting; further tests support the evaluation but should not delay it.'],
+  ['Ask the mother\'s consent before reporting', 'Reporting is mandatory and does not require parental consent.'],
+  ['Discharge him home with a splint and follow-up in 1 week', 'Sending him home could expose him to further harm.']
+ ],
+ a:1,
+ x:'Red flags for abuse: injuries that don\'t match the history or the child\'s developmental stage (a 3-month-old cannot roll off a couch and break a femur in a spiral pattern), multiple fractures of different ages, posterior rib fractures, metaphyseal corner fractures, bruises on the ears, neck or trunk in infants, retinal hemorrhages and delay in seeking care. Rule out bone disorders such as osteogenesis imperfecta.',
+ k:'Physicians must report suspected child abuse to child protective services; reasonable suspicion is enough, and parental consent is not needed.'
+},
+{
+ id:'et14', s:'Ethics & communication', d:'Ethics',
+ q:'A 63-year-old man with amyotrophic lateral sclerosis has been on a ventilator at home through a tracheostomy for 8 months. He is fully alert and communicates with an eye-tracking device. He has discussed his situation with his wife, his children and his palliative care team over several weeks. He now asks that the ventilator be removed, knowing he will die shortly afterward. He is not depressed on careful evaluation by a psychiatrist and has decision-making capacity. His family supports his decision, though they are sad. One of his nurses is uncomfortable with the request and says it is \'the same as killing him\'. The physician wants to proceed in an ethically sound way.',
+ ask:'Which statement is most accurate?',
+ c:[
+  ['Withdrawing the ventilator is euthanasia and is not allowed', 'Euthanasia means a physician acts to cause death. Stopping a treatment the patient no longer wants is not euthanasia.'],
+  ['Once started, life support cannot ethically be stopped', 'Ethically and legally, there is no difference between withholding and withdrawing treatment.'],
+  ['Withdrawing a treatment at a capable patient\'s request is ethically the same as not starting it, and it is permitted', 'Correct. Capable patients can refuse or stop any treatment, including life support. Death results from the underlying disease. The team should provide sedation and other comfort measures. Staff who object can step aside if others can provide care.'],
+  ['The nurse\'s objection means the request must be refused', 'Clinicians with moral objections may withdraw from care, but they cannot block the patient\'s right to refuse treatment.'],
+  ['A court order is needed before the ventilator is removed', 'Court involvement is not required for a capable adult\'s decision to stop treatment.']
+ ],
+ a:2,
+ x:'Withholding and withdrawing life-sustaining treatment are considered ethically equivalent. Patients with capacity, or surrogates for those without, can decline any treatment. When ventilator support is withdrawn, palliative sedation and opioids to relieve breathlessness are appropriate. Conscientious objection is allowed but must not abandon the patient; care should be transferred.',
+ k:'A capable patient may refuse or stop any treatment, including a ventilator; withholding and withdrawing treatment are ethically equivalent, and this is not euthanasia.'
+},
+{
+ id:'gi7', s:'Gastrointestinal', d:'Physiology',
+ q:'A 42-year-old woman comes to the clinic because of 1 year of trouble swallowing both solids and liquids. Food feels stuck behind her breastbone, and she often brings up undigested food from hours earlier, especially when lying down. She has lost 7 kg. She raises her arms and stands up straight to help food go down. She has had night-time coughing fits. She has not had heartburn. She grew up in Ohio and has never traveled to South or Central America. She works as a school librarian, does not smoke and drinks alcohol rarely. Temperature is 36.8°C, pulse is 76/min and blood pressure is 118/74 mm Hg. Examination is normal. A barium swallow shows a widened esophagus that narrows smoothly at the bottom like a bird\'s beak. Upper endoscopy shows retained food but no tumor at the junction with the stomach, and the scope passes through with gentle pressure. Esophageal manometry results are shown.',
+ ex:[
+  {"t":"table","title":"Esophageal manometry","head":["Measure","Patient","Normal"],"rows":[["Lower esophageal sphincter resting pressure (mm Hg)","52","10–35"],["Lower sphincter relaxation with swallowing","Absent","Complete"],["Peristalsis in esophageal body","Absent; simultaneous low-amplitude pressures","Coordinated waves"]]}
+ ],
+ ask:'Which finding is most likely on biopsy of the esophageal wall?',
+ c:[
+  ['Many eosinophils in the epithelium', 'Eosinophilic esophagitis causes food getting stuck, usually with rings on endoscopy, in young men with allergies, and manometry is typically normal.'],
+  ['Replacement of smooth muscle by fibrous tissue', 'Systemic sclerosis causes fibrosis and atrophy of esophageal smooth muscle, with a weak, low-pressure lower sphincter and severe reflux.'],
+  ['Intestinal metaplasia of the lower esophagus', 'Barrett esophagus results from long-term acid reflux, which she does not have.'],
+  ['Loss of inhibitory neurons in the myenteric plexus', 'Correct. This is achalasia. Neurons of the myenteric (Auerbach) plexus that release nitric oxide and VIP normally relax the lower sphincter. When they are lost, the sphincter cannot relax and peristalsis fails.'],
+  ['Infiltrating adenocarcinoma at the gastroesophageal junction', 'Cancer can mimic achalasia (pseudoachalasia), but endoscopy showed no tumor.']
+ ],
+ a:3,
+ x:'Primary achalasia is idiopathic, likely autoimmune damage to myenteric neurons. Secondary achalasia occurs in Chagas disease (Trypanosoma cruzi) and with cancers at the gastroesophageal junction. Symptoms: difficulty swallowing both solids and liquids from the start, regurgitation, weight loss. Treatment: pneumatic dilation, surgical myotomy, endoscopic myotomy or botulinum toxin injection. Achalasia raises the risk of squamous cell carcinoma of the esophagus.',
+ k:'Achalasia results from loss of inhibitory (NO and VIP) neurons in the myenteric plexus, so the lower esophageal sphincter fails to relax and peristalsis is lost; barium shows a bird\'s-beak narrowing.'
+},
+{
+ id:'gi8', s:'Gastrointestinal', d:'Anatomy',
+ q:'A 3-day-old boy in the newborn nursery has not passed any stool since birth. Over the past day his abdomen has become swollen and he has vomited green material twice. He was born at term after an uncomplicated pregnancy and weighed 3.5 kg. He has fed eagerly. His parents are healthy; his 6-year-old sister is well. Temperature is 37.0°C, pulse is 152/min and respirations are 44/min. He has distinctive facial features, with a flat face and upslanting eyes. The abdomen is distended and tympanic with active bowel sounds. The anus is in the normal position. On rectal examination, the rectum feels tight and empty, and when the finger is removed there is an explosive release of gas and liquid stool. A contrast enema shows a narrow rectum and sigmoid colon with a wide colon above it. A suction biopsy of the rectum is performed.',
+ ask:'Which finding is most likely on the rectal biopsy, and why?',
+ c:[
+  ['Thick, sticky meconium blocking the ileum', 'Meconium ileus is caused by cystic fibrosis; the biopsy would show normal ganglion cells.'],
+  ['A twisted segment of bowel around its mesentery', 'Midgut volvulus causes bilious vomiting but not a tight empty rectum with an explosive stool release.'],
+  ['A thin membrane covering the anal opening', 'An imperforate anus is visible on examination; his anus is normal.'],
+  ['Absent ganglion cells, because they were destroyed by an autoimmune process after birth', 'Autoimmune destruction of enteric neurons is the mechanism in achalasia, not this congenital condition.'],
+  ['Absent ganglion cells, because neural crest cells failed to migrate to the end of the bowel', 'Correct. This is Hirschsprung disease. Neural crest cells move down the gut from mouth to anus during weeks 5–12. If they stop short, the end of the bowel has no ganglion cells, cannot relax and acts like a blockage. It is more common in Down syndrome.']
+ ],
+ a:4,
+ x:'Hirschsprung disease: delayed passage of meconium (more than 48 hours), abdominal distension, bilious vomiting, tight empty rectum with a squirt sign. Biopsy shows no ganglion cells in the submucosal and myenteric plexuses, with thick nerve fibers and increased acetylcholinesterase staining. Associated with RET variants and Down syndrome. Treatment: surgical removal of the aganglionic segment. Complication: enterocolitis.',
+ k:'Hirschsprung disease is caused by failure of neural crest cells to migrate to the distal colon, leaving an aganglionic segment that cannot relax; rectal biopsy shows absent ganglion cells.'
+},
+{
+ id:'gi9', s:'Gastrointestinal', d:'Physiology',
+ q:'A 5-week-old boy is brought to the emergency department because of 5 days of forceful vomiting after every feed. The vomit is milk without green color, and it sometimes shoots across the room. He seems hungry right after vomiting and wants to feed again. He was born at term and is his parents\' first child. He is formula fed. His mother took erythromycin for a skin infection during the last month of pregnancy. Temperature is 36.8°C, pulse is 162/min and respirations are 30/min. He has lost 300 g since his last check. His mucous membranes are dry, and the fontanelle is sunken. Waves of movement can be seen across the upper abdomen after a feed, and a firm, olive-sized mass is felt in the upper abdomen just right of the midline. Ultrasound shows a thick, long pylorus. His laboratory results are shown.',
+ labs:[['Sodium','132 mEq/L'], ['Potassium','2.9 mEq/L'], ['Chloride','84 mEq/L'], ['Bicarbonate','36 mEq/L'], ['Venous pH','7.53'], ['Urine chloride','Low']],
+ ask:'Which process best explains his low potassium?',
+ c:[
+  ['Volume loss activates aldosterone, which increases potassium secretion by the kidney', 'Correct. Vomiting stomach acid causes metabolic alkalosis and volume loss. The renin-angiotensin-aldosterone system increases sodium reabsorption in exchange for potassium (and hydrogen) in the collecting duct, so potassium is lost in the urine. Alkalosis also shifts potassium into cells.'],
+  ['Potassium is lost directly in large amounts in the vomit', 'Stomach fluid has only modest potassium. Most of the loss is through the kidneys.'],
+  ['The pylorus secretes potassium into the stomach', 'The pylorus has no special potassium secretion.'],
+  ['Low insulin moves potassium out of cells', 'Low insulin would raise potassium, not lower it.'],
+  ['Diarrhea with potassium-rich stool', 'He has no diarrhea.']
+ ],
+ a:0,
+ x:'Hypertrophic pyloric stenosis presents at 2–8 weeks with projectile non-bilious vomiting, a palpable olive and visible peristalsis. It is more common in firstborn boys and with erythromycin exposure in early infancy. The classic electrolyte pattern is hypochloremic, hypokalemic metabolic alkalosis with low urine chloride (chloride-responsive). Rehydrate and correct electrolytes before surgical pyloromyotomy.',
+ k:'Pyloric stenosis causes hypochloremic, hypokalemic metabolic alkalosis; aldosterone driven by volume loss causes kidney potassium loss.'
+},
+{
+ id:'gi10', s:'Gastrointestinal', d:'Pathology',
+ q:'A 27-year-old man comes to the clinic because of 2 days of severe left flank pain that comes in waves and spreads to his groin, with blood in his urine. He has had Crohn disease for 9 years, involving the terminal ileum. Three years ago, 90 cm of his terminal ileum was removed because of a stricture. Since then he has had 4 to 5 loose, greasy stools a day. He takes adalimumab and a vitamin B12 injection monthly. He works as an IT technician, does not smoke and drinks little water. Temperature is 36.9°C, pulse is 98/min and blood pressure is 132/84 mm Hg. He is restless and cannot find a comfortable position. There is tenderness at the left costovertebral angle. A CT scan shows a 5-mm stone in the left ureter and two small stones in the right kidney. Urine shows envelope-shaped crystals.',
+ ask:'Which mechanism most likely explains his kidney stones?',
+ c:[
+  ['Infection with urease-producing bacteria forms struvite stones', 'Struvite (coffin-lid crystals) forms with Proteus infections.'],
+  ['Unabsorbed fat binds calcium in the gut, leaving more oxalate free to be absorbed', 'Correct. After ileal resection, bile acids are not reabsorbed, so fat is not absorbed. Fat binds calcium, so calcium cannot bind oxalate; free oxalate is absorbed in the colon and forms calcium oxalate stones (enteric hyperoxaluria). Dehydration from diarrhea adds to the risk.'],
+  ['A defect in cystine reabsorption forms cystine stones', 'Cystinuria is inherited and forms hexagonal crystals.'],
+  ['Low urine pH from bicarbonate loss forms uric acid stones', 'Uric acid stones are possible with diarrhea, but envelope-shaped crystals are calcium oxalate.'],
+  ['High vitamin D from injections increases calcium absorption', 'He receives B12, not vitamin D, and malabsorption usually lowers vitamin D.']
+ ],
+ a:1,
+ x:'Terminal ileum disease or resection causes loss of bile acids (fat malabsorption, gallstones from lower bile acid pool), vitamin B12 deficiency, and enteric hyperoxaluria with calcium oxalate stones. Crohn disease features: transmural inflammation, skip lesions, noncaseating granulomas, fistulas and strictures, most often in the terminal ileum.',
+ k:'Ileal disease or resection causes fat malabsorption; fat binds calcium, so more oxalate is absorbed in the colon, causing calcium oxalate kidney stones.'
+},
+{
+ id:'gi11', s:'Gastrointestinal', d:'Microbiology',
+ q:'A 32-year-old woman comes to the clinic for routine prenatal care at 10 weeks\' gestation in her second pregnancy. She feels well. She was born in Vietnam and moved to the United States at age 20. She does not know her vaccination history. Her mother died of liver cancer at 58. She works as a nail salon owner, does not drink alcohol and has never used injection drugs. She has had one sexual partner, her husband, for 10 years. Temperature is 36.8°C, pulse is 80/min and blood pressure is 112/68 mm Hg. Examination is normal, with no jaundice or enlarged liver or spleen. ALT is 28 U/L. Her hepatitis B results are shown. She asks what this means for her and her baby.',
+ ex:[
+  {"t":"table","title":"Hepatitis B tests","head":["Test","Result"],"rows":[["HBsAg","Positive"],["Anti-HBs","Negative"],["Anti-HBc IgM","Negative"],["Anti-HBc total","Positive"],["HBeAg","Positive"],["HBV DNA","2.8 × 10⁸ IU/mL"]]}
+ ],
+ ask:'Which statement about her infection is most accurate?',
+ c:[
+  ['She should avoid breastfeeding to prevent transmission', 'Breastfeeding is not a significant route if the baby receives vaccine and immune globulin.'],
+  ['She had hepatitis B in the past and has cleared it', 'Cleared infection shows anti-HBs and anti-HBc with negative HBsAg.'],
+  ['She has chronic hepatitis B with high viral replication, and her newborn should receive hepatitis B vaccine and immune globulin within 12 hours of birth', 'Correct. HBsAg with negative IgM anti-HBc (and total anti-HBc positive) means chronic infection. HBeAg and very high DNA mean high replication and high transmission risk. Antiviral treatment (tenofovir) in the third trimester and vaccine plus immune globulin for the baby greatly lower transmission.'],
+  ['She was vaccinated against hepatitis B and is immune', 'Vaccination produces anti-HBs only, with negative HBsAg and anti-HBc.'],
+  ['She has acute hepatitis B infection', 'Acute infection would show IgM anti-HBc.']
+ ],
+ a:2,
+ x:'Hepatitis B serology: HBsAg means current infection (acute or chronic). Anti-HBs means immunity. IgM anti-HBc means recent infection (also present during the window period when HBsAg has cleared but anti-HBs is not yet detectable). HBeAg means high infectivity. Infection at birth becomes chronic in about 90% of cases, versus about 5% in adults. Chronic infection raises the risk of cirrhosis and hepatocellular carcinoma, even without cirrhosis.',
+ k:'HBsAg positive with IgG (not IgM) anti-HBc means chronic hepatitis B; HBeAg indicates high infectivity. Babies of infected mothers need vaccine and immune globulin within 12 hours.'
+},
+{
+ id:'gi12', s:'Gastrointestinal', d:'Pathology',
+ q:'A 38-year-old man comes to the clinic because of 4 months of itching all over his body and fatigue. He has noticed his urine is darker and his stools paler. He has had ulcerative colitis for 12 years, controlled with mesalamine. He works as a pharmacist, does not drink alcohol and has never used injection drugs. Temperature is 36.9°C, pulse is 76/min and blood pressure is 124/78 mm Hg. His sclerae are yellow, and there are scratch marks on his arms and legs. The liver edge is palpable and nontender. His laboratory results are shown. Antinuclear and anti-mitochondrial antibodies are negative; perinuclear antineutrophil cytoplasmic antibody (p-ANCA) is positive. Magnetic resonance cholangiography shows alternating narrowed and widened segments in the bile ducts inside and outside the liver, like a string of beads.',
+ labs:[['Total bilirubin','3.2 mg/dL (direct 2.6)'], ['Alkaline phosphatase','620 U/L'], ['γ-Glutamyl transferase','480 U/L'], ['AST','68 U/L'], ['ALT','74 U/L'], ['IgG4','Normal']],
+ ask:'He is at greatest risk of which complication?',
+ c:[
+  ['Hepatitis C infection', 'Not related to sclerosing cholangitis.'],
+  ['Gastric adenocarcinoma', 'Not specifically related to sclerosing cholangitis or ulcerative colitis.'],
+  ['Iron overload', 'Hemochromatosis causes liver disease, diabetes and skin darkening, with high ferritin, not bile duct strictures.'],
+  ['Cholangiocarcinoma', 'Correct. This is primary sclerosing cholangitis, strongly associated with ulcerative colitis. Inflammation and fibrosis of the bile ducts cause strictures. It raises the risk of cholangiocarcinoma, gallbladder cancer and colon cancer.'],
+  ['Hepatic encephalopathy from portal vein clots', 'Portal vein thrombosis is not the main danger in this condition.']
+ ],
+ a:3,
+ x:'Primary sclerosing cholangitis: more common in men, associated with ulcerative colitis in about 70%, cholestatic liver tests, p-ANCA, beaded bile ducts on imaging and onion-skin fibrosis around ducts on biopsy. It progresses to cirrhosis. In contrast, primary biliary cholangitis affects middle-aged women, involves small ducts inside the liver and is associated with anti-mitochondrial antibodies.',
+ k:'Primary sclerosing cholangitis (associated with ulcerative colitis, p-ANCA, beaded bile ducts) causes cholestasis and greatly raises the risk of cholangiocarcinoma.'
+},
+{
+ id:'gi13', s:'Gastrointestinal', d:'Physiology',
+ q:'A 46-year-old man comes to the clinic because of 6 months of burning upper abdominal pain and 3 months of watery diarrhea. The pain improves with food at first, then returns. He has had two ulcers on endoscopy despite taking omeprazole, including one in the second part of the duodenum, beyond the bulb. Helicobacter pylori testing is negative, and he does not take NSAIDs or aspirin. He has had kidney stones twice. His father had a \'pituitary tumor\'. He works as a carpenter and does not smoke. Temperature is 36.8°C, pulse is 82/min and blood pressure is 128/80 mm Hg. There is mild epigastric tenderness. Serum calcium is 11.4 mg/dL. Endoscopy shows large gastric folds and multiple ulcers. His omeprazole is stopped for a week, and tests are performed. Results are shown.',
+ ex:[
+  {"t":"table","title":"Gastrin tests","head":["Test","Result"],"rows":[["Fasting serum gastrin","1,240 pg/mL (normal under 100)"],["Gastric pH","1.2"],["Serum gastrin 10 minutes after IV secretin","1,620 pg/mL"]]}
+ ],
+ ask:'Which statement best explains the response to secretin?',
+ c:[
+  ['High gastrin is caused by omeprazole', 'PPIs raise gastrin, but they were stopped for a week, and the stomach pH is very low, which would suppress normal gastrin.'],
+  ['The tumor makes secretin', 'Gastrinomas make gastrin; secretin is used to test them.'],
+  ['Secretin stimulates acid release from parietal cells', 'Secretin reduces acid; its main role is to release bicarbonate from the pancreas.'],
+  ['High gastrin is caused by atrophic gastritis', 'In atrophic gastritis, gastrin is high because acid is absent; his stomach pH is very low.'],
+  ['Secretin stimulates gastrin release from tumor cells, whereas it normally inhibits gastrin release from G cells', 'Correct. This is Zollinger-Ellison syndrome from a gastrinoma. Normal G cells are suppressed by secretin, but gastrinoma cells release more gastrin. Very high gastrin with acid in the stomach confirms it. With high calcium and a family history of pituitary tumor, MEN1 is likely.']
+ ],
+ a:4,
+ x:'Gastrinomas are usually in the duodenum or pancreas (the gastrinoma triangle). Clues: multiple or unusual ulcers, ulcers that do not heal with PPIs, diarrhea (acid inactivates pancreatic enzymes and damages the gut lining) and thick gastric folds. MEN1 (menin variant): parathyroid hyperplasia, pancreatic and duodenal tumors (gastrinoma, insulinoma), and pituitary tumors.',
+ k:'Zollinger-Ellison syndrome: gastrinoma causes refractory or unusual ulcers and diarrhea; gastrin rises paradoxically after secretin. Check for MEN1 (high calcium, pituitary tumor).'
+},
+{
+ id:'gi14', s:'Gastrointestinal', d:'Pathology',
+ q:'A 66-year-old man comes to the clinic because of 4 months of fatigue and shortness of breath when climbing stairs. He has not seen blood in his stool, and his bowel habits are unchanged. He has had no abdominal pain. He has lost 3 kg. He has never had a colonoscopy. He works as a retired mail carrier and eats red meat most days. He smokes a pack a day. He takes no aspirin or NSAIDs. His brother had colon cancer at 70. Temperature is 36.8°C, pulse is 96/min and blood pressure is 128/76 mm Hg. He is pale. A vague, firm mass is felt in the right lower abdomen. A stool test for blood is positive. Hemoglobin is 8.6 g/dL, mean corpuscular volume is 70 fL and ferritin is 6 ng/mL. Colonoscopy shows a large, bulky mass in the cecum that bleeds easily. Biopsy shows adenocarcinoma. Tumor testing shows loss of APC function and an activating KRAS variant, with normal mismatch repair proteins.',
+ ask:'Which sequence of events most likely led to this cancer?',
+ c:[
+  ['Loss of APC, then KRAS activation in an adenoma, then loss of TP53', 'Correct. Most colon cancers follow the adenoma-carcinoma (chromosomal instability) pathway: loss of APC allows a small adenoma to form, KRAS activation helps it grow, and loss of TP53 leads to invasive cancer.'],
+  ['Mismatch repair defect, then many unrepaired mutations', 'This is the microsatellite instability pathway (Lynch syndrome or sporadic MLH1 silencing), but his mismatch repair proteins are normal.'],
+  ['Inflammation from ulcerative colitis causing flat dysplasia', 'He has no inflammatory bowel disease.'],
+  ['A germline variant in STK11 leading to hamartomas', 'Peutz-Jeghers syndrome causes hamartomatous polyps and mucocutaneous pigmentation.'],
+  ['A germline TP53 variant causing many early cancers', 'Li-Fraumeni syndrome causes a wide range of cancers at young ages.']
+ ],
+ a:0,
+ x:'Right-sided colon cancers often present with iron deficiency anemia from slow, hidden bleeding, while left-sided cancers cause changes in bowel habits, obstruction and blood in the stool. Iron deficiency anemia in an older man or a postmenopausal woman needs evaluation of the colon. Streptococcus gallolyticus (bovis) bacteremia and endocarditis are associated with colon cancer.',
+ k:'Most colon cancers follow the adenoma-carcinoma sequence (APC loss, then KRAS activation, then TP53 loss); right-sided cancers often present with iron deficiency anemia.'
+},
+{
+ id:'gi15', s:'Gastrointestinal', d:'Biochemistry',
+ q:'A 22-year-old man comes to the clinic because his friends noticed that his eyes were yellow after he fasted for a religious holiday. He felt fine apart from mild tiredness. The yellowing went away after he resumed eating, but he says it also happened once before when he had the flu. He has no abdominal pain, dark urine or pale stools. He takes no medications or supplements and does not drink alcohol. He works as a college student. His brother had a similar episode. Temperature is 36.8°C, pulse is 70/min and blood pressure is 118/72 mm Hg. His sclerae are slightly yellow today, as he has not eaten since yesterday. The liver and spleen are normal in size. His laboratory results are shown.',
+ labs:[['Total bilirubin','3.0 mg/dL'], ['Direct bilirubin','0.2 mg/dL'], ['AST','22 U/L'], ['ALT','18 U/L'], ['Alkaline phosphatase','74 U/L'], ['Hemoglobin','15.1 g/dL'], ['Reticulocyte count','1%'], ['LDH and haptoglobin','Normal']],
+ ask:'Which is the most likely cause?',
+ c:[
+  ['Hemolysis of red cells', 'His hemoglobin, reticulocytes, LDH and haptoglobin are normal.'],
+  ['Mildly reduced activity of UDP-glucuronosyltransferase', 'Correct. Gilbert syndrome is a common, harmless condition with reduced UGT1A1 activity. Unconjugated bilirubin rises mildly during fasting, stress, illness or exercise. Liver tests and blood counts are otherwise normal.'],
+  ['Defective excretion of conjugated bilirubin into bile', 'Dubin-Johnson syndrome raises conjugated (direct) bilirubin and gives the liver a dark color.'],
+  ['Blockage of the bile duct by a gallstone', 'Would raise conjugated bilirubin and alkaline phosphatase and often cause pain.'],
+  ['Complete absence of UDP-glucuronosyltransferase', 'Crigler-Najjar type 1 causes severe jaundice and kernicterus in newborns.']
+ ],
+ a:1,
+ x:'Bilirubin from heme breakdown is unconjugated and carried by albumin to the liver, where UGT1A1 conjugates it. Conjugated bilirubin is excreted into bile. Unconjugated hyperbilirubinemia: hemolysis, Gilbert syndrome, Crigler-Najjar syndrome, newborn jaundice. Conjugated hyperbilirubinemia: Dubin-Johnson and Rotor syndromes, biliary obstruction, hepatitis. Gilbert syndrome needs no treatment.',
+ k:'Gilbert syndrome (mildly reduced UGT1A1) causes mild unconjugated hyperbilirubinemia during fasting, illness or stress, with otherwise normal liver tests and no hemolysis.'
+},
+{
+ id:'gi16', s:'Gastrointestinal', d:'Microbiology',
+ q:'A 74-year-old woman in a rehabilitation facility develops 8 to 10 watery stools a day with lower abdominal cramps and fever. She was admitted 3 weeks ago after a hip fracture repair and received clindamycin for a wound infection 10 days ago. She also takes omeprazole for reflux, which was started in the hospital. She has hypertension and osteoporosis. She has had no bloody stools or vomiting. Temperature is 38.4°C, pulse is 104/min and blood pressure is 112/70 mm Hg. The abdomen is mildly distended and tender in the lower quadrants, without rebound. Bowel sounds are active. White cells are 22,000/mm³, and creatinine is 1.6 mg/dL (it was 0.9 at admission). A stool test detects toxin genes of a gram-positive, spore-forming anaerobic rod. Colonoscopy, if done, would show yellow-white plaques on the colon lining.',
+ ask:'Which treatment is most appropriate?',
+ c:[
+  ['Loperamide alone', 'Slowing the gut may worsen toxin damage, and it does not treat the infection.'],
+  ['Intravenous vancomycin', 'IV vancomycin does not reach the colon lumen well.'],
+  ['Oral vancomycin or fidaxomicin', 'Correct. This is Clostridioides difficile infection. Oral vancomycin stays in the gut and works where the bacteria are. Fidaxomicin is an alternative with fewer recurrences. Stop the triggering antibiotic and review PPI use if possible.'],
+  ['Oral clindamycin', 'Clindamycin is one of the antibiotics most likely to cause this infection.'],
+  ['Alcohol-based hand sanitizer for staff as the main measure', 'Alcohol does not kill C. difficile spores; staff should wash hands with soap and water and use contact precautions.']
+ ],
+ a:2,
+ x:'C. difficile toxins A and B damage the colon lining, causing pseudomembranous colitis. Risk factors: antibiotics (clindamycin, fluoroquinolones, cephalosporins, penicillins), hospitalization, older age and acid suppression. A white count over 15,000 or creatinine over 1.5 mg/dL means severe disease. Fulminant disease (shock, ileus, toxic megacolon) needs oral vancomycin plus IV metronidazole and possibly surgery. Recurrent cases may need fecal microbiota transplantation.',
+ k:'C. difficile infection after antibiotics causes watery diarrhea and pseudomembranes; treat with oral vancomycin or fidaxomicin, and use soap and water because alcohol does not kill spores.'
+},
+{
+ id:'gi17', s:'Gastrointestinal', d:'Anatomy',
+ q:'A 58-year-old man is brought to the emergency department after vomiting bright red blood and clots twice in the past hour and passing a black, sticky stool. For 2 months he has had burning upper abdominal pain that improves with meals but returns 2–3 hours later and wakes him at night. He takes ibuprofen several times a day for knee osteoarthritis. He works as a carpenter, smokes a pack a day and drinks two beers a day. He has no liver disease. Temperature is 36.7°C, pulse is 122/min and blood pressure is 88/56 mm Hg. He is pale and sweaty. There is mild epigastric tenderness. There are no spider angiomas or an enlarged spleen. Hemoglobin is 7.4 g/dL. After IV fluids and blood, an urgent endoscopy shows a deep ulcer on the back wall of the first part of the duodenum, with a visible vessel spurting blood at its base. Helicobacter pylori testing is positive.',
+ ask:'Which artery is most likely bleeding?',
+ c:[
+  ['Left gastric artery', 'Runs along the lesser curvature of the stomach; it bleeds from ulcers on the lesser curve of the stomach.'],
+  ['Superior mesenteric artery', 'Supplies the bowel from the distal duodenum onward and is not behind the duodenal bulb.'],
+  ['Splenic artery', 'Runs along the upper edge of the pancreas, not behind the duodenal bulb.'],
+  ['Gastroduodenal artery', 'Correct. The gastroduodenal artery runs behind the first part of the duodenum. Ulcers on the back wall of the duodenal bulb can erode into it and cause major bleeding.'],
+  ['Short gastric arteries', 'Supply the upper greater curvature of the stomach; they are not near the duodenum.']
+ ],
+ a:3,
+ x:'Ulcer location predicts the bleeding vessel: posterior duodenal bulb, gastroduodenal artery; lesser curvature of the stomach, left gastric artery. Anterior duodenal ulcers are more likely to perforate (free air under the diaphragm). Duodenal ulcer pain improves with food; gastric ulcer pain often worsens with food. Main causes: H. pylori and NSAIDs.',
+ k:'Posterior duodenal ulcers can erode into the gastroduodenal artery and cause severe bleeding; anterior duodenal ulcers tend to perforate.'
+},
+{
+ id:'gi18', s:'Gastrointestinal', d:'Anatomy',
+ q:'A 2-year-old boy is brought to the emergency department because he passed a large amount of dark red, painless stool this morning, and again an hour ago. He has otherwise been well, with no vomiting, abdominal pain or fever. He was born at term and has had no medical problems. He takes no medications and has not eaten anything red. His vaccinations are up to date. Temperature is 36.9°C, pulse is 142/min and blood pressure is 86/50 mm Hg. He is pale but playful. The abdomen is soft, nontender and not distended. There is maroon stool in the diaper. Hemoglobin is 7.8 g/dL. Upper endoscopy and colonoscopy are normal. A nuclear scan with technetium-99m pertechnetate shows a spot of uptake in the right lower abdomen in addition to the stomach.',
+ ask:'This structure is a remnant of which embryonic structure, and why does it bleed?',
+ c:[
+  ['The ductus arteriosus; it contains muscle', 'Becomes the ligamentum arteriosum and is unrelated to the bowel.'],
+  ['The ductus venosus; it contains venous tissue', 'The ductus venosus becomes the ligamentum venosum in the liver.'],
+  ['The urachus; it contains bladder tissue', 'A patent urachus connects the bladder to the umbilicus and leaks urine.'],
+  ['The allantois; it contains pancreatic tissue', 'The allantois becomes the urachus. Pancreatic tissue can occur in a Meckel diverticulum but does not take up pertechnetate.'],
+  ['The vitelline (omphalomesenteric) duct; it contains acid-secreting gastric tissue that ulcerates nearby small bowel', 'Correct. Meckel diverticulum is a true diverticulum from failed closure of the vitelline duct. Pertechnetate is taken up by gastric mucosa. Acid from gastric tissue in the diverticulum ulcerates the neighboring ileum, causing painless bleeding.']
+ ],
+ a:4,
+ x:'Meckel diverticulum rule of 2s: about 2% of people, about 2 feet from the ileocecal valve, about 2 inches long, may contain 2 types of tissue (gastric, pancreatic), and often causes symptoms by age 2. It can cause painless bleeding, intussusception, volvulus or diverticulitis that mimics appendicitis. It is a true diverticulum (all layers of the bowel wall).',
+ k:'Meckel diverticulum comes from a persistent vitelline duct; ectopic gastric mucosa causes painless rectal bleeding in young children and shows on a pertechnetate scan.'
+},
+{
+ id:'hm10', s:'Heme & onc', d:'Pharmacology',
+ q:'A 16-year-old boy with sickle cell disease comes to the clinic for a follow-up visit after his third hospital admission this year for severe pain crises in his back and legs. Last year he had acute chest syndrome, with fever, chest pain and a new lung infiltrate, and needed a blood transfusion. He misses school often. He takes folic acid and penicillin was stopped at age 5. His vaccinations are up to date, including pneumococcal vaccines. He plays the trumpet in the school band. Temperature is 36.9°C, pulse is 84/min and blood pressure is 112/68 mm Hg. His sclerae are slightly yellow. The spleen is not palpable. Hemoglobin is 7.9 g/dL, reticulocytes are 11% and hemoglobin F is 4%. His hematologist recommends a daily oral drug to reduce the number of crises.',
+ ask:'The recommended drug reduces crises mainly by which mechanism?',
+ c:[
+  ['Increasing production of fetal hemoglobin, which does not polymerize with sickle hemoglobin', 'Correct. Hydroxyurea raises hemoglobin F. HbF has γ chains instead of β chains, so it does not take part in HbS polymerization and dilutes HbS inside red cells. It reduces pain crises, acute chest syndrome and transfusions.'],
+  ['Inhibiting platelet aggregation', 'Antiplatelet drugs have not been shown to reduce sickle cell crises.'],
+  ['Increasing red cell production by stimulating erythropoietin receptors', 'Erythropoietin does not reduce sickling and is not standard treatment.'],
+  ['Chelating excess iron from transfusions', 'Iron chelators (deferasirox) treat iron overload but do not prevent crises.'],
+  ['Correcting the glutamate-to-valine substitution in the β chain', 'Gene therapies are being developed, but hydroxyurea does not change the gene.']
+ ],
+ a:0,
+ x:'Sickle cell disease: a point variant in the β-globin gene replaces glutamate with valine at position 6. Deoxygenated HbS polymerizes, causing sickling, hemolysis and blocked vessels. Complications: pain crises, acute chest syndrome, stroke, splenic loss of function (infections with encapsulated bacteria), aplastic crisis with parvovirus B19, priapism, avascular necrosis and kidney papillary necrosis. Hydroxyurea also lowers neutrophils, which may reduce inflammation.',
+ k:'Hydroxyurea increases fetal hemoglobin, which does not polymerize with HbS, reducing pain crises and acute chest syndrome in sickle cell disease.'
+},
+{
+ id:'hm11', s:'Heme & onc', d:'Genetics',
+ q:'A 52-year-old woman comes to the clinic because of 3 months of fatigue, night sweats and a feeling of fullness in her left upper abdomen after small meals. She has lost 4 kg. She has had no fevers, bleeding or infections. She works as an accountant, does not smoke and drinks alcohol occasionally. Temperature is 37.0°C, pulse is 88/min and blood pressure is 124/76 mm Hg. The spleen is firm and palpable 10 cm below the left costal margin. There are no enlarged lymph nodes. Her blood count and smear findings are shown. Leukocyte alkaline phosphatase is low. A bone marrow biopsy is very cellular with increased myeloid cells and 3% blasts.',
+ labs:[['White cells','168,000/mm³'], ['Differential','Neutrophils, bands, metamyelocytes, myelocytes; 2% blasts; basophils 6%; eosinophils 4%'], ['Hemoglobin','10.6 g/dL'], ['Platelets','520,000/mm³'], ['Uric acid','8.4 mg/dL']],
+ ask:'The most effective treatment targets the product of which genetic abnormality?',
+ c:[
+  ['A fusion of PML on chromosome 15 with RARA on chromosome 17', 'Causes acute promyelocytic leukemia, treated with all-trans retinoic acid.'],
+  ['A fusion of the BCR gene on chromosome 22 with the ABL1 gene on chromosome 9', 'Correct. This is chronic myeloid leukemia. The t(9;22) translocation (Philadelphia chromosome) creates BCR-ABL1, a tyrosine kinase that is always on. Imatinib and other tyrosine kinase inhibitors block it.'],
+  ['A translocation of BCL2 to the immunoglobulin heavy chain gene', 't(14;18) causes follicular lymphoma.'],
+  ['A translocation of MYC to the immunoglobulin heavy chain gene', 't(8;14) causes Burkitt lymphoma.'],
+  ['A JAK2 V617F point variant', 'Common in polycythemia vera, essential thrombocythemia and myelofibrosis. These have high leukocyte alkaline phosphatase or different blood counts.']
+ ],
+ a:1,
+ x:'Chronic myeloid leukemia: very high white count with cells at all stages of maturity, basophilia, splenomegaly, low leukocyte alkaline phosphatase (unlike a leukemoid reaction). Untreated, it progresses to a blast crisis that behaves like acute leukemia. Tyrosine kinase inhibitors (imatinib, dasatinib, nilotinib) have made it a chronic, manageable disease.',
+ k:'Chronic myeloid leukemia is driven by the BCR-ABL1 fusion from t(9;22) (Philadelphia chromosome), a constantly active tyrosine kinase that imatinib inhibits.'
+},
+{
+ id:'hm12', s:'Heme & onc', d:'Pathology',
+ q:'A 23-year-old woman comes to the clinic because of a painless lump in her neck that she noticed 2 months ago. She has had drenching night sweats, fevers that come and go, and has lost 5 kg. She says her neck lump aches after she drinks alcohol. She has had itching all over her body. She is a graduate student and takes no medications. She had infectious mononucleosis at age 16. Temperature is 38.1°C, pulse is 92/min and blood pressure is 114/70 mm Hg. There is a firm, rubbery, nontender 3-cm lymph node above the left collarbone and several smaller nodes in the neck. The liver and spleen are not enlarged. Chest x-ray shows a widened mediastinum. A lymph node biopsy shows bands of fibrous tissue dividing the node into nodules, with many lymphocytes, eosinophils and plasma cells and a few large cells with two mirror-image nuclei with prominent nucleoli.',
+ ask:'The large cells are most likely positive for which markers?',
+ c:[
+  ['CD3 and CD4', 'T-cell markers; Reed-Sternberg cells are derived from B cells but usually lose B- and T-cell markers.'],
+  ['CD20 and BCL-6 with a starry-sky pattern', 'Burkitt lymphoma has a starry-sky pattern; it is CD20 positive.'],
+  ['CD15 and CD30', 'Correct. These are Reed-Sternberg cells of classic Hodgkin lymphoma. The description fits the nodular sclerosis type, the most common, often in young women with a mediastinal mass.'],
+  ['CD34 and myeloperoxidase', 'Markers of myeloid blasts in acute myeloid leukemia.'],
+  ['CD5 and CD23', 'Typical of chronic lymphocytic leukemia or small lymphocytic lymphoma.']
+ ],
+ a:2,
+ x:'Classic Hodgkin lymphoma: young adults and older adults (bimodal), contiguous lymph node spread, B symptoms (fever, night sweats, weight loss), pain after alcohol, itching. Reed-Sternberg cells are few, surrounded by many reactive inflammatory cells. EBV is linked to the mixed cellularity type. Treatment is very effective (chemotherapy with or without radiation), but long-term risks include second cancers and heart disease.',
+ k:'Classic Hodgkin lymphoma shows Reed-Sternberg cells (CD15+, CD30+) among reactive cells; nodular sclerosis is the most common type, often with a mediastinal mass in young women.'
+},
+{
+ id:'hm13', s:'Heme & onc', d:'Pathology',
+ q:'A 9-year-old boy is brought to the clinic because of 3 days of tiredness, pale skin and yellow eyes after a cold. He has had two similar episodes before. His father had his spleen removed as a teenager and had gallstones at age 30. The boy plays soccer and takes no medications. His vaccinations are up to date. Temperature is 37.4°C, pulse is 112/min and blood pressure is 102/64 mm Hg. He is pale with yellow sclerae. The spleen tip is palpable 3 cm below the left costal margin. His laboratory results are shown. A peripheral smear shows many small, round red cells without the central pale area.',
+ labs:[['Hemoglobin','8.4 g/dL'], ['Mean corpuscular volume','82 fL'], ['Mean corpuscular hemoglobin concentration','38 g/dL (high)'], ['Reticulocytes','9%'], ['Indirect bilirubin','3.2 mg/dL'], ['Direct antiglobulin (Coombs) test','Negative'], ['Eosin-5-maleimide binding by flow cytometry','Reduced']],
+ ask:'The underlying defect most likely involves which component of the red cell?',
+ c:[
+  ['The β-globin chain of hemoglobin', 'Variants in β-globin cause sickle cell disease or β-thalassemia, not spherocytes.'],
+  ['Glucose-6-phosphate dehydrogenase', 'Causes episodic hemolysis with bite cells and Heinz bodies after oxidant stress.'],
+  ['Antibodies coating the red cell surface', 'Autoimmune hemolytic anemia also causes spherocytes but has a positive Coombs test.'],
+  ['Proteins that anchor the membrane to the cytoskeleton, such as ankyrin or spectrin', 'Correct. This is hereditary spherocytosis, usually autosomal dominant. Defective membrane-cytoskeleton links lead to loss of membrane, so cells become spheres. They are trapped and destroyed in the spleen.'],
+  ['CD55 and CD59 anchored by GPI', 'Their loss in paroxysmal nocturnal hemoglobinuria causes complement-mediated hemolysis in the blood vessels.']
+ ],
+ a:3,
+ x:'Hereditary spherocytosis: anemia, jaundice, splenomegaly, gallstones (pigment), high MCHC, spherocytes, negative Coombs test and increased osmotic fragility (or reduced eosin-5-maleimide binding). Parvovirus B19 can cause an aplastic crisis. Splenectomy improves anemia but increases risk of infections with encapsulated bacteria; vaccinate before surgery.',
+ k:'Hereditary spherocytosis comes from defects in ankyrin, spectrin or band 3, giving spherocytes, high MCHC, Coombs-negative hemolysis and splenomegaly.'
+},
+{
+ id:'hm14', s:'Heme & onc', d:'Pharmacology',
+ q:'A 38-year-old man comes to the emergency department because of 1 week of easy bruising, bleeding gums and fatigue. Today he had a nosebleed that would not stop for an hour. He has had no fevers. He works as a chef and takes no medications. Temperature is 37.2°C, pulse is 106/min and blood pressure is 122/74 mm Hg. He is pale with bruises on his arms and legs and oozing from his gums. The liver and spleen are not enlarged. His laboratory results are shown. The bone marrow is filled with abnormal promyelocytes with heavy granules and many needle-shaped crystals (Auer rods), some in bundles. Genetic testing confirms a translocation between chromosomes 15 and 17.',
+ labs:[['White cells','3,800/mm³ with abnormal promyelocytes'], ['Hemoglobin','8.2 g/dL'], ['Platelets','18,000/mm³'], ['PT','19 seconds (normal 11–13)'], ['Fibrinogen','82 mg/dL (low)'], ['D-dimer','Very high']],
+ ask:'Which drug should be started urgently, and how does it work?',
+ c:[
+  ['Heparin alone to stop the DIC', 'Heparin is not the main treatment; correcting the leukemia is.'],
+  ['Hydroxyurea to lower the white count', 'Not the urgent treatment; the white count is not high.'],
+  ['Imatinib, which blocks a tyrosine kinase', 'Used for chronic myeloid leukemia (BCR-ABL1).'],
+  ['Rituximab, which targets CD20 on B cells', 'Used for B-cell lymphomas and leukemias; promyelocytes are myeloid cells.'],
+  ['All-trans retinoic acid, which allows the abnormal promyelocytes to mature', 'Correct. This is acute promyelocytic leukemia. The PML-RARA fusion blocks maturation of promyelocytes. ATRA overcomes the block so the cells mature into neutrophils. It also rapidly improves the life-threatening coagulopathy (DIC). Arsenic trioxide is combined with it.']
+ ],
+ a:4,
+ x:'Acute promyelocytic leukemia (AML with t(15;17)) presents with DIC and bleeding, from tissue factor and other substances released by promyelocyte granules. It is a medical emergency, but with ATRA and arsenic it has one of the best cure rates among leukemias. Watch for differentiation syndrome (fever, breathing trouble, fluid buildup) after starting treatment.',
+ k:'Acute promyelocytic leukemia (t(15;17), PML-RARA) presents with DIC; all-trans retinoic acid and arsenic trioxide allow promyelocytes to mature and should be started urgently.'
+},
+{
+ id:'im8', s:'Immunology', d:'Immunology',
+ q:'A 24-year-old woman comes to the clinic because of repeated episodes of swelling of her face, hands and feet since her teens. The swellings are not itchy, have no hives, last 2 to 4 days and go away on their own. Some episodes follow minor trauma, such as dental work. She has had three episodes of severe crampy abdominal pain with vomiting that resolved after 2 days; one led to an operation in which the surgeon found only swollen bowel. Antihistamines and steroids do not help. Her father had similar swellings, and her paternal aunt died of throat swelling. She started an oral contraceptive 6 months ago, and attacks have become more frequent. She works as a graphic designer. Vital signs and examination are normal today. C4 level is low, and C1 esterase inhibitor function is 18% of normal.',
+ ask:'Excess of which mediator causes her swelling?',
+ c:[
+  ['Bradykinin', 'Correct. This is hereditary angioedema (autosomal dominant C1 esterase inhibitor deficiency). Without C1 inhibitor, kallikrein is not controlled and makes too much bradykinin, which makes blood vessels leak. Since histamine is not the cause, there are no hives and antihistamines do not help.'],
+  ['Leukotriene C4', 'Leukotrienes cause bronchospasm and are involved in aspirin-exacerbated respiratory disease.'],
+  ['C5a', 'C5a draws neutrophils and degranulates mast cells, but swelling in this condition is driven by bradykinin.'],
+  ['Histamine', 'Histamine-driven swelling (allergic angioedema) comes with hives and itching and responds to antihistamines and epinephrine.'],
+  ['Interleukin-5', 'Drives eosinophil production.']
+ ],
+ a:0,
+ x:'Hereditary angioedema: recurrent nonpitting swelling without hives, abdominal attacks and potentially fatal throat swelling. Triggers: trauma, stress, estrogen. Low C4 even between attacks. Treatment of attacks: C1 inhibitor concentrate, icatibant (bradykinin B2 receptor blocker) or ecallantide (kallikrein inhibitor). ACE inhibitors cause angioedema by the same mediator (ACE breaks down bradykinin) and should be avoided.',
+ k:'Hereditary angioedema (C1 esterase inhibitor deficiency) causes bradykinin-mediated swelling without hives and low C4; ACE inhibitors and estrogen can worsen it.'
+},
+{
+ id:'im9', s:'Immunology', d:'Immunology',
+ q:'A 34-year-old woman receives a red cell transfusion after heavy bleeding during a cesarean delivery. Within 5 minutes of starting the transfusion she becomes flushed, wheezes and feels faint. She has had frequent sinus infections and two episodes of giardia diarrhea. She has celiac disease. She has never had a transfusion before. Temperature is 37.0°C, pulse is 132/min, respirations are 28/min, blood pressure is 74/40 mm Hg and oxygen saturation is 88% on room air. There are hives on her chest and swelling of her lips. Wheezes are heard throughout both lungs. The transfusion is stopped, and she is treated with epinephrine and recovers. Blood typing and crossmatch are confirmed correct, the direct antiglobulin test is negative, and there is no hemolysis.',
+ ask:'Which finding would most likely explain this reaction?',
+ c:[
+  ['Antibodies against donor white cell HLA antigens', 'Cause febrile non-hemolytic reactions, with fever and chills but not anaphylaxis.'],
+  ['Undetectable serum IgA with anti-IgA antibodies', 'Correct. People with selective IgA deficiency can make antibodies against IgA. When they receive blood products containing IgA, anaphylaxis follows. Her repeated sinus infections, giardiasis and celiac disease fit IgA deficiency. Future transfusions should use washed products or blood from IgA-deficient donors.'],
+  ['Antibodies in donor plasma against her white cells', 'Cause transfusion-related acute lung injury, with breathing trouble and fever but not hives or wheezing.'],
+  ['Bacteria contaminating the blood product', 'Cause fever and septic shock, usually from platelets stored at room temperature.'],
+  ['Antibodies against donor ABO antigens', 'Would cause acute hemolysis with fever, back pain, and a positive Coombs test, which did not happen.']
+ ],
+ a:1,
+ x:'Selective IgA deficiency is the most common primary immunodeficiency. Most people have no symptoms, but some have sinus and lung infections, giardiasis, autoimmune disease (celiac disease) and anaphylaxis to blood products. Other transfusion reactions: acute hemolytic (ABO mismatch), febrile non-hemolytic (cytokines), allergic (hives), transfusion-related acute lung injury, transfusion-associated circulatory overload and delayed hemolytic reaction.',
+ k:'Anaphylaxis during transfusion suggests IgA deficiency with anti-IgA antibodies; use washed products or IgA-deficient donor blood in the future.'
+},
+{
+ id:'im10', s:'Immunology', d:'Immunology',
+ q:'A 27-year-old woman at 28 weeks\' gestation in her second pregnancy comes to the clinic for a routine visit. Her blood type is O, Rh(D) negative. Her first child, born 3 years ago, was Rh(D) positive. She did not receive any injections during or after that pregnancy because she gave birth at home in a rural area. Her current partner is the same as the father of her first child; his blood type is A, Rh(D) positive. She feels well and has felt the baby move normally. She works as a teacher. Vital signs and examination are normal. An antibody screen is positive for anti-D at a titer of 1:64. Doppler ultrasound shows a high peak blood flow speed in the fetal middle cerebral artery, and there is fluid in the fetal abdomen.',
+ ask:'What is the mechanism of the fetal disease?',
+ c:[
+  ['Antibodies against blood group A cause severe hemolysis', 'ABO incompatibility (mother O, baby A) is usually mild, because A and B antigens are weak on fetal red cells and naturally occurring anti-A is mainly IgM.'],
+  ['Maternal IgM against Rh(D) crosses the placenta', 'IgM is too large to cross the placenta.'],
+  ['Maternal IgG against Rh(D) crosses the placenta and causes destruction of fetal red cells', 'Correct. This is hemolytic disease of the fetus and newborn. During her first delivery, fetal Rh(D)-positive cells entered her circulation and she made anti-D. IgG crosses the placenta, coating fetal red cells and causing hemolysis, severe anemia and hydrops.'],
+  ['Fetal antibodies attack maternal red cells', 'The fetus does not make antibodies against the mother.'],
+  ['Maternal T cells destroy fetal red cells', 'Hemolysis here is caused by antibodies, not T cells.']
+ ],
+ a:2,
+ x:'Prevention: give Rh(D) immune globulin to Rh-negative mothers at about 28 weeks and within 72 hours after the birth of an Rh-positive baby, and after any event that may mix fetal and maternal blood (miscarriage, procedures, trauma). It clears fetal cells before the mother\'s immune system responds. Once she has made anti-D, the immune globulin no longer helps. Severe fetal anemia may need transfusion in the womb.',
+ k:'Rh hemolytic disease occurs when an Rh-negative mother makes IgG anti-D that crosses the placenta in later pregnancies; Rh(D) immune globulin prevents her from becoming sensitized.'
+},
+{
+ id:'im11', s:'Immunology', d:'Immunology',
+ q:'A 5-month-old girl is brought to the clinic because of chronic diarrhea, poor weight gain and a persistent white coating in her mouth that has not responded to treatment. She has had two episodes of pneumonia; the last was caused by Pneumocystis jirovecii. Her parents are first cousins. A brother died at 6 months of a severe infection. She received a rotavirus vaccine at 2 and 4 months, and her diarrhea started soon after. Temperature is 37.9°C, pulse is 148/min and respirations are 44/min. Weight is below the 3rd percentile. There is white plaque on her tongue and inner cheeks. The tonsils cannot be seen, and no lymph nodes can be felt. Chest x-ray shows no thymic shadow. Laboratory results show a total lymphocyte count of 280/mm³ with very low T, B and natural killer cells, and very low immunoglobulins. Red cell adenosine deaminase activity is absent.',
+ ask:'Toxic buildup of which substance causes her immune cell loss?',
+ c:[
+  ['Galactose-1-phosphate in the liver', 'Galactosemia causes liver failure and E. coli sepsis, not lymphocyte loss.'],
+  ['Hydrogen peroxide in neutrophils', 'Buildup of reactive oxygen species is not the problem here; NADPH oxidase defects cause chronic granulomatous disease.'],
+  ['Uric acid in all tissues', 'Seen in Lesch-Nyhan syndrome, which does not cause immunodeficiency.'],
+  ['Deoxyadenosine and dATP in lymphocytes', 'Correct. Adenosine deaminase deficiency is an autosomal recessive form of severe combined immunodeficiency. Without ADA, deoxyadenosine builds up and becomes dATP, which inhibits ribonucleotide reductase and kills dividing lymphocytes.'],
+  ['Ammonia in the blood', 'Urea cycle defects cause high ammonia and brain injury.']
+ ],
+ a:3,
+ x:'Severe combined immunodeficiency: infections in early infancy with viruses, fungi (thrush), Pneumocystis, and live vaccines, plus chronic diarrhea and failure to thrive. Causes include X-linked IL-2 receptor γ chain defects (the most common) and ADA deficiency. Live vaccines are dangerous. Treatment: hematopoietic stem cell transplant; ADA deficiency can also be treated with enzyme replacement or gene therapy.',
+ k:'Adenosine deaminase deficiency causes severe combined immunodeficiency through toxic buildup of dATP, which inhibits ribonucleotide reductase in lymphocytes.'
+},
+{
+ id:'cv14', s:'Cardiovascular', d:'Pathology',
+ q:'A 64-year-old man is brought to the emergency department because of sudden, severe, tearing chest pain that began 1 hour ago and spreads to his back between his shoulder blades. He has had poorly controlled hypertension for 20 years and often skips his medications. He smokes a pack a day and uses cocaine occasionally, most recently 2 days ago. He works as a truck driver. Temperature is 36.9°C, pulse is 108/min, and blood pressure is 182/104 mm Hg in the right arm and 136/80 mm Hg in the left arm. He is sweaty and anxious. A soft early diastolic murmur is heard at the right upper sternal border. Lungs are clear. The ECG shows left ventricular hypertrophy without ST elevation. Troponin is normal. Chest x-ray shows a widened mediastinum. CT angiography shows a flap within the ascending aorta that extends into the aortic arch.',
+ ask:'Which change in the aortic wall most likely made this possible?',
+ c:[
+  ['Inflammation of the vasa vasorum from tertiary syphilis', 'Causes aneurysms of the ascending aorta with tree-bark wall, not this acute dissection in a man with hypertension.'],
+  ['Granulomatous inflammation of the aortic arch', 'Takayasu arteritis affects young Asian women, causing weak arm pulses.'],
+  ['A congenital narrowing beyond the left subclavian artery', 'Coarctation causes a difference in blood pressure between the arms and legs, usually discovered in young people.'],
+  ['Atherosclerotic plaque in the abdominal aorta', 'Atherosclerosis mostly causes abdominal aortic aneurysms, not dissection of the ascending aorta.'],
+  ['Degeneration of the media with loss of smooth muscle and elastic fibers', 'Correct. This is a type A aortic dissection. Long-standing hypertension causes thickening of the small vessels that feed the aortic wall (vasa vasorum), leading to degeneration of the media. Blood then splits the media layers through a tear in the intima.']
+ ],
+ a:4,
+ x:'Aortic dissection: sudden tearing chest pain spreading to the back, blood pressure difference between the arms, aortic regurgitation murmur, widened mediastinum. Risk factors: hypertension (most common), connective tissue diseases (Marfan, Ehlers-Danlos), bicuspid aortic valve, cocaine, pregnancy. Type A (ascending aorta) requires surgery; type B (descending only) is usually treated with medicines to lower heart rate and blood pressure (β-blockers first).',
+ k:'Aortic dissection arises from degeneration of the aortic media (mainly from hypertension); type A dissections need emergency surgery.'
+},
+{
+ id:'cv15', s:'Cardiovascular', d:'Physiology',
+ q:'A 48-year-old woman is brought to the emergency department because of 2 days of worsening shortness of breath and lightheadedness. She was diagnosed with metastatic breast cancer 6 months ago and is receiving chemotherapy. She has had a dry cough. Temperature is 37.2°C, pulse is 126/min, respirations are 26/min and blood pressure is 86/62 mm Hg. Her systolic blood pressure falls by 18 mm Hg when she breathes in. Jugular veins are distended to the angle of the jaw. Heart sounds are quiet and distant. The lungs are clear. ECG shows sinus tachycardia with low-voltage QRS complexes that change in height from beat to beat. Echocardiography shows a large fluid collection around the heart with collapse of the right atrium and right ventricle during diastole.',
+ ask:'Which best explains her low blood pressure?',
+ c:[
+  ['Pressure around the heart limits filling of all chambers during diastole, so stroke volume falls', 'Correct. This is cardiac tamponade. Fluid in the pericardium raises pressure around the heart. The chambers cannot fill, so stroke volume and cardiac output fall. Pressures equalize across the chambers in diastole.'],
+  ['Blood is leaking backward across the aortic valve', 'Aortic regurgitation causes a wide pulse pressure and a diastolic murmur.'],
+  ['The left ventricle cannot contract normally', 'Contraction is usually normal in tamponade; the problem is filling.'],
+  ['Fluid in the lungs blocks oxygen exchange', 'Her lungs are clear.'],
+  ['Loss of vascular tone from sepsis', 'She has no signs of infection, and her neck veins are distended, unlike in septic shock.']
+ ],
+ a:0,
+ x:'Beck triad: low blood pressure, distended neck veins and muffled heart sounds. Pulsus paradoxus (systolic fall more than 10 mm Hg on inspiration) occurs because during inspiration the right ventricle fills more and pushes the septum to the left, reducing left ventricular filling. Electrical alternans is the beat-to-beat swing of the QRS as the heart moves in the fluid. Treatment: pericardiocentesis.',
+ k:'Cardiac tamponade limits diastolic filling, causing hypotension, distended neck veins, muffled heart sounds, pulsus paradoxus and electrical alternans; treat with pericardiocentesis.'
+},
+{
+ id:'cv16', s:'Cardiovascular', d:'Anatomy',
+ q:'A 6-month-old boy is brought to the clinic because his lips turn blue when he cries or feeds, and twice he became very blue, breathed fast and then limp for a minute. His mother says he improves when she holds him with his knees pressed to his chest. He was born at term after an uncomplicated pregnancy. He is growing at the 20th percentile. Temperature is 36.8°C, pulse is 132/min, respirations are 38/min and oxygen saturation is 84% on room air. There is a harsh systolic ejection murmur at the left upper sternal border and a single second heart sound. Chest x-ray shows a boot-shaped heart with reduced lung markings. Echocardiography shows a large ventricular septal defect, an aorta that sits over both ventricles, narrowing of the right ventricular outflow tract and a thick right ventricular wall.',
+ ask:'Which embryologic event most likely caused this condition?',
+ c:[
+  ['Failure of the aorticopulmonary septum to spiral', 'Causes transposition of the great arteries.'],
+  ['Displacement of the infundibular septum toward the front and top', 'Correct. This is tetralogy of Fallot. When the septum that divides the outflow tracts shifts forward and upward, it narrows the pulmonary outflow, leaves a ventricular septal defect, and places the aorta over both ventricles. Right ventricular hypertrophy follows.'],
+  ['Failure of the aorticopulmonary septum to form', 'Causes a single great artery (persistent truncus arteriosus).'],
+  ['Failure of the ductus arteriosus to close', 'Causes a patent ductus arteriosus with a continuous murmur.'],
+  ['Failure of the endocardial cushions to fuse', 'Causes atrioventricular septal defects, as in Down syndrome.']
+ ],
+ a:1,
+ x:'Tetralogy of Fallot: pulmonary stenosis (right ventricular outflow obstruction), right ventricular hypertrophy, overriding aorta and ventricular septal defect. Severity of outflow obstruction determines cyanosis. Tet spells (hypercyanotic episodes) are relieved by squatting or knee-chest positioning, which raises systemic vascular resistance and pushes more blood to the lungs. It is associated with 22q11 deletion.',
+ k:'Tetralogy of Fallot results from anterosuperior displacement of the infundibular septum; squatting increases systemic resistance and reduces right-to-left shunting.'
+},
+{
+ id:'cv17', s:'Cardiovascular', d:'Microbiology',
+ q:'A 32-year-old man comes to the emergency department because of 1 week of fever, chills, cough and pain in his chest when he breathes in. He injects heroin daily and often reuses needles. He has hepatitis C. He has no other medical problems. Temperature is 39.6°C, pulse is 118/min, respirations are 24/min and blood pressure is 108/66 mm Hg. There are needle marks on both arms. A holosystolic murmur is heard at the left lower sternal border that gets louder when he breathes in. The jugular venous pulse shows large waves during systole. The liver is mildly enlarged and pulses. There are small painless red spots on his palms. Chest x-ray shows several round lesions in both lungs, some with central cavities. Three sets of blood cultures grow gram-positive cocci in clusters that are coagulase positive.',
+ ask:'Which valve is most likely infected, and which organism is responsible?',
+ c:[
+  ['Tricuspid valve; Candida albicans', 'Fungal endocarditis can occur in people who inject drugs, but the cultures show gram-positive cocci in clusters.'],
+  ['Pulmonic valve; Staphylococcus epidermidis', 'S. epidermidis is coagulase negative and usually infects prosthetic valves.'],
+  ['Tricuspid valve; Staphylococcus aureus', 'Correct. Injection drug use causes right-sided endocarditis, most often on the tricuspid valve, most often from S. aureus (coagulase positive). Infected clots break off and lodge in the lungs (septic emboli), causing round cavitating lesions.'],
+  ['Mitral valve; viridans streptococci', 'Viridans streptococci cause subacute endocarditis on abnormal valves, often after dental work. They are catalase negative and grow in chains.'],
+  ['Aortic valve; Enterococcus faecalis', 'Enterococci are gram-positive cocci in pairs and chains, often after gut or urinary procedures.']
+ ],
+ a:2,
+ x:'Infective endocarditis: fever plus a new murmur, positive blood cultures, embolic signs (Janeway lesions are painless on the palms and soles; Osler nodes are painful on the fingers; splinter hemorrhages; Roth spots in the retina). Tricuspid regurgitation murmur increases on inspiration (Carvallo sign). S. aureus causes acute destructive disease. Empiric treatment for people who inject drugs: vancomycin.',
+ k:'In people who inject drugs, endocarditis usually affects the tricuspid valve and is caused by Staphylococcus aureus; septic pulmonary emboli are common.'
+},
+{
+ id:'cv18', s:'Cardiovascular', d:'Pathology',
+ q:'A 66-year-old man is evaluated in the hospital because of 2 days of sharp chest pain that worsens when he lies flat and improves when he sits forward. He also has fever and joint aches. Three weeks ago he had a large anterior myocardial infarction treated with a stent. He takes aspirin, clopidogrel, metoprolol, lisinopril and atorvastatin. He has been feeling well until now. Temperature is 38.2°C, pulse is 96/min and blood pressure is 128/80 mm Hg. A scratchy, three-part sound is heard over the left sternal border, louder when he leans forward. The lungs are clear. ECG shows ST elevation in most leads with PR depression and old Q waves in V1–V4. Troponin is falling and below the level a week ago. Echocardiography shows a small pericardial effusion and no new wall motion problem. ESR is 78 mm/h.',
+ ask:'Which is the most likely cause of his symptoms?',
+ c:[
+  ['Bacterial infection of the pericardium', 'Purulent pericarditis is rare and typically occurs with pneumonia or sepsis.'],
+  ['Rupture of the free wall of the left ventricle', 'Rupture usually occurs 3–7 days after infarction and causes sudden tamponade and shock.'],
+  ['Ventricular aneurysm', 'Causes persistent ST elevation in the infarct area and heart failure, not fever and a rub.'],
+  ['An autoimmune reaction against heart antigens released by the infarction', 'Correct. This is post-myocardial infarction pericarditis (Dressler syndrome), which appears weeks after an infarction or heart surgery. It is thought to be immune-mediated. Treatment: aspirin or NSAIDs, colchicine.'],
+  ['A new myocardial infarction', 'Diffuse ST elevation with PR depression, falling troponin and pain that changes with position point to pericarditis, not a new infarction.']
+ ],
+ a:3,
+ x:'Pericarditis after an infarction: early (within days) from inflammation over the dead tissue, and late (weeks; Dressler syndrome) from an immune reaction. ECG: widespread ST elevation and PR depression. Other causes: viral infection, uremia, autoimmune disease (SLE), cancer and radiation.',
+ k:'Dressler syndrome is an autoimmune pericarditis that occurs weeks after myocardial infarction or heart surgery, with fever, pleuritic chest pain, a friction rub and diffuse ST elevation.'
+},
+{
+ id:'cv19', s:'Cardiovascular', d:'Physiology',
+ q:'A physiologist studies an isolated dog heart preparation in which venous return to the right side and the resistance against which the left ventricle pumps can be set independently. The heart rate is held at 90/min with a pacemaker. Left ventricular end-diastolic volume is changed in steps by changing the venous filling pressure, and stroke volume is measured at each step. The experiment is repeated after an infusion of drug Q, with heart rate and resistance kept the same. In a third run, the coronary perfusion is reduced to simulate ischemia. The investigator also notes that drug Q increases calcium entry into heart muscle cells during each beat, and that intracellular cAMP rises. The results are shown.',
+ ex:[
+  {"t":"line","title":"Stroke volume vs left ventricular end-diastolic volume","x":{"label":"End-diastolic volume (mL)","min":60,"max":200,"step":20},"y":{"label":"Stroke volume (mL)","min":0,"max":140,"step":20},"series":[{"name":"Control","pts":[[60,20],[80,45],[100,65],[120,78],[140,86],[160,90],[180,92],[200,93]]},{"name":"Drug Q","dash":true,"pts":[[60,32],[80,62],[100,88],[120,104],[140,114],[160,120],[180,122],[200,123]]},{"name":"Ischemia","dots":true,"pts":[[60,12],[80,28],[100,40],[120,48],[140,53],[160,55],[180,56],[200,56]]}]}
+ ],
+ ask:'Drug Q is most likely which of the following?',
+ c:[
+  ['Verapamil', 'Blocks L-type calcium channels, reducing calcium entry and contractility.'],
+  ['Metoprolol', 'A β1 blocker would lower contractility and shift the curve down.'],
+  ['Nitroglycerin', 'Mainly dilates veins and lowers preload; it would move the heart along the same curve, not shift it.'],
+  ['Furosemide', 'Lowers preload by removing fluid, moving along the curve rather than shifting it.'],
+  ['Dobutamine', 'Correct. A β1 agonist raises cAMP, which increases calcium entry and release in heart cells, so contractility rises. The Frank-Starling curve shifts upward: more stroke volume at each filling volume.']
+ ],
+ a:4,
+ x:'Frank-Starling law: more filling (preload) stretches muscle fibers and increases stroke volume, up to a point. Positive inotropes (catecholamines, digoxin, milrinone) shift the curve up; negative inotropes and heart failure or ischemia shift it down. Changing preload alone moves along the same curve.',
+ k:'Positive inotropes such as dobutamine shift the Frank-Starling curve upward (more stroke volume at the same preload); changing preload alone moves along the curve.'
+},
+{
+ id:'cv20', s:'Cardiovascular', d:'Pharmacology',
+ q:'A 3-day-old girl born at 28 weeks\' gestation is in the neonatal intensive care unit. She was weaned from the ventilator yesterday but now needs more oxygen and has had episodes of slow heart rate. Her mother had no prenatal care and did not receive steroids before delivery. Temperature is 36.8°C, pulse is 168/min, respirations are 62/min and blood pressure is 52/22 mm Hg. Her pulses are bounding in all four limbs. A continuous murmur, like the sound of machinery, is heard below the left clavicle, and the heart\'s apex beat is strong. Chest x-ray shows increased lung vascular markings and an enlarged heart. Echocardiography shows a vessel connecting the aorta and pulmonary artery, with blood flowing from the aorta to the pulmonary artery, and an enlarged left atrium.',
+ ask:'Which drug is most appropriate to close this vessel, and how does it work?',
+ c:[
+  ['Indomethacin, which inhibits prostaglandin synthesis', 'Correct. The ductus arteriosus is kept open by prostaglandin E2. In premature infants it often fails to close. Indomethacin or ibuprofen inhibit cyclooxygenase, lower prostaglandins and help it close; acetaminophen is another option.'],
+  ['Furosemide, which removes excess fluid', 'Can help with fluid overload but does not close the ductus.'],
+  ['Digoxin, which strengthens heart contraction', 'Does not close the ductus.'],
+  ['Alprostadil, a prostaglandin E1 analog', 'Keeps the ductus open; it is used in infants whose circulation depends on the ductus, such as transposition.'],
+  ['Nitric oxide, which dilates pulmonary vessels', 'Used for pulmonary hypertension of the newborn; it would increase flow to the lungs but not close the ductus.']
+ ],
+ a:0,
+ x:'Patent ductus arteriosus: continuous machine-like murmur, bounding pulses, wide pulse pressure. Left-to-right shunting floods the lungs and overloads the left heart. Risk factors: prematurity, congenital rubella. If untreated, pulmonary hypertension can reverse the shunt (Eisenmenger syndrome), causing cyanosis of the lower body only (differential cyanosis).',
+ k:'Indomethacin or ibuprofen inhibit prostaglandin synthesis to close a patent ductus arteriosus in premature infants; alprostadil (PGE1) keeps it open.'
+},
+{
+ id:'cv21', s:'Cardiovascular', d:'Pathology',
+ q:'A 3-year-old boy is brought to the clinic because of 6 days of high fever that does not respond to acetaminophen or ibuprofen. He is very irritable. Two days ago his eyes became red without discharge, and his lips are red and cracked. His hands and feet are swollen, and a rash has spread over his trunk. He goes to day care. His vaccinations are up to date. He is of Japanese descent. Temperature is 39.8°C, pulse is 156/min. Both eyes are red, sparing the area around the iris. His tongue is red with bumps. There is a 2-cm swollen lymph node on the right side of his neck. There is a red, raised rash on his trunk and groin. His palms and soles are red and swollen. Laboratory results show white cells 17,800/mm³, platelets 520,000/mm³, ESR 92 mm/h and CRP 14 mg/dL. Throat culture is negative.',
+ ask:'Which complication is the main reason for urgent treatment?',
+ c:[
+  ['Inflammation of the kidney glomeruli', 'Kidney involvement is not a main feature; it is typical of IgA vasculitis (Henoch-Schönlein purpura).'],
+  ['Aneurysms of the coronary arteries', 'Correct. This is Kawasaki disease, a medium-vessel vasculitis in young children. Without treatment, about 25% develop coronary artery aneurysms, which can cause heart attacks. IV immunoglobulin and aspirin given within 10 days reduce this risk greatly.'],
+  ['Retinal detachment', 'Not a complication of Kawasaki disease; the eye involvement is a self-limited conjunctivitis.'],
+  ['Aortic stenosis', 'Not a complication of Kawasaki disease.'],
+  ['Rheumatic heart disease', 'Follows group A streptococcal pharyngitis; his throat culture is negative.']
+ ],
+ a:1,
+ x:'Kawasaki disease criteria: fever for 5 days or more plus 4 of 5 (CRASH): conjunctivitis without discharge, rash, adenopathy (cervical, usually one side), strawberry tongue and red cracked lips, hand and foot changes (swelling, then peeling). Echocardiography is needed at diagnosis and follow-up. Aspirin is one of the few uses of aspirin in children (risk of Reye syndrome).',
+ k:'Kawasaki disease is a medium-vessel vasculitis of young children whose main danger is coronary artery aneurysms; treat with IV immunoglobulin and aspirin.'
+},
+{
+ id:'rn9', s:'Renal', d:'Physiology',
+ q:'A 67-year-old man is brought to the clinic by his wife because of 1 week of confusion, headaches and nausea. He has had a cough for 2 months and has lost 6 kg. He has smoked 2 packs a day for 45 years. He takes no medications and does not drink large amounts of water or beer. He worked as a roofer. Temperature is 36.9°C, pulse is 82/min and blood pressure is 128/80 mm Hg, without change on standing. He is oriented to person and place but not to date. His mucous membranes are moist, neck veins are normal and there is no edema. Breath sounds are reduced over the right upper lung. Chest x-ray shows a mass near the right hilum. TSH and morning cortisol are normal. His laboratory results are shown.',
+ labs:[['Sodium','118 mEq/L'], ['Potassium','4.0 mEq/L'], ['BUN','6 mg/dL'], ['Uric acid','2.4 mg/dL'], ['Serum osmolality','248 mOsm/kg'], ['Urine osmolality','560 mOsm/kg'], ['Urine sodium','62 mEq/L']],
+ ask:'Which best explains his urine findings?',
+ c:[
+  ['He is volume depleted and conserving water', 'Volume depletion causes low urine sodium (under 20) and high BUN.'],
+  ['His tumor produces parathyroid hormone-related protein', 'Causes high calcium, more typical of squamous cell lung cancer.'],
+  ['The tumor releases antidiuretic hormone, so the collecting ducts keep reabsorbing water despite low serum osmolality', 'Correct. This is the syndrome of inappropriate ADH (SIADH), often from small cell lung cancer. ADH inserts aquaporin 2 channels in the collecting duct, so urine is concentrated even though the blood is dilute. Mild volume expansion increases sodium excretion.'],
+  ['He is losing salt through his kidneys from adrenal failure', 'His cortisol is normal, and he has normal potassium and blood pressure.'],
+  ['He is drinking too much water', 'Primary polydipsia makes very dilute urine (osmolality under 100), not concentrated urine.']
+ ],
+ a:2,
+ x:'SIADH: hyponatremia with low serum osmolality, inappropriately concentrated urine (over 100 mOsm/kg), urine sodium over 40 mEq/L, normal volume, low BUN and low uric acid, with normal thyroid and adrenal function. Causes: small cell lung cancer, brain injury or infection, lung disease, drugs (SSRIs, carbamazepine, cyclophosphamide), pain and nausea. Treatment: fluid restriction, salt tablets, vaptans; hypertonic saline for severe symptoms; correct sodium slowly to avoid osmotic demyelination.',
+ k:'SIADH causes euvolemic hyponatremia with concentrated urine and high urine sodium; small cell lung cancer is a classic cause.'
+},
+{
+ id:'rn10', s:'Renal', d:'Pathology',
+ q:'A 72-year-old woman is admitted to the hospital with sepsis from a urinary tract infection. On arrival her blood pressure was 72/40 mm Hg, and it stayed low for 6 hours despite fluids, until norepinephrine was started. She received IV gentamicin and piperacillin-tazobactam and a CT scan with IV contrast. She has hypertension and type 2 diabetes. Her baseline creatinine is 0.9 mg/dL. Over 3 days her urine output falls to 300 mL a day, even after her blood pressure returns to normal. Temperature is 37.4°C, pulse is 88/min and blood pressure is 124/70 mm Hg. Her neck veins are mildly distended, and there is mild ankle edema. Urine microscopy shows many muddy brown granular casts and renal tubular epithelial cells. Her laboratory results are shown.',
+ labs:[['Creatinine','4.2 mg/dL'], ['BUN','58 mg/dL'], ['BUN-to-creatinine ratio','14'], ['Urine sodium','54 mEq/L'], ['Fractional excretion of sodium','3.4%'], ['Urine osmolality','310 mOsm/kg']],
+ ask:'Which is the most likely cause of her kidney injury?',
+ c:[
+  ['Acute interstitial nephritis from piperacillin', 'Typically causes fever, rash, eosinophilia and white cell casts.'],
+  ['Prerenal azotemia from low blood flow', 'Prerenal injury keeps tubules intact: FENa under 1%, concentrated urine, BUN-to-creatinine ratio over 20, and no casts.'],
+  ['Rapidly progressive glomerulonephritis', 'Would show red cell casts and blood in the urine.'],
+  ['Acute tubular necrosis', 'Correct. Prolonged low blood pressure, an aminoglycoside and IV contrast all injure tubular cells. Damaged tubules cannot reabsorb sodium or concentrate urine, so urine sodium and fractional sodium excretion are high and urine is isosmotic. Muddy brown casts are typical.'],
+  ['Obstruction of the urinary tract', 'Would show hydronephrosis on imaging; casts are not typical.']
+ ],
+ a:3,
+ x:'Acute tubular necrosis is the most common cause of hospital-acquired acute kidney injury. Ischemic ATN affects the straight part of the proximal tubule and the thick ascending limb in the medulla (lowest oxygen supply). Toxic causes: aminoglycosides, contrast, myoglobin, cisplatin, ethylene glycol. Phases: initiation, maintenance (low urine output, high potassium, acidosis) and recovery (high urine output with risk of low potassium).',
+ k:'Acute tubular necrosis shows muddy brown casts, FENa over 2%, urine sodium over 40 and isosmotic urine, unlike prerenal injury (FENa under 1%, concentrated urine).'
+},
+{
+ id:'rn11', s:'Renal', d:'Anatomy',
+ q:'A 14-year-old girl is brought to the emergency department after a car crash in which she was a back-seat passenger wearing only a lap belt. She has abdominal pain. She has Turner syndrome, diagnosed at age 8, and takes growth hormone and low-dose estrogen. Temperature is 36.8°C, pulse is 112/min and blood pressure is 108/66 mm Hg. There is a bruise across her lower abdomen from the belt. The abdomen is tender in the middle. Urinalysis shows blood. A CT scan shows a kidney that crosses the midline in front of the spine, with the lower poles of the right and left kidneys joined by an isthmus of kidney tissue, which has a small tear. The kidney sits lower than normal. There is no other organ injury.',
+ ask:'Which structure most likely kept this kidney from rising to its normal position during development?',
+ c:[
+  ['The ureteric bud', 'Forms the collecting system, ureter and calyces; it does not block ascent.'],
+  ['The superior mesenteric artery', 'Lies higher; it compresses the left renal vein in nutcracker syndrome but does not hold back a horseshoe kidney.'],
+  ['The urachus', 'Connects the bladder to the umbilicus and is unrelated to kidney position.'],
+  ['The celiac trunk', 'Lies much higher, at the level of T12.'],
+  ['The inferior mesenteric artery', 'Correct. In a horseshoe kidney, the lower poles fuse. As the fused kidney rises from the pelvis during fetal development, the isthmus is caught under the inferior mesenteric artery and cannot rise further. Horseshoe kidney is common in Turner syndrome and makes the kidney more vulnerable to trauma.']
+ ],
+ a:4,
+ x:'The kidneys develop from the metanephros in the pelvis and rise to the lumbar region between weeks 6 and 9. Horseshoe kidney occurs in about 1 in 500 people and in many with Turner syndrome or trisomy 18. It is often found by chance but raises the risk of hydronephrosis, kidney stones, infection and, rarely, Wilms tumor.',
+ k:'A horseshoe kidney forms when the lower poles fuse; its ascent is stopped by the inferior mesenteric artery. It is common in Turner syndrome.'
+},
+{
+ id:'rn12', s:'Renal', d:'Immunology',
+ q:'A 23-year-old man comes to the emergency department because he coughed up blood twice today. For 2 weeks he has had fatigue, a cough and dark, cola-colored urine. He smokes a pack a day and works as a house painter, using spray solvents. He has had no sinus problems, rash or joint pain. Temperature is 37.3°C, pulse is 102/min, respirations are 24/min, blood pressure is 156/94 mm Hg and oxygen saturation is 90% on room air. Crackles are heard over both lungs. There is mild ankle edema. Chest x-ray shows patchy opacities in both lungs. Creatinine is 4.6 mg/dL; it was normal 2 months ago. Urinalysis shows 3+ blood, 2+ protein and red cell casts. ANCA tests are negative. A kidney biopsy shows crescents in most glomeruli. Immunofluorescence is shown in the table.',
+ ex:[
+  {"t":"table","title":"Kidney biopsy immunofluorescence","head":["Stain","Pattern"],"rows":[["IgG","Smooth linear staining along glomerular basement membranes"],["C3","Linear, weaker"],["IgA","Negative"],["IgM","Negative"]]}
+ ],
+ ask:'The patient\'s antibodies are directed against which target?',
+ c:[
+  ['The noncollagenous domain of the α3 chain of type IV collagen', 'Correct. This is anti-glomerular basement membrane disease (Goodpasture syndrome when lungs are involved). Antibodies bind type IV collagen in glomerular and alveolar basement membranes, causing rapidly progressive glomerulonephritis and lung bleeding. Smoking and solvents can expose the lung target.'],
+  ['Double-stranded DNA', 'Lupus nephritis shows granular deposits of many immunoglobulin types (full-house pattern).'],
+  ['Proteinase 3 in neutrophils', 'Granulomatosis with polyangiitis; ANCA would be positive and immunofluorescence shows little immune deposit.'],
+  ['Streptococcal antigens', 'Post-streptococcal glomerulonephritis shows granular lumpy-bumpy deposits.'],
+  ['The phospholipase A2 receptor on podocytes', 'Membranous nephropathy causes nephrotic syndrome with granular subepithelial deposits.']
+ ],
+ a:0,
+ x:'Rapidly progressive (crescentic) glomerulonephritis by immunofluorescence: linear (anti-GBM disease), granular (immune complex: lupus, post-infectious, IgA nephropathy), or pauci-immune (ANCA vasculitis). Anti-GBM disease is a type II hypersensitivity reaction. Treatment: plasma exchange to remove antibodies, steroids and cyclophosphamide.',
+ k:'Anti-GBM (Goodpasture) disease: antibodies against the α3 chain of type IV collagen cause linear IgG deposits, crescentic glomerulonephritis and lung bleeding.'
+},
+{
+ id:'rp17', s:'Reproductive', d:'Anatomy',
+ q:'A 15-year-old boy is brought to the emergency department 3 hours after he woke with sudden, severe pain in his left testis. He has vomited twice. He has had no fever or urinary symptoms, has never been sexually active and had no injury. He has had brief, similar episodes of pain twice in the past month that went away on their own. He plays basketball and takes no medications. Temperature is 37.1°C, pulse is 108/min and blood pressure is 128/78 mm Hg. The left testis is swollen, very tender, sits higher than the right and lies horizontally. Stroking the inner left thigh does not cause the left testis to rise. Lifting the testis does not relieve the pain. Urinalysis is normal. Doppler ultrasound shows no blood flow to the left testis.',
+ ask:'Which anatomic finding most likely predisposed him to this condition?',
+ c:[
+  ['An undescended testis in the inguinal canal', 'An undescended testis can twist, but his testis is in the scrotum.'],
+  ['The tunica vaginalis attached high on the spermatic cord, allowing the testis to rotate freely', 'Correct. This is testicular torsion. In the bell-clapper deformity the tunica vaginalis surrounds the testis and epididymis completely, so the testis hangs freely and can twist on the spermatic cord, cutting off blood supply. Surgery is needed within about 6 hours to save the testis, and both sides are fixed.'],
+  ['Infection of the epididymis from the urethra', 'Epididymitis causes gradual pain with fever, urinary symptoms and preserved blood flow; lifting the testis eases the pain.'],
+  ['A patent processus vaginalis allowing bowel into the scrotum', 'Causes an indirect inguinal hernia, not torsion.'],
+  ['Dilated veins of the pampiniform plexus', 'A varicocele causes a dull ache and a \'bag of worms\' feel, not acute pain.']
+ ],
+ a:1,
+ x:'Testicular torsion: sudden severe pain, nausea and vomiting, a high-riding horizontal testis and an absent cremasteric reflex. It is most common in adolescents. Do not delay surgery for imaging when the diagnosis is clear. Torsion of the appendix testis causes a small tender blue dot at the top of the testis and a normal reflex.',
+ k:'Testicular torsion (bell-clapper deformity) causes sudden pain with a high-riding testis and an absent cremasteric reflex; it needs surgery within about 6 hours.'
+},
+{
+ id:'rp18', s:'Reproductive', d:'Physiology',
+ q:'A 51-year-old woman comes to the clinic because of 8 months of irregular periods, followed by no period for the last 5 months. She has had sudden waves of heat over her face and chest, several times a day, with sweating that wakes her at night. She also has vaginal dryness and pain during intercourse. Her mood has been more irritable. She has never smoked, and she takes no medications. She works as a pharmacist. She has two children. Her mother had a hip fracture at 70. Temperature is 36.8°C, pulse is 74/min and blood pressure is 124/78 mm Hg. Her vaginal tissue is thin, pale and dry. A pregnancy test is negative. TSH is normal. Her hormone levels are shown.',
+ ex:[
+  {"t":"table","title":"Hormone levels","head":["Hormone","Patient","Typical early follicular phase"],"rows":[["FSH (mIU/mL)","88","3–10"],["LH (mIU/mL)","52","2–10"],["Estradiol (pg/mL)","Under 20","30–100"],["Inhibin B","Undetectable","Present"]]}
+ ],
+ ask:'Which best explains her very high FSH?',
+ c:[
+  ['The hypothalamus has stopped releasing GnRH', 'Would cause low FSH and LH (hypothalamic amenorrhea).'],
+  ['A pituitary tumor is producing FSH', 'FSH-secreting tumors are very rare. Low estradiol with high FSH and typical symptoms points to ovarian failure.'],
+  ['The ovaries have run out of follicles, so estrogen and inhibin no longer suppress FSH', 'Correct. This is menopause. As follicles are used up, the ovaries make little estradiol and inhibin. Without this negative feedback, the pituitary releases large amounts of FSH (and LH).'],
+  ['Androgen excess from the ovaries', 'Polycystic ovary syndrome raises the LH-to-FSH ratio, with normal or high estrogen.'],
+  ['High prolactin is suppressing GnRH', 'High prolactin lowers FSH and LH.']
+ ],
+ a:2,
+ x:'Menopause is diagnosed clinically after 12 months without periods, at an average age of 51. Symptoms: hot flashes, night sweats, vaginal dryness, sleep and mood changes. Long-term effects: bone loss (osteoporosis), higher cardiovascular risk. Hormone therapy is the most effective treatment for hot flashes; women with a uterus need a progestin with estrogen to protect the endometrium. Premature ovarian insufficiency is the same picture before age 40.',
+ k:'In menopause, loss of ovarian follicles lowers estradiol and inhibin, so FSH and LH rise sharply; FSH is the best marker.'
+},
+{
+ id:'rp19', s:'Reproductive', d:'Anatomy',
+ q:'A 58-year-old man comes to the clinic because he noticed a soft swelling above his left testis over the past 2 months. It is not painful but feels heavy by the end of the day. He has also had blood in his urine twice and a dull ache in his left flank. He has lost 5 kg. He has smoked a pack a day for 35 years. He works as a factory supervisor. Temperature is 37.3°C, pulse is 84/min and blood pressure is 148/90 mm Hg. In the left scrotum there is a soft mass like a \'bag of worms\' above the testis that does not get smaller when he lies down. The testes are normal. A firm mass is felt in the left flank. Hemoglobin is 17.8 g/dL. Urinalysis shows red cells. CT shows a 7-cm mass in the left kidney with a tumor extending into the left renal vein.',
+ ask:'Which explains why the scrotal swelling appeared on the left side?',
+ c:[
+  ['Left-sided varicoceles are caused by inguinal hernias', 'A hernia is a separate problem; it would often get smaller lying down and would contain bowel.'],
+  ['The tumor spread to the left testis through lymph vessels', 'Testicular lymph drains to the para-aortic nodes; tumor spread does not cause a varicocele.'],
+  ['The left testicular vein drains directly into the inferior vena cava', 'This describes the right testicular vein.'],
+  ['The left testicular vein drains into the left renal vein, which is blocked by the tumor', 'Correct. The left gonadal vein drains into the left renal vein at a right angle, while the right drains directly into the inferior vena cava. A left kidney tumor growing into the renal vein raises pressure in the left testicular vein, causing a varicocele that does not drain when lying down.'],
+  ['The left testicular artery arises from the left renal artery', 'The testicular arteries arise from the aorta.']
+ ],
+ a:3,
+ x:'Renal cell carcinoma: classic triad of blood in the urine, flank pain and a flank mass, though few patients have all three. It can produce erythropoietin (polycythemia), PTHrP (high calcium), renin and ACTH. It invades the renal vein and inferior vena cava. Smoking and obesity are risk factors; von Hippel-Lindau disease causes clear cell carcinoma (VHL gene loss). A new left varicocele in an older man, or one that does not drain lying down, needs evaluation for a kidney mass.',
+ k:'The left testicular vein drains into the left renal vein, so a left renal tumor invading that vein can cause a left varicocele that does not empty when lying down.'
+},
+{
+ id:'en10', s:'Endocrine', d:'Pathology',
+ q:'A 42-year-old woman comes to the clinic because of 2 weeks of pain in the front of her neck that spreads to her jaw and ears, with fever, palpitations and anxiety. Three weeks before that, she had a sore throat and runny nose. She has lost 2 kg. She has had no changes in her vision. She takes no medications, supplements or iodine-containing products. She works as a dental office manager. Temperature is 38.0°C, pulse is 108/min and blood pressure is 134/78 mm Hg. The thyroid is slightly enlarged, firm and very tender to touch. There is no eye bulging or skin changes on the shins. She has a fine tremor. Her laboratory results are shown.',
+ ex:[
+  {"t":"table","title":"Thyroid tests","head":["Test","Patient","Normal"],"rows":[["TSH (μU/mL)","Under 0.01","0.4–4.0"],["Free T4 (ng/dL)","3.1","0.8–1.8"],["ESR (mm/h)","86","Under 20"],["Thyroid-stimulating immunoglobulin","Negative","Negative"],["24-hour radioactive iodine uptake","2%","10–30%"]]}
+ ],
+ ask:'Which statement best describes the course of her condition?',
+ c:[
+  ['She is taking thyroid hormone without telling her doctor', 'Factitious thyrotoxicosis also has low uptake, but the gland is small and painless, with a low thyroglobulin and normal ESR.'],
+  ['It will progress to permanent hypothyroidism in most patients', 'Most patients regain normal function; permanent hypothyroidism occurs in a minority.'],
+  ['A single nodule makes hormone independent of TSH', 'A toxic adenoma shows a \'hot\' nodule with high uptake and no pain.'],
+  ['Antibodies stimulate the TSH receptor, so the gland makes too much hormone', 'Graves disease shows high iodine uptake, positive stimulating antibodies and no pain.'],
+  ['Stored thyroid hormone leaks from inflamed follicles, often followed by a period of low thyroid function and then recovery', 'Correct. This is subacute granulomatous (de Quervain) thyroiditis, often after a viral infection. Damaged follicles release stored hormone (thyrotoxicosis with low iodine uptake), then hormone runs short for a while (hypothyroid phase) before most people recover. NSAIDs and β-blockers treat symptoms.']
+ ],
+ a:4,
+ x:'Thyrotoxicosis with low radioactive iodine uptake: subacute thyroiditis (painful, high ESR, granulomas with giant cells on biopsy), painless or postpartum thyroiditis (lymphocytic), iodine-induced, and taking excess thyroid hormone. High uptake: Graves disease (diffuse), toxic multinodular goiter and toxic adenoma (patchy or focal). Antithyroid drugs do not help when hormone release comes from damage rather than overproduction.',
+ k:'Subacute (de Quervain) thyroiditis follows viral illness and causes a painful thyroid, high ESR and thyrotoxicosis with low iodine uptake, then a hypothyroid phase and usually recovery.'
+},
+{
+ id:'en11', s:'Endocrine', d:'Physiology',
+ q:'A 34-year-old woman is brought to the emergency department after her coworkers found her confused and sweating at her desk. A fingerstick glucose was 34 mg/dL, and she recovered quickly after IV dextrose. She has had similar episodes of shakiness, sweating and confusion over 3 months, mostly before lunch or after exercise. She has gained 6 kg because she eats frequently to prevent them. She works as a nurse in a diabetes clinic. She has no diabetes and takes no prescribed medications. Her mother has type 2 diabetes and uses insulin and glipizide. Temperature is 36.8°C, pulse is 96/min and blood pressure is 118/74 mm Hg. Examination is normal. During a supervised fast, she develops symptoms after 18 hours, and blood is drawn. The results are shown.',
+ ex:[
+  {"t":"table","title":"Results during symptoms","head":["Test","Patient","Expected with fasting in a healthy person"],"rows":[["Glucose (mg/dL)","38","Above 55"],["Insulin (μU/mL)","28 (high)","Under 3"],["C-peptide (ng/mL)","4.2 (high)","Under 0.6"],["Proinsulin","High","Low"],["β-hydroxybutyrate","Low","High"],["Sulfonylurea screen","Negative","Negative"]]}
+ ],
+ ask:'Which is the most likely cause of her low glucose?',
+ c:[
+  ['An insulin-producing tumor of the pancreatic islets', 'Correct. Insulinoma: high insulin, high C-peptide and high proinsulin during low glucose, with a negative sulfonylurea screen. Insulin suppresses ketone production, so β-hydroxybutyrate is low.'],
+  ['Non-islet cell tumor producing IGF-2', 'Causes low glucose with low insulin and low C-peptide.'],
+  ['Adrenal insufficiency', 'Causes low glucose with appropriately low insulin, along with low blood pressure and fatigue.'],
+  ['Secret use of a sulfonylurea', 'Would cause high insulin and C-peptide, but the screen is negative.'],
+  ['Secret injection of insulin', 'Injected insulin raises insulin but suppresses the body\'s own C-peptide, which would be low.']
+ ],
+ a:0,
+ x:'Whipple triad: symptoms of low glucose, documented low glucose, and relief with glucose. C-peptide is released with insulin from proinsulin in equal amounts, so it separates the body\'s own insulin (high C-peptide) from injected insulin (low C-peptide). Insulinomas are usually small, benign and single; multiple tumors suggest MEN1. Treatment is surgical removal.',
+ k:'Hypoglycemia with high insulin, high C-peptide and high proinsulin and a negative sulfonylurea screen indicates insulinoma; injected insulin gives low C-peptide.'
+},
+{
+ id:'en12', s:'Endocrine', d:'Pathology',
+ q:'A 46-year-old man comes to the clinic because his wedding ring no longer fits and his shoe size has increased by two sizes over 5 years. He has headaches, sweats a lot and snores loudly. His wife says his face has changed. He has had pain in his knees and hands. He has hypertension and was diagnosed with type 2 diabetes a year ago. He works as a bus driver. Temperature is 36.9°C, pulse is 78/min and blood pressure is 152/94 mm Hg. He has a large jaw with gaps between his lower teeth, a prominent brow, a large nose and tongue, thick oily skin and large hands and feet. Visual field testing shows loss of the outer halves of the vision in both eyes. Hemoglobin A1c is 7.8%. MRI shows a 2-cm pituitary mass rising above the sella.',
+ ask:'Which test is best to confirm the diagnosis?',
+ c:[
+  ['Thyroid-stimulating hormone', 'TSH-secreting tumors are rare and do not cause these features.'],
+  ['Insulin-like growth factor 1 level, followed by growth hormone measurement after an oral glucose load', 'Correct. This is acromegaly from a growth hormone-secreting pituitary adenoma. IGF-1 (made in the liver in response to GH) is high and stable through the day. Normally glucose suppresses GH; in acromegaly it does not.'],
+  ['A single random growth hormone level', 'GH is released in pulses, so a single level can be misleading.'],
+  ['Morning cortisol', 'Tests for adrenal problems, not GH excess.'],
+  ['Prolactin level alone', 'Some tumors make both, but prolactin alone does not confirm acromegaly.']
+ ],
+ a:1,
+ x:'Acromegaly in adults (after growth plates close) causes enlarged hands, feet, jaw and tongue, coarse features, sweating, joint pain, sleep apnea, high blood pressure, diabetes and an enlarged heart (the main cause of death). Before growth plates close, GH excess causes gigantism. A large tumor can press on the optic chiasm (bitemporal hemianopia). Treatment: surgery; somatostatin analogs (octreotide), GH receptor antagonist (pegvisomant).',
+ k:'Acromegaly is screened with IGF-1 and confirmed by failure of an oral glucose load to suppress growth hormone; a large adenoma can cause bitemporal hemianopia.'
+},
+{
+ id:'en13', s:'Endocrine', d:'Biochemistry',
+ q:'A 12-day-old infant is brought to the emergency department because of 2 days of vomiting, poor feeding and sleepiness. The baby was born at term after an uncomplicated pregnancy. At birth, the external genitalia looked unusual: a large clitoris-like structure and fused, wrinkled labial folds with no testes felt. The pediatrician had sent tests, but results were not yet available. Temperature is 36.4°C, pulse is 184/min, respirations are 48/min and blood pressure is 52/28 mm Hg. The baby is lethargic, with dry mucous membranes and a sunken fontanelle. The skin of the genitals is darker than elsewhere. Pelvic ultrasound shows a uterus and ovaries. Karyotype is 46,XX. The laboratory results are shown.',
+ labs:[['Sodium','124 mEq/L'], ['Potassium','7.2 mEq/L'], ['Glucose','48 mg/dL'], ['17-hydroxyprogesterone','Very high'], ['Cortisol','Low'], ['Renin','Very high']],
+ ask:'Which enzyme is most likely deficient?',
+ c:[
+  ['11β-hydroxylase', 'Also causes virilization and low cortisol, but 11-deoxycorticosterone builds up and acts like aldosterone, causing high blood pressure and low potassium.'],
+  ['17α-hydroxylase', 'Causes low androgens (no virilization in girls; undervirilized boys) and high blood pressure from mineralocorticoid excess.'],
+  ['21-hydroxylase', 'Correct. This is congenital adrenal hyperplasia, the salt-wasting form. Without 21-hydroxylase, the adrenal cannot make cortisol or aldosterone. ACTH rises, and precursors (17-hydroxyprogesterone) are pushed into androgens, which virilize a 46,XX baby. Lack of aldosterone causes low sodium, high potassium and shock.'],
+  ['Aromatase', 'Aromatase deficiency can virilize a female fetus, but it does not cause salt wasting or high 17-hydroxyprogesterone.'],
+  ['5α-reductase', 'Affects 46,XY individuals; it does not cause salt wasting.']
+ ],
+ a:2,
+ x:'21-hydroxylase deficiency is the most common cause of congenital adrenal hyperplasia and is on newborn screening. Girls have ambiguous genitalia at birth; boys look normal and may present with a salt-wasting crisis at 1–2 weeks. Treatment: hydrocortisone and fludrocortisone, with salt supplements in infancy. Milder (non-classic) forms present later with early pubic hair, acne, hirsutism or irregular periods.',
+ k:'21-hydroxylase deficiency causes low cortisol and aldosterone with high 17-hydroxyprogesterone, virilization of 46,XX infants and a salt-wasting crisis (low sodium, high potassium) at 1–2 weeks.'
+},
+{
+ id:'bs9', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A randomized controlled trial tests whether a new oral drug lowers the risk of stroke in 6,000 adults with atrial fibrillation who cannot take anticoagulants. Patients are assigned by computer to the new drug or to aspirin, and both patients and doctors are unaware of the assignment. After 2 years, strokes are counted by a committee that does not know which drug each patient received. Few patients drop out, and the analysis includes everyone according to the group to which they were assigned. The results are shown. The investigators conclude that the new drug reduces stroke risk.',
+ ex:[
+  {"t":"table","title":"Trial results","head":["Outcome","New drug (n = 3,000)","Aspirin (n = 3,000)","Relative risk (95% confidence interval)","p value"],"rows":[["Stroke","90","120","0.75 (0.58–0.98)","0.03"],["Major bleeding","60","54","1.11 (0.77–1.60)","0.58"],["Death from any cause","150","156","0.96 (0.77–1.20)","0.73"]]}
+ ],
+ ask:'Which statement about these results is most accurate?',
+ c:[
+  ['The new drug reduces death from any cause', 'The confidence interval includes 1 and the p value is 0.73.'],
+  ['There is a 3% chance that the new drug truly reduces stroke', 'A p value of 0.03 means that if there were truly no difference, results at least this extreme would occur 3% of the time. It is not the probability that the drug works.'],
+  ['The new drug increases major bleeding by 11%', 'The point estimate is 1.11, but the confidence interval includes 1, so the difference could be due to chance.'],
+  ['The reduction in stroke is statistically significant, and the difference in major bleeding is not', 'Correct. The 95% confidence interval for stroke (0.58–0.98) does not include 1, matching p under 0.05. The bleeding interval (0.77–1.60) includes 1, so no significant difference was shown.'],
+  ['The absolute risk reduction for stroke is 25%', 'The relative risk reduction is 25%. The absolute risk reduction is 4% − 3% = 1%, so the number needed to treat is 100.']
+ ],
+ a:3,
+ x:'A 95% confidence interval for a ratio (relative risk, odds ratio, hazard ratio) that includes 1, or for a difference that includes 0, means the result is not statistically significant at the 0.05 level. Statistical significance does not mean clinical importance. Intention-to-treat analysis preserves randomization.',
+ k:'A 95% confidence interval for a relative risk that excludes 1 means p < 0.05; one that includes 1 means no significant difference. The p value is not the probability that the hypothesis is true.'
+},
+{
+ id:'bs10', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'Investigators want to know whether long-term use of a common acid-reducing drug increases the risk of hip fracture in older adults. They identify 1,200 adults aged 65 or older who were admitted to five hospitals with a hip fracture over 3 years. For each one, they choose two people of the same age, sex and neighborhood who did not have a hip fracture, from the same health system\'s records. They then review pharmacy records from the previous 5 years to find out who in each group had taken the drug for more than a year. They also collect data on smoking, alcohol, body weight and steroid use. The results show that long-term use was more common among people with hip fracture. Some participants were asked to recall their past drug use when pharmacy records were incomplete.',
+ ask:'Which study design is this, and which measure of association should be reported?',
+ c:[
+  ['Randomized controlled trial; number needed to treat', 'The investigators did not assign the drug.'],
+  ['Prospective cohort study; relative risk', 'A cohort study starts with exposure and follows people forward to see who develops the outcome.'],
+  ['Cross-sectional study; prevalence ratio', 'Measures exposure and outcome at the same time point, giving prevalence.'],
+  ['Retrospective cohort study; relative risk', 'A retrospective cohort selects people by past exposure and uses records to find later outcomes.'],
+  ['Case-control study; odds ratio', 'Correct. Participants were chosen by outcome (hip fracture or not) and then compared for past exposure. Because the investigators set the number of cases and controls, incidence and relative risk cannot be calculated; the odds ratio estimates the relative risk when the outcome is rare.']
+ ],
+ a:4,
+ x:'Case-control studies are efficient for rare outcomes and diseases with long latency. They are prone to recall bias (when exposure is recalled by participants, cases may remember differently) and selection bias. Matching on age and sex controls for those confounders. Cohort studies give incidence and relative risk and are better for rare exposures.',
+ k:'A case-control study selects people by outcome and looks back at exposure; the odds ratio is reported. A cohort study selects by exposure and measures relative risk.'
+},
+{
+ id:'bs11', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A blood test for a heart muscle protein is used to diagnose myocardial infarction in patients with chest pain in an emergency department. The laboratory reports the result as a number, and a cutoff is used to call it positive. Currently, the cutoff is 40 ng/L. The distributions of test values in patients with and without myocardial infarction, confirmed by later testing, are shown. The department director proposes lowering the cutoff to 20 ng/L so that fewer heart attacks will be missed. A cardiologist worries that this will lead to more unnecessary admissions and tests.',
+ ex:[
+  {"t":"line","title":"Distribution of test values","x":{"label":"Test value (ng/L)","min":0,"max":120,"step":20},"y":{"label":"Number of patients","min":0,"max":100,"step":20},"series":[{"name":"No myocardial infarction","pts":[[0,10],[10,60],[20,90],[30,60],[40,25],[50,8],[60,2],[70,0]]},{"name":"Myocardial infarction","dash":true,"pts":[[10,0],[20,3],[30,10],[40,28],[50,45],[60,55],[70,48],[80,30],[90,15],[100,5],[110,0]]},{"name":"Current cutoff (40)","dots":true,"pts":[[40,0],[40,100]]},{"name":"Proposed cutoff (20)","dots":true,"pts":[[20,0],[20,100]]}]}
+ ],
+ ask:'What will be the effect of lowering the cutoff to 20 ng/L?',
+ c:[
+  ['Sensitivity will increase, specificity will decrease, and negative predictive value will increase', 'Correct. A lower cutoff calls more people positive: more true positives (higher sensitivity, fewer false negatives) but also more false positives (lower specificity). With fewer false negatives, a negative result becomes more reliable (higher NPV).'],
+  ['Sensitivity will decrease and specificity will increase', 'This is the effect of raising the cutoff.'],
+  ['Positive predictive value will increase', 'More false positives lower the positive predictive value.'],
+  ['Prevalence of myocardial infarction will increase', 'Prevalence depends on the population, not the test cutoff.'],
+  ['Both sensitivity and specificity will increase', 'With overlapping distributions, changing the cutoff trades one against the other.']
+ ],
+ a:0,
+ x:'Sensitivity = true positives ÷ all with disease; specificity = true negatives ÷ all without disease. Moving the cutoff toward the healthy group increases sensitivity and decreases specificity. Highly sensitive tests are good for ruling out disease when negative (SnNout); highly specific tests are good for ruling in when positive (SpPin). Predictive values also depend on prevalence.',
+ k:'Lowering a test\'s cutoff toward the healthy distribution increases sensitivity and NPV but decreases specificity and PPV.'
+},
+{
+ id:'bs12', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'A county health department tracks type 2 diabetes in its adult population of 200,000. On January 1, 2024, there were 20,000 adults with diabetes. During 2024, 2,000 adults were newly diagnosed. During the same year, 1,000 adults with diabetes died and 200 moved away; the overall population size stayed about the same. In 2025 a new drug becomes widely available that does not cure diabetes but greatly reduces deaths from its complications. At the same time, a community program successfully reduces the number of new diagnoses by encouraging weight loss and exercise. The health director asks how these two changes will affect the counts over the next 5 years.',
+ ask:'Which statement is most accurate?',
+ c:[
+  ['The 2024 incidence was 10 per 1,000', 'Incidence = new cases ÷ population at risk = 2,000 ÷ 180,000 ≈ 11 per 1,000 adults at risk per year.'],
+  ['The drug tends to increase prevalence, and the prevention program decreases incidence', 'Correct. Prevalence is roughly incidence × duration. A drug that prolongs survival without curing the disease lengthens duration, raising prevalence. Fewer new diagnoses lower incidence (and, over time, prevalence).'],
+  ['The drug decreases prevalence, and the prevention program has no effect on incidence', 'Longer survival keeps more people with the disease in the population, raising prevalence.'],
+  ['The drug lowers incidence of diabetes', 'The drug does not prevent new cases.'],
+  ['Prevalence in 2024 was 1%', 'Prevalence on January 1 was 20,000 ÷ 200,000 = 10%.']
+ ],
+ a:1,
+ x:'Incidence counts new cases over a period among people at risk (those without the disease). Prevalence counts all existing cases at a point in time (point prevalence) or over a period. Prevalence rises with more new cases or longer duration (longer survival, no cure) and falls with cure, death or emigration of cases. In a steady state, prevalence ≈ incidence × average duration.',
+ k:'Prevalence ≈ incidence × duration: treatments that prolong survival without cure raise prevalence, while prevention lowers incidence.'
+},
+{
+ id:'bs13', s:'Biostatistics & epidemiology', d:'Biostatistics',
+ q:'Investigators follow 10,000 adults who work in construction for 10 years to study the link between occupational silica dust exposure and lung cancer. At the start, none has lung cancer. Based on job records, 2,000 are classified as having high silica exposure and 8,000 as having low or no exposure. Smoking rates are similar in both groups. Over 10 years, 60 of the high-exposure workers and 80 of the low-exposure workers develop lung cancer. The researchers want to describe both how strongly silica exposure is associated with lung cancer and how many cases among exposed workers could be prevented by removing the exposure. A union official asks for the number of exposed workers who must have their exposure removed to prevent one case of lung cancer over 10 years.',
+ ask:'What is the attributable risk among the exposed workers?',
+ c:[
+  ['3.0', 'This is the relative risk (3% ÷ 1%), a ratio rather than a difference.'],
+  ['3%', 'This is the risk among the exposed alone.'],
+  ['2%', 'Correct. Risk in exposed = 60 ÷ 2,000 = 3%. Risk in unexposed = 80 ÷ 8,000 = 1%. Attributable risk = 3% − 1% = 2%. The number needed to harm is 1 ÷ 0.02 = 50.'],
+  ['1%', 'This is the risk among the unexposed.'],
+  ['67%', 'This is the attributable risk percent: (3% − 1%) ÷ 3%, the fraction of cases among exposed workers due to the exposure.']
+ ],
+ a:2,
+ x:'In a cohort study: risk in exposed = a ÷ (a + b); risk in unexposed = c ÷ (c + d). Relative risk = ratio of the two. Attributable risk (risk difference) = difference. Attributable risk percent = (RR − 1) ÷ RR. Number needed to harm = 1 ÷ attributable risk. Here relative risk is 3, attributable risk 2%, attributable risk percent 67%, and number needed to harm 50.',
+ k:'Attributable risk is the difference in risk between exposed and unexposed groups; its reciprocal is the number needed to harm. Relative risk is their ratio.'
 }
 ];

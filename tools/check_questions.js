@@ -16,10 +16,13 @@ const mm = box.window.MEDMCQA || [];
 
 const SYSTEMS = ['Cardiovascular', 'Renal', 'Respiratory', 'Gastrointestinal', 'Endocrine', 'Reproductive',
   'Neurology', 'Psychiatry', 'Musculoskeletal', 'Heme & onc', 'Immunology', 'Biochem & genetics', 'Biostats & ethics',
-  'Infectious disease', 'General principles'];
+  'Infectious disease', 'General principles', 'Skin', 'Multisystem', 'Ethics & communication',
+  'Biostatistics & epidemiology'];
 const DISCIPLINES = ['Anatomy', 'Behavioral science', 'Biochemistry', 'Biostatistics', 'Ethics', 'Genetics',
   'Histology', 'Immunology', 'Microbiology', 'Pathology', 'Pharmacology', 'Physiology'];
 
+const RHYTHMS = ['sinus', 'afib', 'flutter', 'av1', 'mobitz1', 'mobitz2', 'av3', 'vtach', 'vfib', 'torsades',
+  'stemi', 'peakedT', 'wpw', 'longqt', 'lbbb'];
 const problems = [];
 const bad = (id, msg) => problems.push(`${id}: ${msg}`);
 const seenId = new Set();
@@ -48,7 +51,13 @@ for (const q of [...own, ...mm]) {
   if (!q.k || q.k.length < 20) bad(id, 'educational objective "k" missing or too short');
   if (q.labs && !(Array.isArray(q.labs) && q.labs.every(r => Array.isArray(r) && r.length === 2 && r[0] && r[1])))
     bad(id, 'labs must be a list of [test, result] pairs');
-  if (mine && /\b(choice|option|answer) [A-F]\b|\([A-F]\)/.test((q.x || '') + q.k + q.c.map(c => c[1]).join(' ')))
+  for (const e of q.ex || []) {
+    if (!['table', 'record', 'line', 'bar', 'ecg'].includes(e.t)) bad(id, `unknown exhibit type "${e.t}"`);
+    if (e.t === 'line' && !(e.x && e.y && e.series && e.series.every(s => s.pts.every(p => p.length === 2)))) bad(id, 'line graph needs x, y and series of [x, y] points');
+    if (e.t === 'bar' && !(e.cats && e.y && e.series.every(s => s.vals.length === e.cats.length))) bad(id, 'bar graph needs one value per category in every series');
+    if (e.t === 'ecg' && !RHYTHMS.includes(e.rhythm)) bad(id, `unknown EKG rhythm "${e.rhythm}"`);
+  }
+  if (mine && /\b(choice|option|answer) [A-F]\b|(?<!Rh)\([A-F]\)/.test((q.x || '') + q.k + q.c.map(c => c[1]).join(' ')))
     bad(id, 'refers to a choice by letter, but letters change when choices are shuffled');
 }
 

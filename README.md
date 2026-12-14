@@ -4,11 +4,13 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
 
 ## What it does
 
-- **Questions:** practice questions in tutor or timed blocks of up to 40. Pick from the app's own patient-case questions or 365 checked MedMCQA questions, or both.
-  - Each patient case has lab results where needed, an explanation for every answer choice, and an educational objective (the one thing to remember).
+- **Questions:** 248 scenario questions (patient cases and experiments), balanced across systems roughly in line with the Step 1 content outline, in tutor or timed blocks of up to 40.
+  - Questions include exhibits drawn by the app where they fit: EKG rhythm strips, graphs, patient charts and lab tables.
+  - Each question has an explanation for every answer choice, and an educational objective (the one thing to remember).
   - Answer choices are shuffled every time, so the right answer isn't always in the same spot.
   - Mark questions to come back to, cross out choices you've ruled out, open a lab values reference, and keep your own notes on any question.
   - Every question shows an ID and a "Report a problem" link.
+  - **Quick review:** 365 short recall questions from MedMCQA, kept separate from the scenario questions.
 - **Flashcards:** high-yield cards with spaced repetition (cards you know come back after 1, 3, 7, 16, then 35 days).
 - **Progress:** accuracy by organ system and how many cards you know well.
 - **Study plan:** a week-by-week plan up to your exam date.
@@ -19,7 +21,7 @@ Progress is saved in your browser.
 
 Open the website: https://pixel2xl2017ky-alt.github.io/step1-study-app/
 
-Or download `index.html`, `questions-original.js` and `questions-medmcqa.js` into the same folder and open `index.html` in your browser. There is nothing to install.
+Or download `index.html`, `exhibits.js`, `questions-original.js` and `questions-medmcqa.js` into the same folder and open `index.html` in your browser. There is nothing to install.
 
 ### Put it on your iPhone home screen
 
@@ -35,7 +37,7 @@ This is a prototype. The questions and 36 flashcards were written for this app a
 
 ## Adding questions
 
-Questions written for this app live in `questions-original.js`. The top of that file explains the format. Write every question in your own words, then run `node tools/check_questions.js`, which flags missing explanations, duplicates and other mistakes.
+Questions written for this app live in `questions-original.js`. The top of that file explains the format, and `exhibits.js` explains how to add graphs, EKG strips, patient charts and tables. Write every question in your own words, then run `node tools/check_questions.js`, which flags missing explanations, duplicates and other mistakes.
 
 ## License
 
@@ -43,7 +45,7 @@ The app's code and the questions and flashcards written for it are released unde
 
 ## Question sources
 
-- **Written for this app:** 27 patient-case questions in `questions-original.js` and 36 flashcards (MIT License). The question format follows the style of the big commercial question banks, but every question is written from scratch. Nothing is copied from any commercial question bank.
+- **Written for this app:** 248 scenario questions in `questions-original.js` and 36 flashcards (MIT License). The question format follows the style of the big commercial question banks, but every question is written from scratch. Nothing is copied from any commercial question bank.
 - **MedMCQA:** 365 basic-science questions (anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, behavioral science and biostatistics) in `questions-medmcqa.js`, selected from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data, sorts each question into an organ system by keyword, and repairs words where the public MedMCQA text lost the letters "rt" (for example "ahritis" for "arthritis"). Every MedMCQA question was then checked by hand (December 2026): unclear, out-of-scope, duplicate or doubtful questions were dropped, wrong answer keys and organ-system labels were fixed, and wording and explanations were rewritten where needed. Those edits live in `tools/medmcqa_review.json`, so rebuilding keeps them. This was an AI-assisted review, not a review by a physician.
 
 MedQA is not included because it has no clear license.
