@@ -2874,7 +2874,7 @@ window.ORIGINAL_QUESTIONS=[
  id:'mu5', s:'Multisystem', d:'Physiology',
  q:'A 67-year-old man is admitted to the intensive care unit with fever, confusion and low blood pressure. He had a kidney stone removed 2 days ago and now has flank pain. He has type 2 diabetes and benign prostatic hyperplasia and takes metformin and tamsulosin. His wife says he became confused overnight. He received an influenza and pneumococcal vaccine this year. His last hemoglobin A1c was 7.6%. He has had no cough or diarrhea. His surgeon placed no stent at the time of stone removal. He has not had recent chest pain. He lives with his wife and is a retired mail carrier. Temperature is 39.4°C, pulse is 124/min, respirations are 26/min and blood pressure is 78/38 mm Hg after 3 L of IV fluid. His hands and feet are warm and flushed, and capillary refill is brisk. He is oriented to person only. Urine output has been 15 mL/h for 3 hours. Urine and blood cultures grow Escherichia coli. Lactate is 5.8 mmol/L. A central venous catheter and an arterial line are placed, and hemodynamic measurements are taken. His values and those of three other ICU patients with low blood pressure are shown.',
  ex:[
-  {"t":"table","title":"Hemodynamic measurements","head":["Patient","Cardiac output (L/min)","Systemic vascular resistance","Pulmonary capillary wedge pressure (mm Hg)"],"rows":[["A","2.4","High","26"],["B","2.6","High","4"],["C","8.6","Low","6"],["D","2.8","Low","5"]]}
+  {"t":"table","title":"Hemodynamic measurements","head":["Patient","Cardiac output (L/min)","Systemic vascular resistance","Pulmonary capillary wedge pressure (mm Hg)"],"rows":[["A","2.4","High","26"],["B","2.6","High","4"],["C","8.6","Low","6"],["D","2.8","Low","5"],["E","2.5","High","19"]]}
  ],
  labs:[['White cells','22,400/mm³'], ['Creatinine','2.2 mg/dL (baseline 1.0)'], ['Platelets','108,000/mm³'], ['Procalcitonin','High'], ['CT abdomen','Obstructing 7-mm stone in the left ureter with hydronephrosis']],
  ask:'Which patient\'s values most likely belong to this man?',
@@ -2883,7 +2883,7 @@ window.ORIGINAL_QUESTIONS=[
   ['Patient D', 'Low resistance with low output fits neurogenic shock (loss of sympathetic tone, often with bradycardia) or adrenal crisis, not this patient\'s high output state.'],
   ['Patient A', 'High resistance, low output and high wedge pressure mean cardiogenic shock, such as after a large heart attack.'],
   ['Patient C', 'Correct. Septic shock early on: vasodilation lowers systemic vascular resistance, cardiac output rises to compensate, and filling pressures are low or normal. Warm extremities fit this pattern.'],
-  ['None; septic shock always has high systemic vascular resistance', 'Sepsis lowers vascular resistance through nitric oxide and other mediators; high resistance is the compensatory pattern of cold shock.']
+  ['Patient E', 'Low output with high resistance and a moderately raised wedge pressure fits obstructive shock, such as cardiac tamponade, where filling is blocked. This man has a warm, high-output picture instead.']
  ],
  a:3,
  x:'Shock types by numbers: hypovolemic (low wedge, low output, high resistance); cardiogenic (high wedge, low output, high resistance); obstructive (tamponade, massive pulmonary embolus, tension pneumothorax: low output, high resistance, variable wedge); distributive (septic, anaphylactic, neurogenic: low resistance, output often high). Late sepsis can also depress heart function. Treatment of septic shock: early antibiotics, source control (here, relieve any obstruction), fluids and norepinephrine.',
