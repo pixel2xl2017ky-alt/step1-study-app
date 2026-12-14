@@ -12,18 +12,31 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
   - Every question shows an ID and a "Report a problem" link.
   - **Exam simulation:** 1, 2, 4 or 7 blocks of 40 questions with 60 minutes each, like a real test day. Once a block ends you can't go back to it, a break screen tracks your 45 minutes of break time, and you see your score by block and every explanation at the end. An exam in progress survives closing the page.
   - `tools/check_questions.js` also checks exam wording rules: no "EXCEPT" or "NOT" questions, no "all of the above", and no "always" or "never" in answer choices.
+  - **Difficulty:** every question is labeled easy, medium or hard, and you can build blocks by difficulty. Once 30 or more people have answered a question, its label comes from the share who got it right (70% or more is easy, under 45% is hard). Until then it's an estimate from how many reasoning steps the question needs. `node tools/check_questions.js` prints the estimated mix for each system.
+  - **How others did:** after you answer, the app shows "% of users got this right" once 10 or more people have answered that question. This needs shared answer statistics to be turned on (see below).
+  - **Question review flags:** the Progress tab lists questions that almost everyone gets right (95% or more), that very few get right (under 25%), or where a wrong choice is picked more often than the right one, with a link to report each one.
   - **Quick review:** 365 short recall questions from MedMCQA, kept separate from the scenario questions.
 - **Flashcards:** high-yield cards with spaced repetition (cards you know come back after 1, 3, 7, 16, then 35 days).
 - **Progress:** accuracy by organ system and how many cards you know well.
 - **Study plan:** a week-by-week plan up to your exam date.
 
-Progress is saved in your browser.
+Progress is saved in your browser. Use **Share with classmates** at the bottom of the page to send them the link.
+
+## Privacy
+
+There are no accounts. Your answers, flashcards, marks and notes stay in your browser.
+
+If shared answer statistics are turned on, the first time you answer each question the app also sends a random ID made by your browser, the question ID, the choice you picked and whether it was right. Nothing that identifies you. Answers wait on your device while you're offline and are sent later. Anyone can turn this off on the Progress tab. See `stats.js` and `supabase/setup.sql` for exactly what is sent and stored.
+
+### Turning on shared answer statistics
+
+Follow [docs/shared-stats-setup.md](docs/shared-stats-setup.md): make a free Supabase project, run `supabase/setup.sql`, and put the Project URL and publishable key in `config.js`. Never put a secret key in the app.
 
 ## Try it
 
 Open the website: https://pixel2xl2017ky-alt.github.io/step1-study-app/
 
-Or download `index.html`, `exhibits.js`, `questions-original.js` and `questions-medmcqa.js` into the same folder and open `index.html` in your browser. There is nothing to install.
+Or download `index.html`, `exhibits.js`, `questions-original.js`, `questions-medmcqa.js`, `config.js` and `stats.js` into the same folder and open `index.html` in your browser. There is nothing to install.
 
 ### Put it on your iPhone home screen
 
@@ -39,7 +52,7 @@ This is a prototype. The questions and 36 flashcards were written for this app a
 
 ## Adding questions
 
-Questions written for this app live in `questions-original.js`. The top of that file explains the format, and `exhibits.js` explains how to add graphs, EKG strips, patient charts and tables. Write every question in your own words, then run `node tools/check_questions.js`, which flags missing explanations, duplicates and other mistakes.
+Questions written for this app live in `questions-original.js`. The top of that file explains the format, and `exhibits.js` explains how to add graphs, EKG strips, patient charts and tables. Write every question in your own words, then run `node tools/check_questions.js`, which flags missing explanations, duplicates and other mistakes. You can set a question's difficulty by hand with `df:'easy'`, `'medium'` or `'hard'`; otherwise the app works it out.
 
 ## License
 
