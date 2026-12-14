@@ -6,7 +6,7 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
 
 - **Questions:** 265 scenario questions (patient cases and experiments), balanced across systems roughly in line with the Step 1 content outline, in tutor or timed blocks of up to 40.
   - Questions include exhibits drawn by the app where they fit: EKG rhythm strips, graphs, patient charts and lab tables.
-  - Each question has an explanation for every answer choice, and an educational objective (the one thing to remember).
+  - Each question has 6 to 7 answer choices, all plausible, with an explanation for every one, and an educational objective (the one thing to remember).
   - Answer choices are shuffled every time, so the right answer isn't always in the same spot.
   - Mark questions to come back to, cross out choices you've ruled out, open a lab values reference, and keep your own notes on any question.
   - Every question shows an ID and a "Report a problem" link.
