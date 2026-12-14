@@ -5,7 +5,9 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
 ## What it does
 
 - **Questions:** 277 scenario questions (patient cases and experiments), balanced across systems roughly in line with the Step 1 content outline, in tutor or timed blocks of up to 40.
-  - Questions include exhibits drawn by the app where they fit: EKG rhythm strips, graphs, patient charts, lab tables and family pedigrees. Photos (histology, x-rays, skin) can be added only from openly licensed sources, such as CC BY images from Wikimedia Commons, with a credit line under each one.
+  - Questions include exhibits drawn by the app where they fit: EKG rhythm strips, graphs, patient charts, lab tables and family pedigrees.
+  - Some questions show a real photo (skin, blood smears, microscope slides, x-rays and scans). Every photo is openly licensed (public domain, CC0, CC BY or CC BY-SA, mostly from Wikimedia Commons) and has a credit line with the author, licence and source under it. The full list is in [images/CREDITS.md](images/CREDITS.md). Tap a photo to see it full screen.
+  - Some questions have a heart or lung sound with a play button (murmurs, a third heart sound, a friction rub, wheezes, crackles and stridor). These are simulated sounds made by `tools/make_sounds.py`, not patient recordings. They are short and saved for offline use, and they sound best with headphones.
   - Each question has 6 to 7 answer choices, all plausible, with an explanation for every one, and an educational objective (the one thing to remember).
   - Answer choices are shuffled every time, so the right answer isn't always in the same spot.
   - Mark questions to come back to, cross out choices you've ruled out, open a lab values reference, and keep your own notes on any question.
@@ -23,7 +25,7 @@ Progress is saved in your browser.
 
 Open the website: https://pixel2xl2017ky-alt.github.io/step1-study-app/
 
-Or download `index.html`, `exhibits.js`, `questions-original.js` and `questions-medmcqa.js` into the same folder and open `index.html` in your browser. There is nothing to install.
+Or download `index.html`, `exhibits.js`, `questions-original.js`, `questions-medmcqa.js` and the `images` and `audio` folders into the same folder and open `index.html` in your browser. There is nothing to install.
 
 ### Put it on your iPhone home screen
 
@@ -51,3 +53,8 @@ The app's code and the questions and flashcards written for it are released unde
 - **MedMCQA:** 365 basic-science questions (anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, behavioral science and biostatistics) in `questions-medmcqa.js`, selected from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data, sorts each question into an organ system by keyword, and repairs words where the public MedMCQA text lost the letters "rt" (for example "ahritis" for "arthritis"). Every MedMCQA question was then checked by hand (December 2026): unclear, out-of-scope, duplicate or doubtful questions were dropped, wrong answer keys and organ-system labels were fixed, and wording and explanations were rewritten where needed. Those edits live in `tools/medmcqa_review.json`, so rebuilding keeps them. This was an AI-assisted review, not a review by a physician.
 
 MedQA is not included because it has no clear license.
+
+## Photo and sound sources
+
+- **Photos** in `images/` keep their own licences, listed with author and source link in [images/CREDITS.md](images/CREDITS.md) and under each photo in the app. Photos were resized (and some cropped) to keep the app small; CC BY-SA photos stay under CC BY-SA. No images come from commercial question banks.
+- **Sounds** in `audio/` are simulated with `tools/make_sounds.py` (MIT License). Run `python3 tools/make_sounds.py audio-wav` to rebuild them, then convert to MP3.

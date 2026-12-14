@@ -12,6 +12,10 @@ for (const f of ['questions-original.js', 'questions-medmcqa.js']) {
   vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), box, { filename: f });
 }
 const own = box.window.ORIGINAL_QUESTIONS || [];
+// Files the service worker saves for offline use.
+const swFiles = new Set((fs.readFileSync(path.join(root, 'sw.js'), 'utf8').match(/'\.\/[^']*'/g) || []).map(x => x.slice(1, -1)));
+// Every photo and sound file should be used by a question (unused files waste offline space).
+const usedMedia = new Set();
 const mm = box.window.MEDMCQA || [];
 
 const SYSTEMS = ['Cardiovascular', 'Renal', 'Respiratory', 'Gastrointestinal', 'Endocrine', 'Reproductive',
@@ -52,7 +56,7 @@ for (const q of [...own, ...mm]) {
   if (q.labs && !(Array.isArray(q.labs) && q.labs.every(r => Array.isArray(r) && r.length === 2 && r[0] && r[1])))
     bad(id, 'labs must be a list of [test, result] pairs');
   for (const e of q.ex || []) {
-    if (!['table', 'record', 'line', 'bar', 'ecg', 'pedigree', 'img'].includes(e.t)) bad(id, `unknown exhibit type "${e.t}"`);
+    if (!['table', 'record', 'line', 'bar', 'ecg', 'pedigree', 'img', 'audio'].includes(e.t)) bad(id, `unknown exhibit type "${e.t}"`);
     if (e.t === 'line' && !(e.x && e.y && e.series && e.series.every(s => s.pts.every(p => p.length === 2)))) bad(id, 'line graph needs x, y and series of [x, y] points');
     if (e.t === 'bar' && !(e.cats && e.y && e.series.every(s => s.vals.length === e.cats.length))) bad(id, 'bar graph needs one value per category in every series');
     if (e.t === 'ecg' && !RHYTHMS.includes(e.rhythm)) bad(id, `unknown EKG rhythm "${e.rhythm}"`);
@@ -62,6 +66,13 @@ for (const q of [...own, ...mm]) {
       for (const c of e.couples || []) for (const k of [c.m, c.f, ...(c.kids || [])]) if (!ids.has(k)) bad(id, `pedigree refers to unknown person "${k}"`);
     }
     if (e.t === 'img' && !(e.src && e.alt && e.credit)) bad(id, 'images need src, alt text and a credit line with the licence');
+    if (e.t === 'audio' && !(e.src && e.credit)) bad(id, 'sounds need src and a credit line');
+    if (e.t === 'img' || e.t === 'audio') {
+      usedMedia.add('./' + e.src);
+      if (e.src && !fs.existsSync(path.join(root, e.src))) bad(id, `file not found: ${e.src}`);
+      else if (e.src && !swFiles.has('./' + e.src)) bad(id, `${e.src} is not in the offline list in sw.js`);
+      if (e.src && fs.existsSync(path.join(root, e.src)) && fs.statSync(path.join(root, e.src)).size > 250 * 1024) bad(id, `${e.src} is over 250 KB; make it smaller`);
+    }
   }
   if (mine && Array.isArray(q.c)) {
     // Exam wording rules: no negative questions, no "all/none of the above", no absolute words in choices.
@@ -76,6 +87,9 @@ for (const q of [...own, ...mm]) {
     bad(id, 'refers to a choice by letter, but letters change when choices are shuffled');
 }
 
+for (const f of swFiles) if (/^\.\/(images|audio)\//.test(f) && !usedMedia.has(f)) bad('sw.js', `${f} is listed for offline use but no question uses it`);
+for (const dir of ['images', 'audio']) for (const f of fs.existsSync(path.join(root, dir)) ? fs.readdirSync(path.join(root, dir)) : [])
+  if (/\.(jpg|png|mp3)$/.test(f) && !usedMedia.has(`./${dir}/${f}`)) bad(dir, `${f} is not used by any question`);
 console.log(`${own.length} questions written for this app, ${mm.length} from MedMCQA.`);
 if (problems.length) {
   console.log(`\n${problems.length} problem(s):`);

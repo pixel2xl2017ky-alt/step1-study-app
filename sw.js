@@ -1,5 +1,6 @@
-// Offline support. Bump VERSION whenever you change the files listed in SHELL.
-const VERSION = 'v11';
+// Offline support. Bump VERSION whenever you change the files listed in SHELL or MEDIA.
+// tools/check_questions.js checks that every photo and sound a question uses is in MEDIA.
+const VERSION = 'v12';
 const CACHE = 'step1-' + VERSION;
 const SHELL = [
   './',
@@ -15,8 +16,49 @@ const SHELL = [
   './icons/favicon-32.png'
 ];
 
+// Photos and heart/lung sounds used by questions, saved for offline use.
+const MEDIA = [
+  './images/acanthosis-nigricans-armpit.jpg',
+  './images/actinic-keratosis-biopsy.jpg',
+  './images/aortic-dissection-cxr.jpg',
+  './images/basal-cell-carcinoma-nose.jpg',
+  './images/basophilic-stippling.jpg',
+  './images/bullous-pemphigoid-arm.jpg',
+  './images/complete-mole-ultrasound.jpg',
+  './images/dermatitis-herpetiformis-buttocks.jpg',
+  './images/falciparum-ring-forms.jpg',
+  './images/gottron-papules.jpg',
+  './images/horseshoe-kidney-ct.jpg',
+  './images/melanoma-upper-back.jpg',
+  './images/osteosarcoma-distal-femur.jpg',
+  './images/paget-disease-pelvis.jpg',
+  './images/pellagra-neck.jpg',
+  './images/pemphigus-vulgaris-back.jpg',
+  './images/pneumocystis-chest-xray.jpg',
+  './images/promyelocyte-auer-rods.jpg',
+  './images/pseudomembranous-colitis.jpg',
+  './images/psoriasis-plaque-arm.jpg',
+  './images/reed-sternberg-cell.jpg',
+  './images/sarcoidosis-hilar-nodes.jpg',
+  './images/spherocytes-smear.jpg',
+  './images/tension-pneumothorax-right.jpg',
+  './images/urate-crystal-polarized.jpg',
+  './audio/aortic-regurgitation.mp3',
+  './audio/aortic-stenosis.mp3',
+  './audio/coarse-crackles.mp3',
+  './audio/fine-crackles.mp3',
+  './audio/friction-rub.mp3',
+  './audio/hcm-murmur.mp3',
+  './audio/holosystolic-murmur.mp3',
+  './audio/pda-continuous.mp3',
+  './audio/s3-gallop.mp3',
+  './audio/stridor-wheeze.mp3',
+  './audio/tetralogy-murmur.mp3',
+  './audio/wheezes.mp3'
+];
+
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.concat(MEDIA))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

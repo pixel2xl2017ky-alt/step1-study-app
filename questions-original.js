@@ -264,6 +264,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rs2', s:'Respiratory', d:'Microbiology',
  q:'A 38-year-old man comes to the emergency department because of 3 weeks of dry cough, low-grade fevers and shortness of breath that has worsened to the point that he is breathless walking across a room. He was diagnosed with HIV 2 years ago but stopped antiretroviral therapy and has not seen a doctor since. He has lost 7 kg. He smokes half a pack a day. He works as a line cook and lives with a roommate. He has had night sweats and poor appetite. He has not traveled outside the country and has no known tuberculosis exposure. His last CD4 count 2 years ago was 410/mm³. He has had unprotected sex with male partners. He stopped his antiretroviral drugs because of nausea and the cost of travel to the clinic. He has not taken any antibiotics for prophylaxis. He has had painful swallowing for a week. He has no pets and has not been in caves or near bird droppings. He has never had tuberculosis testing. Temperature is 38.1°C, pulse is 110/min, respirations are 28/min and oxygen saturation is 91% at rest, falling to 82% after walking 20 meters. There is white plaque on his tongue that scrapes off. The lungs sound nearly clear. Chest x-ray shows faint bilateral haziness, and CT shows diffuse ground-glass opacities.',
+ ex:[
+  {"t":"img","title":"Chest x-ray","src":"images/pneumocystis-chest-xray.jpg","alt":"Chest x-ray with faint haziness spread through both lungs.","credit":"Samir (Wikimedia Commons user), Public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['CD4 count','90/µL'], ['Arterial PaO2 on room air','62 mm Hg'], ['LDH','520 U/L'], ['Bronchoalveolar lavage, silver stain','Clusters of cup- and disc-shaped cysts'], ['White cells','4,200/mm³'], ['Hemoglobin','11.8 g/dL'], ['HIV RNA','310,000 copies/mL'], ['Serum (1→3)-β-D-glucan','High'], ['Sputum acid-fast smears (3)','Negative']],
  ask:'Which organism is responsible?',
  c:[
@@ -329,7 +332,8 @@ window.ORIGINAL_QUESTIONS=[
  id:'cv3', s:'Cardiovascular', d:'Pathology',
  q:'A 78-year-old man comes to the office after fainting while climbing the stairs to his third-floor apartment. He was unconscious for a few seconds and woke without confusion. For 6 months he has had chest tightness when walking uphill that goes away within minutes of rest, and he now stops after two blocks because of shortness of breath. He has hypertension and hyperlipidemia, treated with lisinopril and atorvastatin. He has never had rheumatic fever. He smoked for 20 years and quit 30 years ago. He lives alone in a third-floor walk-up apartment and still drives. He has had no palpitations, fever or weight loss. He has no history of radiation to the chest or kidney disease. He takes no NSAIDs. His brother had a heart valve replaced at 80. He drinks a glass of wine with dinner. Temperature is 36.7°C, pulse is 76/min and blood pressure is 118/86 mm Hg. A harsh crescendo-decrescendo systolic murmur is heard best at the right upper sternal border and radiates to both carotid arteries; the second heart sound is soft and single. Carotid pulses are weak and delayed. There are no crackles or edema. ECG shows left ventricular hypertrophy. Serum calcium and phosphate are normal.',
  ex:[
-  {"t":"table","title":"Echocardiogram","head":["Measure","Result"],"rows":[["Aortic valve","Heavily calcified cusps with restricted motion"],["Aortic valve area","0.7 cm²"],["Mean gradient","52 mm Hg"],["Ejection fraction","60%"],["Left ventricle","Concentric hypertrophy"]]}
+  {"t":"table","title":"Echocardiogram","head":["Measure","Result"],"rows":[["Aortic valve","Heavily calcified cusps with restricted motion"],["Aortic valve area","0.7 cm²"],["Mean gradient","52 mm Hg"],["Ejection fraction","60%"],["Left ventricle","Concentric hypertrophy"]]},
+  {"t":"audio","title":"Heart sounds","src":"audio/aortic-stenosis.mp3","where":"Stethoscope at the right upper sternal border.","credit":"Simulated for this app, not a patient recording (MIT License)"}
  ],
  labs:[['Hemoglobin','13.4 g/dL'], ['Creatinine','1.1 mg/dL'], ['BNP','420 pg/mL'], ['LDL cholesterol','92 mg/dL']],
  ask:'Which process most likely caused this patient\'s valve disease?',
@@ -519,6 +523,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'cv11', s:'Cardiovascular', d:'Pathology',
  q:'A 17-year-old boy is brought to the emergency department after collapsing during a basketball game. A coach used an automated defibrillator, which delivered one shock, and he regained consciousness. He has had chest pain and lightheadedness with hard exercise for a year but did not tell anyone. He takes no medications and denies using stimulants. His father died suddenly at age 35, and a cousin has a "thick heart". He is a high school junior and plays basketball year-round. He has never been told he has a heart murmur, and his sports physicals have been brief. He drinks one energy drink before games. He has had no recent fever, cough or viral illness. His mother is healthy, and his 12-year-old sister has never been evaluated. He has no joint hypermobility or vision problems. He has had no rash, joint pain or swollen glands. His blood pressure at his last physical was normal. He has never fainted at rest or while lying down. Temperature is 36.8°C, pulse is 88/min and blood pressure is 118/70 mm Hg. The carotid pulse rises briskly and has two peaks. There is a harsh crescendo-decrescendo systolic murmur at the left lower sternal border that does not radiate to the neck. The murmur gets louder when he stands up from squatting and during Valsalva, and softer with sustained handgrip. ECG shows left ventricular hypertrophy with deep, narrow Q waves in the lateral leads. Echocardiography shows a septum 24 mm thick.',
+ ex:[
+  {"t":"audio","title":"Heart sounds","src":"audio/hcm-murmur.mp3","where":"Stethoscope at the left lower sternal border, standing.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  labs:[['Troponin I','Mildly elevated'], ['Potassium','4.0 mEq/L'], ['Magnesium','2.0 mg/dL'], ['Urine drug screen','Negative']],
  ask:'Which finding is most likely on cardiac biopsy?',
  c:[
@@ -576,7 +583,8 @@ window.ORIGINAL_QUESTIONS=[
  id:'rs3', s:'Respiratory', d:'Physiology',
  q:'A 26-year-old woman comes to the clinic because of episodes of wheezing, chest tightness and coughing over 6 months. Symptoms are worse at night, when she wakes about twice a week, and when she runs outdoors on cold mornings. She had eczema as a child, and she sneezes when near cats. She takes no medications. She has never smoked. Her mother has hay fever. Today she has had symptoms since a cold 1 week ago. Temperature is 36.9°C, pulse is 96/min, respirations are 22/min and oxygen saturation is 95% on room air. She speaks in full sentences. There are scattered high-pitched expiratory wheezes in both lungs and a prolonged expiratory phase. There is no clubbing. Her flow-volume loop at this visit is shown beside a normal loop. Repeat testing 15 minutes after inhaled albuterol shows FEV1 increased by 18%.',
  ex:[
-  {"t":"line","title":"Flow-volume loops","x":{"label":"Volume exhaled from total lung capacity (L)","min":0,"max":6,"step":1},"y":{"label":"Flow (L/s)","min":-6,"max":10,"step":2},"series":[{"name":"Normal","pts":[[0,0],[0.3,8],[0.7,9],[1.5,7.5],[2.5,5.5],[3.5,3.2],[4.5,1],[4.8,0],[4.5,-3.5],[3.5,-5],[2.4,-5.2],[1.2,-4.6],[0.3,-2.5],[0,0]]},{"name":"Patient","dash":true,"pts":[[0.6,0],[0.8,5],[1.1,5.4],[1.6,3.6],[2.2,2.2],[3,1.1],[3.6,0.4],[3.8,0],[3.6,-3.2],[2.8,-4.6],[2,-4.8],[1.2,-4.2],[0.7,-2],[0.6,0]]}]}
+  {"t":"line","title":"Flow-volume loops","x":{"label":"Volume exhaled from total lung capacity (L)","min":0,"max":6,"step":1},"y":{"label":"Flow (L/s)","min":-6,"max":10,"step":2},"series":[{"name":"Normal","pts":[[0,0],[0.3,8],[0.7,9],[1.5,7.5],[2.5,5.5],[3.5,3.2],[4.5,1],[4.8,0],[4.5,-3.5],[3.5,-5],[2.4,-5.2],[1.2,-4.6],[0.3,-2.5],[0,0]]},{"name":"Patient","dash":true,"pts":[[0.6,0],[0.8,5],[1.1,5.4],[1.6,3.6],[2.2,2.2],[3,1.1],[3.6,0.4],[3.8,0],[3.6,-3.2],[2.8,-4.6],[2,-4.8],[1.2,-4.2],[0.7,-2],[0.6,0]]}]},
+  {"t":"audio","title":"Lung sounds","src":"audio/wheezes.mp3","where":"Stethoscope over the back, one inhale and one exhale per cycle.","credit":"Simulated for this app, not a patient recording (MIT License)"}
  ],
  ask:'Which set of changes is most consistent with her loop?',
  c:[
@@ -631,6 +639,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rs6', s:'Respiratory', d:'Pathology',
  q:'A 34-year-old woman comes to the clinic because of 2 months of dry cough, fatigue, mild shortness of breath and aching in her ankles. Three weeks ago tender red bumps appeared on both shins. She also has blurred vision and redness in her right eye. She is a schoolteacher, has never smoked, has not traveled and has no known exposure to tuberculosis. She has had no night sweats, hemoptysis or weight loss. She has no pets or birds at home and no exposure to farm dust, molds or industrial chemicals. Her sister has lupus. She takes no medications and has no allergies. She is of African American descent. She has had no rash on her face or mouth sores. She has had no kidney stones but has been urinating more often at night. She has had no weight change. She has no known heart disease, and she has had no palpitations or fainting. Her blood pressure has always been normal. Temperature is 37.6°C, pulse is 84/min and oxygen saturation is 96% on room air. There are tender, warm, red nodules on both shins. The right eye is red with cells in the anterior chamber. The lungs are clear. Chest x-ray shows bilateral hilar lymphadenopathy with clear lung fields. An interferon-gamma release assay is negative.',
+ ex:[
+  {"t":"img","title":"Chest x-ray","src":"images/sarcoidosis-hilar-nodes.jpg","alt":"Chest x-ray with enlarged lymph nodes at both hila and clear lung fields.","credit":"Ostrowska M et al. (Basic and clinical andrology, 2022), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9118738\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  labs:[['Calcium','11.3 mg/dL'], ['PTH','8 pg/mL (low)'], ['1,25-dihydroxyvitamin D','High'], ['Angiotensin-converting enzyme','High'], ['Creatinine','1.1 mg/dL'], ['24-hour urine calcium','High'], ['Antinuclear antibodies','Negative'], ['Lung function','Mildly reduced DLCO; normal FEV1/FVC']],
  ask:'A transbronchial biopsy is most likely to show which finding?',
  c:[
@@ -665,6 +676,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rs8', s:'Respiratory', d:'Genetics',
  q:'A 3-year-old boy is brought to the clinic because of his fourth pneumonia in 18 months and a cough that produces thick sputum most mornings. His parents say his stools are bulky, greasy and very foul-smelling, and they float. He had a bowel blockage at birth that needed surgery. He eats well but is below the 5th percentile for weight and the 25th for height. His parents notice he tastes salty when they kiss him. He attends preschool three mornings a week, and his vaccinations are up to date. His parents are healthy and are not related. An older sister is healthy. He has had no rashes. His parents say he coughs more after colds, and he has needed antibiotics many times. He was born at term, and his newborn screen result was never reviewed because the family moved twice. He has never had heat stroke. His mother had two miscarriages before he was born. He has not had any surgeries other than the one at birth. His sweat test was done at an accredited center. Temperature is 37.9°C, pulse is 120/min, respirations are 34/min and oxygen saturation is 93% on room air. There is clubbing of the fingers. Coarse crackles are heard over both upper lobes. Nasal polyps are seen. Sputum culture grows Pseudomonas aeruginosa. Sweat chloride is 82 mmol/L on two tests.',
+ ex:[
+  {"t":"audio","title":"Lung sounds","src":"audio/coarse-crackles.mp3","where":"Stethoscope over the upper back.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  labs:[['Fecal elastase','Very low'], ['Albumin','3.1 g/dL'], ['Vitamin E','Low'], ['Vitamin A','Low'], ['INR','1.4'], ['Sodium','134 mEq/L']],
  ask:'The most common mutation in his disease causes which defect?',
  c:[
@@ -736,6 +750,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rs12', s:'Respiratory', d:'Pathology',
  q:'A 68-year-old man comes to the clinic because of 3 years of slowly worsening shortness of breath and a dry cough. He worked for 30 years as a pipe fitter in a navy shipyard, where he cut and fitted insulation around boilers and pipes. He smoked a pack a day for 20 years and quit 15 years ago. Temperature is 36.8°C, pulse is 86/min and oxygen saturation is 92% on room air. There is clubbing of the fingers. Fine "Velcro" crackles are heard at both lung bases. Pulmonary function tests show a restrictive pattern with a low DLCO. Chest CT shows interstitial fibrosis in the lower lobes and calcified plaques on the diaphragmatic and lateral pleura. A biopsy shows golden-brown, beaded rods in the interstitium that stain with Prussian blue.',
+ ex:[
+  {"t":"audio","title":"Lung sounds","src":"audio/fine-crackles.mp3","where":"Stethoscope over the lower back, at the lung bases.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  ask:'Which tumor is he at greatest risk of developing?',
  c:[
   ['Hepatic angiosarcoma', 'Linked to vinyl chloride and arsenic.'],
@@ -752,6 +769,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rs13', s:'Respiratory', d:'Physiology',
  q:'A 24-year-old man is brought to the emergency department 20 minutes after being stabbed in the right side of his chest. He is very short of breath and anxious. He takes no medications. He was stabbed during an argument outside a bar. He has no medical problems, and his friend says he had been drinking. He has no known allergies. He has no other wounds on his back, abdomen or limbs. Temperature is 36.4°C, pulse is 136/min, respirations are 34/min, blood pressure is 78/50 mm Hg and oxygen saturation is 84% on a non-rebreather mask. There is a 2-cm wound in the right fifth intercostal space at the midaxillary line. Breath sounds are absent on the right, and the right chest is hyperresonant and moves poorly with breathing. The trachea is shifted to the left and the neck veins are distended. Heart sounds are normal and not muffled. The abdomen is soft. A bedside ultrasound shows no fluid around the heart.',
+ ex:[
+  {"t":"img","title":"Chest x-ray","src":"images/tension-pneumothorax-right.jpg","alt":"Chest x-ray with a large right pneumothorax, no lung markings on the right, and the trachea and heart pushed to the left.","credit":"Tirimanna R et al. (Journal of medical case reports, 2022), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8861998\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  ask:'Which mechanism best explains his low blood pressure?',
  c:[
   ['Septic vasodilation', 'Too soon after injury and does not explain the chest findings.'],
@@ -837,7 +857,8 @@ window.ORIGINAL_QUESTIONS=[
  id:'ms3', s:'Musculoskeletal', d:'Pathology',
  q:'A 56-year-old man comes to the emergency department at 4 AM because he woke with severe pain in his right big toe; even the bed sheet touching it is unbearable. He had a similar but milder episode in the same toe 2 years ago that went away in a week. He drinks 6 beers a day and ate a large steak dinner last night. He has hypertension, and his doctor started a new blood pressure pill 2 weeks ago in addition to amlodipine. He also has obesity (BMI 33) and takes no other drugs. He works as a sales manager and eats out often. His father had gout and kidney stones. He has never had a kidney stone himself. He has had no recent injury to the foot, insect bite or skin infection. He has been drinking more beer since a new job started 3 months ago. Temperature is 37.9°C, pulse is 98/min and blood pressure is 146/90 mm Hg. The first metatarsophalangeal joint of the right foot is red, hot, swollen and exquisitely tender. There are no skin breaks or other affected joints. Serum uric acid is 9.4 mg/dL and creatinine is 1.0 mg/dL. The joint is aspirated.',
  ex:[
-  {"t":"table","title":"Synovial fluid analysis","head":["Test","Result"],"rows":[["Appearance","Cloudy, yellow"],["White cells","28,000/mm³, 85% neutrophils"],["Gram stain","No organisms"],["Polarized light microscopy","Needle-shaped crystals, yellow when parallel to the compensator axis"]]}
+  {"t":"table","title":"Synovial fluid analysis","head":["Test","Result"],"rows":[["Appearance","Cloudy, yellow"],["White cells","28,000/mm³, 85% neutrophils"],["Gram stain","No organisms"],["Polarized light microscopy","Needle-shaped crystals, yellow when parallel to the compensator axis"]]},
+  {"t":"img","title":"Joint fluid under compensated polarized light","src":"images/urate-crystal-polarized.jpg","alt":"A needle-shaped crystal in joint fluid under polarized light, among white blood cells.","credit":"Ed Uthman from Houston, TX, USA, <a href=\"https://creativecommons.org/licenses/by/2.0\" target=\"_blank\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Gout_-_monosodium_urate_crystals_in_joint_fluid_%281%29.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
  ],
  labs:[['White cells','11,200/mm³'], ['ESR','48 mm/h'], ['Glucose','118 mg/dL'], ['Triglycerides','260 mg/dL'], ['Joint fluid','24,000 white cells/mm³, Gram stain negative']],
  ask:'Which new drug most likely triggered this attack?',
@@ -948,6 +969,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'ms9', s:'Musculoskeletal', d:'Pathology',
  q:'A 15-year-old boy is brought to the clinic because of 2 months of deep, aching pain above his left knee that now wakes him at night and does not improve with ibuprofen. He noticed swelling in the same area 2 weeks ago. He plays soccer but recalls no injury. He had surgery for a malignant eye tumor in infancy, and his father had the same eye tumor. Temperature is 37.0°C. There is a firm, tender, fixed mass over the lower thigh just above the knee, with warm skin and dilated veins over it. Knee motion is slightly limited. Alkaline phosphatase is 420 U/L and LDH is raised. An x-ray of the distal femur shows a destructive lesion in the metaphysis with a sunburst pattern of new bone and lifting of the periosteum.',
+ ex:[
+  {"t":"img","title":"X-ray of the distal femur","src":"images/osteosarcoma-distal-femur.jpg","alt":"Front view x-ray of the knee with a destructive bone-forming lesion in the metaphysis of the distal femur, outlined by a box.","credit":"Scott Dulebohn, MD, S Bhimji MD, <a href=\"https://creativecommons.org/licenses/by/4.0\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Osteosarcoma1.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'Which condition increases the risk of this tumor?',
  c:[
   ['Long-term steroid use', 'Causes avascular necrosis and osteoporosis.'],
@@ -964,6 +988,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'ms10', s:'Musculoskeletal', d:'Pathology',
  q:'A 70-year-old man comes to the clinic because of 1 year of aching pain in his pelvis and right thigh, worse at night. He says his hats no longer fit and his wife has noticed he is turning up the television. He has had no weight loss, fever or night sweats. He takes no medications. He is a retired carpenter who lives with his wife. He has had no fever, cough or urinary symptoms. He has no history of cancer. His father had similar bone problems in old age. He does not smoke and drinks a glass of wine with dinner. He has no kidney stones and no history of fractures. He has not noticed weakness or numbness in his legs. He finds that ibuprofen eases the pain at night. He has had no headaches or numbness in his face. He has had no bone fractures. He lives in a two-story house and still climbs stairs. His hat size has increased by two sizes over 5 years. Vital signs are normal. His forehead is prominent. His right thigh bone feels bowed and the overlying skin is warm. Hearing is reduced on both sides, with a conductive and sensorineural pattern. An x-ray of the pelvis shows thickened, coarse trabeculae and cortical thickening of the right femur and pelvis; a skull x-ray shows patchy, cotton-wool areas of increased density.',
+ ex:[
+  {"t":"img","title":"X-ray of the pelvis","src":"images/paget-disease-pelvis.jpg","alt":"Pelvis x-ray with thickened, coarse trabeculae and cortical thickening of the right hip bone.","credit":"Jmarchn, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Paget%27s_disease_of_Right_Hip_Bone.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['Calcium','9.6 mg/dL'], ['Phosphorus','3.7 mg/dL'], ['Alkaline phosphatase','610 U/L'], ['PTH','42 pg/mL'], ['Urine N-telopeptide','High'], ['25-hydroxyvitamin D','32 ng/mL'], ['Serum protein electrophoresis','Normal'], ['PSA','1.2 ng/mL']],
  ask:'Bone biopsy would most likely show which feature?',
  c:[
@@ -998,6 +1025,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'ms12', s:'Musculoskeletal', d:'Immunology',
  q:'A 52-year-old woman comes to the clinic because of 3 months of increasing weakness. She now has trouble climbing stairs, getting out of low chairs and lifting her arms to brush her hair. She has no double vision or trouble swallowing. She has noticed a purple rash on her upper eyelids and a red rash over her upper chest that worsens in the sun. She has lost 5 kg and has felt bloated. She takes no medications, including statins. Vital signs are normal. There is a violet rash on both upper eyelids with mild swelling, a red rash on the upper chest in a V shape, and scaly red-purple bumps over the knuckles. Hip and shoulder strength is 3/5; hand grip and reflexes are normal. Pelvic examination shows a firm, fixed right adnexal mass.',
+ ex:[
+  {"t":"img","title":"Back of the hand","src":"images/gottron-papules.jpg","alt":"Scaly red-purple papules and patches over the knuckles and finger joints on the back of the hand.","credit":"Mohammad2018, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Gottron_papules_.dermatomyocitis.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['Creatine kinase','4,200 U/L'], ['Aldolase','High'], ['ANA','Positive'], ['Anti-Mi-2','Positive'], ['Muscle biopsy','Inflammation around fascicles with atrophy at the edges of fascicles']],
  ask:'Which cancer is she most likely to have?',
  c:[
@@ -1048,6 +1078,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'sk1', s:'Skin', d:'Immunology',
  q:'A 52-year-old woman comes to the clinic because of painful sores in her mouth for 6 weeks that make eating difficult, and, more recently, blisters on her chest and back. The blisters are fragile, break easily and leave raw, painful areas that crust over. She has lost 3 kg. She takes no new medications. Temperature is 37.2°C and other vital signs are normal. There are shallow, painful erosions on the gums, palate and inner cheeks. On the trunk there are flaccid blisters and several large, raw eroded patches. Gently rubbing normal-looking skin next to a blister makes the top layer slide off. A biopsy from the edge of a blister shows separation of keratinocytes just above the basal layer, with a single row of basal cells remaining attached to the basement membrane.',
+ ex:[
+  {"t":"img","title":"Skin of the back","src":"images/pemphigus-vulgaris-back.jpg","alt":"Flaccid blisters and raw, crusted erosions on the skin of the back.","credit":"Malik AM et al. (Medicina (Kaunas, Lithuania), 2021), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8540565\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  ask:'Direct immunofluorescence of a skin biopsy would most likely show which pattern?',
  c:[
   ['Granular IgA at the tips of dermal papillae', 'Dermatitis herpetiformis, linked to celiac disease.'],
@@ -1063,7 +1096,10 @@ window.ORIGINAL_QUESTIONS=[
 },
 {
  id:'sk2', s:'Skin', d:'Immunology',
- q:'An 81-year-old man in a nursing home is evaluated because of 1 month of intense itching followed by blisters on his thighs, groin and lower abdomen. Before the blisters appeared he had itchy, hive-like red patches. He has Parkinson disease, dementia and hypertension and takes carbidopa-levodopa and amlodipine. He has needed help with bathing and dressing for 2 years. His family says he has not started any new medications in the past year. He has had no fever, weight loss or diarrhea. The staff use the same soap and laundry detergent as always, and no other residents have a rash. He has had no new pets, and the staff have not changed his bedding. His mouth and eyes are normal. He has lost 2 kg over the month because the itching keeps him up. He uses a walker and spends most of the day sitting. His daughter visits weekly and says he has been scratching at night. Vital signs are normal. There are many tense, dome-shaped blisters 1–3 cm across filled with clear fluid, some on red, swollen skin and some on normal-appearing skin, on the inner thighs, groin and lower abdomen. A few have broken and are crusted but heal without scars. His mouth is not affected. Rubbing nearby skin does not separate it. Biopsy shows a blister beneath the epidermis with many eosinophils, and immunofluorescence shows linear IgG and C3 along the basement membrane.',
+ q:'An 81-year-old man in a nursing home is evaluated because of 1 month of intense itching followed by blisters on his thighs, groin and lower abdomen. Before the blisters appeared he had itchy, hive-like red patches. He has Parkinson disease, dementia and hypertension and takes carbidopa-levodopa and amlodipine. He has needed help with bathing and dressing for 2 years. His family says he has not started any new medications in the past year. He has had no fever, weight loss or diarrhea. The staff use the same soap and laundry detergent as always, and no other residents have a rash. He has had no new pets, and the staff have not changed his bedding. His mouth and eyes are normal. He has lost 2 kg over the month because the itching keeps him up. He uses a walker and spends most of the day sitting. His daughter visits weekly and says he has been scratching at night. Vital signs are normal. There are many tense, dome-shaped blisters 1–3 cm across filled with clear fluid, some on red, swollen skin and some on normal-appearing skin, on the arms, sides of the trunk, inner thighs and groin. A few have broken and are crusted but heal without scars. His mouth is not affected. Rubbing nearby skin does not separate it. Biopsy shows a blister beneath the epidermis with many eosinophils, and immunofluorescence shows linear IgG and C3 along the basement membrane.',
+ ex:[
+  {"t":"img","title":"Skin of the arm and side of the trunk","src":"images/bullous-pemphigoid-arm.jpg","alt":"Many tense, dome-shaped blisters, some with clear fluid and some crusted, on the arm and side of the trunk.","credit":"Md Radzi AB et al. (Medicine, 2023), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9875989\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  labs:[['White cells','9,600/mm³ (eosinophils 12%)'], ['IgE','High'], ['Creatinine','1.1 mg/dL'], ['Albumin','3.4 g/dL']],
  ask:'What does the autoantibody in his disease target?',
  c:[
@@ -1081,6 +1117,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'sk3', s:'Skin', d:'Pathology',
  q:'A 33-year-old man comes to the clinic because of a rash on his elbows, knees and scalp that has come and gone for 3 years and worsened after a stressful job change. It itches mildly. Over the past few months his fingers have become swollen and painful, especially the end joints. He drinks 4 beers a day and smokes. His father had a similar rash. He takes no medications. Vital signs are normal. There are sharply outlined, thick, red plaques with silvery-white scale on the elbows, knees, lower back and behind the ears and scalp margin. Scraping a plaque produces tiny bleeding points. Several fingernails have small pits and one has yellow-brown discoloration lifting from the nail bed. The right third finger is diffusely swollen. A skin biopsy is performed.',
+ ex:[
+  {"t":"img","title":"Skin of the forearm","src":"images/psoriasis-plaque-arm.jpg","alt":"A large, sharply outlined red plaque covered with thick silvery-white scale on the forearm.","credit":"MediaJet, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:An_Arm_Covered_With_Plaque_Type_Psoriasis.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'Which histologic finding is most expected?',
  c:[
   ['Interface dermatitis with dead keratinocytes', 'Lichen planus or erythema multiforme.'],
@@ -1098,7 +1137,8 @@ window.ORIGINAL_QUESTIONS=[
  id:'sk4', s:'Skin', d:'Pathology',
  q:'A 47-year-old man comes to the clinic because his wife noticed a new mole on his upper back that has grown over 6 months. It sometimes itches and bled once. He has fair skin, red hair and freckles, had several blistering sunburns as a teenager, and works outdoors as a landscaper. His sister had a melanoma removed. He takes no medications. He has had no weight loss, cough, headache or bone pain. He has not used tanning beds. He has two other small moles on his chest that have not changed. He drinks two beers on weekends and does not smoke. He uses sunscreen only at the beach. He had a basal cell carcinoma removed from his nose 3 years ago. He has had no change in vision. His father died of a heart attack at 70. He works long days outside during summer and usually wears a baseball cap. He has never had a skin check by a dermatologist. He has no other medical problems. Vital signs are normal. On the upper back there is a 9-mm asymmetric lesion with irregular, notched borders and several shades of brown, black and blue-gray, with a small raised area. There are no palpable lymph nodes in the armpits or neck. The lesion is removed with a narrow margin and sent to pathology.',
  ex:[
-  {"t":"table","title":"Pathology report","head":["Feature","Finding"],"rows":[["Diagnosis","Atypical melanocytes invading the dermis"],["Thickness from granular layer (Breslow depth)","2.6 mm"],["Ulceration","Present"],["Margins","Clear"]]}
+  {"t":"table","title":"Pathology report","head":["Feature","Finding"],"rows":[["Diagnosis","Atypical melanocytes invading the dermis"],["Thickness from granular layer (Breslow depth)","2.6 mm"],["Ulceration","Present"],["Margins","Clear"]]},
+  {"t":"img","title":"Lesion on the upper back (circled in ink before removal)","src":"images/melanoma-upper-back.jpg","alt":"An asymmetric pigmented skin lesion with irregular borders and several shades of brown, circled with a purple marker.","credit":"Dermanonymous, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Malignant_Melanoma_right_upper_medial_back.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
  ],
  labs:[['LDH','Normal'], ['Hemoglobin','14.8 g/dL'], ['Liver tests','Normal']],
  ask:'Which feature in the report best predicts his prognosis?',
@@ -1117,6 +1157,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'sk5', s:'Skin', d:'Pathology',
  q:'A 70-year-old retired farmer comes to the clinic because of a slowly growing bump on the side of his nose that he first noticed a year ago. It recently started bleeding in the center and doesn\'t heal. He did not use sunscreen for most of his life. He had a kidney transplant 10 years ago and takes tacrolimus and prednisone. Vital signs are normal. On the left side of his nose there is a 9-mm pearly, translucent papule with rolled edges, small branching blood vessels over its surface, and a central crusted ulcer. There are no palpable lymph nodes. He has many rough, scaly patches on his forehead and the backs of his hands. A biopsy of the nose lesion shows nests of dark-staining basaloid cells with a palisading row of nuclei at the edges.',
+ ex:[
+  {"t":"img","title":"Lesion on the side of the nose","src":"images/basal-cell-carcinoma-nose.jpg","alt":"A pearly papule with a rolled edge, fine surface blood vessels and a central crusted ulcer on the side of the nose.","credit":"James Heilman, MD, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Basal_cell_carcinoma3.JPG\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'How is this tumor most likely to behave?',
  c:[
   ['It often spreads early to lymph nodes', 'Typical of melanoma.'],
@@ -1166,6 +1209,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'sk8', s:'Skin', d:'Pathology',
  q:'A 16-year-old girl comes to the clinic with her mother because of dark, velvety patches on the back of her neck and in her armpits that have spread over a year. Her mother thinks it is dirt that won\'t wash off. Her periods have been irregular since they began at age 12, coming every 2–3 months, and she has acne. Her father has type 2 diabetes. She drinks several sodas a day. BMI is 34. She is in 11th grade and plays clarinet in the school band. She does not smoke or drink alcohol. She has had no headaches, vision changes or milky discharge from her breasts. She takes no medications or supplements. Her mother has hypothyroidism. She has gained 15 kg in 2 years. She has no history of seizures or medication use. Her friends have teased her about her skin, and she wears scarves to school. Her mother says she snores loudly and is tired during the day. She has no history of seizures, kidney disease or thyroid problems. She has not had vision changes. She skips breakfast most days and eats fast food after school. Blood pressure is 132/84 mm Hg. There is thick, dark, velvety skin with small skin tags on the back and sides of the neck and in both armpits. There is mild coarse hair on the upper lip and chin. The thyroid is normal.',
+ ex:[
+  {"t":"img","title":"Skin of the armpit","src":"images/acanthosis-nigricans-armpit.jpg","alt":"Thick, dark, velvety skin in the armpit.","credit":"Mark F. Brady; Prashanth Rawla., <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Acanthosis_nigricans.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['Fasting glucose','108 mg/dL'], ['Hemoglobin A1c','6.0%'], ['Total testosterone','Mildly high'], ['Triglycerides','198 mg/dL'], ['ALT','52 U/L'], ['TSH','2.6 μU/mL']],
  ask:'Which finding is most likely on further testing?',
  c:[
@@ -1183,6 +1229,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'sk9', s:'Skin', d:'Immunology',
  q:'A 26-year-old man comes to the clinic because of an extremely itchy rash on his elbows, knees, upper back and buttocks for 6 months. The itching is so intense he scratches until he bleeds. He also has bloating, gas and loose stools for about a year and has lost 3 kg. He has type 1 diabetes. He takes insulin. He works as an accountant and lives with his partner. He has had no fever, joint pain or mouth sores. Over-the-counter hydrocortisone cream has not helped. His partner has no rash, and nobody at home has scabies. His mother has autoimmune thyroid disease. His diabetes has been harder to control, with several low glucose readings at night. He has had no oral ulcers. He has not traveled outside the country. He has noticed that the rash flares after he eats pizza or beer. He has had no weight loss over the past 3 months apart from what he described. He has never had a skin biopsy before. Vital signs are normal. There are groups of small blisters and many scratched, crusted papules on the outer elbows, knees and buttocks. He is mildly pale. A skin biopsy shows small collections of neutrophils at the tips of the dermal papillae, and immunofluorescence shows granular IgA in the same location. Hemoglobin is 11.4 g/dL with a low ferritin, and tissue transglutaminase IgA is positive.',
+ ex:[
+  {"t":"img","title":"Skin of the buttocks","src":"images/dermatitis-herpetiformis-buttocks.jpg","alt":"Grouped red papules and small vesicles on both buttocks.","credit":"Nguyen CN et al. (Medicina (Kaunas, Lithuania), 2021), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8400185\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  labs:[['Total IgA','Normal'], ['TSH','2.2 μU/mL'], ['Albumin','3.6 g/dL'], ['25-hydroxyvitamin D','16 ng/mL'], ['Hemoglobin A1c','7.8%']],
  ask:'Which treatment will control both his rash and gut symptoms over time?',
  c:[
@@ -1200,6 +1249,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'sk10', s:'Skin', d:'Pathology',
  q:'A 66-year-old man comes to the clinic for a skin check. He worked outdoors as a roofer for 40 years and rarely used sunscreen. He has fair skin. He takes lisinopril for hypertension. He lives with his wife and now does woodworking as a hobby. He has never had skin cancer. He has had no weight loss or new lumps. He smoked a pack a day for 20 years and quit 15 years ago. He drinks alcohol rarely. Vital signs are normal. On his forehead, bald scalp, ears and the backs of his hands there are many rough, scaly, pink-brown patches 3–10 mm across that feel like sandpaper and are easier to feel than see. None are tender, bleeding or thick. His skin shows diffuse wrinkling and blotchy pigmentation. A biopsy of one patch shows atypical keratinocytes in the lower part of the epidermis with overlying parakeratosis, without invasion of the dermis.',
+ ex:[
+  {"t":"img","title":"Biopsy of one patch (H&E stain)","src":"images/actinic-keratosis-biopsy.jpg","alt":"Skin biopsy with crowded, atypical keratinocytes in the lower part of the epidermis, parakeratosis on the surface and no invasion of the dermis.","credit":"Mikael Häggström, M.D., <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" target=\"_blank\" rel=\"noopener\">CC0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Histopathology_of_actinic_keratosis.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'Which cancer can these lesions progress to?',
  c:[
   ['Melanoma', 'Arises from melanocytes.'],
@@ -1312,6 +1364,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rp7', s:'Reproductive', d:'Genetics',
  q:'A 24-year-old woman comes to the emergency department at 11 weeks\' gestation by her last period because of vaginal bleeding for 2 days. She has had severe nausea and vomiting for 3 weeks and cannot keep food down; she has lost 4 kg. She also has palpitations and heat intolerance. This is her first pregnancy. Temperature is 37.3°C, pulse is 114/min and blood pressure is 152/96 mm Hg. Her uterus is soft and enlarged to the size expected at 16 weeks. No fetal heart tones are heard. Speculum examination shows dark blood from the cervical opening and a few grape-like cysts. Urine shows 2+ protein. Serum β-hCG is 250,000 mIU/mL; TSH is low and free T4 is mildly high. Ultrasound shows a "snowstorm" pattern filling the uterus with no fetus or amniotic sac, and large cysts on both ovaries. The uterine contents are removed by suction.',
+ ex:[
+  {"t":"img","title":"Pelvic ultrasound","src":"images/complete-mole-ultrasound.jpg","alt":"Ultrasound of the uterus filled with a mass of many small cystic spaces, with no fetus or amniotic sac.","credit":"Braga A et al. (Diagnostics (Basel, Switzerland), 2025), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12386084\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  ask:'Which genetic finding is most likely in the tissue?',
  c:[
   ['45,X', 'A common cause of miscarriage, not a molar pregnancy.'],
@@ -1811,7 +1866,8 @@ window.ORIGINAL_QUESTIONS=[
  id:'im2', s:'Immunology', d:'Immunology',
  q:'A 26-year-old woman comes to the clinic because of 3 months of painful, swollen finger joints and wrists, fatigue and low-grade fevers. She has had a red rash across her cheeks and nose that spares the folds beside her nose and worsens in the sun, as well as painless sores on the roof of her mouth. Over 2 weeks her ankles have become swollen and her urine foamy. She takes no medications. Her family is from Jamaica. She works as a hotel receptionist. She has had no recent sore throat or skin infection. She has had hair thinning and two episodes of chest pain that worsened when she lay down. She has had no miscarriages or blood clots. She has had no recent new medications, hair dye or sun lamps. She has never been pregnant. She drinks alcohol rarely. Her mother has hypothyroidism. She has had no seizures or psychiatric symptoms. Temperature is 37.9°C, pulse is 94/min and blood pressure is 152/96 mm Hg. There is a red rash over the cheeks and bridge of the nose, ulcers on the hard palate, and tender swelling of several finger joints and both wrists without deformity. There is a soft friction rub at the left sternal border and pitting edema of both ankles. Urine shows 3+ protein and red cell casts.',
  ex:[
-  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["ANA","Positive, 1:1,280"],["Anti-double-stranded DNA","Positive"],["C3 and C4","Low"],["Platelets","92,000/mm³"]]}
+  {"t":"table","title":"Results","head":["Test","Result"],"rows":[["ANA","Positive, 1:1,280"],["Anti-double-stranded DNA","Positive"],["C3 and C4","Low"],["Platelets","92,000/mm³"]]},
+  {"t":"audio","title":"Heart sounds","src":"audio/friction-rub.mp3","where":"Stethoscope at the left sternal border, sitting up and leaning forward.","credit":"Simulated for this app, not a patient recording (MIT License)"}
  ],
  labs:[['Antinuclear antibodies','Positive, 1:640'], ['Anti-double-stranded DNA','High'], ['C3 and C4','Low'], ['Hemoglobin','10.2 g/dL'], ['Platelets','118,000/mm³'], ['Creatinine','1.4 mg/dL']],
  ask:'What causes her kidney disease?',
@@ -1867,6 +1923,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'im5', s:'Immunology', d:'Pharmacology',
  q:'A 19-year-old man is brought to the emergency department by friends 15 minutes after he ate a cookie at a party that, unknown to him, contained peanuts. He has a known peanut allergy but did not bring his epinephrine autoinjector. Within 10 minutes he developed itchy hives, swelling of his lips and tongue, a hoarse voice, chest tightness and lightheadedness. He has asthma treated with inhaled fluticasone. He is a college sophomore studying biology. He had a similar but milder reaction at age 8. He has not had a recent illness. He takes no β-blockers or other medications besides his inhaler. He drank two beers at the party. He has no other known food or drug allergies. He has had no reaction to any other food he ate at the party. He has no heart disease. His friends gave him an antihistamine pill 10 minutes ago, which has not helped. He weighs 72 kg. He has not lost consciousness. He has used his inhaler twice since the reaction began without relief. His friends brought the cookie wrapper, which lists peanut flour. Temperature is 37.0°C, pulse is 132/min, respirations are 28/min, blood pressure is 74/40 mm Hg and oxygen saturation is 89% on room air. He is anxious and flushed with raised hives over his trunk. His lips and tongue are swollen, and there is inspiratory stridor and diffuse expiratory wheezing.',
+ ex:[
+  {"t":"audio","title":"Breath sounds","src":"audio/stridor-wheeze.mp3","where":"Stethoscope over the neck and upper chest.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  labs:[['Serum tryptase (drawn on arrival)','High'], ['Glucose','104 mg/dL']],
  ask:'Which drug should be given first, and how does it help?',
  c:[
@@ -3120,6 +3179,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'mu8', s:'Multisystem', d:'Biochemistry',
  q:'A 52-year-old man is evaluated in the clinic because of 6 months of a rash, diarrhea and forgetfulness. The rash is on the backs of his hands, his forearms and a band around his neck, and it gets worse after he works outside. He has 4 to 6 loose stools a day. His wife says he has become irritable and forgets conversations. Eighteen months ago he had a small-bowel tumor removed, but he has since developed liver lesions. He has episodes of facial flushing several times a day, sometimes with wheezing. He takes no medications and drinks alcohol rarely. He has not had kidney stones or bone pain. He has had episodes of wheezing that were treated with an albuterol inhaler. His wife says his flushing episodes are triggered by red wine and stress. He has had swelling of his legs for 2 months. He has not traveled outside the country. He lives with his wife and is a retired mail carrier. Temperature is 36.8°C, pulse is 92/min and blood pressure is 118/72 mm Hg. There is a dark, scaly, thickened rash on sun-exposed skin of the hands, forearms and neck with sharp borders. A soft systolic murmur is heard at the left lower sternal border that gets louder when he breathes in. The liver is enlarged and nodular. Urine 5-hydroxyindoleacetic acid is very high.',
+ ex:[
+  {"t":"img","title":"Face and neck","src":"images/pellagra-neck.jpg","alt":"Dark, thick, scaly skin with a sharp border around the neck and on the face, in a patient whose eyes are covered for privacy.","credit":"Koch K (Southern African journal of HIV medicine, 2017), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5842981\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  labs:[['Albumin','3.0 g/dL'], ['Hemoglobin','11.6 g/dL'], ['Echocardiogram','Thickened, retracted tricuspid valve with regurgitation; normal left-sided valves']],
  ask:'His skin, bowel and memory symptoms are most likely caused by a deficiency of which substance?',
  c:[
@@ -3137,6 +3199,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'mu9', s:'Multisystem', d:'Biochemistry',
  q:'A 2-year-old boy is brought to the clinic because of 2 months of crankiness, poor appetite, constipation and belly pain. He has stopped saying several words he used before. The family lives in a house built in 1925 that they are renovating; the boy plays on the floor where old paint is being sanded off windowsills, and he often puts things in his mouth. He was born at term and his growth has been normal. His vaccinations are up to date. His older brother, age 7, is healthy, and his mother is 12 weeks pregnant. The family dog is well. The family\'s tap water comes from the city. He eats paint chips from the window sills when his parents are not watching. He has had no seizures or vomiting. His mother is concerned because her pregnancy is in the first trimester. Their house has not been inspected for lead. Temperature is 36.8°C, pulse is 110/min and blood pressure is 96/60 mm Hg. He is pale. The abdomen is mildly tender. There are gray-blue lines along his gums. A peripheral blood smear shows small, microcytic red cells with fine blue dots throughout the cytoplasm. Laboratory results are shown. An x-ray of his knees shows dense bands at the ends of the long bones.',
+ ex:[
+  {"t":"img","title":"Peripheral blood smear","src":"images/basophilic-stippling.jpg","alt":"Blood smear with several red cells containing fine blue dots throughout the cytoplasm.","credit":"Prof. Erhabor Osaro, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Basophilic_stippling_2.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['Hemoglobin','9.2 g/dL'], ['Mean corpuscular volume','68 fL'], ['Ferritin','Normal'], ['Blood lead','58 μg/dL (reference under 3.5)'], ['Zinc protoporphyrin','Very high'], ['Urine δ-aminolevulinic acid','High'], ['Reticulocytes','2%'], ['Hemoglobin electrophoresis','Normal'], ['Urinalysis','Mild glucose and amino acids']],
  ask:'Which two enzymes are inhibited to produce this anemia?',
  c:[
@@ -3154,6 +3219,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'mu10', s:'Multisystem', d:'Microbiology',
  q:'A 28-year-old man comes to the emergency department because of fever, shaking chills and headache for 3 days. The fevers come every day, with chills followed by heavy sweating. He returned 10 days ago from a 3-week trip to visit family in Nigeria. He did not take the antimalarial pills that were recommended. He works as an IT consultant and has no medical problems. Temperature is 40.1°C, pulse is 120/min and blood pressure is 102/64 mm Hg. He is drowsy but oriented. His sclerae are yellow. The spleen tip is palpable. Laboratory results show hemoglobin 9.8 g/dL, platelets 46,000/mm³, total bilirubin 4.2 mg/dL, creatinine 1.9 mg/dL and glucose 62 mg/dL. A thin blood smear shows that 8% of red cells contain small, delicate rings, some cells with two rings and some with two dots of chromatin in a ring. There are banana-shaped forms. Red cells are normal in size.',
+ ex:[
+  {"t":"img","title":"Thin blood smear","src":"images/falciparum-ring-forms.jpg","alt":"Thin blood smear with many red cells containing small, delicate ring-shaped parasites; some red cells hold two rings.","credit":"CDC Public Health Image Library (ID 4885), Public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_rings_form_parasites4885_lores.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'Which feature of this parasite most directly explains its severity?',
  c:[
   ['It causes fevers every 72 hours', 'P. malariae has a 72-hour cycle and tends to be mild, sometimes causing nephrotic syndrome.'],
@@ -3725,6 +3793,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'gi16', s:'Gastrointestinal', d:'Microbiology',
  q:'A 74-year-old woman in a rehabilitation facility develops 8 to 10 watery stools a day with lower abdominal cramps and fever. She was admitted 3 weeks ago after a hip fracture repair and received clindamycin for a wound infection 10 days ago. She also takes omeprazole for reflux, which was started in the hospital. She has hypertension and osteoporosis. She has had no bloody stools or vomiting. Temperature is 38.4°C, pulse is 104/min and blood pressure is 112/70 mm Hg. The abdomen is mildly distended and tender in the lower quadrants, without rebound. Bowel sounds are active. White cells are 22,000/mm³, and creatinine is 1.6 mg/dL (it was 0.9 at admission). A stool test detects toxin genes of a gram-positive, spore-forming anaerobic rod. Colonoscopy, if done, would show yellow-white plaques on the colon lining.',
+ ex:[
+  {"t":"img","title":"Colonoscopy in a similar patient","src":"images/pseudomembranous-colitis.jpg","alt":"Colonoscopy view of red, inflamed colon lining covered with many raised yellow-white plaques.","credit":"Samir, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">CC BY 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pseudomembranous_colitis_1.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'Which treatment is most appropriate?',
  c:[
   ['Loperamide alone', 'Slowing the gut may worsen toxin damage, and it does not treat the infection.'],
@@ -3806,6 +3877,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'hm12', s:'Heme & onc', d:'Pathology',
  q:'A 23-year-old woman comes to the clinic because of a painless lump in her neck that she noticed 2 months ago. She has had drenching night sweats, fevers that come and go, and has lost 5 kg. She says her neck lump aches after she drinks alcohol. She has had itching all over her body. She is a graduate student and takes no medications. She had infectious mononucleosis at age 16. Temperature is 38.1°C, pulse is 92/min and blood pressure is 114/70 mm Hg. There is a firm, rubbery, nontender 3-cm lymph node above the left collarbone and several smaller nodes in the neck. The liver and spleen are not enlarged. Chest x-ray shows a widened mediastinum. A lymph node biopsy shows bands of fibrous tissue dividing the node into nodules, with many lymphocytes, eosinophils and plasma cells and a few large cells with two mirror-image nuclei with prominent nucleoli.',
+ ex:[
+  {"t":"img","title":"Lymph node biopsy (H&E stain)","src":"images/reed-sternberg-cell.jpg","alt":"Lymph node tissue with many small lymphocytes surrounding a large cell with two mirror-image nuclei and prominent nucleoli.","credit":"Ed Uthman, MD, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hodgkin_Disease%2C_Reed-Sternberg_Cell.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'The large cells are most likely positive for which markers?',
  c:[
   ['CD3 and CD4', 'T-cell markers; Reed-Sternberg cells are derived from B cells but usually lose B- and T-cell markers.'],
@@ -3822,6 +3896,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'hm13', s:'Heme & onc', d:'Pathology',
  q:'A 9-year-old boy is brought to the clinic because of 3 days of tiredness, pale skin and yellow eyes after a cold. He has had two similar episodes before. His father had his spleen removed as a teenager and had gallstones at age 30. The boy plays soccer and takes no medications. His vaccinations are up to date. Temperature is 37.4°C, pulse is 112/min and blood pressure is 102/64 mm Hg. He is pale with yellow sclerae. The spleen tip is palpable 3 cm below the left costal margin. His laboratory results are shown. A peripheral smear shows many small, round red cells without the central pale area.',
+ ex:[
+  {"t":"img","title":"Peripheral blood smear","src":"images/spherocytes-smear.jpg","alt":"Blood smear with many small, round red cells that lack the normal central pale area.","credit":"Joan-Lluis Vives-Corrons, Elena Krishnevskaya, <a href=\"https://creativecommons.org/licenses/by/4.0\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Peripheral_blood_smear_stained_with_MGG_from_a_patient_with_hereditary_spherocytosis.png\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['Hemoglobin','8.4 g/dL'], ['Mean corpuscular volume','82 fL'], ['Mean corpuscular hemoglobin concentration','38 g/dL (high)'], ['Reticulocytes','9%'], ['Indirect bilirubin','3.2 mg/dL'], ['Direct antiglobulin (Coombs) test','Negative'], ['Eosin-5-maleimide binding by flow cytometry','Reduced']],
  ask:'The underlying defect most likely involves which component of the red cell?',
  c:[
@@ -3839,6 +3916,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'hm14', s:'Heme & onc', d:'Pharmacology',
  q:'A 38-year-old man comes to the emergency department because of 1 week of easy bruising, bleeding gums and fatigue. Today he had a nosebleed that would not stop for an hour. He has had no fevers. He works as a chef and takes no medications. Temperature is 37.2°C, pulse is 106/min and blood pressure is 122/74 mm Hg. He is pale with bruises on his arms and legs and oozing from his gums. The liver and spleen are not enlarged. His laboratory results are shown. The bone marrow is filled with abnormal promyelocytes with heavy granules and many needle-shaped crystals (Auer rods), some in bundles. Genetic testing confirms a translocation between chromosomes 15 and 17.',
+ ex:[
+  {"t":"img","title":"Bone marrow smear","src":"images/promyelocyte-auer-rods.jpg","alt":"Abnormal promyelocytes with heavy purple granules; one cell contains bundles of needle-shaped Auer rods.","credit":"The Armed Forces Institute of Pathology (AFIP), <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Faggot_cell_in_AML-M3.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  labs:[['White cells','3,800/mm³ with abnormal promyelocytes'], ['Hemoglobin','8.2 g/dL'], ['Platelets','18,000/mm³'], ['PT','19 seconds (normal 11–13)'], ['Fibrinogen','82 mg/dL (low)'], ['D-dimer','Very high']],
  ask:'Which drug should be started urgently, and how does it work?',
  c:[
@@ -3920,6 +4000,10 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'cv14', s:'Cardiovascular', d:'Pathology',
  q:'A 64-year-old man is brought to the emergency department because of sudden, severe, tearing chest pain that began 1 hour ago and spreads to his back between his shoulder blades. He has had poorly controlled hypertension for 20 years and often skips his medications. He smokes a pack a day and uses cocaine occasionally, most recently 2 days ago. He works as a truck driver. His father died suddenly at 60 of what was called a heart attack. He has no known heart valve disease and has never been told his aorta is enlarged. He is 180 cm tall with normal arm span and no joint laxity. He has had no fever, cough or abdominal pain. He takes no blood thinners. He says the pain is the worst he has ever felt and came on at full strength. He has no history of kidney disease or prior heart surgery. He lives alone and called an ambulance himself. He has never had an aortic imaging study. Temperature is 36.9°C, pulse is 108/min, and blood pressure is 182/104 mm Hg in the right arm and 136/80 mm Hg in the left arm. He is sweaty and anxious. A soft early diastolic murmur is heard at the right upper sternal border. Lungs are clear. The ECG shows left ventricular hypertrophy without ST elevation. Troponin is normal. Chest x-ray shows a widened mediastinum. CT angiography shows a flap within the ascending aorta that extends into the aortic arch.',
+ ex:[
+  {"t":"audio","title":"Heart sounds","src":"audio/aortic-regurgitation.mp3","where":"Stethoscope at the right upper sternal border, sitting up and leaning forward.","credit":"Simulated for this app, not a patient recording (MIT License)"},
+  {"t":"img","title":"Chest x-ray (arrow marks the width of the mediastinum)","src":"images/aortic-dissection-cxr.jpg","alt":"Chest x-ray with a widened mediastinum, marked by a double-headed arrow.","credit":"Alashqar A et al. (Oxford medical case reports, 2025), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12296392\" target=\"_blank\" rel=\"noopener\">PubMed Central (found with Open-i)</a> (resized)"}
+ ],
  labs:[['Hemoglobin','13.6 g/dL'], ['Creatinine','1.3 mg/dL'], ['D-dimer','Very high'], ['Lactate','2.4 mmol/L']],
  ask:'Which change in the aortic wall most likely made this possible?',
  c:[
@@ -3953,6 +4037,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'cv16', s:'Cardiovascular', d:'Anatomy',
  q:'A 6-month-old boy is brought to the clinic because his lips turn blue when he cries or feeds, and twice he became very blue, breathed fast and then limp for a minute. His mother says he improves when she holds him with his knees pressed to his chest. He was born at term after an uncomplicated pregnancy. He is growing at the 20th percentile. Temperature is 36.8°C, pulse is 132/min, respirations are 38/min and oxygen saturation is 84% on room air. There is a harsh systolic ejection murmur at the left upper sternal border and a single second heart sound. Chest x-ray shows a boot-shaped heart with reduced lung markings. Echocardiography shows a large ventricular septal defect, an aorta that sits over both ventricles, narrowing of the right ventricular outflow tract and a thick right ventricular wall.',
+ ex:[
+  {"t":"audio","title":"Heart sounds","src":"audio/tetralogy-murmur.mp3","where":"Stethoscope at the left upper sternal border.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  ask:'Which embryologic event most likely caused this condition?',
  c:[
   ['Failure of the aorticopulmonary septum to spiral', 'Causes transposition of the great arteries.'],
@@ -3969,6 +4056,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'cv17', s:'Cardiovascular', d:'Microbiology',
  q:'A 32-year-old man comes to the emergency department because of 1 week of fever, chills, cough and pain in his chest when he breathes in. He injects heroin daily and often reuses needles. He has hepatitis C. He has no other medical problems. Temperature is 39.6°C, pulse is 118/min, respirations are 24/min and blood pressure is 108/66 mm Hg. There are needle marks on both arms. A holosystolic murmur is heard at the left lower sternal border that gets louder when he breathes in. The jugular venous pulse shows large waves during systole. The liver is mildly enlarged and pulses. There are small painless red spots on his palms. Chest x-ray shows several round lesions in both lungs, some with central cavities. Three sets of blood cultures grow gram-positive cocci in clusters that are coagulase positive.',
+ ex:[
+  {"t":"audio","title":"Heart sounds","src":"audio/holosystolic-murmur.mp3","where":"Stethoscope at the left lower sternal border.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  ask:'Which valve is most likely infected, and which organism is responsible?',
  c:[
   ['Tricuspid valve; Candida albicans', 'Fungal endocarditis can occur in people who inject drugs, but the cultures show gram-positive cocci in clusters.'],
@@ -4022,6 +4112,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'cv20', s:'Cardiovascular', d:'Pharmacology',
  q:'A 3-day-old girl born at 28 weeks\' gestation is in the neonatal intensive care unit. She was weaned from the ventilator yesterday but now needs more oxygen and has had episodes of slow heart rate. Her mother had no prenatal care and did not receive steroids before delivery. Temperature is 36.8°C, pulse is 168/min, respirations are 62/min and blood pressure is 52/22 mm Hg. Her pulses are bounding in all four limbs. A continuous murmur, like the sound of machinery, is heard below the left clavicle, and the heart\'s apex beat is strong. Chest x-ray shows increased lung vascular markings and an enlarged heart. Echocardiography shows a vessel connecting the aorta and pulmonary artery, with blood flowing from the aorta to the pulmonary artery, and an enlarged left atrium.',
+ ex:[
+  {"t":"audio","title":"Heart sounds","src":"audio/pda-continuous.mp3","where":"Stethoscope below the left clavicle.","credit":"Simulated for this app, not a patient recording (MIT License)"}
+ ],
  ask:'Which drug is most appropriate to close this vessel, and how does it work?',
  c:[
   ['Indomethacin, which inhibits prostaglandin synthesis', 'Correct. The ductus arteriosus is kept open by prostaglandin E2. In premature infants it often fails to close. Indomethacin or ibuprofen inhibit cyclooxygenase, lower prostaglandins and help it close; acetaminophen is another option.'],
@@ -4089,6 +4182,9 @@ window.ORIGINAL_QUESTIONS=[
 {
  id:'rn11', s:'Renal', d:'Anatomy',
  q:'A 14-year-old girl is brought to the emergency department after a car crash in which she was a back-seat passenger wearing only a lap belt. She has abdominal pain. She has Turner syndrome, diagnosed at age 8, and takes growth hormone and low-dose estrogen. Temperature is 36.8°C, pulse is 112/min and blood pressure is 108/66 mm Hg. There is a bruise across her lower abdomen from the belt. The abdomen is tender in the middle. Urinalysis shows blood. A CT scan shows a kidney that crosses the midline in front of the spine, with the lower poles of the right and left kidneys joined by an isthmus of kidney tissue, which has a small tear. The kidney sits lower than normal. There is no other organ injury.',
+ ex:[
+  {"t":"img","title":"CT of the abdomen","src":"images/horseshoe-kidney-ct.jpg","alt":"Axial CT of the abdomen with kidney tissue crossing the midline in front of the aorta and spine, joining the lower poles of both kidneys.","credit":"James Heilman, MD, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HorseshoeKid2.png\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
+ ],
  ask:'Which structure most likely kept this kidney from rising to its normal position during development?',
  c:[
   ['The ureteric bud', 'Forms the collecting system, ureter and calyces; it does not block ascent.'],
@@ -4338,7 +4434,8 @@ window.ORIGINAL_QUESTIONS=[
  id:'cv22', s:'Cardiovascular', d:'Pharmacology',
  q:'A 61-year-old man comes to the heart failure clinic for a follow-up visit. Fourteen months ago he had a large anterior myocardial infarction treated with a stent in the left anterior descending artery. Since then he has become short of breath after walking one block or climbing one flight of stairs, and he sleeps on three pillows. He has not had chest pain, fainting or palpitations. He was admitted twice in the past 6 months for fluid overload. He also has type 2 diabetes, hypertension, stage 3 chronic kidney disease and gout. His medications are aspirin, atorvastatin, carvedilol 25 mg twice daily, lisinopril 20 mg daily, furosemide 40 mg twice daily, spironolactone 25 mg daily, metformin and allopurinol. He took all doses as prescribed and follows a low-salt diet. He is a retired high school chemistry teacher, lives with his wife and walks his dog twice a day. He quit smoking after his heart attack and drinks one beer on weekends. His brother had a heart attack at 58. Five years ago he had swelling of his lips and tongue after a wasp sting that resolved with epinephrine; he has never had swelling while taking lisinopril. Temperature is 36.7°C, pulse is 64/min and regular, respirations are 18/min and blood pressure is 112/70 mm Hg without orthostatic change. Body mass index is 31. Jugular venous pressure is 9 cm H2O. There are fine crackles at both lung bases and 1+ ankle edema. A third heart sound is heard at the apex. His most recent results are shown. The cardiologist recommends replacing one of his current drugs with a combination pill that blocks angiotensin receptors and inhibits the enzyme that breaks down natriuretic peptides.',
  ex:[
-  {"t":"record","title":"Recent results","sections":[{"h":"Echocardiogram (2 weeks ago)","rows":[["Left ventricular ejection fraction","28% (was 30% one year ago)"],["Wall motion","Anterior and apical wall akinesis"],["Valves","Mild functional mitral regurgitation"]]},{"h":"Blood tests (today)","rows":[["Sodium","136 mEq/L"],["Potassium","4.6 mEq/L"],["Creatinine","1.5 mg/dL (eGFR 48 mL/min/1.73 m²)"],["NT-proBNP","2,450 pg/mL"],["Hemoglobin A1c","7.4%"]]},{"h":"ECG","rows":[["Rhythm","Sinus rhythm, rate 64/min"],["QRS duration","104 ms"],["Other","Q waves in V1–V4"]]}]}
+  {"t":"record","title":"Recent results","sections":[{"h":"Echocardiogram (2 weeks ago)","rows":[["Left ventricular ejection fraction","28% (was 30% one year ago)"],["Wall motion","Anterior and apical wall akinesis"],["Valves","Mild functional mitral regurgitation"]]},{"h":"Blood tests (today)","rows":[["Sodium","136 mEq/L"],["Potassium","4.6 mEq/L"],["Creatinine","1.5 mg/dL (eGFR 48 mL/min/1.73 m²)"],["NT-proBNP","2,450 pg/mL"],["Hemoglobin A1c","7.4%"]]},{"h":"ECG","rows":[["Rhythm","Sinus rhythm, rate 64/min"],["QRS duration","104 ms"],["Other","Q waves in V1–V4"]]}]},
+  {"t":"audio","title":"Heart sounds","src":"audio/s3-gallop.mp3","where":"Bell of the stethoscope at the apex, lying on the left side.","credit":"Simulated for this app, not a patient recording (MIT License)"}
  ],
  ask:'Before the new combination drug is started, which change is required, and why?',
  c:[
