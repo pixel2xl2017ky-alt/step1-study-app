@@ -10,6 +10,12 @@
 //   {t:'ecg',    title?, rhythm, rate?, lead?, seed?}
 //        rhythm: 'sinus','afib','flutter','av1','mobitz1','mobitz2','av3','vtach','vfib','torsades',
 //                'stemi','peakedT','wpw','longqt','lbbb'
+//   {t:'pedigree', title, people:[{id, g, x, sex:'m'|'f'|'u', a?:affected, c?:carrier dot, d?:deceased,
+//                p?:proband arrow, note?:'text under symbol'}],
+//                couples:[{m:id, f:id, kids:[ids], consang?:true}]}
+//        g is the generation (1 = top) and x the column; partners sit in neighboring columns.
+//   {t:'img', title, src:'images/file.jpg', alt, credit:'Author, licence, source link'}
+//        Only openly licensed images (for example CC BY or CC BY-SA from Wikimedia Commons), always with credit.
 window.renderExhibit = (function () {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const fig = (title, body, cls = '') =>
@@ -174,6 +180,48 @@ window.renderExhibit = (function () {
     return fig(e.title || `Rhythm strip (lead ${esc(e.lead || 'II')}, 25 mm/s)`, `<div class="tw">${svg}</div>`, 'ecgf');
   }
 
-  const R = { line, bar, table, record, ecg };
+  // ---- Pedigree ----
+  function pedigree(e) {
+    const DX = 64, DY = 96, S = 30, h = S / 2, ml = 44, mt = 30;
+    const P = {}; e.people.forEach(p => P[p.id] = p);
+    const maxX = Math.max(...e.people.map(p => p.x)), maxG = Math.max(...e.people.map(p => p.g));
+    const W = ml + maxX * DX + 40, H = mt + (maxG - 1) * DY + S + 40;
+    const cx = p => ml + (p.x - 0.5) * DX, cy = p => mt + (p.g - 1) * DY + h;
+    let s = '';
+    for (const c of e.couples || []) {
+      const m = P[c.m], f = P[c.f], y = cy(m), x1 = Math.min(cx(m), cx(f)) + h, x2 = Math.max(cx(m), cx(f)) - h;
+      s += c.consang ? `<line x1="${x1}" x2="${x2}" y1="${y - 3}" y2="${y - 3}" class="pl"/><line x1="${x1}" x2="${x2}" y1="${y + 3}" y2="${y + 3}" class="pl"/>`
+        : `<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" class="pl"/>`;
+      const kids = (c.kids || []).map(k => P[k]);
+      if (!kids.length) continue;
+      const mx = (cx(m) + cx(f)) / 2, sy = cy(kids[0]) - h - 26;
+      const xs = kids.map(cx).concat(mx);
+      s += `<line x1="${mx}" x2="${mx}" y1="${y}" y2="${sy}" class="pl"/><line x1="${Math.min(...xs)}" x2="${Math.max(...xs)}" y1="${sy}" y2="${sy}" class="pl"/>`;
+      for (const k of kids) s += `<line x1="${cx(k)}" x2="${cx(k)}" y1="${sy}" y2="${cy(k) - h}" class="pl"/>`;
+    }
+    const gens = [...new Set(e.people.map(p => p.g))].sort();
+    const ROM = ['I', 'II', 'III', 'IV', 'V'];
+    for (const g of gens) s += `<text x="8" y="${mt + (g - 1) * DY + h + 5}" class="al">${ROM[g - 1]}</text>`;
+    for (const p of e.people) {
+      const x = cx(p), y = cy(p), fill = p.a ? 'var(--ink)' : 'var(--bg)';
+      s += p.sex === 'm' ? `<rect x="${x - h}" y="${y - h}" width="${S}" height="${S}" fill="${fill}" class="ps"/>`
+        : p.sex === 'f' ? `<circle cx="${x}" cy="${y}" r="${h}" fill="${fill}" class="ps"/>`
+        : `<path d="M${x} ${y - h - 2}L${x + h + 2} ${y}L${x} ${y + h + 2}L${x - h - 2} ${y}Z" fill="${fill}" class="ps"/>`;
+      if (p.c) s += `<circle cx="${x}" cy="${y}" r="4.5" fill="var(--ink)"/>`;
+      if (p.d) s += `<line x1="${x - h - 4}" y1="${y + h + 4}" x2="${x + h + 4}" y2="${y - h - 4}" class="pl"/>`;
+      if (p.p) s += `<path d="M${x - h - 22} ${y + h + 14}L${x - h - 4} ${y + h - 2}" class="pl"/><path d="M${x - h - 4} ${y + h - 2}l-9 2l5 5z" fill="var(--ink)"/>`;
+      if (p.note) s += `<text x="${x}" y="${y + h + 22}" text-anchor="middle" class="pn">${esc(p.note)}</text>`;
+    }
+    const used = { a: e.people.some(p => p.a), c: e.people.some(p => p.c), d: e.people.some(p => p.d), p: e.people.some(p => p.p) };
+    const key = [used.a && 'Filled: affected', used.c && 'Dot: carrier', used.d && 'Slash: deceased', used.p && 'Arrow: the patient', 'Square: male', 'Circle: female', e.people.some(p => p.sex === 'u') && 'Diamond: sex not stated'].filter(Boolean).join(' · ');
+    return fig(e.title || 'Family pedigree', `<div class="tw"><svg viewBox="0 0 ${W} ${H}" style="max-width:${W}px" class="ped" role="img" aria-label="${esc(e.title || 'Family pedigree')}">${s}</svg></div><p class="small pk">${key}</p>`);
+  }
+
+  // ---- Image (openly licensed only) ----
+  function img(e) {
+    return fig(e.title, `<img src="${esc(e.src)}" alt="${esc(e.alt || e.title || '')}" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><p class="small pk">Image: ${e.credit}</p>`);
+  }
+
+  const R = { line, bar, table, record, ecg, pedigree, img };
   return e => (R[e.t] ? R[e.t](e) : '');
 })();
