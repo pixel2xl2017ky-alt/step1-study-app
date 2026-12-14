@@ -804,5 +804,454 @@ window.ORIGINAL_QUESTIONS.push(
   ['The girl has hookworm (larvae penetrate skin, adults suck blood causing iron deficiency); the boy has Ascaris (eggs ingested, larvae migrate through lungs); both are treated with albendazole', 'Correct. Hookworms (Necator, Ancylostoma) enter through skin of bare feet, migrate through lungs and attach to the small intestine, causing blood loss and iron deficiency anemia. Ascaris lumbricoides is acquired by eating eggs (knobby shell), larvae migrate through lungs (Löffler syndrome) and large adults can cause bowel or biliary obstruction. Both are treated with benzimidazoles (albendazole, mebendazole).']
  ], a:5,
  k:'Hookworm: skin penetration, blood loss → iron deficiency; Ascaris: ingested eggs (knobby), lung migration (Löffler), obstruction; albendazole/mebendazole.'
+},
+{
+ id:'gp138', s:'General principles', d:'Biochemistry',
+ q:'A researcher studies how cells remove misfolded proteins. Proteins tagged with chains of a small 76-amino-acid protein are degraded by a large barrel-shaped complex in an ATP-dependent process. Blocking this complex in myeloma cells causes buildup of misfolded immunoglobulin and apoptosis.',
+ ask:'Which statement about this pathway is most accurate?',
+ c:[
+  ['Misfolded proteins are exported by exocytosis', 'Not the main pathway.'],
+  ['Ubiquitin targets proteins to the nucleus', 'It targets them for degradation.'],
+  ['Mannose-6-phosphate tags proteins for proteasomes', 'M6P targets enzymes to lysosomes.'],
+  ['Lysosomes degrade ubiquitinated proteins without ATP', 'The proteasome uses ATP.'],
+  ['Ubiquitin ligases tag proteins with polyubiquitin for degradation by the 26S proteasome; proteasome inhibitors such as bortezomib kill myeloma cells', 'Correct. The ubiquitin-proteasome system degrades short-lived, damaged and misfolded proteins (E1 activating, E2 conjugating, E3 ligase enzymes tag them). Myeloma cells make large amounts of protein and depend on it; bortezomib and carfilzomib cause ER stress and apoptosis. Defects in the pathway are linked to Parkinson disease (parkin is an E3 ligase) and Angelman syndrome (UBE3A). Lysosomes and autophagy handle long-lived proteins and organelles.'],
+  ['Proteasome inhibitors stimulate myeloma growth', 'They cause apoptosis.']
+ ], a:4,
+ k:'Ubiquitin-proteasome: E1/E2/E3 tag proteins → 26S proteasome (ATP); bortezomib in myeloma; parkin and UBE3A are E3 ligases.'
+},
+{
+ id:'gp139', s:'General principles', d:'Microbiology',
+ q:'An infectious disease lecture covers infections acquired from animals. Examples include a veterinarian with fever and lymphadenopathy after a cat scratch, a hunter with an ulcer and tender nodes after skinning a rabbit, a dairy worker with undulant fever after drinking raw milk, and a sewer worker with fever, conjunctival suffusion and jaundice.',
+ ask:'Which pairing of animal exposure and organism is correct?',
+ c:[
+  ['Rabbit → Coxiella; cat scratch → Francisella', 'Incorrect.'],
+  ['Cat scratch → Bartonella henselae; rabbit → Francisella tularensis; raw milk → Brucella; rat urine → Leptospira', 'Correct. Zoonoses: Bartonella (cat scratch disease, bacillary angiomatosis in AIDS), Francisella (tularemia from rabbits, ticks, deer flies), Brucella (unpasteurized dairy; undulant fever), Leptospira interrogans (water contaminated by rat urine; Weil disease with jaundice and renal failure), Pasteurella (cat/dog bites), Yersinia pestis (fleas, rodents), Coxiella (livestock birth products), Borrelia (Ixodes ticks).'],
+  ['Raw milk → Leptospira; rat urine → Brucella', 'Reversed.'],
+  ['Cat scratch → Pasteurella; rabbit → Brucella', 'Pasteurella causes bite cellulitis; Brucella comes from dairy.'],
+  ['Cat scratch → Toxoplasma', 'Toxoplasma comes from cat feces.'],
+  ['Rat urine → Yersinia pestis', 'Plague is from fleas.']
+ ], a:1,
+ k:'Zoonoses: Bartonella (cat scratch), Francisella (rabbits, ticks), Brucella (dairy), Leptospira (rat urine), Pasteurella (bites), Y. pestis (fleas), Coxiella (livestock).'
+},
+{
+ id:'gp140', s:'General principles', d:'Pharmacology',
+ q:'A 17-year-old boy is brought in after drinking a tea made from jimsonweed seeds at a party. He is agitated and hallucinating, with hot, dry, flushed skin, dilated pupils that do not react, heart rate 138/min, temperature 39.0°C, absent bowel sounds and a full bladder.',
+ ask:'Which treatment best reverses the central and peripheral effects?',
+ c:[
+  ['Atropine', 'This would worsen toxicity.'],
+  ['Physostigmine, a tertiary cholinesterase inhibitor that crosses the blood-brain barrier', 'Correct. Jimsonweed (Datura) contains atropine-like alkaloids that block muscarinic receptors: "hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter, full as a flask." Physostigmine (tertiary amine) reverses both central and peripheral toxicity; it is avoided if a tricyclic overdose (wide QRS) is suspected. Benzodiazepines treat agitation. Neostigmine does not cross into the brain.'],
+  ['Flumazenil', 'This reverses benzodiazepines.'],
+  ['Haloperidol', 'Antipsychotics can worsen anticholinergic effects.'],
+  ['Naloxone', 'This reverses opioids.'],
+  ['Neostigmine', 'It does not cross the blood-brain barrier.']
+ ], a:1,
+ k:'Anticholinergic toxidrome (jimsonweed, atropine, diphenhydramine): hot, dry, red, mydriasis, delirium, retention; physostigmine (crosses BBB).'
+},
+{
+ id:'gp141', s:'General principles', d:'Pathology',
+ q:'A 40-year-old hiker in Arizona is bitten on the ankle by a rattlesnake. Within an hour, the leg swells and becomes bruised and painful. He has bleeding from his gums. Labs show platelets 60,000/µL, fibrinogen <50 mg/dL and an unmeasurable PT.',
+ ask:'Which statement about this envenomation is most accurate?',
+ c:[
+  ['Heparin should be given for low fibrinogen', 'This would worsen bleeding.'],
+  ['A tourniquet should be applied tightly', 'Tourniquets worsen local injury.'],
+  ['Coagulopathy is best treated with vitamin K', 'Vitamin K does not reverse venom effects.'],
+  ['Pit viper venom contains thrombin-like and fibrinolytic enzymes causing consumptive coagulopathy; treat with antivenom, not tourniquets or fresh frozen plasma alone', 'Correct. Rattlesnake (pit viper) venom causes local tissue injury and "venom-induced consumption coagulopathy": thrombin-like enzymes cleave fibrinogen without forming stable clots, causing low fibrinogen, prolonged PT and thrombocytopenia. Antivenom (Fab fragments) is the definitive therapy; blood products are reserved for active bleeding. Avoid tourniquets, incision and suction. Coral snake venom is neurotoxic.'],
+  ['Antivenom is contraindicated with coagulopathy', 'Antivenom treats coagulopathy.'],
+  ['Venom is mainly neurotoxic, causing paralysis', 'That is coral snakes.']
+ ], a:3,
+ k:'Pit viper envenomation: local tissue injury, consumptive coagulopathy (↓ fibrinogen, ↑ PT, ↓ platelets); antivenom; no tourniquet; coral snake = neurotoxic.'
+},
+{
+ id:'gp142', s:'General principles', d:'Behavioral science',
+ q:'A 60-year-old man with newly diagnosed type 2 diabetes needs to learn insulin injections and glucose monitoring. He has limited health literacy and says he "learns best by doing." The nurse wants to confirm that he understands.',
+ ask:'Which teaching approach is most effective?',
+ c:[
+  ['Ask "Do you understand?"', 'Yes/no questions do not confirm understanding.'],
+  ['Use plain language, demonstrate, have him perform the injection, and use teach-back to confirm understanding', 'Correct. Effective patient education uses plain language, small chunks of information, demonstration and return demonstration, written and visual aids at an appropriate reading level, and teach-back ("To make sure I explained it well, can you show me how you\'ll do it at home?"). Universal precautions for health literacy assume patients may not understand complex instructions.'],
+  ['Show a video without discussion', 'Active practice and teach-back work better.'],
+  ['Teach his wife instead', 'Teach the patient directly (family can join).'],
+  ['Explain everything once quickly', 'Small chunks and repetition help.'],
+  ['Give a detailed pamphlet with technical terms', 'This may not be understood.']
+ ], a:1,
+ k:'Patient education: plain language, demonstration with return demonstration, teach-back, small chunks; assume limited health literacy.'
+},
+{
+ id:'gp143', s:'General principles', d:'Pharmacology',
+ q:'A 3-year-old boy and, separately, a 45-year-old man both present with bruising, gum bleeding and blood in the urine. The child ate pellets from a box of rat poison in a garage. The man intentionally ingested the same product. PT and INR are markedly prolonged; PTT is mildly prolonged; platelet count is normal. Their INR stays high for weeks.',
+ ask:'Which explanation and treatment are most accurate?',
+ c:[
+  ['A single dose of vitamin K is sufficient', 'Superwarfarins require prolonged therapy.'],
+  ['Heparin-like rodenticides; give protamine', 'Rodenticides are vitamin K antagonists.'],
+  ['Strychnine poisoning; give benzodiazepines', 'Strychnine causes seizures and rigidity, not bleeding.'],
+  ['Factor VIII deficiency; give desmopressin', 'Not consistent.'],
+  ['Platelet inhibition; give platelets', 'Platelets are normal.'],
+  ['Long-acting vitamin K antagonists (superwarfarins) block vitamin K epoxide reductase for weeks to months; treat with high-dose oral vitamin K for a long period and plasma products for active bleeding', 'Correct. Brodifacoum and similar rodenticides are highly lipophilic, long-acting VKORC1 inhibitors. They deplete factors II, VII, IX and X (and proteins C/S); PT rises first because factor VII has the shortest half-life. Treatment: vitamin K1 (phytonadione) often for months, with 4-factor PCC or FFP for serious bleeding. Vitamin K3 (menadione) is ineffective.']
+ ], a:5,
+ k:'Superwarfarin (brodifacoum): long-acting VKORC1 inhibition, ↑ PT for weeks; prolonged high-dose vitamin K1, PCC/FFP if bleeding.'
+},
+{
+ id:'gp144', s:'General principles', d:'Physiology',
+ q:'A 6-year-old boy is pulled unconscious from a swimming pool after about 4 minutes underwater. After CPR, he has spontaneous breathing and a pulse but is hypoxemic with SpO2 82% on 100% oxygen. Chest x-ray shows bilateral fluffy infiltrates. He is intubated.',
+ ask:'Which mechanism best explains his hypoxemia?',
+ c:[
+  ['Diffusion limitation from fibrosis', 'Acute process, not fibrosis.'],
+  ['Hypoventilation from opioids', 'Not relevant.'],
+  ['Left heart failure from volume overload', 'Edema is noncardiogenic.'],
+  ['Large electrolyte shifts from freshwater are the main cause of death', 'Clinically important electrolyte changes are rare.'],
+  ['Dead space ventilation from pulmonary embolism', 'Not consistent.'],
+  ['Aspirated water washes out and damages surfactant, causing alveolar collapse and noncardiogenic pulmonary edema (shunt)', 'Correct. In drowning, the main injury is hypoxia from aspiration: fresh or salt water disrupts surfactant and damages the alveolar-capillary membrane, causing atelectasis, ARDS-like edema and intrapulmonary shunt. Differences between fresh and salt water (electrolyte shifts) are rarely clinically important. Priorities are early rescue breathing, oxygen, PEEP and treating hypothermia. Brain injury from hypoxia determines outcome.']
+ ], a:5,
+ k:'Drowning: aspiration → surfactant loss, atelectasis, noncardiogenic edema (shunt); hypoxic brain injury drives outcome; PEEP, O2, rewarm.'
+},
+{
+ id:'gp145', s:'General principles', d:'Histology',
+ q:'A researcher compares cells from different sources. Cells from a 5-day blastocyst inner cell mass can become any cell type of the body. Cells from adult bone marrow can make all blood cell types. Adult skin fibroblasts treated with four transcription factors (OCT4, SOX2, KLF4, MYC) become able to form all three germ layers.',
+ ask:'Which statement about these stem cells is most accurate?',
+ c:[
+  ['Pluripotent cells cannot form ectoderm', 'They form all three germ layers.'],
+  ['Embryonic stem cells are unipotent', 'They are pluripotent.'],
+  ['Embryonic stem cells and induced pluripotent stem cells are pluripotent; hematopoietic stem cells are multipotent', 'Correct. Totipotent cells (zygote to early morula) form embryo and placenta. Pluripotent cells (inner cell mass, iPSCs) form all three germ layers but not the placenta. Multipotent adult stem cells (hematopoietic, mesenchymal) form cells of one lineage family. iPSCs avoid embryo use and allow patient-specific cells, though MYC raises tumor risk. Stem cells renew by asymmetric division.'],
+  ['Hematopoietic stem cells are totipotent', 'They are multipotent.'],
+  ['iPSCs can form the placenta', 'Pluripotent cells do not form placenta.'],
+  ['Adult fibroblasts are naturally pluripotent', 'They require reprogramming.']
+ ], a:2,
+ k:'Stem cells: totipotent (zygote, placenta + embryo), pluripotent (ICM, iPSCs; three germ layers), multipotent (hematopoietic, mesenchymal).'
+},
+{
+ id:'gp146', s:'General principles', d:'Microbiology',
+ q:'A travel medicine clinic reviews vector-borne diseases with a group of students before a trip. Examples include a fever with rash on the palms that began at the wrists after a tick bite in North Carolina, a migrating rash after a tick bite in Connecticut, sleeping sickness in East Africa, and a febrile illness with severe joint pain in the Caribbean.',
+ ask:'Which pairing of vector and disease is correct?',
+ c:[
+  ['Dermacentor tick → Rocky Mountain spotted fever; Ixodes tick → Lyme disease; tsetse fly → African trypanosomiasis; Aedes mosquito → chikungunya', 'Correct. Vectors: Ixodes (Lyme, babesiosis, anaplasmosis), Dermacentor (RMSF, tularemia), Amblyomma (ehrlichiosis), Aedes (dengue, Zika, chikungunya, yellow fever), Anopheles (malaria), Culex (West Nile), sandfly (leishmaniasis), tsetse fly (African sleeping sickness), reduviid bug (Chagas), body louse (epidemic typhus, trench fever), flea (plague, endemic typhus).'],
+  ['Sandfly → Lyme disease', 'Sandflies carry leishmaniasis.'],
+  ['Tsetse fly → Chagas disease', 'Chagas is from reduviid bugs.'],
+  ['Anopheles → chikungunya', 'Anopheles carries malaria.'],
+  ['Ixodes → RMSF; Dermacentor → Lyme', 'Reversed.'],
+  ['Culex → yellow fever', 'Aedes carries yellow fever.']
+ ], a:0,
+ k:'Vectors: Ixodes (Lyme, babesia, anaplasma), Dermacentor (RMSF), Aedes (dengue, Zika, chikungunya, YF), Anopheles (malaria), tsetse (sleeping sickness), sandfly (leishmania).'
+},
+{
+ id:'gp147', s:'General principles', d:'Pharmacology',
+ q:'A 26-year-old man is found unresponsive in a public restroom. Respiratory rate is 4/min, pupils are pinpoint, and SpO2 is 78%. A syringe is nearby. After bag-mask ventilation and IV naloxone, he wakes up. Ninety minutes later he becomes drowsy again with slow breathing.',
+ ask:'Why did his symptoms return?',
+ c:[
+  ['He developed tolerance to naloxone', 'Not the mechanism.'],
+  ['Naloxone has a longer half-life than most opioids', 'It is shorter.'],
+  ['Naloxone has a shorter duration of action (30–90 min) than many opioids, so repeated doses or an infusion may be needed', 'Correct. Naloxone is a competitive μ-opioid antagonist with rapid onset and short duration. Long-acting opioids (methadone, extended-release forms) and potent synthetics (fentanyl analogs) can outlast it, so patients need observation and repeated dosing or infusion. In opioid-dependent patients, it can precipitate withdrawal. Naltrexone is a long-acting oral antagonist used for maintenance, not overdose.'],
+  ['Flumazenil would have prevented this', 'Flumazenil reverses benzodiazepines.'],
+  ['Naloxone is a partial agonist that causes respiratory depression', 'It is a pure antagonist.'],
+  ['Opioid overdose causes dilated pupils', 'It causes miosis.']
+ ], a:2,
+ k:'Opioid overdose: miosis, respiratory depression; naloxone (short-acting μ antagonist) may wear off before long-acting opioids → re-dose/infusion; observe.'
+},
+{
+ id:'gp148', s:'General principles', d:'Microbiology',
+ q:'A 66-year-old woman in the ICU with a central venous catheter for 10 days develops fever of 38.9°C without another source. Blood cultures drawn from the catheter and a peripheral vein both grow gram-positive cocci in clusters that are coagulase-negative, with the catheter culture turning positive 3 hours earlier.',
+ ask:'Which statement about this infection is most accurate?',
+ c:[
+  ['Coagulase-negative staph growth should be dismissed as contamination', 'It can cause true line infections, especially with matching cultures.'],
+  ['Keep the catheter and give cefazolin', 'Many are methicillin-resistant, and removal is usually needed.'],
+  ['Femoral lines have the lowest infection risk', 'Femoral lines carry higher risk.'],
+  ['Antibiotic-coated catheters remove the need for bundles', 'Bundles remain essential.'],
+  ['Staphylococcus epidermidis forms biofilms on catheters; remove the catheter and give vancomycin', 'Correct. Central line–associated bloodstream infection: coagulase-negative staphylococci (biofilm-forming S. epidermidis) are most common, also S. aureus, gram-negative rods and Candida. Earlier positivity of the line culture (≥2 hours) suggests the catheter source. Treatment: remove the catheter in most cases and give vancomycin (frequent methicillin resistance). Prevention bundles: hand hygiene, maximal barriers, chlorhexidine, avoid femoral site, daily review and prompt removal.'],
+  ['The organism is likely Streptococcus pyogenes', 'Clusters and catalase-positive suggest staphylococci.']
+ ], a:4,
+ k:'CLABSI: S. epidermidis biofilm (also S. aureus, GNR, Candida); differential time to positivity; remove line, vancomycin; prevention bundles.'
+},
+{
+ id:'gp149', s:'General principles', d:'Pharmacology',
+ q:'A 70-year-old man with COPD takes theophylline. He was started on ciprofloxacin for pneumonia 3 days ago. He now has nausea, vomiting, tremor, a heart rate of 140/min with multifocal atrial tachycardia and a generalized seizure. His theophylline level is markedly elevated.',
+ ask:'Which mechanism explains the toxicity, and how is theophylline thought to work?',
+ c:[
+  ['Theophylline stimulates adenosine receptors', 'It blocks them.'],
+  ['Ciprofloxacin induces CYP1A2, lowering theophylline', 'It inhibits CYP1A2.'],
+  ['Theophylline toxicity is treated with adenosine', 'Not a treatment.'],
+  ['Smoking raises theophylline levels', 'Smoking induces CYP1A2 and lowers levels.'],
+  ['Theophylline is a β2 agonist', 'It is a PDE inhibitor and adenosine antagonist.'],
+  ['Ciprofloxacin inhibits CYP1A2, raising theophylline levels; theophylline inhibits phosphodiesterase and blocks adenosine receptors', 'Correct. Theophylline (methylxanthine) causes bronchodilation by inhibiting PDE (↑ cAMP) and antagonizing adenosine. It has a narrow therapeutic window: toxicity causes vomiting, tachyarrhythmias and seizures (adenosine blockade lowers seizure threshold). It is metabolized by CYP1A2, which is inhibited by ciprofloxacin, erythromycin and cimetidine and induced by smoking. Severe toxicity may need hemodialysis or charcoal hemoperfusion.']
+ ], a:5,
+ k:'Theophylline: PDE inhibitor + adenosine antagonist; narrow window (arrhythmias, seizures); CYP1A2 (↑ by cipro/erythromycin/cimetidine, ↓ by smoking); dialysis.'
+},
+{
+ id:'hm108', s:'Heme & onc', d:'Pharmacology',
+ q:'A 66-year-old man with multiple myeloma (bone lesions, anemia, high calcium, renal impairment) starts a regimen that includes a subcutaneous drug that reversibly inhibits the 26S proteasome. After 2 months, he develops burning pain and numbness in his feet. He is also started on acyclovir prophylaxis.',
+ ask:'Why is acyclovir prophylaxis given with this drug?',
+ c:[
+  ['Bortezomib is metabolized to an antiviral', 'Not true.'],
+  ['Bortezomib raises the risk of varicella-zoster reactivation', 'Correct. Bortezomib (and carfilzomib) inhibit the proteasome, causing accumulation of misfolded proteins and apoptosis in plasma cells. Side effects: peripheral neuropathy (less with subcutaneous dosing), thrombocytopenia and herpes zoster reactivation (prevent with acyclovir). Carfilzomib has more cardiotoxicity. Other myeloma drugs: lenalidomide (thromboembolism), daratumumab (anti-CD38), dexamethasone.'],
+  ['Bortezomib causes CMV pneumonitis in most patients', 'VZV reactivation is the main concern.'],
+  ['Acyclovir prevents neuropathy', 'Acyclovir does not prevent neuropathy.'],
+  ['Bortezomib causes hemorrhagic cystitis', 'That is cyclophosphamide.'],
+  ['Bortezomib suppresses only B cells', 'Not the reason.']
+ ], a:1,
+ k:'Bortezomib: proteasome inhibitor for myeloma; peripheral neuropathy, thrombocytopenia, zoster reactivation (acyclovir prophylaxis).'
+},
+{
+ id:'hm109', s:'Heme & onc', d:'Pharmacology',
+ q:'A 30-year-old woman with lupus nephritis receives high-dose IV cyclophosphamide. Three days later, she has painful urination and gross hematuria with clots. Urine culture is negative. Cystoscopy shows diffuse bladder mucosal hemorrhage.',
+ ask:'Which metabolite caused this, and what could have prevented it?',
+ c:[
+  ['Bilirubin; phototherapy', 'Not related.'],
+  ['Acrolein; mesna and aggressive hydration', 'Correct. Cyclophosphamide and ifosfamide are nitrogen mustard alkylating agents activated by liver CYP450. Their metabolite acrolein damages bladder urothelium, causing hemorrhagic cystitis. Mesna (a thiol that binds acrolein in urine) and hydration prevent it. Other effects: myelosuppression, SIADH, infertility, bladder cancer; ifosfamide also causes Fanconi syndrome and neurotoxicity.'],
+  ['Uric acid; rasburicase', 'Not the cause.'],
+  ['Formaldehyde; leucovorin', 'Leucovorin rescues methotrexate toxicity.'],
+  ['Platinum; amifostine', 'Amifostine protects against cisplatin kidney injury.'],
+  ['Reactive oxygen species; dexrazoxane', 'Dexrazoxane prevents anthracycline cardiotoxicity.']
+ ], a:1,
+ k:'Cyclophosphamide/ifosfamide: alkylating; acrolein → hemorrhagic cystitis (mesna + hydration); SIADH, infertility, bladder cancer.'
+},
+{
+ id:'hm110', s:'Heme & onc', d:'Immunology',
+ q:'Two patients have hemolytic anemia with spherocytes and positive direct antiglobulin (Coombs) tests. Patient 1, a 65-year-old with CLL, has anti-IgG positivity and hemolysis worse with infection. Patient 2, a 22-year-old recovering from Mycoplasma pneumonia, has anti-C3 positivity, painful blue fingertips in the cold and red cell clumping on a smear made at room temperature.',
+ ask:'Which statement about these anemias is most accurate?',
+ c:[
+  ['Patient 2 should be treated mainly with steroids', 'Steroids are less effective in cold agglutinin disease.'],
+  ['Patient 1 has warm IgG autoimmune hemolysis cleared by splenic macrophages (steroids first-line); patient 2 has cold IgM agglutinins fixing complement (avoid cold)', 'Correct. Warm AIHA: IgG binds RBCs at 37°C; splenic macrophages remove membrane, forming spherocytes; causes include SLE, CLL, drugs (α-methyldopa, penicillin). Treatment: steroids, rituximab, splenectomy. Cold agglutinin disease: IgM binds at low temperature and fixes complement (DAT C3+), causing agglutination, acrocyanosis and mostly extravascular hemolysis in the liver; causes include Mycoplasma, EBV and lymphoproliferative disorders. Steroids work poorly; keep warm, rituximab.'],
+  ['Both are IgE-mediated', 'They are IgG or IgM.'],
+  ['Warm AIHA is mediated by IgM', 'It is IgG.'],
+  ['Cold agglutinins are associated with CLL only', 'Infections such as Mycoplasma and EBV are common causes.'],
+  ['The DAT is negative in autoimmune hemolysis', 'It is positive.']
+ ], a:1,
+ k:'Warm AIHA: IgG, spherocytes, SLE/CLL/drugs, steroids; cold agglutinin: IgM + complement (DAT C3+), Mycoplasma/EBV, acrocyanosis, avoid cold.'
+},
+{
+ id:'hm111', s:'Heme & onc', d:'Pharmacology',
+ q:'A 35-year-old man with testicular cancer receives cisplatin. A week after the first cycle, creatinine rises from 0.9 to 1.8 mg/dL, and magnesium is 1.1 mg/dL. He also notices ringing in his ears and difficulty hearing high-pitched sounds.',
+ ask:'Which measure most effectively reduces the kidney injury?',
+ c:[
+  ['NSAIDs for pain', 'NSAIDs worsen kidney injury.'],
+  ['Mesna', 'Mesna prevents hemorrhagic cystitis.'],
+  ['Leucovorin', 'Leucovorin rescues methotrexate toxicity.'],
+  ['Aggressive IV saline hydration (chloride diuresis), with amifostine as an option', 'Correct. Cisplatin (platinum, cross-links DNA) is toxic to the proximal tubule, causing AKI and magnesium/potassium wasting, plus ototoxicity, peripheral neuropathy and severe nausea. Saline hydration reduces nephrotoxicity (high chloride keeps cisplatin less reactive); amifostine (free radical scavenger) is a protective agent. Carboplatin causes less nephrotoxicity but more myelosuppression.'],
+  ['Loop diuretics with fluid restriction', 'Fluid restriction worsens injury.'],
+  ['Dexrazoxane', 'This prevents anthracycline cardiotoxicity.']
+ ], a:3,
+ k:'Cisplatin: DNA cross-linking; nephrotoxicity (Mg/K wasting; saline, amifostine), ototoxicity, neuropathy, emesis; carboplatin = more myelosuppression.'
+},
+{
+ id:'hm112', s:'Heme & onc', d:'Microbiology',
+ q:'A 30-year-old man who recently returned from 6 months working in rural Sudan has had fever for 2 months, weight loss, abdominal fullness and darkening of his skin. Exam shows massive splenomegaly and hepatomegaly. Labs show pancytopenia and high polyclonal IgG. Bone marrow aspirate shows macrophages filled with small oval organisms containing a nucleus and a rod-shaped kinetoplast.',
+ ask:'What is the most likely diagnosis and vector?',
+ c:[
+  ['Schistosomiasis, from snails', 'Not consistent.'],
+  ['Histoplasmosis, from bat guano', 'Histoplasma yeasts lack a kinetoplast.'],
+  ['Malaria, transmitted by Anopheles', 'Malaria parasites are in RBCs, not macrophages.'],
+  ['Chagas disease, from reduviid bugs', 'Chagas affects heart and GI tract.'],
+  ['African trypanosomiasis, from tsetse flies', 'Trypomastigotes are extracellular in blood.'],
+  ['Visceral leishmaniasis (kala-azar), transmitted by sandflies', 'Correct. Leishmania donovani infects macrophages (amastigotes with kinetoplast) and causes fever, massive splenomegaly, pancytopenia, hypergammaglobulinemia and skin darkening ("kala-azar" = black fever). Sandflies are the vector. Treatment: liposomal amphotericin B or miltefosine (sodium stibogluconate in some regions). Cutaneous leishmaniasis causes ulcers.']
+ ], a:5,
+ k:'Visceral leishmaniasis (L. donovani, sandfly): macrophages with amastigotes (kinetoplast), massive splenomegaly, pancytopenia, ↑ IgG, skin darkening; liposomal amphotericin B.'
+},
+{
+ id:'hm113', s:'Heme & onc', d:'Pharmacology',
+ q:'A 48-year-old woman with breast cancer received doxorubicin as part of her adjuvant regimen. A year later, she has dyspnea on exertion and leg swelling. Echocardiogram shows a dilated left ventricle with ejection fraction 32%. She had a normal echo before chemotherapy.',
+ ask:'Which mechanism explains this toxicity, and which drug can reduce it?',
+ c:[
+  ['Platinum cross-linking; amifostine', 'That is cisplatin.'],
+  ['Thiopurine accumulation; allopurinol', 'Not related.'],
+  ['Folate antagonism; mesna', 'Not related.'],
+  ['Inhibition of microtubules; leucovorin', 'Microtubule drugs are vincas/taxanes.'],
+  ['HER2 blockade; trastuzumab discontinuation', 'That is trastuzumab toxicity, usually reversible.'],
+  ['Iron-dependent free radical formation and topoisomerase IIβ inhibition in myocytes; dexrazoxane, an iron chelator', 'Correct. Anthracyclines (doxorubicin, daunorubicin) intercalate DNA, inhibit topoisomerase II and generate free radicals. Cumulative dose-dependent dilated cardiomyopathy is the key toxicity; dexrazoxane reduces it. Monitoring includes baseline and follow-up echo. Trastuzumab causes reversible cardiotoxicity (not dose-dependent). Other doxorubicin effects: myelosuppression, alopecia, red urine.']
+ ], a:5,
+ k:'Anthracyclines: DNA intercalation, topo II, free radicals → dose-dependent dilated cardiomyopathy; dexrazoxane; trastuzumab toxicity is reversible.'
+},
+{
+ id:'hm114', s:'Heme & onc', d:'Biochemistry',
+ q:'A 25-year-old man with hemolytic anemia has a deficiency of a glycolytic enzyme in his red cells. Unexpectedly, he tolerates his anemia well during exercise. Testing shows increased red cell 2,3-bisphosphoglycerate. A second patient with a different enzyme defect earlier in glycolysis has low 2,3-BPG and feels worse at the same hemoglobin.',
+ ask:'Which enzyme deficiency best explains the first patient\'s high 2,3-BPG?',
+ c:[
+  ['Aldolase B deficiency', 'This affects fructose metabolism in the liver.'],
+  ['Pyruvate kinase deficiency, because upstream intermediates build up and shunt into the Rapoport-Luebering pathway', 'Correct. Red cells rely on glycolysis for ATP. Pyruvate kinase deficiency (autosomal recessive) lowers ATP, damaging membranes (extravascular hemolysis, echinocytes). Upstream metabolites, including 1,3-BPG, accumulate and are diverted by bisphosphoglycerate mutase to 2,3-BPG, which shifts the oxygen curve right and improves O2 delivery. Hexokinase deficiency lowers 2,3-BPG and worsens tissue oxygenation.'],
+  ['Spectrin deficiency', 'Not an enzyme.'],
+  ['Hexokinase deficiency', 'This lowers 2,3-BPG.'],
+  ['G6PD deficiency', 'This affects the pentose phosphate pathway and causes oxidative hemolysis.'],
+  ['Lactate dehydrogenase deficiency', 'Not associated with high 2,3-BPG.']
+ ], a:1,
+ k:'PK deficiency: ↓ ATP → hemolysis; upstream buildup → ↑ 2,3-BPG (right shift, better O2 delivery); hexokinase deficiency ↓ 2,3-BPG.'
+},
+{
+ id:'hm115', s:'Heme & onc', d:'Pharmacology',
+ q:'An 8-year-old boy with Burkitt lymphoma and a high tumor burden is starting chemotherapy. His uric acid is 11 mg/dL and creatinine 0.9 mg/dL. The oncologist wants to prevent kidney injury from the expected surge of uric acid.',
+ ask:'Which drug lowers uric acid most rapidly, and how?',
+ c:[
+  ['Rasburicase, a recombinant urate oxidase that converts uric acid to soluble allantoin', 'Correct. Tumor lysis syndrome (hyperuricemia, hyperkalemia, hyperphosphatemia, hypocalcemia, AKI) occurs with rapidly growing tumors (Burkitt, ALL) after treatment. Prevention: aggressive IV fluids plus allopurinol (blocks new urate production) or rasburicase (destroys existing urate; best for high risk or high urate). Rasburicase is contraindicated in G6PD deficiency (H2O2 causes hemolysis and methemoglobinemia).'],
+  ['Allopurinol, which converts existing uric acid to allantoin', 'Allopurinol only blocks new production.'],
+  ['Sodium bicarbonate, which degrades uric acid', 'Urine alkalinization is no longer routine.'],
+  ['Probenecid, which increases uric acid excretion', 'Uricosurics raise stone risk.'],
+  ['Colchicine, which blocks neutrophil migration', 'This does not lower uric acid.'],
+  ['Febuxostat, which degrades uric acid', 'Febuxostat inhibits xanthine oxidase.']
+ ], a:0,
+ k:'Tumor lysis prevention: fluids + allopurinol or rasburicase (uricase → allantoin; avoid in G6PD deficiency).'
+},
+{
+ id:'hm116', s:'Heme & onc', d:'Pharmacology',
+ q:'A 32-year-old man treated for Hodgkin lymphoma with a regimen including bleomycin has a dry cough and worsening dyspnea. Exam shows bibasilar fine crackles. CT shows reticular opacities at the lung bases, and DLCO is markedly reduced. He has also developed dark streaks on his skin.',
+ ask:'Why is the lung especially vulnerable to this drug?',
+ c:[
+  ['High oxygen protects the lung from bleomycin', 'High oxygen worsens injury.'],
+  ['Lung and skin have low levels of the hydrolase that inactivates bleomycin, allowing free radical DNA damage and fibrosis', 'Correct. Bleomycin binds iron and makes free radicals that break DNA (G2 phase). It is inactivated by bleomycin hydrolase, which is scarce in lung and skin, so toxicity concentrates there: pulmonary fibrosis (worse with high oxygen exposure, age and renal impairment) and skin hyperpigmentation (flagellate streaks). It causes little myelosuppression. Other drugs causing pulmonary fibrosis: busulfan, methotrexate, amiodarone, nitrofurantoin.'],
+  ['The toxicity is an IgE-mediated allergy', 'It is direct toxicity.'],
+  ['Bleomycin inhibits topoisomerase I in the lung', 'It acts via free radicals.'],
+  ['Bleomycin causes marked myelosuppression', 'It is relatively marrow sparing.'],
+  ['The lung concentrates the drug through active transport', 'Low inactivating enzyme is the reason.']
+ ], a:1,
+ k:'Bleomycin: free radical DNA breaks; low bleomycin hydrolase in lung/skin → pulmonary fibrosis (worse with high O2), hyperpigmentation; minimal myelosuppression.'
+},
+{
+ id:'im67', s:'Immunology', d:'Immunology',
+ q:'A 6-year-old boy has had enlarged lymph nodes and spleen since age 2 without infection or cancer. He has had autoimmune hemolytic anemia and thrombocytopenia. Flow cytometry shows increased CD3+ T cells that lack both CD4 and CD8 (double-negative T cells). In vitro, his lymphocytes fail to undergo apoptosis when Fas is stimulated.',
+ ask:'Which process is defective?',
+ c:[
+  ['B-cell maturation via BTK', 'That is X-linked agammaglobulinemia.'],
+  ['Activation-induced cell death of lymphocytes through the Fas–Fas ligand extrinsic apoptosis pathway', 'Correct. Autoimmune lymphoproliferative syndrome (most often FAS mutations) prevents elimination of activated or self-reactive lymphocytes. Features: chronic lymphadenopathy, splenomegaly, autoimmune cytopenias, high double-negative T cells, and higher lymphoma risk. Fas (CD95) binding to FasL activates caspase-8 (extrinsic pathway), which matters for peripheral tolerance.'],
+  ['The intrinsic mitochondrial apoptosis pathway via BCL-2', 'Fas uses the extrinsic pathway.'],
+  ['Complement-mediated lysis', 'Not related.'],
+  ['Regulatory T cell development via FOXP3', 'That is IPEX.'],
+  ['Thymic expression of self-antigens via AIRE', 'That is APS-1.']
+ ], a:1,
+ k:'ALPS: FAS defect → no activation-induced cell death; lymphadenopathy, splenomegaly, autoimmune cytopenias, double-negative T cells.'
+},
+{
+ id:'im68', s:'Immunology', d:'Immunology',
+ q:'A hematology lab runs flow cytometry on peripheral blood from three patients. Patient 1 has an increase in cells positive for CD19, CD20 and CD5 with weak CD23 negativity and cyclin D1 overexpression. Patient 2 has blasts positive for CD34, CD13, CD33 and myeloperoxidase. Patient 3 has a low count of CD3+CD4+ cells.',
+ ask:'Which marker assignment is correct?',
+ c:[
+  ['CD56 marks plasma cells only', 'CD56 marks NK cells (and some myeloma).'],
+  ['CD34 marks mature neutrophils', 'CD34 marks progenitors.'],
+  ['CD20 marks T helper cells', 'CD20 marks B cells.'],
+  ['CD3 marks B cells', 'CD3 marks T cells.'],
+  ['CD19/CD20 mark B cells; CD13/CD33 with MPO mark myeloid cells; CD3 marks T cells, CD4 helper T cells; CD34 marks stem/progenitor cells', 'Correct. Key markers: B cells (CD19, CD20, CD21 EBV receptor, CD40), T cells (CD3, with CD4 or CD8), NK (CD16, CD56), myeloid (CD13, CD33, CD14 monocytes, CD15), stem cells (CD34), platelets (CD41/61 = GPIIb/IIIa), Reed-Sternberg (CD15, CD30). Patient 1 fits mantle cell lymphoma (CD5+, CD23−, cyclin D1, t(11;14)); patient 2 AML; patient 3 suggests HIV.'],
+  ['CD15 marks NK cells', 'CD15 marks granulocytes and Reed-Sternberg cells.']
+ ], a:4,
+ k:'CD markers: B (19, 20, 21), T (3, 4, 8), NK (16, 56), myeloid (13, 33, 14, 15), stem (34), RS cells (15, 30); mantle cell CD5+ CD23− cyclin D1.'
+},
+{
+ id:'im69', s:'Immunology', d:'Genetics',
+ q:'A newborn has a heart murmur and cyanosis. Echocardiography shows truncus arteriosus. On day 2 she has seizures with calcium of 6.4 mg/dL and low PTH. Chest x-ray shows no thymic shadow. She has a cleft palate, low-set ears and a short philtrum. Flow cytometry shows low T cells with normal B cells.',
+ ask:'Which embryologic structures failed to develop normally?',
+ c:[
+  ['The second pharyngeal pouch', 'This forms the palatine tonsil.'],
+  ['The ureteric bud', 'Not related.'],
+  ['The third and fourth pharyngeal pouches, from a 22q11.2 microdeletion', 'Correct. 22q11.2 deletion (DiGeorge) causes failed development of the 3rd pouch (thymus and inferior parathyroids) and 4th pouch (superior parathyroids), plus neural crest-related conotruncal heart defects (truncus arteriosus, tetralogy of Fallot, interrupted aortic arch). Mnemonic CATCH-22: Cardiac, Abnormal facies, Thymic aplasia (T-cell deficiency, viral and fungal infections), Cleft palate, Hypocalcemia. Blood products should be irradiated.'],
+  ['The bone marrow stem cells', 'B cells are normal.'],
+  ['The thyroid diverticulum', 'Thyroid comes from the floor of the pharynx.'],
+  ['The first and second pharyngeal arches', 'These form jaw, ear ossicles and facial muscles.']
+ ], a:2,
+ k:'22q11 deletion: 3rd/4th pouch failure (thymus, parathyroids) + conotruncal defects; CATCH-22; T-cell deficiency, hypocalcemia; irradiate blood products.'
+},
+{
+ id:'im70', s:'Immunology', d:'Immunology',
+ q:'A 32-year-old man had a mononucleosis-like illness with fever and rash 8 years ago. He then felt well. Now he has oral thrush and weight loss. HIV test is positive. A graph of his course shows changes in CD4 count and viral load over time.',
+ ex:[{t:'line',title:'Natural course of untreated HIV infection (schematic)',x:{label:'Years after infection',min:0,max:10,step:2},y:{label:'Relative level',min:0,max:10},series:[{name:'CD4 count',pts:[[0,9],[0.2,5],[0.6,7.5],[2,6.5],[4,5.2],[6,4],[8,2.5],[9,1.5],[10,0.8]]},{name:'Viral load',dash:true,pts:[[0,0],[0.15,9],[0.6,3],[2,3.2],[4,3.6],[6,4.5],[8,6.5],[10,8.5]]}]}],
+ ask:'What best explains the fall in viral load after the initial illness?',
+ c:[
+  ['CD4 cells increase permanently after acute infection', 'They decline over time.'],
+  ['The virus is completely cleared from the body', 'HIV persists in latent reservoirs.'],
+  ['The virus stops replicating during latency', 'Replication continues in lymphoid tissue.'],
+  ['CD8+ cytotoxic T-cell responses and antibodies control viremia, setting a viral load "set point" during clinical latency', 'Correct. Acute HIV causes high viremia and a temporary CD4 drop. Cytotoxic T cells (and later antibodies) partially control replication, establishing a set point that predicts progression. During latency, the virus keeps replicating in lymph nodes, gradually destroying CD4 cells (direct killing, pyroptosis, immune activation). AIDS (CD4 <200) brings opportunistic infections. ART suppresses viral load and restores CD4 counts.'],
+  ['NK cells are the main cause of CD4 loss', 'CD4 loss is from viral effects and immune activation.'],
+  ['Neutralizing antibodies eradicate the virus', 'Antibodies do not eradicate it.']
+ ], a:3,
+ k:'HIV: acute high viremia → CD8 response sets viral set point → clinical latency with ongoing replication → CD4 decline → AIDS <200.'
+},
+{
+ id:'im71', s:'Immunology', d:'Immunology',
+ q:'A 34-year-old operating room nurse has developed itchy hands and, more recently, hives, wheezing and lip swelling within minutes of putting on gloves. She has had episodes of oral itching after eating bananas, avocados and kiwi. Specific IgE testing is positive.',
+ ask:'Which statement best explains her reaction?',
+ c:[
+  ['Type I hypersensitivity to natural rubber latex proteins, with cross-reactivity to some fruits (latex-fruit syndrome)', 'Correct. Latex allergy is IgE-mediated (urticaria, asthma, anaphylaxis) and is common in health workers and patients with spina bifida or many surgeries. Cross-reacting fruit proteins (banana, avocado, kiwi, chestnut) cause latex-fruit syndrome. Irritant contact dermatitis and type IV allergic contact dermatitis to glove chemicals (accelerators) cause delayed eczema instead. Management: latex-free environment, epinephrine auto-injector.'],
+  ['Irritant contact dermatitis', 'Not immediate or systemic.'],
+  ['Immune complex reaction', 'That is type III.'],
+  ['Non-IgE mast cell degranulation from opioids', 'Not related.'],
+  ['Complement deficiency', 'Not related.'],
+  ['Type IV hypersensitivity to latex', 'Type IV is delayed eczema, not immediate hives and wheezing.']
+ ], a:0,
+ k:'Latex allergy: type I (IgE), health workers/spina bifida, latex-fruit syndrome (banana, avocado, kiwi); type IV causes delayed glove dermatitis.'
+},
+{
+ id:'mu80', s:'Multisystem', d:'Microbiology',
+ q:'A 45-year-old man with poorly controlled type 1 diabetes is admitted in DKA. He has facial pain, headache and a black necrotic lesion on his nasal palate. Exam shows proptosis of the left eye. Biopsy shows broad, ribbon-like nonseptate hyphae branching at right angles that invade blood vessels.',
+ ask:'Which statement about this infection is most accurate?',
+ c:[
+  ['Aspergillus with acute-angle septate hyphae; voriconazole', 'These hyphae are nonseptate and wide-angled.'],
+  ['Voriconazole is the treatment of choice', 'Voriconazole does not treat Mucorales.'],
+  ['Antifungals alone without surgery are adequate', 'Debridement is essential.'],
+  ['Pseudomonas; ciprofloxacin', 'Not a fungus.'],
+  ['Candida pseudohyphae; fluconazole', 'Not consistent.'],
+  ['Mucormycosis thrives in acidosis and high iron availability; treatment is urgent surgical debridement plus liposomal amphotericin B', 'Correct. Mucor and Rhizopus (Mucorales) cause rhino-orbital-cerebral infection in patients with DKA, neutropenia, iron overload (deferoxamine) or steroids. Acidosis releases iron from transferrin, which the fungi use. The hyphae invade vessels, causing necrosis. Treatment: correct DKA, debride, amphotericin B (isavuconazole or posaconazole as alternatives). Voriconazole does not cover Mucor. Diabetes also predisposes to malignant otitis externa (Pseudomonas) and emphysematous infections.']
+ ], a:5,
+ k:'Mucormycosis: DKA/iron overload/neutropenia; nonseptate right-angle hyphae, angioinvasive rhino-orbital-cerebral; debridement + amphotericin B.'
+},
+{
+ id:'mu81', s:'Multisystem', d:'Biochemistry',
+ q:'A 28-year-old woman receives benzocaine spray before an upper endoscopy. Twenty minutes later she is short of breath with gray-blue lips. SpO2 is 85% and does not improve on 100% oxygen. Arterial PaO2 is 410 mm Hg. Her blood looks chocolate-brown. Co-oximetry shows a methemoglobin level of 32%.',
+ ask:'Which treatment is most appropriate, and how does it work?',
+ c:[
+  ['Sodium nitrite', 'This induces methemoglobin.'],
+  ['Hyperbaric oxygen to displace carbon monoxide', 'That treats CO poisoning.'],
+  ['Hydroxocobalamin', 'This treats cyanide.'],
+  ['Methylene blue, which acts as an electron carrier for NADPH-methemoglobin reductase to reduce Fe3+ back to Fe2+', 'Correct. Oxidizing agents (benzocaine and other topical anesthetics, dapsone, nitrites, primaquine) convert heme iron to ferric (Fe3+), which cannot bind O2 and shifts the curve left. Pulse oximetry reads ~85%, PaO2 is normal ("saturation gap"). Methylene blue uses NADPH (from the pentose phosphate pathway) to reduce methemoglobin; it is avoided in G6PD deficiency (use vitamin C or exchange transfusion). Methemoglobin is intentionally induced (nitrites) to treat cyanide poisoning.'],
+  ['N-acetylcysteine', 'Not related.'],
+  ['Naloxone', 'Not related.']
+ ], a:3,
+ k:'Methemoglobinemia (benzocaine, dapsone, nitrites): Fe3+, SpO2 ~85% with normal PaO2, chocolate blood; methylene blue (NADPH; not in G6PD deficiency).'
+},
+{
+ id:'mu82', s:'Multisystem', d:'Genetics',
+ q:'A 32-year-old man has had burning pain in his hands and feet since childhood, worse with fever and exercise. He sweats very little. Exam shows small dark red papules in the bathing-trunk area. He has proteinuria, left ventricular hypertrophy and a history of a TIA. Corneal exam shows whorl-like opacities. His maternal grandfather had kidney failure.',
+ ask:'Which enzyme is deficient, and what accumulates?',
+ c:[
+  ['Sphingomyelinase; sphingomyelin', 'That is Niemann-Pick.'],
+  ['Glucocerebrosidase; glucocerebroside', 'That is Gaucher disease.'],
+  ['Hexosaminidase A; GM2 ganglioside', 'That is Tay-Sachs.'],
+  ['Arylsulfatase A; sulfatides', 'That is metachromatic leukodystrophy.'],
+  ['Iduronate sulfatase; heparan and dermatan sulfate', 'That is Hunter syndrome.'],
+  ['α-Galactosidase A; globotriaosylceramide (Gb3)', 'Correct. Fabry disease is an X-linked lysosomal storage disorder. Gb3 accumulates in endothelium, kidneys, heart, nerves and skin: painful acroparesthesias, hypohidrosis, angiokeratomas, corneal verticillata, proteinuria progressing to kidney failure, LVH and arrhythmias, and early stroke. Female carriers may be affected. Treatment: enzyme replacement (agalsidase) or chaperone therapy (migalastat).']
+ ], a:5,
+ k:'Fabry: X-linked α-galactosidase A deficiency, Gb3; acroparesthesias, hypohidrosis, angiokeratomas, corneal whorls, CKD, LVH, stroke; agalsidase.'
+},
+{
+ id:'mu83', s:'Multisystem', d:'Pathology',
+ q:'A 56-year-old man has had fevers above 38.3°C on several occasions over 5 weeks. Initial evaluation (history, exam, CBC, metabolic panel, urinalysis, blood and urine cultures, chest x-ray, HIV test) did not reveal a cause. He has lost 4 kg and has night sweats.',
+ ask:'Which statement about this situation is most accurate?',
+ c:[
+  ['Empiric broad-spectrum antibiotics should be started in all patients', 'Empiric therapy in stable patients can hide the diagnosis.'],
+  ['FUO requires fever for only 3 days', 'It requires ≥3 weeks.'],
+  ['Empiric steroids are first-line', 'Steroids can mask infection or lymphoma.'],
+  ['This is fever of unknown origin; infections, malignancies and noninfectious inflammatory diseases are the main categories, and CT of the chest/abdomen/pelvis is a common next step', 'Correct. Classic FUO: temperature >38.3°C on several occasions for ≥3 weeks without diagnosis after initial evaluation. Main categories: infections (endocarditis, abscesses, TB, osteomyelitis), malignancy (lymphoma, renal cell carcinoma, leukemia), and noninfectious inflammatory diseases (adult-onset Still disease, giant cell arteritis in elders, vasculitis), plus drug fever and factitious fever. Next steps: CT, PET-CT, targeted biopsies; avoid empiric antibiotics or steroids in stable patients.'],
+  ['Most FUO cases are factitious', 'Factitious fever is uncommon.'],
+  ['Malignancy is not a cause of FUO', 'Lymphoma is a classic cause.']
+ ], a:3,
+ k:'FUO: >38.3°C, ≥3 weeks, no diagnosis after workup; infections, malignancy (lymphoma), inflammatory (Still, GCA); CT/PET, biopsy; avoid empiric therapy.'
+},
+{
+ id:'mu84', s:'Multisystem', d:'Pharmacology',
+ q:'A 2-year-old boy is brought in 2 hours after swallowing many of his mother\'s prenatal iron tablets. He has vomited several times, including some blood, and has abdominal pain and diarrhea. Abdominal x-ray shows radiopaque pills in the stomach. He is pale and tachycardic.',
+ ask:'Which statement about this poisoning is most accurate?',
+ c:[
+  ['Activated charcoal effectively binds iron', 'Charcoal does not bind iron.'],
+  ['Iron is directly corrosive to the GI tract and, once absorbed, disrupts mitochondrial function causing metabolic acidosis and shock; IV deferoxamine chelates it', 'Correct. Iron toxicity progresses through stages: GI (vomiting, hematemesis, diarrhea), a latent phase, then shock with metabolic acidosis (free iron damages mitochondria), hepatotoxicity, and later gastric outlet scarring. Activated charcoal does not bind iron; whole-bowel irrigation removes pills. Deferoxamine binds free iron (urine turns "vin rosé"). Prolonged deferoxamine is linked to ARDS and Yersinia infections.'],
+  ['Iron causes metabolic alkalosis', 'It causes metabolic acidosis.'],
+  ['Iron toxicity is mainly neurotoxic', 'It is mainly GI, metabolic and hepatic.'],
+  ['Penicillamine is the chelator of choice', 'Deferoxamine is used for iron.'],
+  ['A latent phase means he is cured', 'Shock and liver failure can follow.']
+ ], a:1,
+ k:'Iron overdose: GI corrosion → latent → shock, acidosis, liver failure → GI scarring; charcoal ineffective; whole-bowel irrigation; IV deferoxamine.'
+},
+{
+ id:'mu85', s:'Multisystem', d:'Pharmacology',
+ q:'A 2-year-old boy living in a house built in 1940 that is being renovated is irritable, constipated and has lost words he previously used. Blood lead level is 58 µg/dL. Hemoglobin is 9.6 g/dL with basophilic stippling. X-rays of the knees show dense metaphyseal lines.',
+ ask:'Which treatment is most appropriate?',
+ c:[
+  ['Iron supplements alone', 'These do not remove lead.'],
+  ['Remove the lead source and give oral succimer (DMSA)', 'Correct. Lead poisoning inhibits ALA dehydratase and ferrochelatase (microcytic anemia, basophilic stippling, ring sideroblasts), causes neurocognitive decline, abdominal colic, and "lead lines" in bone (and gums in adults), plus wrist/foot drop in adults. Children with blood lead ≥45 µg/dL need chelation: oral succimer; for ≥70 µg/dL or encephalopathy, IV CaNa2EDTA plus dimercaprol. Removing the source is essential.'],
+  ['Observation only', 'This level needs chelation.'],
+  ['Deferoxamine', 'This chelates iron.'],
+  ['Penicillamine as first-line', 'It is a less preferred option.'],
+  ['Methylene blue', 'Used for methemoglobinemia.']
+ ], a:1,
+ k:'Lead: ALA dehydratase/ferrochelatase inhibition, basophilic stippling, neurocognitive decline, lead lines; succimer (≥45 µg/dL); EDTA + dimercaprol if ≥70 or encephalopathy.'
 }
 );
