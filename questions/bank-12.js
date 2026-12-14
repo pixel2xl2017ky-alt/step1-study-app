@@ -1913,5 +1913,188 @@ window.ORIGINAL_QUESTIONS.push(
   ['Priapism with corporal fibrosis', 'No priapism.']
  ], a:1,
  k:'Peyronie disease: fibrous plaque in tunica albuginea → painful curvature, ED; linked to Dupuytren, diabetes; collagenase, surgery.'
+},
+{
+ id:'rs113', s:'Respiratory', d:'Microbiology',
+ q:'A 63-year-old man with obesity, diabetes and hypertension has 8 days of fever, dry cough, loss of smell and taste, and now dyspnea. Oxygen saturation is 88% on room air. Chest CT shows bilateral peripheral ground-glass opacities. Nasopharyngeal PCR detects an enveloped positive-sense single-stranded RNA virus. Lung autopsy studies of fatal cases show diffuse alveolar damage with hyaline membranes and microthrombi.',
+ ask:'Which host molecule does the virus use to enter cells?',
+ c:[
+  ['Angiotensin-converting enzyme 2 (ACE2), bound by the viral spike protein and primed by the host protease TMPRSS2', 'Correct. SARS-CoV-2 (coronavirus, +ssRNA, enveloped) spike protein binds ACE2 on respiratory epithelium (type II pneumocytes, nasal cells), heart, gut, kidney and endothelium; TMPRSS2 cleaves spike for fusion. Severe disease: ARDS (diffuse alveolar damage), hypercoagulability (microthrombi, VTE), cytokine release. Risk factors: age, obesity, diabetes, immunosuppression. Anosmia from infection of olfactory support cells. mRNA vaccines encode spike.'],
+  ['Sialic acid residues via hemagglutinin', 'Influenza.'],
+  ['The acetylcholine receptor', 'Rabies.'],
+  ['CD21 (CR2)', 'EBV.'],
+  ['ICAM-1', 'Rhinovirus.'],
+  ['CD4 with CCR5', 'HIV.']
+ ], a:0,
+ k:'SARS-CoV-2: +ssRNA coronavirus; spike binds ACE2, TMPRSS2 priming; ARDS, microthrombi, anosmia; risk age, obesity, diabetes.'
+},
+{
+ id:'rs114', s:'Respiratory', d:'Histology',
+ q:'A 56-year-old man who has smoked 2 packs a day for 35 years has a productive cough for at least 3 months in each of the last 3 years. Bronchial biopsy shows enlarged submucosal mucous glands, more goblet cells in the bronchial epithelium extending into small airways, and areas where pseudostratified ciliated columnar cells are replaced by stratified squamous cells. The Reid index is 0.62.',
+ ask:'Which statement about these changes is correct?',
+ c:[
+  ['These changes define emphysema', 'Emphysema is alveolar wall destruction.'],
+  ['Goblet cells are normally abundant in terminal bronchioles', 'Normally absent; club cells predominate.'],
+  ['Squamous metaplasia is an irreversible malignant change', 'Metaplasia is reversible and not malignant itself.'],
+  ['They are adaptive responses to chronic irritation: mucous gland hypertrophy and goblet cell hyperplasia (chronic bronchitis) plus squamous metaplasia, which lowers mucociliary clearance and can progress to dysplasia', 'Correct. Chronic bronchitis: productive cough ≥3 months in 2 consecutive years; Reid index (gland thickness / wall thickness) >0.4. Smoke increases mucus production (goblet cells extend into bronchioles, where they are normally absent) and causes squamous metaplasia (reversible but can become dysplasia → squamous cell carcinoma). Loss of cilia impairs clearance and promotes infection.'],
+  ['The Reid index is normally above 0.6', 'Normal is <0.4.'],
+  ['Cilia increase in number with smoking', 'Cilia are lost.']
+ ], a:3,
+ k:'Chronic bronchitis: Reid index >0.4, goblet cell hyperplasia into bronchioles, squamous metaplasia (reversible) → ↓mucociliary clearance; dysplasia risk.'
+},
+{
+ id:'rs115', s:'Respiratory', d:'Pharmacology',
+ q:'A 25-year-old woman with persistent asthma started an inhaled corticosteroid 2 months ago. Her symptoms are better, but she now has white plaques on her tongue and palate that scrape off to leave a red base, and her voice is hoarse. KOH prep shows budding yeast with pseudohyphae. She has no other immunodeficiency.',
+ ask:'How can this side effect best be prevented?',
+ c:[
+  ['Add a leukotriene antagonist to treat the thrush', 'Does not treat candidiasis.'],
+  ['Stop inhaled steroids and use albuterol alone', 'Loses asthma control.'],
+  ['Switch to oral prednisone', 'More systemic side effects.'],
+  ['Take oral fluconazole prophylaxis daily', 'Not needed; local measures work.'],
+  ['Increase the dose to suppress the yeast', 'Worsens thrush.'],
+  ['Use a spacer and rinse the mouth and spit after each dose to reduce steroid deposition in the oropharynx', 'Correct. Inhaled corticosteroids (budesonide, fluticasone) reduce airway inflammation by inhibiting NF-κB-driven cytokine transcription; they are the cornerstone of persistent asthma control. Local side effects: oropharyngeal candidiasis and dysphonia from oropharyngeal deposition. Prevent with spacers and mouth rinsing. Treat thrush with nystatin or clotrimazole. Systemic effects (adrenal suppression, bone loss) are uncommon at usual doses.']
+ ], a:5,
+ k:'ICS: inhibit NF-κB inflammatory transcription; thrush and dysphonia from oropharyngeal deposition → spacer + rinse; nystatin/clotrimazole.'
+},
+{
+ id:'rs116', s:'Respiratory', d:'Physiology',
+ q:'In a classic lung physiology experiment, an excised lung is inflated and deflated with air, and then with saline. Volume is plotted against transpulmonary pressure. With air, the inflation and deflation curves are separated (the deflation curve lies above), and higher pressure is needed to inflate. With saline, the curves overlap and the lung inflates at much lower pressures.',
+ ex:[{t:'line',title:'Pressure-volume curves of an excised lung',x:{label:'Transpulmonary pressure (cm H₂O)',min:0,max:30,step:5},y:{label:'Lung volume (% of max)',min:0,max:100},series:[{name:'Air, inflation',pts:[[0,0],[8,5],[12,25],[16,60],[22,85],[28,98]]},{name:'Air, deflation',pts:[[28,98],[20,94],[14,88],[10,78],[6,55],[2,20],[0,8]],dash:true},{name:'Saline',pts:[[0,0],[3,40],[6,75],[9,92],[12,100]]}]}],
+ ask:'What explains the differences between the air and saline curves?',
+ c:[
+  ['Surfactant increases surface tension at low volumes', 'It lowers surface tension.'],
+  ['Saline increases surface tension', 'It removes the air-liquid interface.'],
+  ['With air, surface tension at the air-liquid interface resists inflation; surfactant behavior differs between inflation and deflation (hysteresis); saline removes the interface and its surface tension', 'Correct. Much of lung elastic recoil comes from surface tension. Saline-filled lungs have no air-liquid interface, so they are more compliant. Hysteresis (different inflation and deflation paths) comes from surfactant (DPPC) spreading and compressing at the interface. Surfactant lowers surface tension, especially at small volumes, preventing alveolar collapse (Laplace). Compliance = ΔV/ΔP (slope); emphysema raises it, fibrosis and RDS lower it.'],
+  ['The deflation curve lies below the inflation curve', 'It lies above.'],
+  ['Hysteresis is caused by elastin only', 'Mainly surfactant/surface tension.'],
+  ['Air-filled lungs are more compliant than saline-filled lungs', 'Saline-filled lungs are more compliant.']
+ ], a:2,
+ k:'Lung P-V curves: surface tension causes much of recoil; saline removes interface (↑compliance); hysteresis from surfactant; compliance = ΔV/ΔP.'
+},
+{
+ id:'rs117', s:'Respiratory', d:'Pathology',
+ q:'A full-term newborn has severe respiratory distress immediately after birth. The abdomen is scaphoid and bowel sounds are heard in the left chest. Heart sounds are shifted to the right. Chest x-ray shows air-filled bowel loops in the left hemithorax with mediastinal shift. Prenatal ultrasound had shown polyhydramnios.',
+ ask:'What is the main cause of the infant\'s respiratory failure?',
+ c:[
+  ['Surfactant deficiency from prematurity', 'Term infant.'],
+  ['Tracheoesophageal fistula', 'Choking with feeds; gastric air pattern.'],
+  ['Meconium aspiration', 'No meconium.'],
+  ['Pulmonary hypoplasia and pulmonary hypertension from abdominal contents compressing the developing lung, through a posterolateral diaphragmatic defect', 'Correct. Congenital diaphragmatic hernia: most often left posterolateral (Bochdalek), from failure of pleuroperitoneal membrane closure. Herniated bowel compresses the lung during development, causing pulmonary hypoplasia (both sides, worse ipsilateral) and pulmonary hypertension. Scaphoid abdomen, bowel sounds in chest. Avoid bag-mask ventilation (inflates bowel); intubate and decompress. Anterior Morgagni hernias are smaller.'],
+  ['Congenital pulmonary airway malformation', 'Cystic lung mass, not bowel.'],
+  ['Pneumothorax only', 'Bowel loops in the chest.']
+ ], a:3,
+ k:'CDH: left posterolateral Bochdalek (pleuroperitoneal membrane), scaphoid abdomen, bowel in chest → pulmonary hypoplasia + pulmonary hypertension; avoid bag-mask.'
+},
+{
+ id:'rs118', s:'Respiratory', d:'Microbiology',
+ q:'A 54-year-old man with alcohol use disorder and poor dentition was found unconscious after heavy drinking 2 weeks ago. He now has fever, night sweats, weight loss and cough with foul-smelling, putrid sputum. Chest x-ray shows a thick-walled cavity with an air-fluid level in the posterior segment of the right upper lobe.',
+ ask:'Which organisms are most likely, and which treatment is appropriate?',
+ c:[
+  ['Streptococcus pneumoniae; azithromycin alone', 'Lobar pneumonia, not putrid abscess.'],
+  ['Legionella; doxycycline', 'Not cavitary abscess with foul sputum.'],
+  ['Mycobacterium tuberculosis; four-drug therapy', 'Foul sputum and aspiration risk point to anaerobes; TB still considered.'],
+  ['Mixed oral anaerobes (Peptostreptococcus, Prevotella, Bacteroides, Fusobacterium) from aspiration; treat with ampicillin-sulbactam or clindamycin', 'Correct. Aspiration while unconscious (alcohol, seizures, sedation, dysphagia) delivers oral flora to dependent lung segments: posterior segments of upper lobes and superior segments of lower lobes when supine; right lower lobe when upright (right bronchus is wider and more vertical). Lung abscess with air-fluid level and foul sputum. Treat with ampicillin-sulbactam, amoxicillin-clavulanate or clindamycin.'],
+  ['Aspergillus; voriconazole', 'Fungus ball in pre-existing cavity.'],
+  ['Pseudomonas; ciprofloxacin', 'Not typical.']
+ ], a:3,
+ k:'Aspiration lung abscess: oral anaerobes, dependent segments (posterior upper/superior lower lobes supine; RLL upright), foul sputum, air-fluid level; ampicillin-sulbactam or clindamycin.'
+},
+{
+ id:'rs119', s:'Respiratory', d:'Pathology',
+ q:'A 58-year-old nonsmoking woman has a 2-cm well-circumscribed nodule in the periphery of the left lower lobe found on a CT done for abdominal pain. It is unchanged compared with a CT 3 years ago and shows scattered "popcorn" calcifications and areas of fat density. She has no symptoms. Biopsy shows islands of mature hyaline cartilage, fat, smooth muscle and clefts lined by respiratory epithelium.',
+ ask:'What is the most likely diagnosis?',
+ c:[
+  ['Pulmonary sequestration', 'Lung tissue with systemic arterial supply.'],
+  ['Pulmonary hamartoma, the most common benign lung tumor, composed of disorganized mature tissues native to the lung', 'Correct. Pulmonary hamartoma (actually a benign mesenchymal neoplasm): cartilage, fat, smooth muscle and entrapped respiratory epithelium. CT shows popcorn calcification and fat, with stability over years (≥2 years stable suggests benign). Usually peripheral, asymptomatic. Contrast: granuloma (central or laminated calcification), carcinoid (central, young, neuroendocrine), adenocarcinoma (spiculated, growing).'],
+  ['Healed tuberculous granuloma', 'Caseating granuloma with central calcification.'],
+  ['Lung adenocarcinoma', 'Would grow and lack cartilage/fat.'],
+  ['Metastatic chondrosarcoma', 'Malignant, multiple, growing.'],
+  ['Bronchial carcinoid tumor', 'Usually central, neuroendocrine cells.']
+ ], a:1,
+ k:'Pulmonary hamartoma: most common benign lung tumor; cartilage, fat, smooth muscle; popcorn calcification, fat on CT, stable for years.'
+},
+{
+ id:'rs120', s:'Respiratory', d:'Pharmacology',
+ q:'A 67-year-old man with benign prostatic hyperplasia and hypertension takes an over-the-counter decongestant for a cold. The next day he cannot urinate and has suprapubic pain. His BP is 172/98 mm Hg and pulse 104/min. The drug shrinks nasal mucosa and is restricted behind the pharmacy counter because it can be used to make methamphetamine.',
+ ask:'How does the drug cause urinary retention?',
+ c:[
+  ['It inhibits 5α-reductase', 'That shrinks the prostate.'],
+  ['It causes urethral stricture', 'Not a drug effect.'],
+  ['It blocks muscarinic receptors on the detrusor', 'Antihistamines with anticholinergic effects do this; pseudoephedrine is α-adrenergic.'],
+  ['It blocks α1 receptors', 'That would relieve retention.'],
+  ['It releases norepinephrine and stimulates α1 receptors, contracting smooth muscle in the bladder neck and prostate', 'Correct. Pseudoephedrine is a mixed (mostly indirect) sympathomimetic: α1 vasoconstriction decongests nasal mucosa but raises BP and contracts bladder neck/prostate smooth muscle (retention in BPH); β effects cause tachycardia, insomnia. Avoid in uncontrolled hypertension, BPH, MAOI use. Topical oxymetazoline causes rebound congestion (rhinitis medicamentosa) with prolonged use.'],
+  ['It is a β2 agonist that relaxes the detrusor', 'Not its main action.']
+ ], a:4,
+ k:'Pseudoephedrine: indirect/mixed sympathomimetic; α1 → decongestion, HTN, urinary retention in BPH; avoid with MAOIs; oxymetazoline rebound congestion.'
+},
+{
+ id:'sk71', s:'Skin', d:'Microbiology',
+ q:'A 34-year-old woman returns from a beach vacation in the Caribbean where she walked barefoot and lay on the sand. She now has an intensely itchy, red, raised, serpiginous track on the sole of her foot that moves a few millimeters to centimeters each day. She has no fever, cough or abdominal pain. Blood count shows mild eosinophilia.',
+ ask:'Which organism and treatment are most appropriate?',
+ c:[
+  ['Schistosoma cercariae; praziquantel', 'Swimmer itch from fresh water, papules.'],
+  ['Dermatophyte; terbinafine', 'Annular scaly lesions, not moving tracks.'],
+  ['Sporothrix; itraconazole', 'Ascending nodules after thorn prick.'],
+  ['Onchocerca volvulus; ivermectin', 'River blindness, nodules.'],
+  ['Animal hookworm larvae (Ancylostoma braziliense) that cannot penetrate beyond the epidermis in humans; treat with ivermectin or albendazole', 'Correct. Cutaneous larva migrans: dog/cat hookworm larvae penetrate skin from contaminated sand or soil and wander in the epidermis, producing creeping serpiginous tracks. Humans are dead-end hosts; it is self-limited but treated with single-dose ivermectin or albendazole. Ivermectin opens glutamate-gated chloride channels in parasite nerve/muscle cells. Contrast: Strongyloides larva currens (rapid, perianal), human hookworms (pulmonary migration, iron deficiency anemia).'],
+  ['Scabies mites; permethrin', 'Burrows in finger webs, wrists.']
+ ], a:4,
+ k:'Cutaneous larva migrans: animal hookworm (Ancylostoma braziliense) from sand, serpiginous migrating track; ivermectin or albendazole.'
+},
+{
+ id:'sk72', s:'Skin', d:'Pathology',
+ q:'A 45-year-old Black woman has had violaceous, indurated plaques on her nose, cheeks and ears for 6 months. She has dry cough and red, painful eyes. Chest x-ray shows bilateral hilar lymphadenopathy. Skin biopsy shows noncaseating epithelioid granulomas with few surrounding lymphocytes ("naked granulomas"). Serum calcium is 11.2 mg/dL and ACE level is elevated.',
+ ask:'Which mechanism explains her hypercalcemia?',
+ c:[
+  ['Immobilization', 'Not the mechanism.'],
+  ['Vitamin D supplement overdose', 'Not suggested.'],
+  ['Primary hyperparathyroidism', 'PTH would be high.'],
+  ['Bone metastases', 'No malignancy.'],
+  ['Ectopic PTH-related peptide from a tumor', 'Not suggested; granulomas.'],
+  ['Activated macrophages in granulomas express 1α-hydroxylase, producing calcitriol independent of PTH', 'Correct. Sarcoidosis: noncaseating granulomas (Th1, CD4+). Skin: lupus pernio (violaceous facial plaques, linked to chronic disease), erythema nodosum (acute, Löfgren syndrome), papules in scars. Granuloma macrophages make calcitriol (↑gut calcium absorption → hypercalcemia/hypercalciuria) and ACE. PTH is suppressed. Treat with glucocorticoids.']
+ ], a:5,
+ k:'Sarcoidosis skin: lupus pernio (chronic), erythema nodosum (Löfgren); naked granulomas; macrophage 1α-hydroxylase → calcitriol → hypercalcemia; ↑ACE.'
+},
+{
+ id:'sk73', s:'Skin', d:'Pathology',
+ q:'A 52-year-old man has had itchy, flat-topped, shiny, purple, polygonal papules on his wrists and ankles for 3 months. Fine white lines cross the surface of the papules. New lesions appear along scratch marks. He also has lacy white streaks on his buccal mucosa. He received a blood transfusion in 1985. Biopsy shows a band-like lymphocytic infiltrate at the dermal-epidermal junction with sawtooth rete ridges and apoptotic keratinocytes (Civatte bodies).',
+ ask:'Which test should be done because of his skin findings?',
+ c:[
+  ['Serum zinc', 'Used for acrodermatitis enteropathica.'],
+  ['Thyroid peroxidase antibodies', 'Not associated.'],
+  ['Antinuclear antibodies', 'Lupus.'],
+  ['Hepatitis C antibody testing', 'Correct. Lichen planus: the 6 Ps (pruritic, purple, polygonal, planar papules and plaques), Wickham striae, oral lacy white lesions, Koebner phenomenon. Histology: band-like CD8 T-cell infiltrate at the junction, sawtooth rete ridges, Civatte bodies, hypergranulosis. Associated with hepatitis C. Erosive oral lichen planus slightly increases squamous cell carcinoma risk. Treat with topical steroids.'],
+  ['Anti-desmoglein antibodies', 'Pemphigus.'],
+  ['HIV viral load', 'Not the classic association.']
+ ], a:3,
+ k:'Lichen planus: 6 Ps, Wickham striae, oral lacy lesions, Koebner; band-like infiltrate, sawtooth rete, Civatte bodies; test for hepatitis C.'
+},
+{
+ id:'sk74', s:'Skin', d:'Microbiology',
+ q:'A 7-year-old girl has had an itchy scalp for 3 weeks. Several classmates have similar symptoms. Exam shows small white oval specks firmly attached to hair shafts near the scalp, especially behind the ears and at the nape, and excoriations with a few enlarged posterior cervical nodes. The specks cannot be brushed off, unlike dandruff.',
+ ask:'Which statement about this condition and its treatment is correct?',
+ c:[
+  ['Head lice transmit epidemic typhus', 'Body lice transmit typhus.'],
+  ['The child should shave her head', 'Not necessary.'],
+  ['Oral antibiotics are first-line', 'Topical pediculicides.'],
+  ['Lice are caused by poor hygiene only', 'Any child can get lice.'],
+  ['Head lice (Pediculus humanus capitis) glue eggs (nits) to hair shafts; topical permethrin kills lice by blocking sodium channels in their nerves, with repeat treatment in 7–10 days', 'Correct. Head lice spread by head-to-head contact; nits are cemented near the scalp. Permethrin (Na⁺ channel → paralysis) is first-line; resistance occurs, so alternatives include ivermectin lotion, spinosad and malathion. Repeat to kill newly hatched lice; comb out nits. Body lice live in clothing and transmit Bartonella quintana, Rickettsia prowazekii and Borrelia recurrentis; pubic lice (Phthirus pubis) are sexually transmitted.'],
+  ['Nits are dandruff flakes from seborrheic dermatitis', 'Dandruff brushes off easily.']
+ ], a:4,
+ k:'Head lice: nits glued to hair; permethrin (Na⁺ channel), repeat in 7–10 days; body lice transmit Bartonella quintana, R. prowazekii, B. recurrentis.'
+},
+{
+ id:'sk75', s:'Skin', d:'Microbiology',
+ q:'A 45-year-old man receiving chemotherapy for acute myeloid leukemia has fever to 39.6°C and an absolute neutrophil count of 80/mm³. A painless red macule on his thigh quickly becomes a hemorrhagic bulla and then a necrotic ulcer with a black eschar and red rim. Blood cultures grow an oxidase-positive, non-lactose-fermenting gram-negative rod that produces a blue-green pigment and a grape-like odor.',
+ ask:'Which organism and mechanism explain the skin lesion?',
+ c:[
+  ['Rickettsia rickettsii causing vasculitis', 'Tick-borne; does not grow in routine culture.'],
+  ['Bacillus anthracis causing cutaneous anthrax', 'Gram-positive rod; painless eschar with edema.'],
+  ['Vibrio vulnificus from seawater', 'Linked to raw oysters or seawater wounds in liver disease; oxidase positive but no blue-green pigment.'],
+  ['Aspergillus causing angioinvasive infection', 'A fungus; blood cultures usually negative.'],
+  ['Streptococcus pyogenes causing erysipelas', 'Gram-positive; no eschar.'],
+  ['Pseudomonas aeruginosa invading the walls of small vessels, causing vasculitis, thrombosis and necrosis (ecthyma gangrenosum)', 'Correct. Ecthyma gangrenosum: necrotic skin lesions from Pseudomonas bacteremia in neutropenic patients; bacteria invade the media and adventitia of vessels (perivascular invasion) with exotoxin A (ADP-ribosylates EF-2) and elastase. Treat urgently with antipseudomonal β-lactams (cefepime, piperacillin-tazobactam, meropenem) ± aminoglycoside. Pseudomonas: aerobic, oxidase positive, pyocyanin, grape odor; also burns, CF, otitis externa, hot tub folliculitis.']
+ ], a:5,
+ k:'Ecthyma gangrenosum: Pseudomonas bacteremia in neutropenia; vascular invasion → necrotic eschar; antipseudomonal β-lactam ± aminoglycoside.'
 }
 );
