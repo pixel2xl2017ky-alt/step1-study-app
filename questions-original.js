@@ -3197,25 +3197,74 @@ window.ORIGINAL_QUESTIONS=[
  k:'Pellagra (niacin deficiency) causes dermatitis on sun-exposed skin, diarrhea and dementia; carcinoid syndrome and Hartnup disease cause it by using up or losing tryptophan.'
 },
 {
- id:'mu9', s:'Multisystem', d:'Biochemistry',
- q:'A 2-year-old boy is brought to the clinic because of 2 months of crankiness, poor appetite, constipation and belly pain. He has stopped saying several words he used before. The family lives in a house built in 1925 that they are renovating; the boy plays on the floor where old paint is being sanded off windowsills, and he often puts things in his mouth. He was born at term and his growth has been normal. His vaccinations are up to date. His older brother, age 7, is healthy, and his mother is 12 weeks pregnant. The family dog is well. The family\'s tap water comes from the city. He eats paint chips from the window sills when his parents are not watching. He has had no seizures or vomiting. His mother is concerned because her pregnancy is in the first trimester. Their house has not been inspected for lead. Temperature is 36.8°C, pulse is 110/min and blood pressure is 96/60 mm Hg. He is pale. The abdomen is mildly tender. There are gray-blue lines along his gums. A peripheral blood smear shows small, microcytic red cells with fine blue dots throughout the cytoplasm. Laboratory results are shown. An x-ray of his knees shows dense bands at the ends of the long bones.',
- ex:[
-  {"t":"img","title":"Peripheral blood smear","src":"images/basophilic-stippling.jpg","alt":"Blood smear with several red cells containing fine blue dots throughout the cytoplasm.","credit":"Prof. Erhabor Osaro, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Basophilic_stippling_2.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
- ],
- labs:[['Hemoglobin','9.2 g/dL'], ['Mean corpuscular volume','68 fL'], ['Ferritin','Normal'], ['Blood lead','58 μg/dL (reference under 3.5)'], ['Zinc protoporphyrin','Very high'], ['Urine δ-aminolevulinic acid','High'], ['Reticulocytes','2%'], ['Hemoglobin electrophoresis','Normal'], ['Urinalysis','Mild glucose and amino acids']],
- ask:'Which two enzymes are inhibited to produce this anemia?',
- c:[
-  ['Uroporphyrinogen decarboxylase and ferrochelatase', 'Uroporphyrinogen decarboxylase deficiency causes porphyria cutanea tarda, with blistering on sun-exposed skin.'],
-  ['Ribonucleotide reductase and thymidylate synthase', 'These are DNA synthesis enzymes; their inhibition causes megaloblastic anemia.'],
-  ['δ-Aminolevulinic acid dehydratase and ferrochelatase', 'Correct. Lead blocks ALA dehydratase (so ALA builds up) and ferrochelatase (so protoporphyrin cannot take up iron and binds zinc instead). Lead also blocks the enzyme that breaks down ribosomal RNA, causing basophilic stippling.'],
-  ['Glucose-6-phosphate dehydrogenase and pyruvate kinase', 'Their deficiencies cause hemolytic anemias, not microcytic anemia with high protoporphyrin.'],
-  ['δ-Aminolevulinic acid synthase and porphobilinogen deaminase', 'ALA synthase is reduced in pyridoxine deficiency, and porphobilinogen deaminase is low in acute intermittent porphyria.'],
-  ["Heme oxygenase and biliverdin reductase", "These enzymes break down heme rather than build it."]
- ],
- a:2,
- x:'Lead poisoning in children: belly pain, constipation, irritability, developmental regression, lead lines in the gums and bones, microcytic anemia with basophilic stippling, and in severe cases encephalopathy. Adults get wrist or foot drop from neuropathy and kidney damage. Sources: old paint, old pipes, some imported cosmetics and remedies. Treatment depends on level: remove the source, and chelate with succimer (oral) or, for very high levels, dimercaprol and calcium EDTA.',
- k:'Lead inhibits ALA dehydratase and ferrochelatase, causing microcytic anemia with basophilic stippling, high zinc protoporphyrin and high urine ALA; old paint is the main source in children.'
-},
+  "id": "mu9",
+  "s": "Multisystem",
+  "d": "Pathology",
+  "q": "A 61-year-old man comes to the clinic because of 6 months of worsening burning pain and numbness in both feet, which now keeps him awake. He has had no injury. He has had progressive constipation and lost 4 kg. He has worked for 30 years in a factory recycling electronic components, often without a respirator. On examination, there is symmetric loss of pinprick and vibration sense in a stocking distribution to the mid-calf, absent ankle reflexes, and weakness of toe extension. His hair is thinning, and there are transverse white bands across all his fingernails. A peripheral smear shows no abnormalities. Nerve conduction studies show a length-dependent axonal sensorimotor neuropathy.",
+  "labs": [
+   [
+    "Hemoglobin",
+    "13.1 g/dL"
+   ],
+   [
+    "Mean corpuscular volume",
+    "89 fL"
+   ],
+   [
+    "Creatinine",
+    "1.0 mg/dL"
+   ],
+   [
+    "Hemoglobin A1c",
+    "5.4%"
+   ],
+   [
+    "Vitamin B12",
+    "520 pg/mL"
+   ],
+   [
+    "TSH",
+    "Normal"
+   ],
+   [
+    "24-hour urine heavy metal screen",
+    "Markedly elevated arsenic"
+   ]
+  ],
+  "ask": "Which mechanism best explains his findings, and what is the appropriate treatment?",
+  "c": [
+   [
+    "Lead inhibits ALA dehydratase and ferrochelatase; treat with succimer and EDTA",
+    "Lead causes basophilic stippling and anemia with a wrist drop pattern; his smear and hemoglobin are normal and arsenic is elevated."
+   ],
+   [
+    "Mercury vapor damages the cerebellum and causes erethism; treat with succimer",
+    "Mercury causes tremor, gingivitis and neuropsychiatric changes."
+   ],
+   [
+    "Arsenic binds sulfhydryl groups, inhibiting lipoic acid-dependent enzymes such as pyruvate dehydrogenase; treat by removing the exposure and chelating with dimercaprol or succimer",
+    "Correct. Arsenic (smelting, electronics recycling, pesticides, contaminated water) binds thiol groups and blocks lipoic acid-requiring enzymes, impairing oxidative metabolism. Chronic exposure causes a painful axonal sensorimotor neuropathy, hyperkeratosis of the palms and soles, \"raindrop\" pigmentation, Mees lines (transverse white nail bands), hair loss, GI upset and later skin, lung and bladder cancers. Acute poisoning causes vomiting, garlic breath, QT prolongation and hypotension. Management is removing the source and chelation (dimercaprol, succimer or penicillamine)."
+   ],
+   [
+    "Thallium blocks potassium channels and causes alopecia; treat with Prussian blue",
+    "Thallium causes rapid painful neuropathy and alopecia, but the urine screen identified arsenic."
+   ],
+   [
+    "Cyanide blocks cytochrome c oxidase; treat with hydroxocobalamin",
+    "Cyanide poisoning is acute, with lactic acidosis and collapse."
+   ],
+   [
+    "Vitamin B6 excess damages dorsal root ganglia; stop the supplement",
+    "Pyridoxine toxicity causes a sensory neuronopathy but would not explain Mees lines and the exposure history."
+   ],
+   [
+    "Diabetes causes a length-dependent neuropathy; improve glycemic control",
+    "His hemoglobin A1c is normal."
+   ]
+  ],
+  "a": 2,
+  "k": "Chronic arsenic poisoning: binds sulfhydryl groups (lipoic acid; blocks PDH) → painful axonal neuropathy, hyperkeratosis, Mees lines, hair loss, later skin/lung/bladder cancer; chelate (dimercaprol, succimer)."
+ },
 {
  id:'mu10', s:'Multisystem', d:'Microbiology',
  q:'A 28-year-old man comes to the emergency department because of fever, shaking chills and headache for 3 days. The fevers come every day, with chills followed by heavy sweating. He returned 10 days ago from a 3-week trip to visit family in Nigeria. He did not take the antimalarial pills that were recommended. He works as an IT consultant and has no medical problems. Temperature is 40.1°C, pulse is 120/min and blood pressure is 102/64 mm Hg. He is drowsy but oriented. His sclerae are yellow. The spleen tip is palpable. Laboratory results show hemoglobin 9.8 g/dL, platelets 46,000/mm³, total bilirubin 4.2 mg/dL, creatinine 1.9 mg/dL and glucose 62 mg/dL. A thin blood smear shows that 8% of red cells contain small, delicate rings, some cells with two rings and some with two dots of chromatin in a ring. There are banana-shaped forms. Red cells are normal in size.',
@@ -4595,22 +4644,44 @@ window.ORIGINAL_QUESTIONS=[
  k:'Leukocyte adhesion deficiency type 1 (absent CD18) causes delayed cord separation, infections without pus and very high blood neutrophil counts, because neutrophils cannot adhere firmly and leave vessels.'
 },
 {
- id:'ms15', s:'Musculoskeletal', d:'Pathology',
- q:'A 74-year-old woman comes to the emergency department because of 2 days of pain, swelling and warmth in her right knee. She has been unable to put full weight on it. She had a similar, milder episode in her left wrist a year ago that settled after a week of naproxen. She has hypertension, chronic kidney disease stage 3 and hypothyroidism. She has also had high calcium on two blood tests, which her doctor planned to investigate. Her medications are amlodipine, levothyroxine and omeprazole; she does not take a diuretic or aspirin. She lives alone, gardens daily and walks a small dog. She drinks wine occasionally and eats little red meat. She had a total hip replacement on the left 6 years ago. Her mother had \'arthritis in the knees\' late in life. She has noticed no change in her weight, bowel habits or energy. She has had no recent injury, skin infection or urinary symptoms. Temperature is 37.8°C, pulse is 94/min and blood pressure is 146/82 mm Hg. The right knee is warm, swollen and tender with a large effusion and limited motion. There are no tophi, skin breaks or rash. Other joints are normal. Her results are shown. Arthrocentesis yields cloudy yellow fluid.',
- labs:[['White cells (blood)','10,800/mm³'], ['ESR','58 mm/h'], ['Uric acid','6.2 mg/dL'], ['Calcium','10.9 mg/dL'], ['Phosphate','2.4 mg/dL'], ['Magnesium','1.6 mg/dL'], ['PTH','92 pg/mL (high)'], ['Creatinine','1.3 mg/dL'], ['Knee x-ray','Thin line of calcification in the meniscus and articular cartilage'], ['Synovial fluid white cells','22,000/mm³ (85% neutrophils)'], ['Synovial fluid Gram stain','No organisms']],
- ask:'Under polarized light, the synovial fluid is most likely to show which crystals?',
- c:[
-  ['Maltese cross-shaped crystals', 'Cholesterol or lipid liquid crystals; they are not the cause of acute inflammatory arthritis like this.'],
-  ['Large numbers of bacteria within neutrophils', 'Septic arthritis must be ruled out, but the Gram stain is negative and the culture is pending.'],
-  ['Rhomboid-shaped crystals that are weakly positively birefringent (blue when parallel to the compensator axis)', 'Correct. This is acute calcium pyrophosphate crystal arthritis (pseudogout). Chondrocalcinosis on x-ray and her hyperparathyroidism and low magnesium are risk factors. Calcium pyrophosphate crystals are rhomboid and weakly positively birefringent.'],
-  ['Shiny coin-like clumps seen only with special stains', 'Basic calcium phosphate (hydroxyapatite) crystals are too small for light microscopy; they cause Milwaukee shoulder.'],
-  ['Needle-shaped crystals that are strongly negatively birefringent (yellow when parallel)', 'Monosodium urate crystals of gout; her uric acid is normal and the knee is more typical of pseudogout in an older woman with chondrocalcinosis.'],
-  ['Flat, notched rectangular plates', 'Cholesterol crystals in chronic effusions, such as in rheumatoid arthritis.']
- ],
- a:2,
- x:'Calcium pyrophosphate deposition disease: most often in the knees and wrists of older adults. Risk factors: aging, osteoarthritis, hyperparathyroidism, hemochromatosis, hypomagnesemia, hypophosphatasia and hypothyroidism. A young person with chondrocalcinosis should be checked for these. Treatment of attacks: joint aspiration and steroid injection, NSAIDs, colchicine or oral steroids. Mnemonic: gout crystals are yellow parallel (negative); pseudogout crystals are blue parallel (positive).',
- k:'Pseudogout (calcium pyrophosphate deposition) causes rhomboid, weakly positively birefringent crystals and chondrocalcinosis; look for hyperparathyroidism, low magnesium and hemochromatosis.'
-},
+  "id": "ms15",
+  "s": "Musculoskeletal",
+  "d": "Pathology",
+  "q": "A 63-year-old man of Northern European descent comes to the clinic because he can no longer lay his right hand flat on a table or put on gloves easily. Over 3 years, his ring and little fingers have been slowly pulled into flexion at the metacarpophalangeal joints. It is painless. He has type 2 diabetes and drinks about 4 beers a day. His father had the same problem. On examination, there are firm, nontender nodules and a thick cord in the palm along the ring finger ray, which tightens when he tries to extend the finger. The fourth and fifth MCP joints are held in 35° of flexion. Sensation, strength and pulses are normal. There are similar nodules on the soles of both feet. The flexor tendons glide normally beneath the cord.",
+  "ask": "Which process best explains his condition?",
+  "c": [
+   [
+    "Inflammation of the flexor tendon sheath causing triggering",
+    "Trigger finger causes catching of a flexor tendon at the A1 pulley; the tendons here glide normally."
+   ],
+   [
+    "Ischemic necrosis of forearm flexor muscles after compartment syndrome",
+    "Volkmann contracture follows forearm ischemia and involves wrist and finger flexors, not palmar fascia cords."
+   ],
+   [
+    "Ulnar nerve compression causing claw hand",
+    "Sensation and strength are normal; ulnar claw results from intrinsic muscle weakness."
+   ],
+   [
+    "Proliferation of myofibroblasts in the palmar fascia with deposition of type III collagen, forming nodules and contracting cords (a superficial fibromatosis)",
+    "Correct. Dupuytren contracture is a benign fibroproliferative disease of the palmar aponeurosis. Myofibroblasts (α-smooth muscle actin) form nodules and cords that contract, flexing the MCP and PIP joints, most often of the ring and little fingers. Risk factors include Northern European ancestry, family history (often autosomal dominant with variable penetrance), male sex, age, diabetes, alcohol use, smoking and epilepsy drugs. It is associated with plantar fibromatosis (Ledderhose) and Peyronie disease. Treatments include needle fasciotomy, collagenase injection or surgical fasciectomy when function is limited."
+   ],
+   [
+    "Rheumatoid synovitis with ulnar deviation of the fingers",
+    "RA causes painful swollen MCP joints and ulnar deviation, not palmar cords."
+   ],
+   [
+    "Calcium pyrophosphate deposition in the MCP joints",
+    "CPPD causes acute arthritis or chondrocalcinosis, not painless fascial cords."
+   ],
+   [
+    "Thickening of the skin from systemic sclerosis",
+    "Sclerodactyly tightens the skin of the fingers diffusely without palmar nodules."
+   ]
+  ],
+  "a": 3,
+  "k": "Dupuytren contracture: myofibroblast proliferation in palmar fascia (type III collagen) → cords flexing ring/little MCP; N. European, men, diabetes, alcohol; with Ledderhose and Peyronie."
+ },
 {
  id:'sk11', s:'Skin', d:'Histology',
  q:'A 52-year-old woman comes to the clinic because of 2 months of painful mouth sores that make it hard to eat and, for 3 weeks, blisters on her chest, back and scalp that break easily and leave raw, crusted areas. The blisters do not itch much but hurt. She has lost 5 kg because eating is painful. She has hypothyroidism treated with levothyroxine and takes no other medications, supplements or new products. She has not been sick, and she has never had cold sores or genital herpes. She works as a high school chemistry teacher and lives with her husband. She does not smoke or drink alcohol. Her family is of Ashkenazi Jewish ancestry. Temperature is 37.4°C, pulse is 96/min and blood pressure is 118/72 mm Hg. There are shallow, painful erosions on her gums, inner cheeks and soft palate. On the trunk and scalp there are many flaccid blisters and larger eroded patches with crusts. Gentle sideways pressure on normal-appearing skin next to a blister causes the top layer to slide off. The eyes and genitals are not involved. Results of a biopsy from the edge of a new blister and of blood tests are shown.',
