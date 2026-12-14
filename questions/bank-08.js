@@ -693,5 +693,732 @@ window.ORIGINAL_QUESTIONS.push(
   ['It causes bloody diarrhea with hemolytic uremic syndrome', 'This describes Shiga toxin-producing E. coli.']
  ], a:1,
  k:'Norovirus: nonenveloped +ssRNA (Calicivirus); outbreaks (cruise ships, nursing homes); low infectious dose, surface-stable, alcohol-resistant → soap and bleach; 1–3 days.'
+},
+{
+ id:'gi99', s:'Gastrointestinal', d:'Histology',
+ q:'In an immunology lab, researchers feed mice a harmless protein tagged with a fluorescent label and examine the terminal ileum 1 hour later. Fluorescence is concentrated in specialized flattened epithelial cells that lie over large lymphoid aggregates in the mucosa and submucosa. These cells have short microfolds instead of microvilli and a pocket on their basal side filled with lymphocytes and dendritic cells. Mice lacking these cells make much less IgA after oral exposure to Salmonella.',
+ ask:'Which statement best describes these cells?',
+ c:[
+  ['They are enterochromaffin cells that secrete serotonin', 'These are endocrine cells.'],
+  ['They are M cells over Peyer patches that transport luminal antigens to underlying immune cells', 'Correct. Peyer patches are organized lymphoid follicles in the ileum (GALT). Overlying M (microfold) cells take up antigens and microbes by transcytosis and deliver them to dendritic cells and lymphocytes, stimulating B cells to class switch to IgA (with TGF-β), which is secreted across the epithelium with secretory component. Some pathogens (Salmonella, Shigella, Yersinia, poliovirus) exploit M cells to invade.'],
+  ['They are Paneth cells that secrete defensins', 'Paneth cells are at crypt bases.'],
+  ['They are absorptive enterocytes with a brush border', 'M cells lack typical microvilli.'],
+  ['They are plasma cells secreting IgA directly into the lumen', 'Plasma cells are in the lamina propria; IgA crosses epithelium via poly-Ig receptor.'],
+  ['They are goblet cells that secrete mucus', 'Goblet cells make mucin and are not specialized antigen transporters.']
+ ], a:1,
+ k:'Peyer patches (ileum GALT): M cells transcytose antigens → dendritic cells/lymphocytes → IgA class switch (TGF-β); exploited by Salmonella, Shigella, Yersinia.'
+},
+{
+ id:'gi100', s:'Gastrointestinal', d:'Pathology',
+ q:'A gastroenterology lecture compares two patients with colorectal cancer. Patient A, 68, has fatigue and shortness of breath, iron deficiency anemia and occult blood in his stool, but no change in bowel habits. Patient B, 64, has thin "pencil" stools, crampy lower abdominal pain, constipation alternating with diarrhea and bright red blood mixed with stool.',
+ ask:'Which statement best explains the difference in presentation?',
+ c:[
+  ['Left-sided cancers cause no symptoms until metastasis', 'Left-sided cancers often cause obstructive symptoms.'],
+  ['Right-sided cancers grow as bulky exophytic masses in a wide colon with liquid stool, causing occult bleeding; left-sided cancers form napkin-ring lesions in a narrow colon with solid stool, causing obstruction', 'Correct. Right (ascending) colon cancers are often polypoid, bleed slowly and present with iron deficiency anemia; obstruction is rare because the lumen is wide and contents are liquid. Left (descending, sigmoid) cancers are often annular ("apple core"), narrowing the lumen and causing changes in bowel habits, thin stools and visible blood. Iron deficiency anemia in an older adult needs colonoscopy.'],
+  ['Patient A\'s anemia is from vitamin B12 malabsorption in the terminal ileum', 'Occult blood and iron deficiency point to bleeding.'],
+  ['Right-sided cancers cause obstruction more often because the cecum is narrow', 'The cecum is wide.'],
+  ['Both patients have the same tumor biology with random symptoms', 'Location explains the patterns.'],
+  ['Right-sided tumors are benign polyps without invasive potential', 'Both are malignant.']
+ ], a:1,
+ k:'Right colon cancer: exophytic, occult bleeding → iron deficiency anemia. Left colon: annular "apple core," obstruction, pencil stools, change in bowel habits, hematochezia.'
+},
+{
+ id:'gi101', s:'Gastrointestinal', d:'Physiology',
+ q:'Three patients are evaluated for jaundice. Patient A has hereditary spherocytosis with anemia. Patient B has a pancreatic head mass with pale stools and dark urine. Patient C has acute viral hepatitis. Urine and serum studies are compared.',
+ ex:[{t:'table',title:'Bilirubin studies',head:['Test','Patient A','Patient B','Patient C'],rows:[['Unconjugated bilirubin','High','Normal','High'],['Conjugated bilirubin','Normal','High','High'],['Urine bilirubin','Absent','Present','Present'],['Urine urobilinogen','High','Absent','Normal or high']]}],
+ ask:'Why is urine urobilinogen absent in Patient B?',
+ c:[
+  ['The liver cannot conjugate bilirubin', 'Conjugated bilirubin is high.'],
+  ['Excess hemolysis uses up urobilinogen', 'Hemolysis raises urobilinogen.'],
+  ['Bile cannot reach the intestine, so gut bacteria cannot convert bilirubin to urobilinogen', 'Correct. Bilirubin from heme breakdown is conjugated in the liver (UGT1A1), excreted into bile and converted by gut bacteria to urobilinogen; some is reabsorbed and excreted in urine, and the rest becomes stercobilin (brown stool). In obstruction, conjugated bilirubin backs up into blood and urine (dark urine), but none reaches the gut, so stools are pale and urobilinogen is absent. Hemolysis (Patient A) raises unconjugated bilirubin and urobilinogen; unconjugated bilirubin is albumin-bound and not in urine.'],
+  ['Conjugated bilirubin is bound to albumin', 'Unconjugated bilirubin is albumin-bound.'],
+  ['Urobilinogen is destroyed by stomach acid', 'Urobilinogen forms in the colon.'],
+  ['The kidneys cannot filter urobilinogen', 'There is no urobilinogen to filter.']
+ ], a:2,
+ k:'Bilirubin: conjugated in liver → bile → gut bacteria → urobilinogen (some in urine) → stercobilin. Obstruction: ↑conjugated, urine bilirubin, pale stool, no urobilinogen. Hemolysis: ↑unconjugated, ↑urobilinogen.'
+},
+{
+ id:'gi102', s:'Gastrointestinal', d:'Biochemistry',
+ q:'A 7-month-old boy was healthy while breastfed. Since his parents began giving him fruit purées and juice a month ago, he has had vomiting, poor feeding, sweating and lethargy shortly after these foods. Exam shows an enlarged liver and jaundice. After a feeding of apple juice in the clinic, he becomes pale and sweaty.',
+ labs:[['Glucose (after juice)','38 mg/dL'],['Phosphate','1.8 mg/dL'],['Uric acid','High'],['Urine reducing substance','Positive'],['Urine glucose oxidase dipstick','Negative'],['ALT','164 U/L']],
+ ask:'Which mechanism best explains his hypoglycemia?',
+ c:[
+  ['Fructokinase deficiency causes fructose to spill into urine', 'This is essential fructosuria, which is harmless.'],
+  ['Excess insulin secretion after a carbohydrate meal', 'This is not linked specifically to fructose.'],
+  ['Galactose-1-phosphate builds up from GALT deficiency', 'This is galactosemia, triggered by milk, not fruit.'],
+  ['Fructose-1-phosphate builds up and traps phosphate, inhibiting glycogenolysis and gluconeogenesis', 'Correct. Hereditary fructose intolerance (autosomal recessive) is aldolase B deficiency. Fructokinase converts fructose to fructose-1-phosphate, which accumulates and sequesters phosphate, lowering ATP and inhibiting glycogen phosphorylase and gluconeogenesis, causing hypoglycemia after fructose, sucrose or sorbitol. Liver and kidney damage follow. Uric acid rises from AMP breakdown. Treat by removing fructose, sucrose and sorbitol. Essential fructosuria (fructokinase deficiency) is benign.'],
+  ['Lack of lactase in the brush border', 'Lactase deficiency causes diarrhea, not hypoglycemia.'],
+  ['Glucose-6-phosphatase deficiency blocks glucose release', 'Von Gierke disease causes fasting hypoglycemia regardless of fruit.']
+ ], a:3,
+ k:'Hereditary fructose intolerance: aldolase B deficiency → fructose-1-P traps phosphate → ↓glycogenolysis/gluconeogenesis → hypoglycemia, liver failure after fruit/sucrose; ↑uric acid. Essential fructosuria = benign.'
+},
+{
+ id:'gi103', s:'Gastrointestinal', d:'Pathology',
+ q:'A 58-year-old man with alcohol-related cirrhosis and ascites has had mild diffuse abdominal pain, low-grade fever and new confusion for 2 days. His abdomen is distended with shifting dullness and mild diffuse tenderness. He has asterixis. Diagnostic paracentesis is done.',
+ labs:[['Ascitic fluid neutrophils','520/mm³'],['Ascitic fluid total protein','0.8 g/dL'],['Serum albumin','2.4 g/dL'],['Ascitic albumin','0.6 g/dL'],['Ascitic Gram stain','No organisms seen'],['Ascitic culture','E. coli (later)']],
+ ask:'Which statement about this complication is most accurate?',
+ c:[
+  ['It is caused by a perforated bowel with many organisms', 'Secondary peritonitis is polymicrobial with a surgical source.'],
+  ['It is usually a single-organism infection from gut bacteria translocating into low-protein ascites, diagnosed by ≥250 neutrophils/mm³', 'Correct. Spontaneous bacterial peritonitis occurs in cirrhosis with ascites, usually from gram-negative gut bacteria (E. coli, Klebsiella) translocating across the bowel wall. Low ascitic protein (<1 g/dL) means few opsonins and higher risk. Diagnosis is an ascitic neutrophil count ≥250/mm³. Treat with a third-generation cephalosporin (cefotaxime/ceftriaxone) and IV albumin to prevent kidney failure; long-term prophylaxis may be needed. It can trigger hepatic encephalopathy.'],
+  ['It is best treated with paracentesis alone without antibiotics', 'Antibiotics are essential.'],
+  ['It requires a positive Gram stain for diagnosis', 'Gram stain is often negative.'],
+  ['It is most often caused by anaerobes', 'Gram-negative aerobic gut bacteria are most common.'],
+  ['The serum-ascites albumin gradient of 1.8 indicates an exudate from cancer', 'A SAAG ≥1.1 indicates portal hypertension.']
+ ], a:1,
+ k:'SBP: cirrhosis + low-protein ascites; gram-negative gut bacteria; ascitic PMN ≥250; cefotaxime/ceftriaxone + albumin; SAAG ≥1.1 = portal hypertension.'
+},
+{
+ id:'gi104', s:'Gastrointestinal', d:'Anatomy',
+ q:'A 66-year-old man had a cardiac arrest with prolonged low blood pressure before he was resuscitated. Two days later his ALT and AST are over 3,000 U/L, falling quickly over the next week. In a different patient, a 30-year-old woman takes a large amount of acetaminophen. In a third, a 45-year-old man with viral hepatitis has inflammation focused near the portal triads. Liver biopsies show necrosis in specific zones of the lobule.',
+ ask:'Which zone is most damaged in the first two patients, and why?',
+ c:[
+  ['Zone 1 (periportal), because it receives blood first', 'Zone 1 is better oxygenated and is hit by viral hepatitis.'],
+  ['Zone 1, because it contains the most CYP450', 'CYP450 is highest in zone 3.'],
+  ['Zone 2 (midzonal), because it has the most bile ducts', 'Zone 2 is affected by yellow fever.'],
+  ['Zone 3 (centrilobular), because it receives the least oxygen and has the most cytochrome P450', 'Correct. Blood flows from portal triads (zone 1) toward the central vein (zone 3). Zone 3 hepatocytes get the least oxygen, so they are most vulnerable to ischemia (shock liver), and they have the highest CYP450 activity, so drugs like acetaminophen are converted there to toxic metabolites (NAPQI). Zone 1 (periportal) is affected first by viral hepatitis and ingested toxins like cocaine. Zone 2 is affected by yellow fever.'],
+  ['Zone 3, because it is closest to the portal triad', 'Zone 3 is around the central vein.'],
+  ['All zones equally, because the liver has a dual blood supply', 'Damage is zonal in these conditions.']
+ ], a:3,
+ k:'Hepatic lobule: zone 1 periportal (viral hepatitis, ingested toxins); zone 2 (yellow fever); zone 3 centrilobular (lowest O2, most CYP450: ischemia, acetaminophen, alcohol).'
+},
+{
+ id:'gi105', s:'Gastrointestinal', d:'Microbiology',
+ q:'A 32-year-old man has had bloating, foul-smelling flatulence, greasy, floating stools and 4 kg of weight loss for 3 weeks after a camping trip, where he drank water from a mountain stream without treating it. He has no fever or blood in his stool. Stool antigen testing is positive. Stool microscopy shows pear-shaped organisms with two nuclei that look like a face, and oval cysts with four nuclei.',
+ ask:'Which statement about this organism is most accurate?',
+ c:[
+  ['It attaches to the duodenal and jejunal mucosa with a ventral sucking disk, causing malabsorption without invasion', 'Correct. Giardia lamblia (duodenalis) is a flagellated protozoan spread by cysts in untreated water (campers, daycares, travelers). Trophozoites attach to small intestinal epithelium with a ventral disk, causing fat malabsorption: bloating, flatulence and greasy, foul stools without blood or fever. People with IgA deficiency are at risk of chronic infection. Treat with metronidazole, tinidazole or nitazoxanide.'],
+  ['It invades the liver and forms abscesses', 'This describes amebic liver abscess.'],
+  ['It is a bacterium producing Shiga toxin', 'Microscopy shows a protozoan.'],
+  ['It is a tapeworm causing B12 deficiency', 'This is Diphyllobothrium latum.'],
+  ['It is an acid-fast oocyst causing severe diarrhea in AIDS', 'This describes Cryptosporidium.'],
+  ['It invades the colon, causing flask-shaped ulcers and bloody diarrhea', 'This describes Entamoeba histolytica.']
+ ], a:0,
+ k:'Giardia: untreated water (campers), cysts; trophozoites with ventral disk, no invasion; fatty foul diarrhea, bloating; IgA deficiency risk; metronidazole/tinidazole/nitazoxanide.'
+},
+{
+ id:'gi106', s:'Gastrointestinal', d:'Physiology',
+ q:'A 54-year-old woman had a partial gastrectomy with gastrojejunostomy for a bleeding ulcer 2 months ago. Within 20 minutes of eating, especially sweets, she has abdominal cramps, bloating, diarrhea, palpitations, flushing and lightheadedness. Sometimes, 2 hours after a meal, she gets shaky, sweaty and confused.',
+ labs:[['Glucose (2 h after a sweet meal)','48 mg/dL'],['Insulin at that time','High']],
+ ask:'Which mechanism best explains her early symptoms after eating?',
+ c:[
+  ['Vitamin B12 deficiency from loss of parietal cells', 'This causes anemia and neuropathy years later.'],
+  ['An exaggerated insulin surge causing low glucose', 'This explains late dumping, not early symptoms.'],
+  ['Bile reflux into the remaining stomach', 'Bile reflux gastritis causes burning pain and bilious vomiting.'],
+  ['Rapid entry of hyperosmolar food into the small bowel draws fluid into the lumen and releases vasoactive gut hormones', 'Correct. Dumping syndrome follows gastric surgery that removes the pyloric barrier. Early dumping (15–30 minutes): hyperosmolar chyme rapidly enters the jejunum, drawing fluid into the bowel (cramps, diarrhea, bloating), reducing plasma volume and releasing vasoactive peptides (tachycardia, flushing, lightheadedness). Late dumping (1–3 hours): rapid glucose absorption triggers an exaggerated insulin surge, causing reactive hypoglycemia. Treat with small, frequent meals low in simple sugars, separating liquids from solids.'],
+  ['Anastomotic leak with peritonitis', 'This causes fever and acute abdomen soon after surgery.'],
+  ['Bacterial overgrowth in an afferent loop', 'Afferent loop syndrome causes pain relieved by bilious vomiting.']
+ ], a:3,
+ k:'Dumping syndrome: early (15–30 min) = hyperosmolar chyme → fluid shift + vasoactive peptides; late (1–3 h) = insulin surge → hypoglycemia; small, frequent, low-sugar meals.'
+},
+{
+ id:'gi107', s:'Gastrointestinal', d:'Pathology',
+ q:'A 63-year-old man with cirrhosis from chronic hepatitis B has had right upper quadrant pain, early satiety and 7 kg of weight loss over 3 months. He previously had stable compensated cirrhosis but now has new ascites. Ultrasound shows a 6-cm liver mass. Multiphase CT shows the mass enhances brightly in the arterial phase and becomes darker than surrounding liver in the delayed venous phase (washout). The portal vein contains tumor thrombus.',
+ labs:[['Alpha-fetoprotein','1,850 ng/mL'],['Albumin','2.9 g/dL'],['Bilirubin','2.1 mg/dL']],
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is cholangiocarcinoma, best diagnosed by AFP', 'Cholangiocarcinoma has normal AFP and different imaging.'],
+  ['It is hepatocellular carcinoma, which can be diagnosed by typical imaging in a cirrhotic liver without biopsy', 'Correct. HCC arises mainly in cirrhosis (hepatitis B, hepatitis C, alcohol, MASLD, hemochromatosis); hepatitis B can cause it even without cirrhosis, and aflatoxin is another risk. It is supplied by the hepatic artery, so it enhances in the arterial phase with venous washout; in cirrhosis this pattern is diagnostic. AFP is often high. It tends to invade the portal or hepatic veins. Patients with cirrhosis are screened with ultrasound (± AFP) every 6 months.'],
+  ['It is a metastasis, the most common liver tumor in noncirrhotic livers', 'Metastases are common, but this pattern in cirrhosis with high AFP indicates HCC.'],
+  ['It is a hepatic adenoma linked to oral contraceptives', 'Adenomas occur in young women without cirrhosis.'],
+  ['It is focal nodular hyperplasia with a central scar', 'FNH is benign and occurs in noncirrhotic livers.'],
+  ['It is a hemangioma, which needs no treatment', 'Hemangiomas show peripheral nodular enhancement and normal AFP.']
+ ], a:1,
+ k:'HCC: cirrhosis (HBV, HCV, alcohol, MASLD), HBV even without cirrhosis, aflatoxin; arterial enhancement + washout; ↑AFP; portal vein invasion; screen cirrhosis with US every 6 months.'
+},
+{
+ id:'gp103', s:'General principles', d:'Pathology',
+ q:'In an inflammation experiment, investigators inject different mediators into the skin of volunteers and record the main effect of each within 30 minutes. Mediator 1 causes immediate itching and a wheal from venular leak. Mediator 2 causes pain and vascular leak and is broken down by ACE. Mediator 3 strongly attracts neutrophils. Mediator 4 causes fever when given systemically and raises acute-phase proteins.',
+ ex:[{t:'table',title:'Main effects observed',head:['Mediator','Effect'],rows:[['1','Itch, wheal, venular permeability'],['2','Pain, permeability; degraded by ACE'],['3','Neutrophil chemotaxis'],['4','Fever, acute-phase response']]}],
+ ask:'Which set of mediators best matches 1, 2, 3 and 4?',
+ c:[
+  ['Bradykinin, histamine, IL-6, leukotriene B4', 'The first two and last two are swapped.'],
+  ['Prostaglandin E2, serotonin, C3b, IL-10', 'C3b is an opsonin; IL-10 is anti-inflammatory.'],
+  ['Serotonin, prostacyclin, C5a, IL-4', 'Prostacyclin is not degraded by ACE; IL-4 does not cause fever.'],
+  ['Leukotriene B4, bradykinin, histamine, IL-1', 'Histamine is not a main neutrophil chemoattractant.'],
+  ['Histamine, leukotriene C4, IL-8, TGF-β', 'LTC4 causes bronchoconstriction; TGF-β is anti-inflammatory.'],
+  ['Histamine, bradykinin, leukotriene B4, IL-6', 'Correct. Histamine (mast cells) causes arteriolar dilation and venular permeability (wheal, itch). Bradykinin causes pain and permeability and is degraded by ACE (explaining ACE-inhibitor angioedema and cough). Neutrophil chemoattractants include LTB4, C5a, IL-8 and bacterial peptides. IL-1, IL-6 and TNF-α cause fever and acute-phase protein production (CRP, fibrinogen).']
+ ], a:5,
+ k:'Inflammatory mediators: histamine (permeability, itch), bradykinin (pain, permeability; ACE breaks down), chemotaxis (LTB4, C5a, IL-8), fever/acute phase (IL-1, IL-6, TNF-α).'
+},
+{
+ id:'gp104', s:'General principles', d:'Microbiology',
+ q:'A 62-year-old woman has had rapidly worsening memory loss, personality change and unsteadiness for 4 months. Exam shows dementia, ataxia and sudden muscle jerks triggered by loud noises. EEG shows periodic sharp-wave complexes. MRI diffusion images show bright cortical ribbons and bright basal ganglia. CSF testing (RT-QuIC) is positive. She dies 3 months later. Autopsy shows many small vacuoles in the gray matter without inflammation.',
+ ask:'Which statement best describes the infectious agent?',
+ c:[
+  ['An RNA virus that integrates into neurons', 'Prions contain no nucleic acid.'],
+  ['A slow virus that persists after measles', 'This is subacute sclerosing panencephalitis.'],
+  ['A bacterium that forms brain abscesses', 'There is no inflammation or abscess.'],
+  ['A polyomavirus that destroys oligodendrocytes', 'This is JC virus (PML).'],
+  ['Amyloid-β plaques and tau tangles', 'This is Alzheimer disease, which progresses slowly.'],
+  ['A misfolded protein rich in β-pleated sheets that converts the normal α-helical protein into the abnormal form', 'Correct. Creutzfeldt-Jakob disease is a prion disease. The normal prion protein (PrPc, mostly α-helical) is converted to a misfolded β-sheet form (PrPsc) that resists proteases and causes more misfolding, leading to spongiform encephalopathy without inflammation. It causes rapidly progressive dementia and startle myoclonus. Most cases are sporadic; others are inherited (PRNP mutations) or acquired (contaminated instruments, grafts; variant CJD from BSE-contaminated beef). Prions resist standard sterilization.']
+ ], a:5,
+ k:'Prions: PrPc (α-helix) → PrPsc (β-sheet), protease resistant; spongiform encephalopathy, no inflammation; CJD: rapid dementia, startle myoclonus, periodic sharp waves, RT-QuIC; resists sterilization.'
+},
+{
+ id:'gp105', s:'General principles', d:'Pharmacology',
+ q:'A 45-year-old woman with recurrent vaginal yeast infections is treated with an oral antifungal. She also takes simvastatin for high cholesterol and develops muscle aches. Another patient receives a related drug for invasive aspergillosis and has visual disturbances and photosensitivity.',
+ ask:'Which mechanism explains how these antifungal drugs work?',
+ c:[
+  ['They inhibit β-glucan synthesis', 'This describes echinocandins.'],
+  ['They inhibit fungal cytochrome P450 14α-demethylase, blocking conversion of lanosterol to ergosterol', 'Correct. Azoles (fluconazole, itraconazole, voriconazole, posaconazole, ketoconazole) inhibit fungal 14α-demethylase, so ergosterol is not made. They also inhibit human CYP enzymes (especially CYP3A4), raising levels of drugs like statins (myopathy), warfarin and calcineurin inhibitors. Voriconazole is first line for invasive aspergillosis and causes visual disturbances, photosensitivity and hepatotoxicity. Fluconazole treats Candida and cryptococcal meningitis maintenance.'],
+  ['They interfere with microtubule function', 'This describes griseofulvin.'],
+  ['They bind ergosterol and form pores', 'This describes amphotericin B and nystatin.'],
+  ['They inhibit squalene epoxidase', 'This describes terbinafine.'],
+  ['They are converted to 5-fluorouracil', 'This describes flucytosine.']
+ ], a:1,
+ k:'Azoles: inhibit fungal 14α-demethylase (lanosterol → ergosterol); inhibit human CYP3A4 (statin myopathy, warfarin); voriconazole: aspergillosis, visual changes, photosensitivity.'
+},
+{
+ id:'gp106', s:'General principles', d:'Histology',
+ q:'A 19-year-old man has had episodes of muscle weakness, exercise intolerance and drooping eyelids. He also has hearing loss. His mother and maternal aunt have similar symptoms, but none of his father\'s relatives do. Muscle biopsy with a special stain shows fibers with clumps of red-staining material under the membrane. Blood lactate rises sharply after mild exercise.',
+ ask:'Which feature of the involved organelle best explains the inheritance pattern?',
+ c:[
+  ['It is inherited in an X-linked recessive pattern', 'Fathers can pass X-linked traits to daughters; this pattern is only through mothers.'],
+  ['It uses linear chromosomes with telomeres', 'mtDNA is circular.'],
+  ['It is inherited equally from both parents', 'mtDNA comes from the mother.'],
+  ['It is coded entirely by nuclear genes', 'Mitochondria have their own DNA.'],
+  ['It has its own circular DNA inherited only from the mother through the egg', 'Correct. Mitochondria contain circular mtDNA encoding some electron transport chain proteins, tRNAs and rRNAs. Because sperm mitochondria are destroyed after fertilization, mtDNA is inherited from the mother; all children of an affected mother can be affected, but affected fathers do not pass it on. Heteroplasmy (mix of normal and mutant mtDNA) explains variable severity. Ragged red fibers show abnormal mitochondria; diseases include MELAS, MERRF, Leber hereditary optic neuropathy and Kearns-Sayre.'],
+  ['It contains rough ER for protein secretion', 'This describes rough ER, not mitochondria.']
+ ], a:4,
+ k:'Mitochondria: own circular DNA, maternal inheritance, heteroplasmy → variable expression; ragged red fibers; MELAS, MERRF, LHON, Kearns-Sayre.'
+},
+{
+ id:'gp107', s:'General principles', d:'Pathology',
+ q:'A pathology conference compares lung biopsies from two patients. Patient A has a chronic cough, fever and weight loss after immigrating from a high-prevalence country; the biopsy shows nodules with central cheese-like necrosis surrounded by epithelioid macrophages, multinucleated giant cells and lymphocytes. Patient B has bilateral hilar lymphadenopathy and uveitis; the biopsy shows tight nodules of epithelioid macrophages and giant cells without necrosis.',
+ ask:'Which signaling pathway is most important for forming these lesions?',
+ c:[
+  ['Complement C5a recruits neutrophils', 'This drives acute inflammation.'],
+  ['IgE binding to mast cells releases histamine', 'This is type I hypersensitivity.'],
+  ['Th2 cells release IL-4 and IL-5 to recruit eosinophils', 'This describes allergic and parasitic responses.'],
+  ['Neutrophils release proteases that form abscesses', 'This describes acute suppurative inflammation.'],
+  ['Immune complexes deposit and activate complement', 'This is type III hypersensitivity.'],
+  ['Th1 cells release interferon-γ, which activates macrophages to become epithelioid cells and giant cells; macrophages release TNF-α to maintain the granuloma', 'Correct. Granulomatous inflammation is a type of chronic inflammation driven by Th1 cells. Macrophages present antigen and release IL-12, which drives Th1 differentiation; Th1 cells release IFN-γ, activating macrophages into epithelioid cells that fuse into giant cells. TNF-α keeps granulomas intact, which is why TNF inhibitors can reactivate latent TB. Caseating granulomas suggest TB or fungi; noncaseating suggest sarcoidosis, Crohn disease or foreign bodies.']
+ ], a:5,
+ k:'Granulomas: IL-12 → Th1 → IFN-γ → epithelioid macrophages/giant cells; TNF-α maintains (anti-TNF reactivates TB). Caseating: TB, fungi; noncaseating: sarcoidosis, Crohn, foreign body.'
+},
+{
+ id:'gp108', s:'General principles', d:'Pharmacology',
+ q:'A 61-year-old woman in the ICU with a central venous catheter and recent abdominal surgery has a fever. Blood cultures grow yeast identified as Candida glabrata, which has reduced susceptibility to fluconazole. She is started on an IV antifungal given once daily. She has flushing during the infusion, which improves when it is given more slowly.',
+ ask:'Which mechanism best explains this drug\'s antifungal effect?',
+ c:[
+  ['It inhibits squalene epoxidase', 'This describes terbinafine.'],
+  ['It disrupts fungal microtubules', 'This describes griseofulvin.'],
+  ['It inhibits 14α-demethylase in ergosterol synthesis', 'This describes azoles.'],
+  ['It inhibits fungal DNA and RNA synthesis after conversion to 5-FU', 'This describes flucytosine.'],
+  ['It binds ergosterol and forms membrane pores', 'This describes amphotericin B.'],
+  ['It inhibits synthesis of β-(1,3)-D-glucan in the fungal cell wall', 'Correct. Echinocandins (caspofungin, micafungin, anidulafungin) inhibit β-glucan synthase, weakening the fungal cell wall. They are first-line for candidemia (including fluconazole-resistant species like C. glabrata) and are also used for invasive aspergillosis. They are given IV, have few drug interactions, and can cause histamine-related flushing with rapid infusion. They are not used for Cryptococcus, which has little β-glucan.']
+ ], a:5,
+ k:'Echinocandins (caspofungin, micafungin): inhibit β-glucan synthesis (cell wall); candidemia incl. C. glabrata, aspergillosis; IV; histamine-like flushing; not for Cryptococcus.'
+},
+{
+ id:'gp109', s:'General principles', d:'Microbiology',
+ q:'A 40-year-old man from Ohio who explores caves has had fever, cough and fatigue for 3 weeks. Chest x-ray shows hilar lymphadenopathy and patchy infiltrates. A bronchoalveolar lavage sample is split. One portion is cultured at 25°C and grows a fluffy mold with large, spiky (tuberculate) macroconidia. Another portion is cultured at 37°C and grows small yeast forms. Tissue biopsy shows tiny yeasts inside macrophages.',
+ ask:'Which concept best explains the different growth forms?',
+ c:[
+  ['Antigenic variation of surface proteins', 'This allows immune evasion, not form change.'],
+  ['Thermal dimorphism: the fungus grows as a mold in the environment and as a yeast in body tissue', 'Correct. Endemic fungi (Histoplasma, Blastomyces, Coccidioides, Paracoccidioides, Sporothrix, Talaromyces) are dimorphic: "mold in the cold, yeast in the heat" (Coccidioides forms spherules in tissue). Spores from the mold form are inhaled. Histoplasma capsulatum is found in the Ohio and Mississippi river valleys in bird and bat droppings (caves) and lives inside macrophages. Treatment is itraconazole, or amphotericin B for severe disease.'],
+  ['Contamination of the sample by two species', 'Both forms are the same fungus at different temperatures.'],
+  ['Hyphal invasion of blood vessels', 'This describes Aspergillus and Mucor in tissue.'],
+  ['Spore formation under stress like Bacillus', 'Bacterial endospores are a different process.'],
+  ['Budding with pseudohyphae at body temperature', 'This describes Candida, which is not a thermally dimorphic endemic fungus.']
+ ], a:1,
+ k:'Dimorphic fungi: mold at 25°C (environment), yeast at 37°C (tissue; Coccidioides = spherules). Histoplasma: Ohio/Mississippi valleys, bird/bat droppings, intracellular in macrophages.'
+},
+{
+ id:'gp110', s:'General principles', d:'Physiology',
+ q:'A 48-year-old man experiencing homelessness is found outdoors on a cold winter morning. He is confused and slurring his words. His core temperature is 30°C, heart rate 44/min and blood pressure 88/50 mm Hg. He is not shivering. His fingers are white, hard and numb. ECG shows sinus bradycardia with a positive deflection at the junction of the QRS and ST segment.',
+ ask:'Which statement best explains his lack of shivering?',
+ c:[
+  ['His hypothalamic set point has been raised', 'A raised set point is fever.'],
+  ['His muscles are paralyzed by a toxin', 'There is no history of a toxin.'],
+  ['Below about 32°C, the body\'s heat-producing responses, including shivering, start to fail', 'Correct. In mild hypothermia (32–35°C) the body shivers and vasoconstricts. In moderate (28–32°C) and severe (<28°C) hypothermia, shivering stops, metabolism slows, and patients develop confusion, bradycardia, arrhythmias (risk of ventricular fibrillation) and Osborn (J) waves. Rewarming is passive for mild cases and active (warm fluids, warm air, extracorporeal) for severe ones. Frostbite causes ice crystal formation and vascular injury; rewarm rapidly in warm water.'],
+  ['He has increased thyroid hormone release', 'Thyroid hormone would raise heat production.'],
+  ['Shivering is prevented by vasodilation', 'Vasoconstriction, not dilation, occurs early.'],
+  ['Shivering is blocked by high catecholamines', 'Catecholamines increase heat production.']
+ ], a:2,
+ k:'Hypothermia: mild 32–35°C (shivering), moderate/severe <32°C (no shivering, bradycardia, Osborn J waves, VF risk); active rewarming; frostbite: rapid warm-water rewarming.'
+},
+{
+ id:'gp111', s:'General principles', d:'Pharmacology',
+ q:'A 45-year-old man who had a kidney transplant 3 months ago has fever, cough and diarrhea. Blood PCR shows a high viral load of a herpesvirus that causes owl\'s eye inclusions. He is started on an IV drug that is first phosphorylated by a viral kinase (UL97). Two weeks later his white count has fallen. Another clinic patient was treated with a related drug for shingles, which is first phosphorylated by viral thymidine kinase.',
+ labs:[['WBC','1,900/mm³'],['Neutrophils','900/mm³'],['Creatinine','1.4 mg/dL']],
+ ask:'Which statement best compares the two drugs?',
+ c:[
+  ['Both drugs inhibit viral neuraminidase', 'This describes oseltamivir.'],
+  ['Ganciclovir (activated by UL97 kinase) causes bone marrow suppression; acyclovir (activated by thymidine kinase) can cause crystal nephropathy', 'Correct. Both are guanosine analogs that, once phosphorylated, inhibit viral DNA polymerase and act as chain terminators. Acyclovir/valacyclovir need HSV/VZV thymidine kinase; resistance usually comes from TK mutations, and high IV doses can cause crystalline nephropathy (hydrate well). Ganciclovir/valganciclovir need CMV UL97 kinase and cause leukopenia, neutropenia and thrombocytopenia. Foscarnet and cidofovir do not need viral kinase activation and are used for resistant cases.'],
+  ['Both drugs block viral uncoating', 'This describes amantadine.'],
+  ['Ganciclovir does not need any phosphorylation', 'This describes foscarnet and cidofovir.'],
+  ['Acyclovir causes bone marrow suppression more than ganciclovir', 'Ganciclovir is much more marrow toxic.'],
+  ['Ganciclovir needs thymidine kinase; acyclovir needs UL97', 'The kinases are reversed.']
+ ], a:1,
+ k:'Acyclovir (HSV/VZV TK) → crystal nephropathy; ganciclovir (CMV UL97) → myelosuppression; both guanosine analogs inhibit viral DNA polymerase; foscarnet/cidofovir need no viral kinase.'
+},
+{
+ id:'gp112', s:'General principles', d:'Histology',
+ q:'In a cell biology lab, students examine electron micrographs of intestinal epithelium. Near the apical surface they see a band where adjacent membranes appear fused, preventing passage of dyes between cells. Below this is a belt of actin linked to cadherins. Further down are button-like plaques with intermediate filaments. At the base, cells attach to the basement membrane with similar plaques that bind integrins. Elsewhere, tiny channels connect the cytoplasm of neighboring cells.',
+ ask:'Which junction is responsible for preventing passage of dyes between cells?',
+ c:[
+  ['Adherens junctions made of E-cadherin and actin', 'These provide adhesion, not a seal.'],
+  ['Focal adhesions with actin and integrins', 'These anchor cells to the matrix.'],
+  ['Gap junctions made of connexins', 'Gap junctions allow passage of small molecules between cells.'],
+  ['Hemidesmosomes made of integrins', 'These anchor cells to the basement membrane.'],
+  ['Desmosomes made of desmogleins and keratin', 'Desmosomes give strong adhesion, not a seal.'],
+  ['Tight junctions (zonula occludens), made of claudins and occludins', 'Correct. Tight junctions near the apical surface seal the paracellular space and maintain polarity; they are made of claudins and occludins (targeted by Clostridium perfringens enterotoxin). Adherens junctions (zonula adherens) link cadherins to actin; loss of E-cadherin promotes metastasis. Desmosomes (macula adherens) link cadherins (desmogleins) to keratin (pemphigus target). Hemidesmosomes link integrins to the basement membrane (bullous pemphigoid target). Gap junctions (connexins) allow small molecules to pass between cells.']
+ ], a:5,
+ k:'Cell junctions: tight (claudins/occludins, seal), adherens (E-cadherin-actin), desmosomes (desmoglein-keratin, pemphigus), hemidesmosomes (integrins, pemphigoid), gap (connexins).'
+},
+{
+ id:'gp113', s:'General principles', d:'Pathology',
+ q:'A 45-year-old woman has a surgical incision on her abdomen that was closed with sutures. A pathologist examines biopsies of the healing wound at several times. On day 3, the wound has neutrophils replaced by macrophages and early granulation tissue. By day 5, granulation tissue fills the wound with many new capillaries and fibroblasts. By week 4, there is dense collagen with few cells. At 3 months, the scar is stronger but only about 70–80% as strong as normal skin.',
+ ask:'Which growth factor most strongly stimulates the new capillaries seen on day 5?',
+ c:[
+  ['Vascular endothelial growth factor (VEGF)', 'Correct. Angiogenesis in granulation tissue is driven mainly by VEGF (and FGF-2), released by macrophages and hypoxic cells. TGF-β drives fibroblast migration, collagen synthesis and fibrosis; PDGF recruits and activates fibroblasts and smooth muscle cells; EGF stimulates epithelial growth; metalloproteinases (zinc-dependent) remodel collagen from type III to type I. Healing needs vitamin C (collagen hydroxylation), zinc and adequate oxygen.'],
+  ['Tumor necrosis factor-α', 'TNF drives inflammation, not mainly angiogenesis.'],
+  ['Erythropoietin', 'EPO stimulates red cell production.'],
+  ['Interleukin-10', 'IL-10 is anti-inflammatory.'],
+  ['Epidermal growth factor', 'EGF mainly stimulates epithelial cells.'],
+  ['TGF-β', 'TGF-β mainly drives fibrosis and collagen deposition.']
+ ], a:0,
+ k:'Wound healing: VEGF/FGF (angiogenesis), TGF-β (fibrosis, collagen), PDGF (fibroblasts), EGF (epithelium), MMPs (type III → type I collagen remodeling; zinc); scar ~70–80% strength by 3 months.'
+},
+{
+ id:'gp114', s:'General principles', d:'Pharmacology',
+ q:'A 71-year-old woman with COPD has had fever, muscle aches, headache and cough for 24 hours during a winter outbreak. A rapid molecular test is positive for influenza A. She is started on an oral drug twice daily for 5 days. Her physician explains that the drug blocks the release of new virus particles from infected cells.',
+ ask:'Which viral protein does this drug inhibit?',
+ c:[
+  ['Reverse transcriptase', 'This is an HIV target.'],
+  ['M2 ion channel', 'This is the target of amantadine.'],
+  ['Cap-dependent endonuclease', 'This is the target of baloxavir.'],
+  ['RNA-dependent RNA polymerase', 'This is targeted by favipiravir and remdesivir in other viruses.'],
+  ['Neuraminidase', 'Correct. Oseltamivir (oral) and zanamivir (inhaled) inhibit influenza A and B neuraminidase, which cleaves sialic acid so new virions can leave the cell. They work best within 48 hours of symptoms but are recommended for hospitalized and high-risk patients regardless of timing. Baloxavir inhibits the cap-dependent endonuclease. Amantadine and rimantadine (M2 ion channel inhibitors) are no longer used because of widespread resistance.'],
+  ['Hemagglutinin', 'Hemagglutinin binds sialic acid for entry; no approved drug targets it here.']
+ ], a:4,
+ k:'Oseltamivir/zanamivir: neuraminidase inhibitors (block virion release); best <48 h but give to high-risk/hospitalized. Baloxavir: cap-dependent endonuclease. Amantadine: M2 (resistance).'
+},
+{
+ id:'hm81', s:'Heme & onc', d:'Immunology',
+ q:'A 22-year-old college student has had a dry cough, low fever, headache and fatigue for 2 weeks. Chest x-ray shows patchy interstitial infiltrates that look worse than his exam. Now his fingers and ears turn blue and painful in the cold, and he is pale and tired. When his blood is drawn, the sample clumps in the tube at room temperature and the clumping goes away when it is warmed.',
+ labs:[['Hemoglobin','8.9 g/dL'],['Reticulocytes','6%'],['LDH','High'],['Haptoglobin','Low'],['Direct antiglobulin test','Positive for C3, negative for IgG'],['Cold agglutinin titer','1:1,024']],
+ ask:'Which antibody best explains his anemia?',
+ c:[
+  ['Antibodies to ADAMTS13', 'This causes TTP.'],
+  ['IgE that binds mast cells', 'This causes allergy, not hemolysis.'],
+  ['IgA that blocks red cell receptors', 'IgA does not typically cause this hemolysis.'],
+  ['IgM that binds red cells in the cold and fixes complement', 'Correct. Mycoplasma pneumoniae (atypical "walking" pneumonia in young adults) can trigger cold agglutinin disease: IgM antibodies against the I antigen on red cells bind in cooler areas (fingers, ears), fix complement (DAT positive for C3) and cause mostly extravascular hemolysis in the liver, plus acrocyanosis. EBV (infectious mononucleosis) and lymphomas are other causes. Keep the patient warm; treat the infection.'],
+  ['Donath-Landsteiner IgG that binds in the cold and lyses red cells when warm', 'This is paroxysmal cold hemoglobinuria, often after viral illness in children.'],
+  ['IgG that binds red cells at body temperature', 'This is warm autoimmune hemolytic anemia (DAT positive for IgG).']
+ ], a:3,
+ k:'Cold agglutinin disease: IgM (anti-I) binds RBCs in cold, fixes complement (DAT C3+); Mycoplasma, EBV, lymphoma; acrocyanosis; keep warm.'
+},
+{
+ id:'hm82', s:'Heme & onc', d:'Biochemistry',
+ q:'A 15-year-old boy with β-thalassemia major has received red cell transfusions every 3–4 weeks since infancy. He now has fatigue, delayed puberty and new diabetes. Cardiac MRI shows iron deposition in the heart muscle with mildly reduced function. He has not been taking his iron-removing medication regularly.',
+ labs:[['Ferritin','5,400 ng/mL'],['Transferrin saturation','95%'],['ALT','72 U/L'],['Glucose (fasting)','148 mg/dL']],
+ ask:'Which treatment approach is most appropriate for his iron overload?',
+ c:[
+  ['Vitamin C supplements', 'Vitamin C increases iron absorption and toxicity.'],
+  ['Increasing dietary iron restriction alone', 'Diet is a minor source compared with transfusions.'],
+  ['Iron chelation therapy, such as deferoxamine, deferasirox or deferiprone', 'Correct. Each unit of transfused blood adds about 200–250 mg of iron, which the body cannot excrete. Iron overload damages the heart (cardiomyopathy, arrhythmias, the main cause of death), liver, pancreas (diabetes) and pituitary (hypogonadism). Chelators bind iron for excretion: deferoxamine (subcutaneous or IV; also used for acute iron poisoning), deferasirox and deferiprone (oral; deferiprone can cause agranulocytosis). Phlebotomy is not possible in transfusion-dependent anemia.'],
+  ['Stopping transfusions', 'He depends on transfusions to survive.'],
+  ['Erythropoietin injections', 'This would not remove iron.'],
+  ['Regular phlebotomy', 'He is anemic and needs transfusions; phlebotomy is used in hemochromatosis.']
+ ], a:2,
+ k:'Transfusional iron overload: heart (main cause of death), liver, pancreas, pituitary; chelation with deferoxamine, deferasirox, deferiprone (agranulocytosis).'
+},
+{
+ id:'hm83', s:'Heme & onc', d:'Pathology',
+ q:'A 68-year-old man has a routine physical. His total serum protein is mildly high. He has no symptoms, bone pain or infections. Serum protein electrophoresis is done, followed by further testing.',
+ labs:[['Serum M protein','1.2 g/dL, IgG κ'],['Calcium','9.4 mg/dL'],['Creatinine','0.9 mg/dL'],['Hemoglobin','14.1 g/dL'],['Free light chain ratio','Mildly abnormal'],['Bone marrow plasma cells','6%'],['Skeletal survey','No lytic lesions']],
+ ask:'Which is the most appropriate management?',
+ c:[
+  ['Start chemotherapy for multiple myeloma', 'He lacks CRAB features and has <10% plasma cells.'],
+  ['Start bisphosphonates for lytic lesions', 'There are no lytic lesions.'],
+  ['Monitor periodically with blood tests, since about 1% per year progress to myeloma or a related disorder', 'Correct. Monoclonal gammopathy of undetermined significance (MGUS): M protein <3 g/dL, clonal marrow plasma cells <10%, and no CRAB features (hypercalcemia, renal insufficiency, anemia, bone lesions) or other myeloma-defining events. It is common in older adults and progresses to multiple myeloma or related conditions at about 1% per year. It is monitored, not treated.'],
+  ['Begin plasmapheresis', 'There is no hyperviscosity.'],
+  ['Perform autologous stem cell transplant', 'This is for multiple myeloma.'],
+  ['Repeat testing only if he develops symptoms', 'Periodic monitoring is recommended.']
+ ], a:2,
+ k:'MGUS: M protein <3 g/dL, plasma cells <10%, no CRAB; ~1%/year progression to myeloma; monitor, no treatment.'
+},
+{
+ id:'hm84', s:'Heme & onc', d:'Physiology',
+ q:'A 66-year-old man is given an IV drug for an acute ischemic stroke 2 hours after symptom onset. The drug converts an inactive plasma protein into an active enzyme that breaks down fibrin. A physiology class discusses the normal system that limits clot growth and dissolves clots, and its natural inhibitors.',
+ ex:[{t:'table',title:'Fibrinolytic system',head:['Component','Role'],rows:[['Plasminogen','Inactive precursor'],['tPA (endothelium)','Converts plasminogen → plasmin, mainly on fibrin'],['Plasmin','Cleaves fibrin → fibrin degradation products, D-dimer'],['PAI-1','Inhibits tPA'],['α2-antiplasmin','Inhibits free plasmin']]}],
+ ask:'Which product of the system is measured to detect breakdown of cross-linked fibrin?',
+ c:[
+  ['Fibrinogen, which rises during fibrinolysis', 'Fibrinogen falls with consumption.'],
+  ['D-dimer, formed when plasmin cleaves cross-linked fibrin', 'Correct. Tissue plasminogen activator (alteplase, tenecteplase) converts plasminogen to plasmin, which digests fibrin. Cleaving fibrin that has been cross-linked by factor XIIIa produces D-dimer, a sensitive marker of clot formation and breakdown (DVT, PE, DIC), with high sensitivity but low specificity. Fibrinolysis is regulated by PAI-1 and α2-antiplasmin. Tranexamic acid and aminocaproic acid block plasminogen activation.'],
+  ['Prothrombin fragment, formed by plasmin', 'This reflects thrombin generation.'],
+  ['Antithrombin, released by plasmin', 'Antithrombin inhibits thrombin and factor Xa.'],
+  ['Thrombomodulin, cleaved from fibrin', 'Thrombomodulin activates protein C on endothelium.'],
+  ['Factor XIII, released from platelets', 'Factor XIIIa cross-links fibrin; it is not a breakdown product.']
+ ], a:1,
+ k:'Fibrinolysis: tPA converts plasminogen → plasmin → cleaves cross-linked fibrin → D-dimer; inhibited by PAI-1, α2-antiplasmin; TXA blocks plasminogen activation.'
+},
+{
+ id:'hm85', s:'Heme & onc', d:'Pathology',
+ q:'A 3-year-old boy has a tender swelling on his skull, ear discharge, a scaly, seborrheic-like rash on his scalp and groin, and excessive thirst and urination. Skull radiographs show several punched-out lytic lesions. Biopsy of a skull lesion shows sheets of cells with grooved, "coffee bean" nuclei mixed with eosinophils. Electron microscopy shows rod-shaped cytoplasmic organelles with a tennis-racket shape.',
+ ex:[{t:'table',title:'Immunohistochemistry',head:['Marker','Result'],rows:[['CD1a','Positive'],['S-100','Positive'],['Langerin (CD207)','Positive'],['BRAF V600E','Positive']]}],
+ ask:'Which cell type has proliferated?',
+ c:[
+  ['Neuroblastoma cells', 'Neuroblastoma is a small round blue cell tumor with high catecholamines.'],
+  ['Langerhans cells, a type of dendritic antigen-presenting cell', 'Correct. Langerhans cell histiocytosis is a clonal proliferation of Langerhans cells (CD1a+, S-100+, langerin+) with Birbeck granules (tennis-racket shaped on EM), often with BRAF V600E. Presentations range from single lytic bone lesions (eosinophilic granuloma) to multisystem disease with skull lesions, diabetes insipidus (pituitary involvement), exophthalmos and skin rash. It is treated as a myeloid neoplasm.'],
+  ['Osteoclasts', 'Osteoclasts are not CD1a+ or langerin+.'],
+  ['Mast cells', 'Mast cells are CD117+ and tryptase+.'],
+  ['Plasma cells', 'Myeloma causes lytic lesions in older adults with M protein.'],
+  ['Hemophagocytic macrophages', 'HLH involves activated macrophages eating blood cells.']
+ ], a:1,
+ k:'Langerhans cell histiocytosis: CD1a+, S-100+, langerin+, Birbeck granules, BRAF V600E; lytic skull lesions, DI, rash, otitis; eosinophilic granuloma.'
+},
+{
+ id:'hm86', s:'Heme & onc', d:'Pharmacology',
+ q:'A 28-year-old woman has heavy bleeding after vaginal delivery of her baby despite uterine massage and oxytocin. Her uterus is soft. She is given an IV drug within 3 hours of delivery to reduce bleeding by stopping clot breakdown. The same drug is used for heavy menstrual bleeding and in trauma with significant hemorrhage.',
+ ask:'Which mechanism best explains how this drug works?',
+ c:[
+  ['It blocks lysine-binding sites on plasminogen, preventing it from binding fibrin and being activated to plasmin', 'Correct. Tranexamic acid (and aminocaproic acid) are lysine analogs that inhibit fibrinolysis by blocking plasminogen binding to fibrin. Early use reduces death from bleeding in trauma and postpartum hemorrhage (within 3 hours). It also treats heavy menstrual bleeding and bleeding in hemophilia during dental work. Risks include thrombosis; avoid in active clotting.'],
+  ['It contracts uterine smooth muscle', 'This describes oxytocin and ergot drugs.'],
+  ['It neutralizes heparin', 'This describes protamine.'],
+  ['It activates plasminogen to dissolve clots', 'This describes tPA.'],
+  ['It replaces vitamin K-dependent clotting factors', 'This describes prothrombin complex concentrate.'],
+  ['It releases von Willebrand factor from endothelium', 'This describes desmopressin.']
+ ], a:0,
+ k:'Tranexamic acid: lysine analog blocking plasminogen binding to fibrin → ↓fibrinolysis; postpartum hemorrhage and trauma (within 3 h), heavy menses; thrombosis risk.'
+},
+{
+ id:'hm87', s:'Heme & onc', d:'Pathology',
+ q:'A 5-week-old boy is brought in because of bloody stools and a bruise on his chest. He was born at home, is exclusively breastfed and did not receive any injections after birth because his parents declined them. He is irritable and vomiting. Head ultrasound shows an intracranial hemorrhage.',
+ labs:[['PT/INR','>6 (very prolonged)'],['aPTT','Prolonged'],['Platelets','310,000/mm³'],['Fibrinogen','Normal'],['Hemoglobin','8.4 g/dL']],
+ ask:'Which factor most contributes to his bleeding?',
+ c:[
+  ['Disseminated intravascular coagulation', 'Fibrinogen and platelets are normal.'],
+  ['Hemophilia A with factor VIII deficiency', 'Hemophilia prolongs aPTT but not PT.'],
+  ['Immune thrombocytopenia', 'The platelet count is normal.'],
+  ['Von Willebrand disease', 'This prolongs bleeding time, not PT.'],
+  ['Lack of vitamin K, needed for activation of factors II, VII, IX and X, because newborns have low stores and breast milk has little', 'Correct. Vitamin K deficiency bleeding of the newborn occurs because vitamin K crosses the placenta poorly, breast milk has little, and the newborn gut lacks bacteria that make it. Late VKDB (2–12 weeks) is mostly in exclusively breastfed infants who did not get vitamin K at birth and can cause intracranial hemorrhage. PT is very prolonged; platelets and fibrinogen are normal. A single IM dose of vitamin K at birth prevents it.'],
+  ['Child abuse with no coagulation problem', 'The coagulation tests are clearly abnormal.']
+ ], a:4,
+ k:'Vitamin K deficiency bleeding of newborn: poor placental transfer, low in breast milk, sterile gut; ↑PT (and aPTT), normal platelets; IM vitamin K at birth prevents it.'
+},
+{
+ id:'hm88', s:'Heme & onc', d:'Behavioral science',
+ q:'A 15-year-old girl with β-thalassemia major needs a transfusion every 3 weeks. She has always been afraid of needles, and lately she has started missing transfusion appointments. At today\'s visit she becomes pale, sweaty and lightheaded when she sees the IV kit, and she nearly faints. She says she hates feeling different from her friends and is embarrassed by the bruises on her arms.',
+ ask:'Which approach by the care team is most appropriate?',
+ c:[
+  ['Have her parents hold her down for each IV', 'Restraint increases fear and damages trust.'],
+  ['Give a benzodiazepine before every transfusion as the main treatment', 'Behavioral therapy is first line; sedatives are not a long-term solution.'],
+  ['Acknowledge her fear, involve her in planning, use numbing cream and distraction, teach coping skills and refer for cognitive behavioral therapy with gradual exposure', 'Correct. Needle phobia (blood-injection-injury type specific phobia) can cause a vasovagal response and lead to missed care. Effective approaches include validating feelings, giving the adolescent control (choosing site, timing), topical anesthetics, distraction, applied tension techniques for fainting, and CBT with gradual exposure. Adolescent psychosocial concerns (body image, peer acceptance) should also be addressed, often with a psychologist or social worker.'],
+  ['Discuss her concerns only with her parents', 'Adolescents should be included directly in their care.'],
+  ['Stop transfusions until she is older', 'She depends on transfusions.'],
+  ['Tell her that missing transfusions is dangerous and she must stop being afraid', 'This is dismissive and unlikely to help.']
+ ], a:2,
+ k:'Needle phobia (blood-injection-injury, vasovagal): validate, give control, topical anesthetic, distraction, applied tension, CBT with gradual exposure; address teen psychosocial concerns.'
+},
+{
+ id:'hm89', s:'Heme & onc', d:'Pathology',
+ q:'A 58-year-old man is admitted with severe pneumonia and sepsis. His white blood cell count is very high. A hematologist is asked whether he has leukemia. The smear shows many mature neutrophils and bands with toxic granulation, Döhle bodies and cytoplasmic vacuoles. There are no blasts and no increase in basophils. His spleen is not enlarged.',
+ labs:[['WBC','62,000/mm³'],['Neutrophils + bands','92%'],['Basophils','0.5%'],['Leukocyte alkaline phosphatase score','High'],['BCR-ABL1 PCR','Negative']],
+ ask:'Which finding best distinguishes this condition from chronic myeloid leukemia?',
+ c:[
+  ['High leukocyte alkaline phosphatase with no BCR-ABL1 fusion', 'Correct. A leukemoid reaction is a very high white count (often >50,000) from a strong reaction to infection, inflammation or some tumors. Neutrophils show toxic changes and LAP is high, without basophilia or splenomegaly, and BCR-ABL1 is negative. CML has low LAP, basophilia, splenomegaly and the BCR-ABL1 fusion (Philadelphia chromosome). The leukemoid reaction resolves when the cause is treated.'],
+  ['Elevated LDH', 'LDH is nonspecific.'],
+  ['Presence of bands and metamyelocytes', 'Both conditions can show left-shifted granulocytes.'],
+  ['Normal platelet count', 'Platelet counts vary in both.'],
+  ['A very high white cell count', 'Both can have very high counts.'],
+  ['Absence of blasts', 'Chronic-phase CML also has few blasts.']
+ ], a:0,
+ k:'Leukemoid reaction vs CML: leukemoid has toxic granulation, high LAP, no basophilia, no BCR-ABL1; CML has low LAP, basophilia, splenomegaly, BCR-ABL1.'
+},
+{
+ id:'im51', s:'Immunology', d:'Immunology',
+ q:'A 26-year-old nurse has a tuberculin skin test as part of employee screening. A small amount of purified protein derivative is injected into the skin of her forearm. She has no symptoms. She was born in the US and has not received the BCG vaccine. At 48 hours there is a firm, raised area of 14 mm of induration.',
+ ask:'Which immune process produces the induration?',
+ c:[
+  ['Immune complexes deposit in vessel walls', 'This is type III hypersensitivity (Arthus).'],
+  ['Natural killer cells kill PPD-coated cells', 'NK cells are not the main drivers of DTH.'],
+  ['Sensitized CD4+ Th1 cells release cytokines that recruit and activate macrophages at the site', 'Correct. The tuberculin skin test is a type IV (delayed-type) hypersensitivity reaction. Memory Th1 cells from prior TB exposure recognize PPD presented by antigen-presenting cells and release IFN-γ and other cytokines, recruiting macrophages and lymphocytes. Induration peaks at 48–72 hours. For health care workers, ≥10 mm is positive; she needs a chest x-ray to rule out active TB and then treatment for latent infection. IGRAs avoid BCG cross-reaction.'],
+  ['IgG antibodies bind PPD on skin cells and activate complement', 'This describes type II hypersensitivity.'],
+  ['Neutrophils form an abscess at the injection site', 'This would indicate infection, not DTH.'],
+  ['IgE on mast cells releases histamine within minutes', 'This is type I hypersensitivity.']
+ ], a:2,
+ k:'TST: type IV DTH; memory Th1 → IFN-γ → macrophage recruitment; read at 48–72 h; ≥10 mm positive for health care workers; IGRA avoids BCG cross-reaction.'
+},
+{
+ id:'im52', s:'Immunology', d:'Immunology',
+ q:'A 44-year-old woman received a deceased-donor kidney transplant 5 weeks ago. She stopped taking her tacrolimus 2 weeks ago because of tremor. She now has low-grade fever, reduced urine output and tenderness over the graft. Her creatinine has risen from 1.1 to 2.6 mg/dL. Ultrasound shows normal blood flow and no obstruction. A graft biopsy is done.',
+ ex:[{t:'table',title:'Graft biopsy',head:['Feature','Finding'],rows:[['Interstitium','Dense lymphocytic infiltrate'],['Tubules','Lymphocytes invading tubular epithelium (tubulitis)'],['Arteries','Mild endotheliitis'],['C4d staining','Negative']]}],
+ ask:'Which immune mechanism best explains this rejection?',
+ c:[
+  ['Chronic vascular injury with intimal thickening', 'This is chronic rejection over months to years.'],
+  ['Calcineurin inhibitor toxicity', 'She stopped tacrolimus, and biopsy shows rejection.'],
+  ['Donor T cells attack recipient tissues', 'This is graft-versus-host disease.'],
+  ['BK virus nephropathy', 'BK virus shows viral inclusions in tubular cells.'],
+  ['Recipient T cells recognize donor MHC and attack graft cells', 'Correct. Acute cellular rejection (weeks to months) is mediated by recipient CD8+ cytotoxic T cells and CD4+ helper T cells reacting to donor MHC (direct and indirect allorecognition), causing interstitial infiltrates, tubulitis and endotheliitis. It responds to higher immunosuppression (pulse steroids, thymoglobulin). Antibody-mediated rejection shows C4d deposition and capillaritis. Hyperacute rejection occurs within minutes from preformed antibodies. Nonadherence is a common trigger.'],
+  ['Preformed antibodies against donor ABO antigens', 'This causes hyperacute rejection within minutes.']
+ ], a:4,
+ k:'Acute cellular rejection: weeks–months, recipient T cells vs donor MHC; interstitial lymphocytes, tubulitis, endotheliitis; C4d− (vs antibody-mediated C4d+); steroids/thymoglobulin.'
+},
+{
+ id:'im53', s:'Immunology', d:'Immunology',
+ q:'A 61-year-old man had a heart transplant 7 years ago. He now has fatigue and shortness of breath with exertion. He has had no chest pain, likely because the transplanted heart is denervated. Echocardiography shows a decreased ejection fraction. Coronary angiography shows diffuse, concentric narrowing of the coronary arteries along their entire length rather than focal plaques.',
+ ask:'Which mechanism best explains these findings?',
+ c:[
+  ['Cytomegalovirus myocarditis', 'This would cause inflammation, not diffuse vessel narrowing.'],
+  ['Chronic rejection from ongoing immune injury to graft vessels, causing intimal smooth muscle proliferation and fibrosis', 'Correct. Chronic rejection develops over months to years from repeated T cell and antibody-mediated injury (indirect allorecognition), with cytokines driving smooth muscle proliferation in vessel walls. In hearts it causes cardiac allograft vasculopathy (diffuse concentric coronary narrowing); in kidneys, interstitial fibrosis and vascular narrowing; in lungs, bronchiolitis obliterans; in liver, vanishing bile ducts. It responds poorly to treatment.'],
+  ['Acute cellular rejection', 'Acute rejection occurs earlier and shows lymphocytic infiltrates.'],
+  ['Typical atherosclerosis with focal plaques', 'The narrowing is diffuse and concentric.'],
+  ['Graft-versus-host disease', 'GVHD involves donor immune cells attacking host tissues.'],
+  ['Hyperacute rejection', 'This occurs within minutes of reperfusion.']
+ ], a:1,
+ k:'Chronic rejection: months–years; vascular smooth muscle proliferation/fibrosis; heart = allograft vasculopathy, lung = bronchiolitis obliterans, kidney = fibrosis, liver = vanishing bile ducts.'
+},
+{
+ id:'im54', s:'Immunology', d:'Immunology',
+ q:'A rheumatology clinic reviews HLA typing for several patients. Patient 1 is a 24-year-old man with chronic low back stiffness that improves with exercise, and uveitis. Patient 2 is a 50-year-old woman with symmetric small-joint arthritis and anti-CCP antibodies. Patient 3 is a 19-year-old with type 1 diabetes and celiac disease.',
+ ex:[{t:'table',title:'HLA results',head:['Patient','HLA allele'],rows:[['1','B27'],['2','DR4'],['3','DR3 and DQ2']]}],
+ ask:'Which statement about these associations is most accurate?',
+ c:[
+  ['HLA-DR4 is linked to ankylosing spondylitis', 'DR4 is linked to rheumatoid arthritis.'],
+  ['HLA-B27 is required for diagnosing ankylosing spondylitis', 'Many people with B27 never develop the disease, and some patients lack it.'],
+  ['HLA-DR3 is linked to multiple sclerosis', 'DR2 is linked to MS.'],
+  ['HLA-B27 is linked to seronegative spondyloarthropathies; DR4 to rheumatoid arthritis; DR3 to type 1 diabetes and celiac disease', 'Correct. HLA-B27 (MHC class I): ankylosing spondylitis, reactive arthritis, psoriatic arthritis, IBD-associated arthritis (PAIR). DR4: rheumatoid arthritis, type 1 diabetes. DR3: type 1 diabetes, Graves disease, SLE, celiac disease. DQ2/DQ8: celiac disease. DR2 (DR15): multiple sclerosis, Goodpasture. B51: Behçet disease. HLA associations raise risk but are not diagnostic.'],
+  ['HLA-B51 is linked to celiac disease', 'B51 is linked to Behçet disease.'],
+  ['HLA class I molecules present antigen to CD4+ T cells', 'Class I presents to CD8+ T cells.']
+ ], a:3,
+ k:'HLA: B27 (spondyloarthropathies, PAIR), DR4 (RA, T1D), DR3 (T1D, Graves, SLE, celiac), DQ2/DQ8 (celiac), DR2 (MS, Goodpasture), B51 (Behçet).'
+},
+{
+ id:'im55', s:'Immunology', d:'Pharmacology',
+ q:'A 38-year-old man with a kidney transplant has had worsening tremor, hypertension and rising creatinine from calcineurin inhibitor toxicity. His transplant team switches him to a monthly IV fusion protein that binds CD80 and CD86 on antigen-presenting cells. Before starting, they confirm he has had Epstein-Barr virus infection in the past (positive serology).',
+ ask:'Why does the team check his EBV status?',
+ c:[
+  ['The drug blocks IL-2 receptors', 'This describes basiliximab.'],
+  ['The drug blocks T-cell costimulation and carries a risk of post-transplant lymphoproliferative disorder, highest in EBV-negative recipients', 'Correct. Belatacept is a CTLA-4–Ig fusion protein that binds CD80/86 (B7) on antigen-presenting cells, blocking the CD28 costimulatory signal (signal 2) needed for full T-cell activation. It avoids calcineurin inhibitor nephrotoxicity but raises the risk of post-transplant lymphoproliferative disorder (especially CNS PTLD), so it is contraindicated in EBV-seronegative patients. Abatacept is a similar drug used for rheumatoid arthritis.'],
+  ['The drug depletes B cells via CD20', 'This describes rituximab.'],
+  ['The drug inhibits calcineurin', 'He is being switched away from calcineurin inhibitors.'],
+  ['The drug activates latent EBV directly', 'The concern is loss of T-cell control of EBV-infected B cells.'],
+  ['The drug only works in EBV-positive patients', 'Efficacy is unrelated to EBV status.']
+ ], a:1,
+ k:'Belatacept: CTLA-4-Ig binds CD80/86 → blocks CD28 costimulation; avoids CNI nephrotoxicity; PTLD risk, contraindicated in EBV-seronegative recipients.'
+},
+{
+ id:'mu63', s:'Multisystem', d:'Physiology',
+ q:'A 10-month-old girl has had vomiting and watery diarrhea for 3 days and is drinking poorly. She weighed 9.0 kg at a visit last week and weighs 8.1 kg today. She is lethargic, her eyes are sunken, she has no tears, her mucous membranes are dry, capillary refill is 4 seconds and her anterior fontanelle is sunken. She has had one wet diaper in 12 hours.',
+ labs:[['Sodium','138 mEq/L'],['Potassium','3.2 mEq/L'],['Bicarbonate','14 mEq/L'],['BUN','30 mg/dL'],['Urine specific gravity','1.030']],
+ ask:'Why are infants more vulnerable to dehydration than adults?',
+ c:[
+  ['They have a higher body water content and turnover, a larger surface area relative to weight, and depend on others for fluids', 'Correct. Infants have higher total body water (~70–75%), higher metabolic rate and fluid turnover, more insensible loss from a larger surface area, and immature renal concentrating ability; they also cannot get fluids themselves. Her 10% weight loss indicates severe dehydration (lethargy, sunken fontanelle, delayed refill). Severe dehydration needs IV isotonic boluses; mild-moderate dehydration is treated with oral rehydration solution, which uses sodium-glucose cotransport (SGLT1).'],
+  ['They lose less water through the skin', 'They lose more through their larger relative surface area.'],
+  ['Their thirst mechanism is absent', 'Thirst exists but they depend on caregivers to drink.'],
+  ['Their kidneys concentrate urine better than adults', 'Infant kidneys concentrate urine less well.'],
+  ['They have more intracellular fluid than adults', 'Infants have relatively more extracellular fluid.'],
+  ['They have lower metabolic rates', 'Infants have higher metabolic rates.']
+ ], a:0,
+ k:'Infants: high body water and turnover, high surface area, immature concentrating ability, depend on caregivers; 10% weight loss = severe; ORS uses SGLT1; IV boluses for severe.'
+},
+{
+ id:'mu64', s:'Multisystem', d:'Microbiology',
+ q:'A 34-year-old man from rural New Mexico has had fever, chills, headache and weakness for 3 days. Five days ago he cleared out a shed infested with rodents, and his dog brought home a dead prairie dog. He has a very painful, swollen lymph node in his right groin with redness of the overlying skin. His blood pressure is 92/58 mm Hg. Aspirate of the node shows gram-negative rods with bipolar ("safety pin") staining.',
+ ask:'Which statement about this organism is most accurate?',
+ c:[
+  ['It is spread by flea bites from rodents and causes very painful buboes, sepsis and possibly pneumonia that spreads between people', 'Correct. Yersinia pestis (plague) is spread by fleas from rodents (prairie dogs, rats) in the southwestern US. Bubonic plague causes very painful buboes; it can progress to septicemic plague (with DIC and necrosis) or secondary pneumonic plague, which spreads by respiratory droplets. Bipolar "safety pin" staining is typical. Treat with streptomycin or gentamicin (or doxycycline, fluoroquinolone); alert the lab.'],
+  ['It is a gram-positive rod forming a black eschar', 'This describes anthrax.'],
+  ['It is spread by deer mice droppings and causes pulmonary edema', 'This describes hantavirus.'],
+  ['It is a spirochete spread by ticks that causes a target rash', 'This is Lyme disease.'],
+  ['It causes painless buboes after sexual contact', 'This describes lymphogranuloma venereum.'],
+  ['It is spread by skinning rabbits and causes an ulcer with a node', 'This is tularemia; there is no ulcer here and the exposure is rodents and fleas.']
+ ], a:0,
+ k:'Plague: Y. pestis, fleas from rodents (SW US prairie dogs); painful bubo, septicemic and pneumonic forms; bipolar "safety pin" rods; streptomycin/gentamicin.'
+},
+{
+ id:'mu65', s:'Multisystem', d:'Pathology',
+ q:'A 52-year-old man has had chronic sinusitis with bloody nasal discharge, a cough with blood-streaked sputum and joint aches for 2 months. Recently his urine has become dark. Exam shows nasal crusting and a saddle nose deformity. Chest CT shows multiple cavitating nodules. Urinalysis shows red cell casts.',
+ ex:[{t:'table',title:'Biopsy findings',head:['Site','Finding'],rows:[['Nasal mucosa','Necrotizing granulomatous inflammation with vasculitis'],['Kidney','Pauci-immune crescentic glomerulonephritis']]}],
+ labs:[['Creatinine','2.9 mg/dL'],['c-ANCA (anti-PR3)','Strongly positive'],['p-ANCA (anti-MPO)','Negative'],['Complement','Normal']],
+ ask:'Which statement about this vasculitis is most accurate?',
+ c:[
+  ['It is an immune complex vasculitis with low complement', 'Complement is normal; GPA is pauci-immune.'],
+  ['It is a medium-vessel vasculitis linked to hepatitis B that spares the lungs', 'This is polyarteritis nodosa.'],
+  ['It is an IgA vasculitis of children with palpable purpura', 'This is IgA vasculitis (HSP).'],
+  ['It is a small-vessel vasculitis with necrotizing granulomas of the upper and lower airways and pauci-immune glomerulonephritis', 'Correct. Granulomatosis with polyangiitis (formerly Wegener) affects small vessels and causes the triad of upper airway disease (sinusitis, nasal ulcers, saddle nose), lower airway disease (cavitating nodules, hemoptysis) and glomerulonephritis. It is associated with PR3-ANCA (c-ANCA) and shows granulomas. Microscopic polyangiitis (MPO-ANCA) lacks granulomas; EGPA has asthma and eosinophilia. Treat with glucocorticoids plus rituximab or cyclophosphamide.'],
+  ['It is an eosinophilic vasculitis with asthma', 'This is EGPA (Churg-Strauss).'],
+  ['It is a large-vessel vasculitis of older adults with jaw claudication', 'This is giant cell arteritis.']
+ ], a:3,
+ k:'GPA: PR3-ANCA (c-ANCA); necrotizing granulomas of upper/lower airways (saddle nose, cavitating nodules) + pauci-immune crescentic GN; steroids + rituximab/cyclophosphamide.'
+},
+{
+ id:'mu66', s:'Multisystem', d:'Genetics',
+ q:'A genetics clinic compares three tall, thin teenagers with long limbs and chest wall deformities. Patient A has upward lens dislocation, aortic root dilation and a normal IQ. Patient B has downward lens dislocation, intellectual disability, a deep vein thrombosis at 16 and osteoporosis. Patient C has very stretchy skin, hypermobile joints and easy bruising but no lens problems.',
+ labs:[['Patient B plasma homocysteine','Very high'],['Patient B methionine','High']],
+ ask:'Which treatment is most appropriate for Patient B\'s condition?',
+ c:[
+  ['Losartan and β-blockers to slow aortic root growth', 'This is for Marfan syndrome.'],
+  ['Copper replacement', 'This is used in Menkes disease.'],
+  ['Vitamin C supplements', 'This treats scurvy.'],
+  ['A high-protein, high-methionine diet', 'Methionine raises homocysteine further.'],
+  ['Vitamin B6 (pyridoxine), with a methionine-restricted diet and betaine if needed', 'Correct. Homocystinuria (autosomal recessive, usually cystathionine β-synthase deficiency) causes high homocysteine: marfanoid body, downward (inferonasal) lens dislocation, intellectual disability, osteoporosis and thrombosis. Some patients respond to B6 (the CBS cofactor); others need a low-methionine diet, cysteine supplements and betaine (helps remethylate homocysteine). Marfan syndrome (Patient A, fibrillin-1, AD) has upward (superotemporal) lens dislocation and aortic root disease. Ehlers-Danlos (Patient C) involves collagen defects.'],
+  ['Enzyme replacement with iduronidase', 'This treats Hurler syndrome.']
+ ], a:4,
+ k:'Homocystinuria (CBS deficiency, AR): marfanoid, downward lens dislocation, ID, thrombosis, osteoporosis; B6, ↓methionine diet, betaine, cysteine. Marfan: upward lens, aortic root. EDS: skin/joints.'
+},
+{
+ id:'mu67', s:'Multisystem', d:'Biochemistry',
+ q:'A 32-year-old woman who has followed a strict vegan diet without supplements for 6 years has fatigue, numbness and tingling in her feet, and unsteadiness in the dark. She has also been more forgetful. Exam shows decreased vibration and position sense in her feet and a positive Romberg sign. Her mother asks whether folate pills would fix the problem.',
+ labs:[['Hemoglobin','9.8 g/dL'],['MCV','116 fL'],['Smear','Hypersegmented neutrophils'],['Vitamin B12','Low'],['Folate','High-normal'],['Methylmalonic acid','High'],['Homocysteine','High']],
+ ask:'Which statement best explains why folate alone would not be appropriate?',
+ c:[
+  ['Folate is toxic to nerves', 'Folate itself is not neurotoxic.'],
+  ['Folate cannot be absorbed by vegans', 'Plant foods are rich in folate.'],
+  ['Folate can correct the anemia but not the nerve damage, which can worsen without B12', 'Correct. Vitamin B12 is found almost only in animal foods, so strict vegans need supplements. B12 is a cofactor for methionine synthase (homocysteine → methionine, also regenerating THF for DNA synthesis) and methylmalonyl-CoA mutase (MMA → succinyl-CoA). Folate can bypass the folate trap and fix the megaloblastic anemia, but it does not treat the neurologic damage (subacute combined degeneration of dorsal columns and corticospinal tracts), which can progress. Elevated MMA distinguishes B12 deficiency from folate deficiency.'],
+  ['Folate raises methylmalonic acid', 'MMA is raised by B12 deficiency; folate doesn\'t lower it.'],
+  ['Folate deficiency is the main cause of her neuropathy', 'Her folate is normal.'],
+  ['Folate will fix both the anemia and the nerve damage', 'Folate does not treat B12-related neurologic disease.']
+ ], a:2,
+ k:'Vegan diet → B12 deficiency: megaloblastic anemia + subacute combined degeneration; ↑MMA and homocysteine; folate fixes anemia but not neuro damage — give B12.'
+},
+{
+ id:'ms72', s:'Musculoskeletal', d:'Histology',
+ q:'In a muscle physiology lab, students view electron micrographs of a skeletal muscle fiber at rest and during strong contraction. They measure the lengths of the different bands in a sarcomere. During contraction, the distance between Z lines shortens.',
+ ex:[{t:'table',title:'Band lengths (micrometers)',head:['Band','At rest','Contracted'],rows:[['Sarcomere (Z to Z)','2.5','2.0'],['A band','1.6','1.6'],['I band','0.9','0.4'],['H zone','0.5','0.0']]}],
+ ask:'Which statement best explains why the A band length did not change?',
+ c:[
+  ['The A band equals the length of the thick myosin filaments, which do not shorten as thin filaments slide over them', 'Correct. In the sliding filament model, actin (thin) filaments slide past myosin (thick) filaments toward the M line. The A band is the length of the thick filaments and stays constant. The I band (thin filaments only) and H zone (thick filaments only) shorten, and Z lines move closer together. "HIZ shrinkage": H zone, I band and Z-to-Z distance shorten; the A band is always the same.'],
+  ['The A band is anchored to the Z line', 'Thin filaments attach to Z lines.'],
+  ['The A band contains only actin, which does not move', 'The A band contains myosin (and overlapping actin).'],
+  ['Myosin filaments shorten during contraction', 'Filaments slide; they do not shorten.'],
+  ['Calcium binds the A band and stabilizes it', 'Calcium binds troponin on thin filaments.'],
+  ['Titin prevents the A band from moving', 'Titin gives elasticity but does not explain constant A band length.']
+ ], a:0,
+ k:'Sliding filaments: A band (myosin length) constant; H zone, I band and Z–Z distance shorten during contraction (HIZ shrinks).'
+},
+{
+ id:'ms73', s:'Musculoskeletal', d:'Pathology',
+ q:'A 67-year-old man has back pain for 3 months, fatigue and two recent pneumonias. Radiographs of the skull and spine show multiple well-defined "punched-out" lytic lesions without surrounding sclerosis. A bone scan is normal. Blood smear shows red cells stacked like coins.',
+ labs:[['Calcium','11.8 mg/dL'],['Creatinine','2.1 mg/dL'],['Hemoglobin','9.2 g/dL'],['Total protein','10.1 g/dL'],['Albumin','3.2 g/dL'],['Serum protein electrophoresis','M spike, IgG κ'],['Bone marrow','38% clonal plasma cells']],
+ ask:'Which mechanism best explains the bone lesions and why the bone scan is normal?',
+ c:[
+  ['PTHrP is the main cause of bone loss', 'Local osteoclast activation drives myeloma lesions.'],
+  ['Amyloid deposits replace bone', 'Amyloid can occur but does not cause punched-out lesions.'],
+  ['Myeloma cells increase RANKL and decrease osteoprotegerin and suppress osteoblasts, so bone is destroyed without new bone formation', 'Correct. Multiple myeloma causes CRAB features: hypercalcemia, renal failure, anemia and bone lesions. Myeloma cells and the marrow environment raise RANKL and IL-6, lower OPG and inhibit osteoblasts (via DKK1). Lesions are purely lytic, so bone scans (which detect osteoblast activity) are often negative; skeletal survey, CT or MRI is used instead. Bisphosphonates or denosumab reduce skeletal events.'],
+  ['Infection of the bone (osteomyelitis)', 'Multiple punched-out lesions with M spike indicate myeloma.'],
+  ['High osteoblast activity makes lesions bright on bone scan', 'Osteoblast activity is suppressed.'],
+  ['Tumor cells form new bone, causing sclerotic lesions', 'Myeloma lesions are lytic; prostate cancer is blastic.']
+ ], a:2,
+ k:'Myeloma bone disease: ↑RANKL, IL-6, ↓OPG, DKK1 suppresses osteoblasts → purely lytic punched-out lesions; bone scan often negative; use skeletal survey/CT/MRI; bisphosphonates.'
+},
+{
+ id:'ms74', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 34-year-old woman who recently had a baby has had pain at the base of her right thumb and the side of her wrist for 6 weeks, worse when lifting her infant. Exam shows tenderness over the radial styloid. When she makes a fist with her thumb tucked inside her fingers and the examiner bends her wrist toward the little finger side, she has sharp pain over the radial wrist.',
+ ask:'Inflammation of the tendons of which muscles is most likely?',
+ c:[
+  ['Flexor digitorum superficialis and profundus', 'These flexor tendons pass through the carpal tunnel.'],
+  ['Abductor pollicis longus and extensor pollicis brevis in the first dorsal compartment', 'Correct. De Quervain tenosynovitis is inflammation of the abductor pollicis longus and extensor pollicis brevis tendons as they pass through the first dorsal compartment over the radial styloid. It is common in new parents (lifting infants) and with repetitive thumb use. The Finkelstein test (thumb in fist with ulnar deviation) reproduces pain. Treat with splinting, NSAIDs and steroid injection.'],
+  ['Flexor carpi radialis', 'This is on the volar wrist.'],
+  ['Flexor pollicis longus', 'This causes trigger thumb when inflamed.'],
+  ['Extensor carpi ulnaris', 'This is on the ulnar side.'],
+  ['Extensor pollicis longus at Lister tubercle', 'This is the third compartment; it can rupture after distal radius fracture.']
+ ], a:1,
+ k:'De Quervain tenosynovitis: APL + EPB in first dorsal compartment; new parents, repetitive thumb use; positive Finkelstein test; splint, NSAIDs, steroid injection.'
+},
+{
+ id:'ms75', s:'Musculoskeletal', d:'Pathology',
+ q:'A 74-year-old man has had low back and hip pain for 2 months, worse at night. He has had a weak urinary stream and getting up at night to urinate for years. Digital rectal exam shows a hard, nodular prostate. Radiographs of the spine and pelvis show multiple dense, white (sclerotic) lesions. A bone scan shows many areas of increased uptake.',
+ labs:[['PSA','186 ng/mL'],['Alkaline phosphatase','420 U/L'],['Calcium','9.0 mg/dL']],
+ ask:'Which mechanism best explains the appearance of his bone lesions?',
+ c:[
+  ['Tumor cells release factors (such as endothelin-1 and BMPs) that stimulate osteoblasts to form new bone', 'Correct. Prostate cancer metastases to bone are typically osteoblastic (sclerotic) because tumor cells secrete osteoblast-stimulating factors (endothelin-1, BMPs, PSA-related growth factors). This raises alkaline phosphatase and causes strong bone scan uptake. Spread to the lumbar spine is aided by Batson venous plexus. Other cancers causing blastic lesions include small cell lung cancer and some breast cancers; myeloma and renal cell cancer cause lytic lesions.'],
+  ['Osteoporosis from aging', 'Osteoporosis causes thinning, not sclerotic lesions.'],
+  ['Tumor cells activate osteoclasts, causing lytic lesions', 'His lesions are sclerotic.'],
+  ['Paget disease of bone with high bone turnover', 'High PSA and a hard prostate indicate cancer.'],
+  ['Infection spreading from the prostate', 'Infection causes lytic or destructive lesions, not dense ones.'],
+  ['Hypercalcemia from PTHrP', 'Calcium is normal.']
+ ], a:0,
+ k:'Prostate cancer bone metastases: osteoblastic (sclerotic) via endothelin-1, BMPs; ↑ALP, hot bone scan; Batson plexus to lumbar spine. Myeloma/RCC: lytic.'
+},
+{
+ id:'ms76', s:'Musculoskeletal', d:'Immunology',
+ q:'A 63-year-old man has taken procainamide for ventricular arrhythmias for 8 months. He now has joint pains in his hands and knees, fever, fatigue and sharp chest pain that improves when he leans forward. He has no rash, kidney problems or neurologic symptoms.',
+ labs:[['ANA','Positive 1:640, homogeneous'],['Anti-histone antibodies','Positive'],['Anti-dsDNA','Negative'],['C3, C4','Normal'],['Urinalysis','Normal'],['Creatinine','0.9 mg/dL']],
+ ask:'Which factor most increases the risk of this reaction?',
+ c:[
+  ['CYP2D6 ultrarapid metabolism', 'This is not the key factor for these drugs.'],
+  ['Complement deficiency', 'Complement is normal here.'],
+  ['HLA-B27', 'This is linked to spondyloarthropathies.'],
+  ['Slow acetylator status (N-acetyltransferase variant)', 'Correct. Drug-induced lupus is linked to procainamide, hydralazine, isoniazid, minocycline, methyldopa and TNF-α inhibitors. Slow acetylators clear procainamide and hydralazine more slowly and are at higher risk. Typical features: arthralgias, serositis, fever, positive ANA and anti-histone antibodies (>95%), with rare kidney or CNS involvement, normal complement and negative anti-dsDNA. It resolves after stopping the drug.'],
+  ['Fast acetylator status', 'Fast acetylators have lower risk.'],
+  ['Female sex and young age', 'This is typical of SLE, not drug-induced lupus.']
+ ], a:3,
+ k:'Drug-induced lupus: procainamide, hydralazine, isoniazid, minocycline, anti-TNF; slow acetylators; anti-histone +, anti-dsDNA −, normal complement, rare renal/CNS; resolves off drug.'
+},
+{
+ id:'ms77', s:'Musculoskeletal', d:'Microbiology',
+ q:'A 26-year-old man had an open fracture of his lower leg in a farm accident 2 days ago. The wound was contaminated with soil. He now has severe pain out of proportion to the exam, swelling and bronze-to-purple skin discoloration with blisters around the wound. Crackling is felt under the skin. He is tachycardic and hypotensive. Wound fluid Gram stain shows large gram-positive rods with few white cells. X-ray shows gas in the soft tissues.',
+ labs:[['Hemoglobin','9.4 g/dL (falling)'],['Creatine kinase','14,000 U/L'],['Free hemoglobin in plasma','High']],
+ ask:'Which toxin is most responsible for the tissue destruction and hemolysis?',
+ c:[
+  ['Alpha toxin, a lecithinase (phospholipase C) that destroys cell membranes', 'Correct. Clostridium perfringens, a spore-forming anaerobic gram-positive rod in soil, causes gas gangrene (clostridial myonecrosis) in contaminated wounds. Its alpha toxin (lecithinase) breaks down membrane phospholipids, causing muscle necrosis, hemolysis and shock. Few white cells are seen because the toxin destroys them. Treatment: urgent surgical debridement, high-dose penicillin plus clindamycin (to reduce toxin production), and sometimes hyperbaric oxygen. C. perfringens also causes food poisoning from reheated meat.'],
+  ['Tetanospasmin, which blocks inhibitory neurotransmitter release', 'This is tetanus toxin from C. tetani.'],
+  ['Streptolysin O, which forms membrane pores', 'This is from group A strep.'],
+  ['Botulinum toxin, which blocks acetylcholine release', 'This causes flaccid paralysis.'],
+  ['Exotoxin A, which inhibits EF-2', 'This is from Pseudomonas.'],
+  ['Toxin A and B, which glucosylate Rho GTPases', 'These are C. difficile toxins.']
+ ], a:0,
+ k:'Gas gangrene: C. perfringens (soil, contaminated wounds); alpha toxin (lecithinase) → myonecrosis, hemolysis; crepitus, bronze skin; debridement, penicillin + clindamycin.'
+},
+{
+ id:'ms78', s:'Musculoskeletal', d:'Pathology',
+ q:'A 64-year-old man has a slowly enlarging, painless mass deep in his left thigh that he has noticed for a year. MRI shows a 14-cm mass within the muscle compartment with mostly fat signal but thick septa and nodular areas that do not suppress like fat. A second patient, a 45-year-old woman, has a soft, mobile, 3-cm mass under the skin of her back that has been unchanged for years.',
+ ex:[{t:'table',title:'Comparison',head:['Feature','Patient 1 (thigh)','Patient 2 (back)'],rows:[['Depth','Deep, intramuscular','Subcutaneous'],['Size','14 cm','3 cm'],['MRI','Thick septa, nodules','Uniform fat'],['Genetics','MDM2 amplification','None']]}],
+ ask:'Which statement about Patient 1\'s tumor is most accurate?',
+ c:[
+  ['It is a hemangioma', 'MRI shows fat signal, not vascular.'],
+  ['It is a rhabdomyosarcoma, the most common sarcoma in adults', 'Rhabdomyosarcoma is the most common sarcoma in children.'],
+  ['It is a benign lipoma that needs no follow-up', 'Size, depth and nodular areas suggest sarcoma.'],
+  ['It is a lymphoma of the muscle', 'Lymphoma would not show fat signal.'],
+  ['It is a desmoid tumor that metastasizes widely', 'Desmoids are locally aggressive but do not metastasize.'],
+  ['It is a liposarcoma, a malignant tumor of fat cells that is often large, deep and shows MDM2 amplification', 'Correct. Liposarcoma is one of the most common soft tissue sarcomas in adults, often in the deep thigh or retroperitoneum. Well-differentiated and dedifferentiated types have MDM2 amplification; myxoid liposarcoma has t(12;16). Lipoblasts (cells with lipid vacuoles indenting the nucleus) are characteristic. Lipomas, the most common soft tissue tumor, are small, soft, superficial and benign (Patient 2). Large, deep, growing masses need biopsy.']
+ ], a:5,
+ k:'Liposarcoma: deep, large adult soft tissue sarcoma (thigh, retroperitoneum); MDM2 amplification; lipoblasts. Lipoma: small, soft, superficial, benign.'
+},
+{
+ id:'ms79', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 2-month-old girl, the first child of her parents, was born by cesarean delivery for breech position. At her well visit, the physician notes asymmetric thigh skin folds and a shorter-looking left leg when her knees are flexed. With her hips flexed, gently adducting the left hip and pushing backward causes a clunk as the femoral head slips out of the socket, and abducting the hip causes another clunk as it moves back in.',
+ ask:'Which statement about this condition is most accurate?',
+ c:[
+  ['Plain x-rays are best in the first months of life', 'Ultrasound is preferred before the femoral head ossifies.'],
+  ['It is Legg-Calvé-Perthes disease', 'This is avascular necrosis in children aged 4–10.'],
+  ['It is septic arthritis needing urgent drainage', 'She has no fever or irritability.'],
+  ['It is developmental dysplasia of the hip; ultrasound is the preferred imaging before about 4–6 months, and treatment is a harness that holds the hips flexed and abducted', 'Correct. Developmental dysplasia of the hip is abnormal development of the acetabulum and femoral head, with risk factors of female sex, breech position, first-born and family history. Barlow (dislocation with adduction and posterior pressure) and Ortolani (relocation with abduction) tests detect instability. Ultrasound is used in early infancy because the femoral head is not yet ossified; x-rays are used after 4–6 months. A Pavlik harness keeps the hips flexed and abducted. Untreated, it leads to limp and early arthritis.'],
+  ['It is transient synovitis after a viral infection', 'This occurs in older children with a limp.'],
+  ['It is slipped capital femoral epiphysis', 'SCFE occurs in obese adolescents.']
+ ], a:3,
+ k:'DDH: female, breech, firstborn, family history; Barlow (dislocate) and Ortolani (relocate); ultrasound before 4–6 months; Pavlik harness.'
+},
+{
+ id:'ne90', s:'Neurology', d:'Anatomy',
+ q:'A 66-year-old man with poorly controlled hypertension wakes up with numbness of the entire left side of his face, arm, trunk and leg. He has no weakness, vision loss or language problems. Exam shows decreased pain, temperature, light touch, vibration and position sense on the whole left side of the body and face. Two months later, he develops severe burning pain in the same areas.',
+ ask:'Which structure was most likely damaged?',
+ c:[
+  ['The ventral posterior nuclei of the right thalamus (VPL and VPM)', 'Correct. A small lacunar infarct of the thalamus (from hypertensive disease of penetrating arteries) can cause a pure sensory stroke on the opposite side. The VPL relays body sensation (spinothalamic tract and dorsal columns/medial lemniscus); the VPM relays face sensation (trigeminal) and taste. Weeks later, some patients develop severe central pain (Dejerine-Roussy thalamic pain syndrome). The LGN relays vision, the MGN hearing and the VL motor signals.'],
+  ['The right lateral geniculate nucleus', 'This would cause a visual field defect.'],
+  ['The right medial geniculate nucleus', 'This relays hearing.'],
+  ['The left postcentral gyrus', 'This would cause right-sided findings.'],
+  ['The right internal capsule posterior limb', 'This usually causes pure motor stroke.'],
+  ['The left spinal cord at C2', 'This would cause a Brown-Séquard pattern, not facial numbness.']
+ ], a:0,
+ k:'Thalamus: VPL (body sensation), VPM (face, taste), LGN (vision), MGN (hearing), VL (motor); lacunar thalamic stroke → contralateral pure sensory loss; later Dejerine-Roussy pain.'
+},
+{
+ id:'ne91', s:'Neurology', d:'Physiology',
+ q:'A 35-year-old woman had a severe head injury in a bicycle crash 3 months ago with a fracture through the base of the anterior skull. She now says food tastes bland and she cannot smell smoke or coffee. Testing shows she can still detect sweet, salty, sour and bitter on her tongue, but she cannot identify flavors such as strawberry or vanilla. A neuroscience class discusses the pathways for smell and taste.',
+ ask:'Which feature of the olfactory pathway explains her injury and its special status among the senses?',
+ c:[
+  ['Olfactory nerve fibers pass through the cribriform plate and reach the cortex without first relaying in the thalamus', 'Correct. Olfactory receptor neurons send axons through the cribriform plate of the ethmoid bone to the olfactory bulb; shearing of these fibers in anterior skull base fractures causes anosmia. Smell is the only sense that reaches the primary cortex (piriform cortex) without passing through the thalamus. Flavor depends mostly on smell. Taste travels via CN VII (anterior 2/3 of the tongue), IX (posterior 1/3) and X to the nucleus solitarius and then the VPM of the thalamus. Olfactory receptor neurons are replaced by basal stem cells.'],
+  ['Smell enters the brainstem at the nucleus solitarius', 'Taste does; smell goes to the olfactory bulb.'],
+  ['Olfactory signals relay in the VPM of the thalamus', 'Taste, not smell, relays in the VPM.'],
+  ['Olfactory neurons cannot regenerate', 'They are among the few neurons replaced throughout life.'],
+  ['Her taste buds are damaged', 'Her basic taste is intact.'],
+  ['Smell is carried by the facial nerve', 'Smell is carried by CN I.']
+ ], a:0,
+ k:'Smell: CN I through cribriform plate → olfactory bulb → piriform cortex, no thalamic relay; anosmia after anterior skull base fracture. Taste: VII, IX, X → solitary nucleus → VPM.'
 }
 );
