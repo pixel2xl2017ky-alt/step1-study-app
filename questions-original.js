@@ -3199,71 +3199,37 @@ window.ORIGINAL_QUESTIONS=[
 {
   "id": "mu9",
   "s": "Multisystem",
-  "d": "Pathology",
-  "q": "A 61-year-old man comes to the clinic because of 6 months of worsening burning pain and numbness in both feet, which now keeps him awake. He has had no injury. He has had progressive constipation and lost 4 kg. He has worked for 30 years in a factory recycling electronic components, often without a respirator. On examination, there is symmetric loss of pinprick and vibration sense in a stocking distribution to the mid-calf, absent ankle reflexes, and weakness of toe extension. His hair is thinning, and there are transverse white bands across all his fingernails. A peripheral smear shows no abnormalities. Nerve conduction studies show a length-dependent axonal sensorimotor neuropathy.",
-  "labs": [
-   [
-    "Hemoglobin",
-    "13.1 g/dL"
-   ],
-   [
-    "Mean corpuscular volume",
-    "89 fL"
-   ],
-   [
-    "Creatinine",
-    "1.0 mg/dL"
-   ],
-   [
-    "Hemoglobin A1c",
-    "5.4%"
-   ],
-   [
-    "Vitamin B12",
-    "520 pg/mL"
-   ],
-   [
-    "TSH",
-    "Normal"
-   ],
-   [
-    "24-hour urine heavy metal screen",
-    "Markedly elevated arsenic"
-   ]
-  ],
-  "ask": "Which mechanism best explains his findings, and what is the appropriate treatment?",
+  "d": "Pharmacology",
+  "q": "A 27-year-old man comes to the emergency department 90 minutes after being bitten on the right hand while reaching into a woodpile. He describes a sharp pinprick followed within 30 minutes by cramping that spread from his arm to his back and abdomen. He is diaphoretic and restless. Temperature is 37.4°C, pulse is 112/min and blood pressure is 168/98 mm Hg. The abdomen is rigid and boardlike but not tender to palpation, and bowel sounds are normal. There are two tiny puncture marks on the dorsum of the hand with mild surrounding erythema and no necrosis or blistering. Laboratory studies show a normal complete blood count, normal creatine kinase and normal lipase. An upright abdominal radiograph shows no free air.",
+  "ask": "Which mechanism best explains his symptoms?",
   "c": [
    [
-    "Lead inhibits ALA dehydratase and ferrochelatase; treat with succimer and EDTA",
-    "Lead causes basophilic stippling and anemia with a wrist drop pattern; his smear and hemoglobin are normal and arsenic is elevated."
+    "Sphingomyelinase D causing local dermal necrosis and hemolysis",
+    "That is Loxosceles (brown recluse) venom, which produces an expanding necrotic ulcer rather than generalized cramping."
    ],
    [
-    "Mercury vapor damages the cerebellum and causes erethism; treat with succimer",
-    "Mercury causes tremor, gingivitis and neuropsychiatric changes."
+    "Blockade of presynaptic acetylcholine release at the neuromuscular junction",
+    "Blocking release causes flaccid paralysis, the opposite of this rigidity."
    ],
    [
-    "Arsenic binds sulfhydryl groups, inhibiting lipoic acid-dependent enzymes such as pyruvate dehydrogenase; treat by removing the exposure and chelating with dimercaprol or succimer",
-    "Correct. Arsenic (smelting, electronics recycling, pesticides, contaminated water) binds thiol groups and blocks lipoic acid-requiring enzymes, impairing oxidative metabolism. Chronic exposure causes a painful axonal sensorimotor neuropathy, hyperkeratosis of the palms and soles, \"raindrop\" pigmentation, Mees lines (transverse white nail bands), hair loss, GI upset and later skin, lung and bladder cancers. Acute poisoning causes vomiting, garlic breath, QT prolongation and hypotension. Management is removing the source and chelation (dimercaprol, succimer or penicillamine)."
+    "A thrombin-like enzyme causing consumptive coagulopathy",
+    "Pit viper envenomation causes swelling, bruising and abnormal coagulation studies, which are normal here."
    ],
    [
-    "Thallium blocks potassium channels and causes alopecia; treat with Prussian blue",
-    "Thallium causes rapid painful neuropathy and alopecia, but the urine screen identified arsenic."
+    "Perforation of a hollow viscus causing peritonitis",
+    "The abdomen is rigid but nontender with normal bowel sounds and no free air on radiograph."
    ],
    [
-    "Cyanide blocks cytochrome c oxidase; treat with hydroxocobalamin",
-    "Cyanide poisoning is acute, with lactic acidosis and collapse."
+    "A toxin that opens presynaptic channels and causes massive release of acetylcholine and norepinephrine from nerve terminals",
+    "Latrodectus (black widow) envenomation releases alpha-latrotoxin, which triggers unregulated exocytosis of neurotransmitters. The result is severe muscle cramping and rigidity (classically a boardlike but nontender abdomen), diaphoresis, tachycardia and hypertension, with only a trivial-looking bite. Treatment is analgesia, benzodiazepines and antivenom for severe cases."
    ],
    [
-    "Vitamin B6 excess damages dorsal root ganglia; stop the supplement",
-    "Pyridoxine toxicity causes a sensory neuronopathy but would not explain Mees lines and the exposure history."
-   ],
-   [
-    "Diabetes causes a length-dependent neuropathy; improve glycemic control",
-    "His hemoglobin A1c is normal."
+    "Direct muscle injury with rhabdomyolysis",
+    "Creatine kinase is normal, so muscle breakdown is not the cause."
    ]
   ],
-  "a": 2,
-  "k": "Chronic arsenic poisoning: binds sulfhydryl groups (lipoic acid; blocks PDH) → painful axonal neuropathy, hyperkeratosis, Mees lines, hair loss, later skin/lung/bladder cancer; chelate (dimercaprol, succimer)."
+  "a": 4,
+  "k": "Alpha-latrotoxin from the black widow spider causes massive presynaptic neurotransmitter release: severe cramping with a boardlike nontender abdomen, diaphoresis and hypertension after a minor-looking bite."
  },
 {
  id:'mu10', s:'Multisystem', d:'Microbiology',
