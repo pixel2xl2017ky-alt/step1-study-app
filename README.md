@@ -10,6 +10,8 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
   - Answer choices are shuffled every time, so the right answer isn't always in the same spot.
   - Mark questions to come back to, cross out choices you've ruled out, open a lab values reference, and keep your own notes on any question.
   - Every question shows an ID and a "Report a problem" link.
+  - **Exam simulation:** 1, 2, 4 or 7 blocks of 40 questions with 60 minutes each, like a real test day. Once a block ends you can't go back to it, a break screen tracks your 45 minutes of break time, and you see your score by block and every explanation at the end. An exam in progress survives closing the page.
+  - `tools/check_questions.js` also checks exam wording rules: no "EXCEPT" or "NOT" questions, no "all of the above", and no "always" or "never" in answer choices.
   - **Quick review:** 365 short recall questions from MedMCQA, kept separate from the scenario questions.
 - **Flashcards:** high-yield cards with spaced repetition (cards you know come back after 1, 3, 7, 16, then 35 days).
 - **Progress:** accuracy by organ system and how many cards you know well.
