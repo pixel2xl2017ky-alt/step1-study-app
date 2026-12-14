@@ -1013,5 +1013,674 @@ window.ORIGINAL_QUESTIONS.push(
   ['It inhibits β-glucan synthesis in the cell wall', 'This is the mechanism of echinocandins (caspofungin).']
  ], a:0,
  k:'Amphotericin B: binds ergosterol → pores; nephrotoxicity (↓K, ↓Mg), infusion reactions, anemia; saline loading, lipid forms reduce toxicity.'
+},
+{
+ id:'hm72', s:'Heme & onc', d:'Pathology',
+ q:'A 64-year-old man has a rapidly enlarging, painless mass in his neck over 6 weeks, with fevers, drenching night sweats and 7 kg weight loss. Exam shows a 6-cm firm cervical lymph node mass and splenomegaly. CT shows bulky lymph nodes in the chest and abdomen. Excisional biopsy of a node shows sheets of large cells, about 3 to 4 times the size of normal lymphocytes, that efface the node architecture.',
+ ex:[{t:'table',title:'Immunohistochemistry',head:['Marker','Result'],rows:[['CD20','Positive'],['CD3','Negative'],['CD30','Negative'],['Ki-67','80%'],['BCL6','Positive']]}],
+ labs:[['LDH','780 U/L'],['Hemoglobin','11.2 g/dL'],['HIV test','Negative']],
+ ask:'Which statement about this lymphoma is most accurate?',
+ c:[
+  ['It shows a "starry sky" pattern with t(8;14)', 'This describes Burkitt lymphoma.'],
+  ['It arises from mantle zone cells with cyclin D1 overexpression', 'This is mantle cell lymphoma.'],
+  ['It is an indolent lymphoma with t(14;18) that is rarely curable', 'This describes follicular lymphoma.'],
+  ['It contains Reed-Sternberg cells that are CD15+ and CD30+', 'This describes Hodgkin lymphoma.'],
+  ['It is a T-cell lymphoma linked to HTLV-1', 'This describes adult T-cell leukemia/lymphoma.'],
+  ['It is the most common non-Hodgkin lymphoma in adults and is aggressive but often curable with chemoimmunotherapy', 'Correct. Diffuse large B-cell lymphoma is the most common non-Hodgkin lymphoma in adults. It presents as a rapidly growing mass, often with B symptoms and high LDH. Large CD20+ B cells grow in diffuse sheets with a high proliferation index. It can arise de novo or by transformation of a low-grade lymphoma. R-CHOP (rituximab plus chemotherapy) cures many patients.']
+ ], a:5,
+ k:'DLBCL: most common adult NHL; large CD20+ B cells, diffuse sheets, high Ki-67; aggressive but often curable with R-CHOP; can transform from low-grade lymphoma.'
+},
+{
+ id:'hm73', s:'Heme & onc', d:'Physiology',
+ q:'In a hemostasis lab, researchers study platelet adhesion by flowing blood over collagen-coated surfaces at high shear rates, similar to those in small arteries. They compare blood from a healthy donor with blood from two patients. Patient 1 has lifelong mucosal bleeding and a normal platelet count. Patient 2 has lifelong bleeding, large platelets and a low platelet count. Ristocetin aggregation results are also shown.',
+ ex:[{t:'table',title:'Results',head:['Sample','Adhesion to collagen','Ristocetin aggregation','Corrects with normal plasma?'],rows:[['Healthy donor','Normal','Normal','—'],['Patient 1','Reduced','Reduced','Yes'],['Patient 2','Reduced','Reduced','No']]}],
+ ask:'Which defect best explains Patient 2\'s findings?',
+ c:[
+  ['Deficiency of factor VIII', 'Hemophilia A causes joint and muscle bleeding with normal platelet adhesion.'],
+  ['Irreversible inhibition of COX-1 by aspirin', 'Aspirin does not cause lifelong bleeding or large platelets.'],
+  ['Deficiency of von Willebrand factor in plasma', 'This matches Patient 1, which corrects with normal plasma.'],
+  ['Deficiency of glycoprotein IIb/IIIa', 'Glanzmann thrombasthenia has normal ristocetin aggregation.'],
+  ['Antibodies against platelets', 'ITP gives low platelets but normal ristocetin aggregation.'],
+  ['Absent platelet glycoprotein Ib, the receptor for von Willebrand factor', 'Correct. At high shear, platelets adhere to exposed subendothelial collagen through von Willebrand factor, which binds collagen and platelet GPIb. Bernard-Soulier syndrome (GPIb deficiency) causes large platelets, thrombocytopenia and absent ristocetin aggregation that does not correct with normal plasma. In von Willebrand disease (Patient 1), the defect is in plasma vWF, so normal plasma corrects it. Glanzmann thrombasthenia is GPIIb/IIIa deficiency, with normal ristocetin aggregation.']
+ ], a:5,
+ k:'Platelet adhesion: vWF bridges collagen to GPIb. Bernard-Soulier (GPIb↓): large platelets, low count, ristocetin not corrected. vWD: corrected by plasma. Glanzmann (GPIIb/IIIa): normal ristocetin.'
+},
+{
+ id:'hm74', s:'Heme & onc', d:'Genetics',
+ q:'A 51-year-old woman has fatigue, early fullness when eating and left upper abdominal discomfort. Exam shows a spleen palpable 12 cm below the costal margin. A blood smear shows many neutrophils at all stages of maturation, with increased basophils. A lab uses fluorescent probes for two genes, one on chromosome 9 and one on chromosome 22, labeled red and green, on her bone marrow cells.',
+ ex:[{t:'table',title:'FISH result',head:['Signal','Normal cell','Patient cells'],rows:[['Separate red (ABL1)','2','1'],['Separate green (BCR)','2','1'],['Fused red-green','0','2']]}],
+ labs:[['WBC','168,000/mm³'],['Basophils','6%'],['Platelets','520,000/mm³'],['Leukocyte alkaline phosphatase','Low']],
+ ask:'Which statement best explains the FISH result?',
+ c:[
+  ['Trisomy 9 and 22', 'Trisomy would add a whole separate signal, not fused ones.'],
+  ['t(15;17) fusing PML and RARA', 'This is acute promyelocytic leukemia.'],
+  ['Amplification of BCR on chromosome 22', 'Amplification would show many green signals, not fusion signals.'],
+  ['A deletion of both copies of ABL1', 'One normal copy of each remains.'],
+  ['A reciprocal translocation t(9;22) fuses BCR and ABL1, creating a constitutively active tyrosine kinase', 'Correct. Chronic myeloid leukemia has the Philadelphia chromosome, t(9;22), forming BCR-ABL1, a constitutively active tyrosine kinase. FISH with dual-color probes shows fused signals where the genes join. Low LAP distinguishes CML from a leukemoid reaction. Treat with tyrosine kinase inhibitors (imatinib); BCR-ABL levels are tracked by quantitative PCR.'],
+  ['A JAK2 V617F point mutation', 'FISH does not detect point mutations; JAK2 is seen in other myeloproliferative neoplasms.']
+ ], a:4,
+ k:'CML: t(9;22) BCR-ABL1 (Philadelphia chromosome), constitutive tyrosine kinase; FISH fusion signals; low LAP; imatinib; monitor by quantitative PCR.'
+},
+{
+ id:'hm75', s:'Heme & onc', d:'Pathology',
+ q:'A 58-year-old woman has had painless swelling of lymph nodes in her neck, armpits and groin for 2 years. The nodes have grown and shrunk at times. She feels well and has no fever or weight loss. Exam shows multiple rubbery, nontender nodes. A lymph node biopsy shows crowded nodular structures throughout the node made of small cleaved cells.',
+ ex:[{t:'table',title:'Biopsy studies',head:['Test','Result'],rows:[['CD20, CD10','Positive'],['BCL2 in follicles','Positive (normally negative in germinal centers)'],['Cytogenetics','t(14;18)'],['Ki-67','10%']]}],
+ ask:'Which mechanism best explains this lymphoma?',
+ c:[
+  ['A constitutively active tyrosine kinase from BCR-ABL', 'This describes CML.'],
+  ['Loss of TP53', 'This is not the defining change.'],
+  ['Chronic H. pylori stimulation of B cells', 'This causes gastric MALT lymphoma.'],
+  ['Overexpression of an anti-apoptotic protein because its gene is moved next to the immunoglobulin heavy chain gene', 'Correct. Follicular lymphoma has t(14;18), which places BCL2 next to the IgH promoter on chromosome 14. BCL2 overexpression blocks apoptosis, so B cells in germinal centers survive. It is an indolent lymphoma with waxing and waning painless lymphadenopathy, usually not curable but slow-growing; it can transform to diffuse large B-cell lymphoma.'],
+  ['Overexpression of MYC driving rapid proliferation', 'MYC with t(8;14) drives Burkitt lymphoma.'],
+  ['Overexpression of cyclin D1 driving the G1 to S transition', 'This describes mantle cell lymphoma with t(11;14).']
+ ], a:3,
+ k:'Follicular lymphoma: t(14;18) → BCL2 overexpression (anti-apoptosis); indolent, waxing-waning nodes; can transform to DLBCL.'
+},
+{
+ id:'hm76', s:'Heme & onc', d:'Biochemistry',
+ q:'A 6-year-old boy with acute lymphoblastic leukemia is starting maintenance chemotherapy with an oral purine analog. Before treatment, his oncologist orders a genetic test of an enzyme that methylates the drug. The test shows he has two nonfunctional copies of this gene. The team lowers his dose sharply. His cousin, who had the same treatment at full dose years ago and had the same genotype, developed severe pancytopenia.',
+ ask:'Which enzyme is the test most likely measuring?',
+ c:[
+  ['CYP2C19', 'This affects clopidogrel activation.'],
+  ['Hypoxanthine-guanine phosphoribosyltransferase', 'HGPRT activates 6-MP; deficiency causes Lesch-Nyhan syndrome.'],
+  ['Dihydropyrimidine dehydrogenase', 'This breaks down 5-fluorouracil.'],
+  ['UDP-glucuronosyltransferase 1A1', 'Low activity raises irinotecan toxicity.'],
+  ['N-acetyltransferase', 'Slow acetylators have isoniazid and hydralazine effects.'],
+  ['Thiopurine methyltransferase (TPMT)', 'Correct. 6-mercaptopurine (and azathioprine, which is converted to it) is inactivated in part by TPMT methylation and by xanthine oxidase. People with low TPMT (or NUDT15) activity build up active thioguanine nucleotides and risk severe bone marrow suppression, so dose is lowered based on genotype. Allopurinol (xanthine oxidase inhibitor) also raises 6-MP levels and requires a dose reduction.']
+ ], a:5,
+ k:'6-MP/azathioprine: inactivated by TPMT (and xanthine oxidase); low TPMT → myelosuppression, so test genotype; allopurinol ↑ levels.'
+},
+{
+ id:'hm77', s:'Heme & onc', d:'Pathology',
+ q:'A 66-year-old man has fatigue, night sweats, swollen lymph nodes throughout his body and an enlarged spleen. Colonoscopy for anemia shows many small polyps in the colon, and biopsy shows lymphoid infiltrates. Lymph node biopsy shows small to medium lymphocytes with irregular nuclei that expand around residual germinal centers.',
+ ex:[{t:'table',title:'Flow cytometry and genetics',head:['Test','Result'],rows:[['CD20','Positive'],['CD5','Positive'],['CD23','Negative'],['CD10','Negative'],['Cyclin D1','Strongly positive'],['Cytogenetics','t(11;14)']]}],
+ ask:'Which mechanism best explains this lymphoma?',
+ c:[
+  ['Loss of BCL6 leading to plasma cell differentiation', 'This is not the mechanism here.'],
+  ['Overexpression of BCL2 blocking apoptosis', 'This is follicular lymphoma with t(14;18).'],
+  ['Expression of CD23 with smudge cells', 'This describes CLL.'],
+  ['Chronic antigen stimulation by H. pylori', 'This drives MALT lymphoma.'],
+  ['Overexpression of cyclin D1, which promotes progression from G1 to S phase', 'Correct. Mantle cell lymphoma has t(11;14), placing CCND1 (cyclin D1) next to the IgH promoter. Cyclin D1 binds CDK4/6 to phosphorylate RB, pushing cells from G1 into S. It is CD5+, CD23− (unlike CLL, which is CD5+, CD23+). It is usually found in older men at an advanced stage, sometimes with GI polyps (lymphomatous polyposis), and is fairly aggressive.'],
+  ['MYC overexpression from t(8;14)', 'This is Burkitt lymphoma.']
+ ], a:4,
+ k:'Mantle cell lymphoma: t(11;14) → cyclin D1 ↑ (G1→S); CD5+, CD23−; older men, advanced stage, GI polyposis; aggressive.'
+},
+{
+ id:'hm78', s:'Heme & onc', d:'Pharmacology',
+ q:'A 62-year-old woman with chronic kidney disease (eGFR 18 mL/min) has fatigue and shortness of breath on exertion. She is not yet on dialysis. Her iron studies are adequate after IV iron. Her nephrologist starts a weekly subcutaneous injection. Two months later her hemoglobin has risen to 13.2 g/dL, and her blood pressure has climbed from 132/80 to 160/96 mm Hg.',
+ labs:[['Hemoglobin (before)','8.6 g/dL'],['MCV','88 fL'],['Reticulocyte count','0.4%'],['Ferritin','420 ng/mL'],['Transferrin saturation','30%']],
+ ask:'Which statement about this therapy is most accurate?',
+ c:[
+  ['It stimulates megakaryocytes to raise platelets', 'This describes thrombopoietin receptor agonists.'],
+  ['It activates JAK2 signaling in erythroid precursors, and targeting a high hemoglobin raises the risk of hypertension, stroke and thrombosis', 'Correct. Erythropoiesis-stimulating agents (epoetin alfa, darbepoetin) act on erythropoietin receptors on erythroid progenitors, signaling through JAK2/STAT5 to prevent apoptosis and drive red cell production. CKD anemia results from low EPO made by peritubular interstitial cells. Iron must be replete. Aiming for hemoglobin above about 11–12 g/dL raises the risks of hypertension, stroke, thrombosis and cardiovascular events. In some cancers ESAs may promote tumor growth.'],
+  ['It lowers blood pressure by reducing blood viscosity', 'ESAs commonly raise blood pressure.'],
+  ['It is safest to aim for a hemoglobin above 13 g/dL', 'Higher targets increase cardiovascular risk.'],
+  ['It replaces iron stores directly', 'IV iron replaces stores; ESAs stimulate production.'],
+  ['It acts on myeloid precursors to raise neutrophil counts', 'This describes G-CSF (filgrastim).']
+ ], a:1,
+ k:'ESAs (epoetin, darbepoetin): EPO receptor → JAK2/STAT5; need iron; HTN, thrombosis, stroke; avoid high Hb targets; possible tumor growth.'
+},
+{
+ id:'hm79', s:'Heme & onc', d:'Pathology',
+ q:'A 61-year-old woman with long-standing dyspepsia has upper abdominal pain and early satiety. Endoscopy shows thickened gastric folds with a shallow ulcer. Biopsy shows small lymphocytes invading and destroying gastric glands, with curved rods on the mucosal surface. The lymphocytes are CD20+, CD5− and CD10−. Staging shows disease confined to the stomach.',
+ ask:'Which is the most appropriate first treatment?',
+ c:[
+  ['Eradication of H. pylori with antibiotics and a proton pump inhibitor', 'Correct. Gastric MALT lymphoma is an extranodal marginal zone B-cell lymphoma driven by chronic antigen stimulation from H. pylori. Lymphoepithelial lesions (lymphocytes destroying glands) are typical. Many localized cases regress after H. pylori eradication; those with t(11;18) are less likely to respond. Other marginal zone lymphomas are linked to Sjögren syndrome and Hashimoto thyroiditis.'],
+  ['Watchful waiting without treatment', 'H. pylori eradication is effective and should be done.'],
+  ['Imatinib', 'This is for CML and GIST.'],
+  ['R-CHOP chemotherapy', 'This is for aggressive lymphomas such as DLBCL.'],
+  ['Radiation to the whole abdomen', 'Radiation is used if the lymphoma persists after eradication.'],
+  ['Total gastrectomy', 'Surgery is not first line for localized MALT lymphoma.']
+ ], a:0,
+ k:'MALT (marginal zone) lymphoma: chronic antigen (H. pylori, Sjögren, Hashimoto); CD20+, CD5−, CD10−; lymphoepithelial lesions; regresses with H. pylori eradication (unless t(11;18)).'
+},
+{
+ id:'hm80', s:'Heme & onc', d:'Pathology',
+ q:'A 71-year-old man has fatigue, blurred vision, headaches and nosebleeds for 2 months. His fingers turn blue in the cold. Exam shows enlarged lymph nodes and spleen. Fundoscopy shows dilated, sausage-shaped retinal veins and hemorrhages. Bone radiographs show no lytic lesions.',
+ ex:[{t:'table',title:'Bone marrow',head:['Test','Result'],rows:[['Cells','Lymphoplasmacytic cells (features between lymphocytes and plasma cells)'],['Mutation','MYD88 L265P']]}],
+ labs:[['Hemoglobin','9.4 g/dL'],['Calcium','9.2 mg/dL'],['Creatinine','1.0 mg/dL'],['Serum viscosity','5.8 cP (high)'],['Serum protein electrophoresis','M spike'],['Immunofixation','IgM κ']],
+ ask:'Which feature of the monoclonal protein best explains his visual symptoms?',
+ c:[
+  ['Light chains damage the renal tubules', 'This is myeloma kidney.'],
+  ['IgE binding to mast cells causes histamine release', 'This is an allergic mechanism.'],
+  ['Osteoclast activation causes hypercalcemia', 'Calcium is normal and there are no lytic lesions.'],
+  ['IgM is a large pentamer that raises blood viscosity', 'Correct. Waldenström macroglobulinemia is a lymphoplasmacytic lymphoma that secretes monoclonal IgM. IgM is a pentamer, so high levels raise serum viscosity, causing headaches, visual changes (retinal vein engorgement), bleeding and neurologic symptoms. Unlike multiple myeloma, it usually lacks lytic bone lesions and hypercalcemia. Most have MYD88 L265P. Urgent plasmapheresis treats hyperviscosity.'],
+  ['IgA dimers cause mucosal bleeding', 'This is not typical of Waldenström.'],
+  ['IgG deposits in the kidneys as amyloid', 'This describes AL amyloidosis or myeloma.']
+ ], a:3,
+ k:'Waldenström macroglobulinemia: monoclonal IgM (pentamer) → hyperviscosity (vision, headaches, bleeding); no lytic lesions; MYD88 L265P; plasmapheresis.'
+},
+{
+ id:'im45', s:'Immunology', d:'Immunology',
+ q:'A 24-year-old woman with a known peanut allergy accidentally eats a cookie containing peanuts. Within 10 minutes she has hives, swelling of her lips, wheezing and lightheadedness. Her blood pressure is 78/44 mm Hg. She receives intramuscular epinephrine and recovers. A blood sample drawn 1 hour after the reaction is tested.',
+ labs:[['Serum tryptase','28 ng/mL (high)'],['Peanut-specific IgE','High'],['Eosinophils','Normal']],
+ ask:'Which event directly triggered the release of mediators in this reaction?',
+ c:[
+  ['Complement C1 inhibitor deficiency', 'Hereditary angioedema causes swelling without hives and is bradykinin mediated.'],
+  ['Cross-linking of allergen-specific IgE bound to Fc epsilon receptors on mast cells', 'Correct. Type I hypersensitivity: on first exposure, Th2 cells (IL-4) drive B cells to make IgE, which binds FcεRI on mast cells and basophils (sensitization). On re-exposure, the allergen cross-links adjacent IgE, triggering degranulation: preformed histamine and tryptase (immediate), then newly made leukotrienes and prostaglandins (late phase). Tryptase confirms mast cell activation. Epinephrine reverses vasodilation and bronchospasm.'],
+  ['Immune complexes deposited in vessel walls', 'This is type III hypersensitivity.'],
+  ['IgG antibodies binding red cell antigens and activating complement', 'This is type II hypersensitivity.'],
+  ['Sensitized T cells releasing cytokines over 48 hours', 'This is type IV (delayed) hypersensitivity.'],
+  ['Direct activation of mast cells without IgE by opioids', 'This is a non-IgE (pseudoallergic) reaction.']
+ ], a:1,
+ k:'Type I hypersensitivity: IgE on FcεRI cross-linked by allergen → mast cell degranulation (histamine, tryptase; later leukotrienes); tryptase confirms; epinephrine.'
+},
+{
+ id:'im46', s:'Immunology', d:'Histology',
+ q:'A 2-month-old infant with a heart murmur, low calcium and recurrent viral and fungal infections dies of overwhelming infection. At autopsy, the anterior mediastinum shows no normal lymphoid organ. Pathologists compare this with tissue from a healthy infant of the same age, in which the organ has lobules with a dark outer zone densely packed with immature T cells and a pale inner zone containing concentric whorls of keratinized epithelial cells.',
+ ask:'In the healthy infant, which process mainly occurs in the pale inner zone?',
+ c:[
+  ['Production of T cell precursors from stem cells', 'Precursors come from the bone marrow.'],
+  ['B-cell maturation and class switching', 'These occur in bone marrow and lymph node germinal centers.'],
+  ['Positive selection for MHC recognition', 'This happens mainly in the cortex.'],
+  ['Filtering of blood to remove old red cells', 'This is done by the spleen.'],
+  ['Antibody production by plasma cells', 'The thymus is a T-cell organ.'],
+  ['Negative selection, which removes T cells that bind self-antigens too strongly', 'Correct. The thymus has a cortex (dense with immature thymocytes; positive selection on cortical epithelial cells for MHC recognition) and a medulla (pale; negative selection by medullary epithelial cells expressing self-antigens through AIRE and dendritic cells). Hassall corpuscles (whorls of keratinized epithelial cells) are found in the medulla. DiGeorge syndrome (22q11 deletion) causes thymic aplasia, hypocalcemia from absent parathyroids and heart defects.']
+ ], a:5,
+ k:'Thymus: cortex (dense, positive selection) vs medulla (pale, negative selection via AIRE, Hassall corpuscles). DiGeorge: thymic aplasia, hypocalcemia, heart defects.'
+},
+{
+ id:'im47', s:'Immunology', d:'Immunology',
+ q:'A teaching file contains four patients. Patient 1 has hemolysis after receiving ABO-incompatible blood. Patient 2 has Graves disease with antibodies against the TSH receptor. Patient 3 has myasthenia gravis with antibodies against acetylcholine receptors. Patient 4 has hemoptysis and kidney failure with linear IgG along glomerular and alveolar basement membranes.',
+ ask:'Which statement best describes the mechanism shared by all four patients?',
+ c:[
+  ['Cytotoxic T cells kill cells presenting self-peptides', 'This is type IV (e.g., type 1 diabetes).'],
+  ['Antibodies bind antigens fixed on cells or tissue, causing destruction, inflammation or altered receptor function', 'Correct. Type II hypersensitivity is antibody-mediated (IgG or IgM) against cell-surface or matrix antigens. Mechanisms: opsonization and phagocytosis or complement lysis (transfusion reaction, autoimmune hemolytic anemia), inflammation by complement and Fc receptors (Goodpasture), and cellular dysfunction without damage (Graves stimulation, myasthenia blocking).'],
+  ['Circulating immune complexes deposit in vessel walls', 'This is type III hypersensitivity.'],
+  ['Sensitized CD4+ T cells activate macrophages', 'This is type IV hypersensitivity.'],
+  ['Superantigens activate many T cells nonspecifically', 'This is toxic shock.'],
+  ['IgE cross-linking on mast cells', 'This is type I hypersensitivity.']
+ ], a:1,
+ k:'Type II hypersensitivity: antibody to fixed antigens → lysis/phagocytosis (AIHA, transfusion), inflammation (Goodpasture), receptor dysfunction (Graves, myasthenia).'
+},
+{
+ id:'im48', s:'Immunology', d:'Immunology',
+ q:'A 32-year-old man receives an antivenom made from horse serum after a snakebite. Nine days later he has fever, an itchy rash, painful joints and swollen lymph nodes. Urinalysis shows protein. He did not have these symptoms before the bite.',
+ labs:[['C3','Low'],['C4','Low'],['ESR','56 mm/h'],['Urine protein','1+']],
+ ask:'Which mechanism best explains his symptoms?',
+ c:[
+  ['Antibodies against red blood cells', 'This is type II hypersensitivity.'],
+  ['A local immune complex reaction at the injection site', 'This is an Arthus reaction, not systemic.'],
+  ['Direct toxicity from snake venom', 'Symptoms appeared 9 days later, with immune complex signs.'],
+  ['T cells reacting to haptens on the skin', 'This is contact dermatitis (type IV).'],
+  ['Antibodies against foreign proteins form immune complexes that deposit in vessels, joints and kidneys and activate complement', 'Correct. Serum sickness is a type III hypersensitivity reaction 5–14 days after exposure to foreign proteins (antivenom, antithymocyte globulin, monoclonal antibodies) or some drugs. The patient makes antibodies, forming circulating immune complexes that deposit in tissues and consume complement (low C3, C4), causing fever, rash, arthralgias, lymphadenopathy and proteinuria. It resolves as the antigen is cleared.'],
+  ['IgE-mediated release of histamine within minutes', 'This is type I hypersensitivity.']
+ ], a:4,
+ k:'Serum sickness: type III, 5–14 days after foreign protein (antivenom, ATG) or drugs; immune complexes → fever, rash, arthralgia, proteinuria, low complement.'
+},
+{
+ id:'im49', s:'Immunology', d:'Immunology',
+ q:'A 38-year-old man has received tetanus-diphtheria boosters several times over the past few years, most recently 2 years ago at an urgent care visit. Today he receives another booster after a cut. Eight hours later the injection site on his arm becomes red, swollen, hard and painful, with a small area of darkening in the center by 24 hours. He has no fever, rash or joint pain. Biopsy of a similar lesion in another patient showed fibrinoid necrosis of small vessel walls with neutrophils.',
+ labs:[['Anti-tetanus toxoid IgG','Very high'],['C3','Normal']],
+ ask:'Which mechanism best explains this reaction?',
+ c:[
+  ['T cell-mediated induration peaking at 48–72 hours', 'This describes a type IV reaction such as a TB skin test.'],
+  ['Bacterial infection introduced by the needle', 'Infection would take longer and often cause fever.'],
+  ['Antibodies binding fixed antigens on skin cells', 'This describes type II reactions.'],
+  ['Local formation of immune complexes in vessel walls at the injection site, activating complement and neutrophils', 'Correct. An Arthus reaction is a localized type III hypersensitivity reaction. In someone with high levels of preformed IgG, injected antigen forms immune complexes in and around small vessels at the site, activating complement and recruiting neutrophils. This causes edema, hemorrhage and sometimes necrosis within 4–12 hours. It can follow frequent tetanus or diphtheria boosters.'],
+  ['Systemic immune complex disease with low complement', 'This is serum sickness; his symptoms are local and complement is normal.'],
+  ['IgE-mediated mast cell degranulation within minutes', 'This is type I and occurs within minutes.']
+ ], a:3,
+ k:'Arthus reaction: local type III; preformed IgG + injected antigen → immune complexes in vessel walls → complement, neutrophils, necrosis in 4–12 h (frequent tetanus boosters).'
+},
+{
+ id:'im50', s:'Immunology', d:'Pharmacology',
+ q:'A 48-year-old man with end-stage kidney disease receives a deceased-donor kidney transplant. At the time of surgery he receives an induction drug, a chimeric monoclonal antibody that binds the alpha chain of a cytokine receptor on activated T cells. He is then maintained on tacrolimus, mycophenolate and prednisone.',
+ ask:'Which effect best explains how the induction drug prevents rejection?',
+ c:[
+  ['It binds CD52 and depletes lymphocytes', 'This describes alemtuzumab.'],
+  ['It inhibits mTOR, blocking signaling downstream of the IL-2 receptor', 'This describes sirolimus.'],
+  ['It inhibits IMP dehydrogenase, blocking purine synthesis in lymphocytes', 'This describes mycophenolate.'],
+  ['It blocks IL-2 binding to CD25, preventing clonal expansion of activated T cells', 'Correct. Basiliximab is a monoclonal antibody against CD25 (IL-2 receptor α chain), expressed on activated T cells. Blocking IL-2 signaling prevents T-cell proliferation, reducing acute rejection. It is used for induction in kidney transplants. Calcineurin inhibitors (tacrolimus, cyclosporine) block IL-2 production; sirolimus blocks mTOR signaling downstream of the IL-2 receptor.'],
+  ['It blocks CD80/86 costimulation of T cells', 'This describes belatacept.'],
+  ['It inhibits calcineurin, preventing IL-2 transcription', 'This describes tacrolimus and cyclosporine.']
+ ], a:3,
+ k:'Basiliximab: anti-CD25 (IL-2Rα) → blocks IL-2 signaling, T-cell proliferation; transplant induction. Tacrolimus/cyclosporine ↓IL-2 production; sirolimus blocks mTOR.'
+},
+{
+ id:'mu57', s:'Multisystem', d:'Physiology',
+ q:'A 30-year-old woman has a fever of 39.4°C with chills and shivering during a bout of influenza. She feels cold and wraps herself in blankets even though her skin is hot. After she takes acetaminophen, her temperature falls and she becomes sweaty and flushed. Investigators studying this process measure cytokines and a lipid mediator in the brain\'s circulation.',
+ ask:'Which step most directly raises the hypothalamic temperature set point?',
+ c:[
+  ['Direct heating of the blood by bacteria', 'Bacteria do not directly heat the body this way.'],
+  ['Thyroid hormone release raising metabolic rate', 'This causes heat intolerance, not fever.'],
+  ['IL-1, IL-6 and TNF-α induce COX-2 in the hypothalamus, increasing prostaglandin E2', 'Correct. Pyrogens (microbial products, IL-1, IL-6, TNF-α) act on the organum vasculosum of the lamina terminalis and hypothalamic endothelium to raise COX-2 and PGE2. PGE2 raises the set point in the preoptic area. The body then conserves and generates heat (vasoconstriction, shivering) so the person feels cold while temperature rises. Antipyretics (acetaminophen, NSAIDs) lower PGE2, resetting the set point; heat loss then causes sweating and flushing.'],
+  ['Histamine release from mast cells in the skin', 'This causes vasodilation and itching, not fever.'],
+  ['Loss of sweat gland function', 'This causes hyperthermia, not a raised set point.'],
+  ['Leukotriene production by neutrophils', 'Leukotrienes do not raise the hypothalamic set point.']
+ ], a:2,
+ k:'Fever: IL-1, IL-6, TNF-α → hypothalamic COX-2 → PGE2 → ↑set point → vasoconstriction, shivering; antipyretics ↓PGE2. Hyperthermia: set point unchanged.'
+},
+{
+ id:'mu58', s:'Multisystem', d:'Microbiology',
+ q:'A 58-year-old man from Arkansas has had fever, headache, muscle aches and malaise for 5 days. He was hiking two weeks ago and removed several ticks. He has no rash. Exam shows no focal findings.',
+ ex:[{t:'table',title:'Peripheral smear',head:['Finding','Result'],rows:[['Monocytes','Some contain mulberry-like cytoplasmic clusters'],['Neutrophils','Normal']]}],
+ labs:[['WBC','2,400/mm³'],['Platelets','64,000/mm³'],['AST','182 U/L'],['ALT','164 U/L'],['Sodium','131 mEq/L']],
+ ask:'Which statement about the organism is most accurate?',
+ c:[
+  ['It is a protozoan that infects red blood cells, causing Maltese cross forms', 'This is babesiosis.'],
+  ['It is an obligate intracellular gram-negative bacterium spread by the lone star tick that infects monocytes', 'Correct. Human monocytic ehrlichiosis (Ehrlichia chaffeensis) is spread by the lone star tick (Amblyomma americanum) in the southeastern and south-central US. It causes fever, headache, myalgias, leukopenia, thrombocytopenia and elevated transaminases, usually without a rash. Morulae (mulberry-like clusters) appear in monocytes. Anaplasma infects granulocytes. Treat with doxycycline without waiting for confirmation.'],
+  ['It infects neutrophils and is spread by Ixodes ticks', 'This is anaplasmosis.'],
+  ['It is a spirochete spread by Ixodes ticks that causes erythema migrans', 'This is Lyme disease.'],
+  ['It is a rickettsia that causes a rash starting at the wrists and ankles', 'This is Rocky Mountain spotted fever.'],
+  ['It is a gram-negative bacillus spread by rabbit contact', 'This describes tularemia.']
+ ], a:1,
+ k:'Ehrlichiosis: E. chaffeensis, lone star tick; fever, leukopenia, thrombocytopenia, ↑LFTs; morulae in monocytes (Anaplasma: granulocytes); doxycycline.'
+},
+{
+ id:'mu59', s:'Multisystem', d:'Biochemistry',
+ q:'A 49-year-old man with long-standing alcohol use disorder is admitted for poor intake and falls. He eats little and drinks daily. Exam shows confusion, nystagmus and a wide-based unsteady gait. He also has a scaly, darkened rash on sun-exposed skin of his neck and hands, diarrhea, a smooth red tongue and perifollicular hemorrhages with corkscrew hairs. He is given IV fluids and vitamins.',
+ labs:[['Hemoglobin','10.2 g/dL'],['MCV','112 fL'],['Magnesium','1.2 mg/dL'],['Phosphate','1.9 mg/dL'],['Folate','Low'],['Glucose','74 mg/dL']],
+ ask:'Why should thiamine be given before IV glucose in this patient?',
+ c:[
+  ['Thiamine prevents hypoglycemia', 'Thiamine does not raise glucose.'],
+  ['Glucose causes thiamine to be lost in the urine', 'This is not the mechanism.'],
+  ['Glucose metabolism uses thiamine-dependent enzymes, so glucose without thiamine can worsen Wernicke encephalopathy', 'Correct. Thiamine (B1) is a cofactor for pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, transketolase and branched-chain ketoacid dehydrogenase. Giving glucose first increases demand on these enzymes and can precipitate or worsen Wernicke encephalopathy (confusion, ophthalmoplegia/nystagmus, ataxia). This patient also has signs of niacin deficiency (pellagra: dermatitis, diarrhea, dementia), vitamin C deficiency (scurvy) and folate deficiency.'],
+  ['Thiamine corrects the macrocytic anemia', 'Folate or B12 would correct macrocytic anemia.'],
+  ['Glucose blocks thiamine from crossing the blood-brain barrier', 'This is not how glucose worsens Wernicke encephalopathy.'],
+  ['Thiamine is needed to absorb glucose from the gut', 'IV glucose bypasses the gut.']
+ ], a:2,
+ k:'Alcohol use: thiamine (Wernicke-Korsakoff), folate (macrocytosis), niacin (pellagra), vitamin C (scurvy), Mg, phosphate deficiencies. Give thiamine before glucose (thiamine-dependent PDH, α-KGDH).'
+},
+{
+ id:'mu60', s:'Multisystem', d:'Pathology',
+ q:'A 52-year-old man of Northern European descent has fatigue, joint pain in the second and third knuckles of both hands, low libido and new diabetes. His skin has a bronze-gray color. Exam shows an enlarged liver and small testes. Echocardiography shows a dilated cardiomyopathy with an ejection fraction of 40%.',
+ labs:[['Ferritin','2,800 ng/mL'],['Transferrin saturation','82%'],['ALT','78 U/L'],['Glucose (fasting)','168 mg/dL'],['Testosterone','Low'],['LH','Low'],['HFE genotype','C282Y homozygous']],
+ ask:'Which mechanism best explains his iron overload?',
+ c:[
+  ['Ineffective erythropoiesis from thalassemia', 'This causes secondary iron overload.'],
+  ['Mutation of the transferrin receptor gene', 'Most cases involve HFE.'],
+  ['Mutation in ATP7B, impairing copper excretion', 'This is Wilson disease.'],
+  ['Low hepcidin from an HFE mutation, allowing excess intestinal iron absorption through ferroportin', 'Correct. Hereditary hemochromatosis (autosomal recessive, HFE C282Y) reduces hepcidin. Without hepcidin, ferroportin on enterocytes and macrophages releases iron freely, so absorption increases. Iron deposits in liver (cirrhosis, hepatocellular carcinoma), pancreas (diabetes), skin (bronze color), heart (cardiomyopathy), pituitary (hypogonadism) and joints (2nd/3rd MCP arthropathy). Treat with phlebotomy.'],
+  ['Increased hepcidin, trapping iron in macrophages', 'This happens in anemia of chronic disease.'],
+  ['Repeated blood transfusions', 'He has had no transfusions.']
+ ], a:3,
+ k:'Hemochromatosis: HFE C282Y → ↓hepcidin → ↑ferroportin iron export → ↑absorption; liver, pancreas (bronze diabetes), heart, pituitary, joints (2nd/3rd MCP); phlebotomy.'
+},
+{
+ id:'mu61', s:'Multisystem', d:'Microbiology',
+ q:'A 46-year-old man from Missouri has had high fever, chills and headache for 4 days. A week ago he skinned rabbits he had hunted. Exam shows a painful ulcer with a dark base on his right index finger and large tender lymph nodes in his right armpit. Lab workers are warned before handling his samples. Culture grows a tiny gram-negative coccobacillus only on media containing cysteine.',
+ ask:'Which statement about this organism is most accurate?',
+ c:[
+  ['It is a gram-negative rod spread by flea bites from rodents with very large buboes', 'This describes plague (Yersinia pestis).'],
+  ['It is a facultative intracellular bacterium spread by rabbits, ticks and deer flies, highly infectious to lab workers', 'Correct. Tularemia (Francisella tularensis) is spread by contact with infected rabbits, tick and deer fly bites, or inhalation. Ulceroglandular tularemia causes a skin ulcer with painful regional lymphadenopathy. It survives inside macrophages and is highly infectious in the lab (a potential bioterrorism agent), so labs must be warned. Culture needs cysteine-enriched media. Treat with streptomycin or gentamicin (doxycycline or ciprofloxacin for milder cases).'],
+  ['It is a gram-negative rod from cat scratches', 'This describes Bartonella henselae.'],
+  ['It is a fungus acquired from rose thorns', 'This describes sporotrichosis.'],
+  ['It is a spirochete that causes a target-shaped rash', 'This describes Lyme disease.'],
+  ['It is a gram-positive rod that forms a painless black eschar', 'This describes cutaneous anthrax, which is painless.']
+ ], a:1,
+ k:'Tularemia: Francisella tularensis; rabbits, ticks, deer flies; ulceroglandular; intracellular; lab hazard; cysteine media; streptomycin/gentamicin.'
+},
+{
+ id:'mu62', s:'Multisystem', d:'Biochemistry',
+ q:'A 7-year-old girl with epilepsy that has not responded to three antiseizure drugs is started on a medically supervised diet that is very high in fat and very low in carbohydrate. Two weeks later her seizures are much less frequent. Her urine dipstick tests positive for ketones. Her parents ask why her blood sugar remains normal despite the low carbohydrate intake.',
+ labs:[['Glucose','72 mg/dL'],['β-hydroxybutyrate','3.4 mmol/L (high)'],['Bicarbonate','20 mEq/L'],['Insulin','Low']],
+ ask:'Which statement best describes her fuel metabolism on this diet?',
+ c:[
+  ['Red blood cells switch to ketone bodies for energy', 'RBCs lack mitochondria and use only glucose.'],
+  ['Insulin levels rise to drive fat storage', 'Insulin is low on this diet.'],
+  ['The liver makes ketone bodies from fatty acid β-oxidation, and the brain uses them for fuel, sparing glucose', 'Correct. On a ketogenic diet, low insulin and high glucagon promote lipolysis and hepatic β-oxidation; acetyl-CoA is converted to acetoacetate and β-hydroxybutyrate (HMG-CoA synthase is the key enzyme). The liver lacks succinyl-CoA:acetoacetate CoA transferase (thiophorase), so it cannot use ketones; the brain, heart and muscle can. The liver maintains glucose by gluconeogenesis (from glycerol and amino acids) and glycogen. Ketogenic diets reduce seizures in refractory epilepsy and are used in pyruvate dehydrogenase deficiency and GLUT1 deficiency.'],
+  ['Glycogen stores provide all of her glucose for weeks', 'Glycogen is used up within about a day.'],
+  ['Fatty acids are converted into glucose in the liver', 'Even-chain fatty acids cannot make net glucose.'],
+  ['The liver uses ketone bodies as its main fuel', 'The liver cannot use ketones because it lacks thiophorase.']
+ ], a:2,
+ k:'Ketogenic diet: low insulin → lipolysis, hepatic β-oxidation → ketones (liver can\'t use, lacks thiophorase); brain uses ketones; glucose from gluconeogenesis; used for refractory epilepsy, PDH and GLUT1 deficiency.'
+},
+{
+ id:'ms64', s:'Musculoskeletal', d:'Pathology',
+ q:'A 15-year-old boy has a painless hard lump just above his right knee that he noticed a year ago and that has grown slowly with him. Recently it has caused some discomfort when he kneels. Radiographs show a bony outgrowth from the metaphysis of the distal femur pointing away from the joint, with its cortex and marrow continuous with the underlying bone. The lesion has a cartilage cap 1 cm thick.',
+ ask:'Which statement about this lesion is most accurate?',
+ c:[
+  ['It is a small painful lesion relieved by NSAIDs', 'This describes osteoid osteoma.'],
+  ['It is a malignant tumor with a sunburst pattern and Codman triangle', 'This describes osteosarcoma.'],
+  ['It is a cartilage tumor inside the medullary cavity of the hand', 'This is an enchondroma.'],
+  ['It is the most common benign bone tumor, formed by a cartilage-capped outgrowth continuous with the marrow cavity', 'Correct. Osteochondroma is the most common benign bone tumor, usually in adolescent males at the metaphysis of long bones near the knee. It is a mature bone stalk with a cartilage cap; cortex and marrow are continuous with the parent bone. Growth stops at skeletal maturity. Rarely it turns into chondrosarcoma (more likely with multiple lesions, as in hereditary multiple exostoses from EXT mutations, or a thick, growing cap in an adult).'],
+  ['It is a soap bubble lesion at the epiphysis with multinucleated giant cells', 'This is giant cell tumor of bone.'],
+  ['It is a small round blue cell tumor with an onion-skin periosteal reaction', 'This describes Ewing sarcoma.']
+ ], a:3,
+ k:'Osteochondroma: most common benign bone tumor; cartilage-capped exostosis continuous with marrow; adolescent males near knee; rare transformation to chondrosarcoma (EXT mutations).'
+},
+{
+ id:'ms65', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 58-year-old man had a cardiac catheterization through his right femoral artery. Afterward a large hematoma formed in the right groin. Two days later he has trouble climbing stairs and his right knee buckles when he walks. Exam shows weakness of right knee extension, an absent right patellar reflex and decreased sensation over the anterior thigh and the medial side of the leg down to the medial ankle. Hip adduction is normal.',
+ ask:'Which nerve is most likely injured?',
+ c:[
+  ['Sciatic nerve', 'This affects hamstrings and most of the leg below the knee.'],
+  ['Superior gluteal nerve', 'This causes a Trendelenburg gait.'],
+  ['Obturator nerve', 'This causes weak hip adduction and medial thigh numbness.'],
+  ['Femoral nerve (L2–L4)', 'Correct. The femoral nerve passes under the inguinal ligament lateral to the femoral artery and can be compressed by a groin hematoma or injured by procedures. It supplies the quadriceps (knee extension) and iliacus and sartorius, gives sensation to the anterior thigh and, via the saphenous nerve, the medial leg. Loss causes knee buckling and an absent patellar reflex.'],
+  ['Lateral femoral cutaneous nerve', 'This causes lateral thigh numbness without weakness.'],
+  ['Common fibular (peroneal) nerve', 'This causes foot drop.']
+ ], a:3,
+ k:'Femoral nerve (L2–L4): quadriceps (knee extension), patellar reflex, anterior thigh + medial leg (saphenous) sensation; injured by groin hematoma, catheterization, pelvic surgery.'
+},
+{
+ id:'ms66', s:'Musculoskeletal', d:'Pharmacology',
+ q:'A 49-year-old woman with rheumatoid arthritis has had liver enzyme elevations and mouth ulcers on methotrexate and wants to switch. Her rheumatologist starts an oral drug that inhibits an enzyme in the de novo pyrimidine synthesis pathway, blocking T-cell proliferation. She is counseled about effective contraception because the drug is teratogenic and stays in the body a long time. If she plans to become pregnant, an accelerated elimination procedure will be needed.',
+ ex:[{t:'table',title:'Pyrimidine synthesis',head:['Step','Enzyme'],rows:[['Carbamoyl phosphate formation','CPS II'],['Dihydroorotate → orotate','Dihydroorotate dehydrogenase'],['Orotate → UMP','UMP synthase']]}],
+ ask:'Which drug was most likely started, and how is it eliminated quickly if needed?',
+ c:[
+  ['Methotrexate, which inhibits dihydrofolate reductase', 'She is switching away from methotrexate.'],
+  ['Azathioprine, a purine analog', 'This affects purine synthesis.'],
+  ['Sulfasalazine, which is split by gut bacteria', 'This is not a pyrimidine synthesis inhibitor.'],
+  ['Mycophenolate, which inhibits IMP dehydrogenase in purine synthesis', 'This blocks purine, not pyrimidine, synthesis.'],
+  ['Hydroxychloroquine, which raises lysosomal pH', 'This is not a pyrimidine synthesis inhibitor.'],
+  ['Leflunomide, which inhibits dihydroorotate dehydrogenase; cholestyramine speeds its removal', 'Correct. Leflunomide (active metabolite teriflunomide) inhibits dihydroorotate dehydrogenase, blocking pyrimidine synthesis and T-cell proliferation. It is a DMARD for rheumatoid arthritis. Side effects: diarrhea, hepatotoxicity, hypertension, teratogenicity. Its metabolite undergoes enterohepatic recirculation and has a very long half-life, so cholestyramine or activated charcoal is used to accelerate elimination before pregnancy.']
+ ], a:5,
+ k:'Leflunomide: inhibits dihydroorotate dehydrogenase (pyrimidine synthesis) → ↓T-cell proliferation; RA; hepatotoxic, teratogenic; long half-life, remove with cholestyramine.'
+},
+{
+ id:'ms67', s:'Musculoskeletal', d:'Pathology',
+ q:'A 56-year-old man has had deep, dull pain in his left hip and pelvis for 6 months that is worse at night. Radiographs show a large lesion in the left iliac bone with endosteal scalloping, cortical thickening and ring-and-arc calcifications. MRI shows the lesion has broken through the cortex into soft tissue. Biopsy shows malignant cartilage cells with atypia and invasion of surrounding bone.',
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is a small round blue cell tumor with t(11;22)', 'This is Ewing sarcoma, which responds to chemotherapy.'],
+  ['It is the most common primary malignant bone tumor in children, near the knee', 'This is osteosarcoma.'],
+  ['It is metastatic prostate cancer with osteoblastic lesions', 'Biopsy shows malignant cartilage.'],
+  ['It is multiple myeloma with punched-out lesions', 'Myeloma does not form malignant cartilage.'],
+  ['It is a malignant cartilage tumor of older adults that is treated mainly by surgery because it resists chemotherapy and radiation', 'Correct. Chondrosarcoma is a malignant cartilage-forming tumor, usually in adults aged 40–60, often in the pelvis, proximal femur or shoulder girdle. Radiographs show a lytic lesion with ring-and-arc ("popcorn") calcifications and endosteal scalloping. It can arise de novo or from an enchondroma or osteochondroma. It responds poorly to chemotherapy and radiation, so wide surgical excision is the main treatment.'],
+  ['It is a benign tumor that needs no treatment', 'Chondrosarcoma is malignant.']
+ ], a:4,
+ k:'Chondrosarcoma: malignant cartilage tumor, adults 40–60, pelvis/proximal femur; ring-and-arc calcifications, endosteal scalloping; resistant to chemo/radiation → surgery.'
+},
+{
+ id:'ms68', s:'Musculoskeletal', d:'Physiology',
+ q:'A 66-year-old woman with osteoporosis is started on a twice-yearly subcutaneous injection of a monoclonal antibody. Her physician explains how the drug works using a diagram of bone remodeling in which osteoblast-lineage cells express a membrane ligand that binds a receptor on osteoclast precursors, and also secrete a decoy receptor that limits this interaction. PTH and estrogen influence the balance between the ligand and the decoy.',
+ ex:[{t:'table',title:'Bone remodeling signals',head:['Molecule','Source','Effect'],rows:[['RANKL','Osteoblasts/stromal cells','Binds RANK on precursors → osteoclast formation'],['OPG','Osteoblasts','Decoy receptor that binds RANKL'],['M-CSF','Osteoblasts','Supports osteoclast precursor survival']]}],
+ ask:'Which statement best describes the drug and the physiology?',
+ c:[
+  ['The drug activates PTH receptors intermittently to stimulate osteoblasts', 'This describes teriparatide.'],
+  ['Estrogen raises RANKL and lowers OPG', 'Estrogen does the opposite.'],
+  ['The drug (denosumab) binds RANKL and acts like OPG; estrogen loss after menopause raises RANKL relative to OPG', 'Correct. Osteoblasts make RANKL (and M-CSF), which binds RANK on osteoclast precursors and drives osteoclast formation and activation. OPG is a decoy receptor that binds RANKL. Continuously high PTH raises RANKL and lowers OPG (intermittent PTH is mainly anabolic); estrogen raises OPG and promotes osteoclast apoptosis, so menopause increases bone resorption. Denosumab is a monoclonal antibody that binds RANKL like OPG, reducing resorption. Stopping it can cause rapid bone loss.'],
+  ['The drug binds sclerostin to increase bone formation', 'This describes romosozumab.'],
+  ['The drug binds RANK on osteoblasts and stimulates bone formation', 'RANK is on osteoclast precursors; denosumab binds RANKL.'],
+  ['The drug inhibits farnesyl pyrophosphate synthase in osteoclasts', 'This is the mechanism of bisphosphonates.']
+ ], a:2,
+ k:'Bone remodeling: osteoblast RANKL + M-CSF → osteoclasts; OPG = decoy. Estrogen ↑OPG; menopause ↑RANKL. Denosumab = anti-RANKL; bisphosphonates; teriparatide; romosozumab (anti-sclerostin).'
+},
+{
+ id:'ms69', s:'Musculoskeletal', d:'Biochemistry',
+ q:'A 19-year-old woman has frequent dislocations of her shoulders and kneecaps. She bruises easily and her cuts heal into wide, thin, "cigarette paper" scars. Exam shows very stretchy, soft, velvety skin and joints that bend far beyond normal range. Her mother has similar features. Genetic testing shows a mutation in a gene for a type V collagen chain.',
+ ex:[{t:'table',title:'Collagen synthesis',head:['Location','Step'],rows:[['Rough ER','Hydroxylation of proline and lysine (vitamin C)'],['Rough ER','Glycosylation; triple helix (procollagen) forms'],['Outside the cell','Cleavage of terminal propeptides (procollagen peptidases)'],['Outside the cell','Cross-linking by lysyl oxidase (copper)']]}],
+ ask:'Which statement best explains her condition?',
+ c:[
+  ['A defect in type IV collagen causing hearing loss and hematuria', 'This is Alport syndrome.'],
+  ['A defect in fibrillin-1 causing tall stature and lens dislocation', 'This is Marfan syndrome.'],
+  ['A defect in collagen structure or processing weakens connective tissue of skin, joints and vessels', 'Correct. Ehlers-Danlos syndrome is a group of disorders of collagen synthesis or structure. Classic type (type V collagen, autosomal dominant) causes skin hyperextensibility, joint hypermobility and atrophic scars. Hypermobile type is most common. Vascular type (type III collagen) can cause rupture of arteries, bowel or uterus. Some forms involve defective procollagen peptidase or lysyl hydroxylase.'],
+  ['A defect in copper transport (ATP7A) impairing lysyl oxidase', 'This is Menkes disease, with kinky hair and neurodegeneration.'],
+  ['Vitamin C deficiency impairing collagen hydroxylation', 'Scurvy causes gum bleeding and corkscrew hairs; her condition is inherited.'],
+  ['A defect in type I collagen causing brittle bones and blue sclerae', 'This is osteogenesis imperfecta.']
+ ], a:2,
+ k:'Ehlers-Danlos: collagen defects (classic = type V; vascular = type III); hyperextensible skin, hypermobile joints, atrophic scars, easy bruising; vascular type: arterial/bowel rupture.'
+},
+{
+ id:'ms70', s:'Musculoskeletal', d:'Pathology',
+ q:'A 17-year-old boy has had pain in his right thigh for 4 months. It is worse at night and wakes him from sleep. It goes away within 30 minutes after he takes ibuprofen. There is no history of injury. Exam shows mild tenderness over the mid femur. Radiographs show a small round lucent area under 1.5 cm surrounded by a thick rim of sclerotic, reactive bone in the femoral cortex.',
+ ask:'Which mechanism best explains why NSAIDs relieve his pain?',
+ c:[
+  ['The lesion is an infection that NSAIDs treat', 'This is a tumor, not osteomyelitis.'],
+  ['NSAIDs block RANKL in the tumor', 'NSAIDs inhibit COX enzymes.'],
+  ['The tumor releases histamine', 'Prostaglandins mediate the pain.'],
+  ['NSAIDs shrink the tumor directly', 'They relieve pain by blocking prostaglandins, not by shrinking the tumor.'],
+  ['The pain is from a stress fracture that NSAIDs heal', 'Radiographs show a nidus with reactive sclerosis.'],
+  ['The tumor makes high levels of prostaglandins, which NSAIDs block by inhibiting COX', 'Correct. Osteoid osteoma is a benign bone-forming tumor of young males, usually under 2 cm, in the cortex of long bones (femur, tibia). It has a central nidus of osteoid and woven bone surrounded by reactive sclerosis. The nidus produces prostaglandin E2, causing night pain that responds well to NSAIDs. Osteoblastoma is larger (>2 cm), often in the spine, and not NSAID responsive.']
+ ], a:5,
+ k:'Osteoid osteoma: young males, <2 cm cortical nidus with sclerotic rim; night pain relieved by NSAIDs (tumor PGE2). Osteoblastoma: >2 cm, spine, not NSAID responsive.'
+},
+{
+ id:'ms71', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 44-year-old woman who runs regularly has burning pain and tingling on the sole of her left foot for 3 months, worse at night and with standing. She had a severe ankle sprain a year ago. Tapping just behind and below the medial malleolus reproduces the tingling into the sole. Sensation over the dorsum of the foot and the heel is normal. Toe flexion and spreading are mildly weak.',
+ ask:'Which nerve is most likely compressed, and where?',
+ c:[
+  ['The sural nerve behind the lateral malleolus', 'This causes lateral foot numbness.'],
+  ['The femoral nerve under the inguinal ligament', 'This causes knee extension weakness.'],
+  ['The common fibular nerve at the fibular neck', 'This causes foot drop and dorsal foot numbness.'],
+  ['The tibial nerve in the tarsal tunnel behind the medial malleolus, under the flexor retinaculum', 'Correct. Tarsal tunnel syndrome is compression of the tibial nerve (or its plantar branches) in the tarsal tunnel, posterior and inferior to the medial malleolus beneath the flexor retinaculum. Causes include trauma, flat feet, ganglia and swelling. It causes burning pain and numbness of the sole (medial and lateral plantar nerves) with a positive Tinel sign; the heel (calcaneal branches, which often branch earlier) may be spared. Contents: tibialis posterior, flexor digitorum longus, posterior tibial artery and vein, tibial nerve, flexor hallucis longus ("Tom, Dick And Very Nervous Harry").'],
+  ['The saphenous nerve at the medial knee', 'This affects the medial leg and ankle sensation.'],
+  ['The deep fibular nerve under the extensor retinaculum', 'This causes numbness between the first and second toes.']
+ ], a:3,
+ k:'Tarsal tunnel syndrome: tibial nerve under flexor retinaculum behind medial malleolus → burning plantar pain/numbness, Tinel sign; contents "Tom, Dick And Very Nervous Harry".'
+},
+{
+ id:'ne79', s:'Neurology', d:'Genetics',
+ q:'A 66-year-old man has had a worsening tremor of his hands when he reaches for objects and an unsteady gait over 3 years. His wife notes he has become forgetful and less motivated. Exam shows an intention tremor, wide-based gait and mild parkinsonism. MRI shows increased T2 signal in the middle cerebellar peduncles. His daughter had early menopause at 39, and his grandson has intellectual disability and autism features.',
+ ex:[{t:'table',title:'Genetic testing of FMR1 (CGG repeats)',head:['Person','Repeats'],rows:[['Patient','110'],['Daughter','118'],['Grandson','>400, methylated'],['Normal range','5–44']]}],
+ ask:'Which mechanism best explains the patient\'s neurologic disease?',
+ c:[
+  ['A full mutation silences FMR1 by methylation in the patient', 'His repeat count is in the premutation range.'],
+  ['A GAA expansion reduces frataxin', 'This is Friedreich ataxia, with onset in youth.'],
+  ['A polyglutamine protein aggregates in striatal neurons', 'This is Huntington disease (CAG repeats).'],
+  ['Loss of dopaminergic neurons in the substantia nigra from α-synuclein', 'This is Parkinson disease; his main features are cerebellar.'],
+  ['A CTG expansion in DMPK', 'This is myotonic dystrophy.'],
+  ['A premutation-range repeat increases FMR1 mRNA, which is toxic to neurons', 'Correct. Fragile X-associated tremor/ataxia syndrome affects older male (and some female) premutation carriers (55–200 CGG repeats). Unlike full mutations, which methylate and silence FMR1, premutations raise FMR1 mRNA, which sequesters RNA-binding proteins (RNA toxicity), causing intention tremor, ataxia, cognitive decline and middle cerebellar peduncle signal. Female premutation carriers can have primary ovarian insufficiency. Repeats expand when passed through mothers, so his grandson has the full mutation.']
+ ], a:5,
+ k:'FXTAS: FMR1 premutation (55–200 CGG) in older men → RNA toxicity → intention tremor, ataxia, cognitive decline, MCP sign; female premutation → ovarian insufficiency; maternal expansion to full mutation.'
+},
+{
+ id:'ne80', s:'Neurology', d:'Pathology',
+ q:'A 9-year-old girl is seen for learning problems. Exam shows eight flat, light-brown patches over 1.5 cm on her trunk, freckles in both armpits, small soft skin nodules on her back, and tan raised spots on the iris seen with a slit lamp. Her father has many soft skin tumors. MRI of the orbit shows a tumor along the left optic nerve.',
+ ask:'Which statement best explains how the gene mutation leads to tumors in this disorder?',
+ c:[
+  ['Loss of hamartin or tuberin, activating mTOR', 'This is tuberous sclerosis.'],
+  ['Loss of neurofibromin, a GTPase-activating protein, leaves RAS in its active GTP-bound state', 'Correct. Neurofibromatosis type 1 (autosomal dominant, NF1 gene on chromosome 17) features café-au-lait spots, axillary/inguinal freckling, cutaneous neurofibromas, Lisch nodules (iris hamartomas), optic gliomas and bone lesions. Neurofibromin normally speeds RAS GTP hydrolysis; without it, RAS stays active, driving cell growth. Patients also risk malignant peripheral nerve sheath tumors and pheochromocytoma.'],
+  ['Loss of RB causing retinal tumors', 'This is retinoblastoma.'],
+  ['Activation of GNAQ causing vascular malformations', 'This is Sturge-Weber syndrome.'],
+  ['Loss of merlin, a cytoskeletal protein, causing schwannomas', 'This is NF2 (chromosome 22).'],
+  ['Loss of VHL, stabilizing HIF', 'This is von Hippel-Lindau disease.']
+ ], a:1,
+ k:'NF1: chromosome 17, neurofibromin (RAS GAP) loss → active RAS; café-au-lait, axillary freckling, neurofibromas, Lisch nodules, optic glioma, pheochromocytoma.'
+},
+{
+ id:'ne81', s:'Neurology', d:'Physiology',
+ q:'In a neuroscience lab, investigators make small lesions in different hypothalamic nuclei of rats and record the effects on behavior and physiology. Lesion A causes the rats to eat constantly and become obese. Lesion B causes the rats to stop eating and lose weight. Lesion C disrupts their sleep-wake rhythm so they sleep randomly throughout the day. Lesion D causes them to drink and urinate large volumes of dilute urine.',
+ ask:'Which nucleus was most likely destroyed in Lesion A?',
+ c:[
+  ['Lateral nucleus', 'Destroying the hunger center causes weight loss (Lesion B).'],
+  ['Supraoptic nucleus', 'This causes diabetes insipidus (Lesion D).'],
+  ['Anterior nucleus', 'Damage impairs cooling, causing hyperthermia.'],
+  ['Suprachiasmatic nucleus', 'This disrupts circadian rhythm (Lesion C).'],
+  ['Ventromedial nucleus', 'Correct. The ventromedial nucleus is a satiety center (stimulated by leptin); destroying it causes hyperphagia and obesity (e.g., craniopharyngioma). The lateral nucleus is the hunger center (inhibited by leptin); destroying it causes anorexia (Lesion B). The suprachiasmatic nucleus sets circadian rhythm (Lesion C). The supraoptic and paraventricular nuclei make ADH and oxytocin; damage causes central diabetes insipidus (Lesion D).'],
+  ['Posterior nucleus', 'Damage impairs heat conservation, causing poikilothermia.']
+ ], a:4,
+ k:'Hypothalamus: ventromedial = satiety (lesion → obesity); lateral = hunger (lesion → anorexia); suprachiasmatic = circadian; supraoptic/paraventricular = ADH/oxytocin; anterior = cooling; posterior = heating.'
+},
+{
+ id:'ne82', s:'Neurology', d:'Microbiology',
+ q:'A 12-year-old boy in Texas has had a severe headache, fever, nausea and stiff neck for 2 days. Today he became confused and had a seizure. Six days ago he spent the afternoon swimming and diving in a warm freshwater lake during a heat wave. He also noted a change in his sense of smell before the headache began. CSF analysis is shown. A wet mount of CSF shows motile organisms.',
+ labs:[['CSF WBC','2,800/mm³ (mostly neutrophils)'],['CSF RBC','450/mm³'],['CSF glucose','22 mg/dL'],['CSF protein','280 mg/dL'],['CSF Gram stain','No organisms']],
+ ask:'How did this organism most likely reach his brain?',
+ c:[
+  ['It spread from an ear infection', 'Ear infections can cause bacterial brain abscess.'],
+  ['It entered the nose and traveled along the olfactory nerves through the cribriform plate', 'Correct. Naegleria fowleri is a free-living amoeba in warm fresh water. When water is forced into the nose (swimming, diving), it invades the olfactory mucosa and travels along olfactory nerves through the cribriform plate to the frontal lobes, causing primary amebic meningoencephalitis. It progresses rapidly and is usually fatal. Altered smell and a neutrophilic CSF with RBCs and negative Gram stain are clues; motile trophozoites may be seen. Treatment includes amphotericin B and miltefosine.'],
+  ['It spread through the blood after swallowing contaminated water', 'Naegleria invades through the nose, not the gut.'],
+  ['It traveled up sensory nerves after a skin bite', 'This is how rabies spreads.'],
+  ['It crossed the blood-brain barrier inside monocytes', 'This "Trojan horse" route is used by some viruses.'],
+  ['It spread from a cyst in muscle', 'This describes cysticercosis spread.']
+ ], a:1,
+ k:'Naegleria fowleri: warm freshwater, nasal entry → olfactory nerves → cribriform plate → rapidly fatal meningoencephalitis; amphotericin B, miltefosine.'
+},
+{
+ id:'ne83', s:'Neurology', d:'Pathology',
+ q:'A 24-year-old woman has gradual hearing loss in both ears and ringing for a year, plus unsteadiness when walking in the dark. Her mother had brain tumors removed and is deaf. Exam shows bilateral sensorineural hearing loss and early posterior subcapsular cataracts. MRI shows bilateral enhancing masses at the cerebellopontine angles extending into the internal auditory canals, and a dural-based mass over the right frontal lobe.',
+ ask:'Which gene is most likely mutated?',
+ c:[
+  ['VHL on chromosome 3', 'This causes hemangioblastomas and renal cell carcinoma.'],
+  ['PTCH1', 'This causes Gorlin syndrome (basal cell carcinomas, medulloblastoma).'],
+  ['TSC1 or TSC2', 'This causes tuberous sclerosis.'],
+  ['RET on chromosome 10', 'This causes MEN2.'],
+  ['NF1 on chromosome 17', 'NF1 causes café-au-lait spots and neurofibromas, not bilateral vestibular schwannomas.'],
+  ['NF2, which encodes merlin on chromosome 22', 'Correct. Neurofibromatosis type 2 (autosomal dominant) results from mutation of NF2 (merlin, a cytoskeletal tumor suppressor) on chromosome 22. Bilateral vestibular schwannomas cause hearing loss, tinnitus and imbalance. Patients also get meningiomas, ependymomas and juvenile cataracts. Unlike NF1, café-au-lait spots are few.']
+ ], a:5,
+ k:'NF2: chromosome 22, merlin; bilateral vestibular schwannomas, meningiomas, ependymomas, juvenile cataracts.'
+},
+{
+ id:'ne84', s:'Neurology', d:'Anatomy',
+ q:'A 52-year-old man had a right temporal lobectomy for drug-resistant epilepsy. After surgery he notices he bumps into things on one side. Visual field testing shows loss of the upper left quadrant in both eyes that matches between the eyes. Visual acuity and pupil responses are normal.',
+ ex:[{t:'table',title:'Visual fields',head:['Eye','Field loss'],rows:[['Left eye','Upper left quadrant'],['Right eye','Upper left quadrant']]}],
+ ask:'Damage to which structure best explains this finding?',
+ c:[
+  ['Left Meyer loop', 'This would cause a right upper quadrant defect.'],
+  ['Right primary visual cortex with macular sparing', 'This causes a left homonymous hemianopia sparing the macula.'],
+  ['Right optic nerve', 'This causes loss of vision in the right eye only.'],
+  ['Parietal optic radiation (Baum loop) on the right', 'This causes a lower left quadrant defect.'],
+  ['Meyer loop of the right optic radiation in the temporal lobe', 'Correct. Optic radiations carrying the lower retina (upper visual field) loop forward through the temporal lobe (Meyer loop); damage causes a contralateral superior quadrantanopia ("pie in the sky"). Fibers carrying the upper retina (lower visual field) pass through the parietal lobe (Baum loop); damage causes contralateral inferior quadrantanopia. Temporal lobectomy and MCA strokes can affect Meyer loop.'],
+  ['Optic chiasm', 'This causes bitemporal hemianopia.']
+ ], a:4,
+ k:'Meyer loop (temporal lobe): contralateral superior quadrantanopia ("pie in the sky"). Baum loop (parietal): contralateral inferior quadrantanopia.'
+},
+{
+ id:'ne85', s:'Neurology', d:'Histology',
+ q:'In a neuroscience lab, students stain sections of a healthy spinal cord with a basic dye that binds RNA. Large anterior horn motor neurons show coarse blue granules throughout the cell body and dendrites, but none in the axon or at the axon hillock. In a second section from an animal whose sciatic nerve was cut 1 week earlier, the corresponding motor neurons are swollen with eccentric nuclei and the blue granules are dispersed toward the edges of the cell.',
+ ask:'What are the blue granules, and what does the change in the second section represent?',
+ c:[
+  ['Mitochondria; the change is apoptosis', 'Mitochondria do not stain this way, and chromatolysis is not apoptosis.'],
+  ['Synaptic vesicles; the change is excitotoxicity', 'Synaptic vesicles are at axon terminals.'],
+  ['Lysosomes; the change is lipofuscin accumulation from aging', 'Lipofuscin is yellow-brown and builds up with age.'],
+  ['Rough endoplasmic reticulum (Nissl substance); the change is axonal reaction (central chromatolysis) as the cell increases protein synthesis for repair', 'Correct. Nissl bodies are clusters of rough ER and free ribosomes that make proteins (including neurotransmitter enzymes); they are found in the soma and dendrites but not the axon hillock or axon. After axonal injury, the cell body shows chromatolysis: swelling, peripheral displacement of the nucleus and dispersal of Nissl substance as protein synthesis is increased for regeneration. It peaks around 2–3 weeks.'],
+  ['Neurofilaments; the change is Wallerian degeneration of the cell body', 'Wallerian degeneration occurs distal to the cut in the axon.'],
+  ['Myelin; the change is demyelination', 'Myelin wraps axons and does not stain with RNA dyes.']
+ ], a:3,
+ k:'Nissl substance = rough ER in soma/dendrites (absent from axon hillock/axon). Axonal reaction (chromatolysis): swollen soma, eccentric nucleus, dispersed Nissl; distal Wallerian degeneration.'
+},
+{
+ id:'ne86', s:'Neurology', d:'Pathology',
+ q:'A 3-year-old girl has had several focal seizures affecting her right arm. She was born with a flat, dark red birthmark covering her left forehead and upper eyelid. She has mild weakness of the right arm and some developmental delay. Eye exam shows raised pressure in the left eye. Skull imaging shows "tram-track" calcifications in the left occipital and parietal cortex, and MRI shows a leptomeningeal vascular malformation over the same area.',
+ ask:'Which mechanism best explains this condition?',
+ c:[
+  ['A somatic activating mutation in GNAQ causing capillary-venous malformations of the face, eye and leptomeninges', 'Correct. Sturge-Weber syndrome is a sporadic (not inherited) disorder from a somatic mosaic GNAQ activating mutation. It causes a port-wine stain in the V1/V2 distribution, ipsilateral leptomeningeal angiomatosis (seizures, hemiparesis, intellectual disability, tram-track calcifications) and glaucoma. It is a neurocutaneous disorder from abnormal development of neural crest-derived vessels.'],
+  ['Germline NF1 mutation', 'NF1 causes café-au-lait spots and neurofibromas.'],
+  ['Autosomal dominant loss of hamartin or tuberin', 'This is tuberous sclerosis.'],
+  ['Loss of VHL leading to hemangioblastomas', 'This is von Hippel-Lindau disease.'],
+  ['Germline ATM mutation causing telangiectasias', 'This is ataxia-telangiectasia.'],
+  ['Infantile hemangioma that will involute', 'Infantile hemangiomas are raised and regress; port-wine stains persist.']
+ ], a:0,
+ k:'Sturge-Weber: somatic GNAQ mutation (sporadic); port-wine stain V1/V2, ipsilateral leptomeningeal angioma (seizures, tram-track calcifications), glaucoma.'
+},
+{
+ id:'ne87', s:'Neurology', d:'Physiology',
+ q:'In a vision research lab, investigators record electrical activity from isolated rod photoreceptors kept in darkness and then flash light on them. In darkness, the rods have a steady inward current and a membrane potential of about −40 mV, and they continuously release glutamate. When light hits the rod, the membrane potential becomes more negative and glutamate release falls. A toxin that blocks a phosphodiesterase prevents the light response.',
+ ask:'Which sequence best explains the light response?',
+ c:[
+  ['Light opens sodium channels, depolarizing the rod and increasing glutamate release', 'Photoreceptors hyperpolarize in light.'],
+  ['Light raises cGMP, opening potassium channels', 'cGMP falls in light.'],
+  ['Light converts all-trans retinal to 11-cis retinal, activating Gq and IP3', 'The isomerization is in the opposite direction, and transducin is the G protein.'],
+  ['Light inhibits transducin, raising cGMP', 'Light activates transducin.'],
+  ['Light changes 11-cis retinal to all-trans retinal, activating transducin, which activates PDE to lower cGMP and close sodium channels', 'Correct. In darkness, high cGMP keeps cGMP-gated Na+ channels open (the dark current), so rods are depolarized and release glutamate. Light isomerizes 11-cis retinal to all-trans retinal in rhodopsin, activating the G protein transducin, which activates cGMP phosphodiesterase. cGMP falls, channels close and the rod hyperpolarizes, reducing glutamate release. Vitamin A deficiency impairs regeneration of 11-cis retinal, causing night blindness.'],
+  ['Light triggers acetylcholine release onto bipolar cells', 'Photoreceptors use glutamate.']
+ ], a:4,
+ k:'Phototransduction: light → 11-cis to all-trans retinal → transducin → PDE → ↓cGMP → Na⁺ channels close → hyperpolarization → ↓glutamate. Vitamin A deficiency → night blindness.'
+},
+{
+ id:'ne88', s:'Neurology', d:'Biochemistry',
+ q:'A 2-year-old girl who learned to walk at 13 months now falls often and walks on her toes. Over months she has developed weakness, slurred speech and loss of reflexes. MRI shows symmetric white matter changes in both cerebral hemispheres with sparing of the U fibers. Nerve conduction studies show slowed conduction. Urine contains increased sulfated lipids, and a peripheral nerve biopsy shows metachromatic granules when stained with a cationic dye.',
+ ask:'Deficiency of which enzyme best explains her disease?',
+ c:[
+  ['Sphingomyelinase', 'Niemann-Pick causes hepatosplenomegaly.'],
+  ['Galactocerebrosidase', 'Krabbe disease shows globoid cells and severe irritability in infancy.'],
+  ['Very-long-chain fatty acid transporter (ABCD1)', 'X-linked adrenoleukodystrophy affects boys with adrenal insufficiency.'],
+  ['Hexosaminidase A', 'Tay-Sachs causes a cherry-red spot without peripheral neuropathy.'],
+  ['Arylsulfatase A', 'Correct. Metachromatic leukodystrophy (autosomal recessive) is arylsulfatase A deficiency, causing buildup of cerebroside sulfate (sulfatide) in myelin-forming cells. This damages central and peripheral myelin, causing progressive ataxia, weakness, loss of reflexes, cognitive decline, white matter disease and slowed nerve conduction. Metachromatic granules appear on staining. Gene therapy is now available for early cases.'],
+  ['α-galactosidase A', 'Fabry disease causes painful neuropathy without leukodystrophy.']
+ ], a:4,
+ k:'Metachromatic leukodystrophy: arylsulfatase A deficiency → sulfatide buildup → central + peripheral demyelination; ataxia, areflexia, regression; metachromatic granules.'
+},
+{
+ id:'ne89', s:'Neurology', d:'Pathology',
+ q:'A 31-year-old man has had headaches, nausea and an unsteady gait for 2 months. Exam shows ataxia on the right side. His father died of kidney cancer at 45. MRI shows a cystic mass with an enhancing nodule in the right cerebellar hemisphere and several small enhancing nodules in the spinal cord. Abdominal CT shows multiple cysts in both kidneys, a 3-cm solid enhancing kidney mass and pancreatic cysts. Retinal exam shows a vascular lesion.',
+ labs:[['Hemoglobin','18.6 g/dL'],['Plasma metanephrines','Elevated']],
+ ask:'Which mechanism best explains his tumors?',
+ c:[
+  ['Activation of mTOR from TSC1/2 loss', 'This describes tuberous sclerosis.'],
+  ['Loss of menin causing parathyroid, pituitary and pancreatic tumors', 'This describes MEN1.'],
+  ['Loss of neurofibromin activating RAS', 'This describes NF1.'],
+  ['Loss of merlin causing schwannomas', 'This describes NF2.'],
+  ['Loss of VHL protein, allowing hypoxia-inducible factor to accumulate and drive VEGF and EPO', 'Correct. Von Hippel-Lindau disease (autosomal dominant, VHL on chromosome 3p) causes loss of the VHL tumor suppressor, which normally targets HIF-1α for ubiquitin-mediated breakdown. HIF builds up, raising VEGF, PDGF and EPO. Tumors include hemangioblastomas of the cerebellum, spinal cord and retina (sometimes making EPO, causing polycythemia), clear cell renal cell carcinoma, pheochromocytoma and pancreatic cysts and tumors.'],
+  ['Activation of RET causing medullary thyroid carcinoma', 'This describes MEN2.']
+ ], a:4,
+ k:'VHL: chromosome 3p, loss → ↑HIF → VEGF, EPO; cerebellar/retinal/spinal hemangioblastomas (polycythemia), bilateral clear cell RCC, pheochromocytoma, pancreatic cysts.'
+},
+{
+ id:'ps48', s:'Psychiatry', d:'Behavioral science',
+ q:'A behavioral science course reviews four people under stress. Person A, a teenager with strong aggressive urges, becomes a dedicated amateur boxer. Person B, a man angry at his boss, yells at his wife when he gets home. Person C, a woman with a frightening diagnosis, deliberately decides to set her worry aside until her appointment so she can focus at work. Person D, a medical student, jokes about death with classmates after her first anatomy lab.',
+ ask:'Which person is using sublimation?',
+ c:[
+  ['All four, because they all cope with stress', 'Each uses a different defense.'],
+  ['Person A, who channels an unacceptable impulse into a socially valued activity', 'Correct. Sublimation is a mature defense: redirecting an unacceptable impulse into a socially acceptable or admired action that does not conflict with one\'s values. Other mature defenses are suppression (conscious decision to set aside thoughts, Person C), humor (Person D), altruism and anticipation. Displacement (Person B) shifts emotions from the real target to a safer one and is an immature defense.'],
+  ['Person D, who jokes about a stressful topic', 'This is humor, a different mature defense.'],
+  ['Person B, who redirects anger at his boss onto his wife', 'This is displacement.'],
+  ['Person B, because he redirects energy into action', 'Yelling at his wife is displacement, not a valued activity.'],
+  ['Person C, who consciously sets aside her worry', 'This is suppression, a different mature defense.']
+ ], a:1,
+ k:'Mature defenses: sublimation (impulse → valued activity), suppression (conscious), humor, altruism, anticipation. Displacement (shift to safer target) is immature.'
+},
+{
+ id:'ps49', s:'Psychiatry', d:'Behavioral science',
+ q:'An 8-year-old boy is evaluated because his teacher reports he cannot stay seated, interrupts others, loses homework and makes careless mistakes. His parents describe the same problems at home since age 5: he does not finish chores, loses things and climbs on furniture. He has no problems with social interest or language. His hearing and vision are normal. Rating scales from both his teacher and parents are elevated in inattention and hyperactivity.',
+ ask:'Which statement about the first-line medication for his condition is most accurate?',
+ c:[
+  ['It increases dopamine and norepinephrine in the synapse by blocking their reuptake or increasing their release', 'Correct. ADHD needs symptoms of inattention and/or hyperactivity-impulsivity present before age 12 in two or more settings for at least 6 months, causing impairment. First-line drugs are stimulants (methylphenidate blocks DA/NE reuptake; amphetamines also increase release). Side effects: decreased appetite, insomnia, slowed growth, raised heart rate and blood pressure. Nonstimulants include atomoxetine (NE reuptake inhibitor) and α2 agonists (guanfacine, clonidine). Behavioral therapy is also important.'],
+  ['It is a mood stabilizer that blocks sodium channels', 'This is not used for ADHD.'],
+  ['It increases GABA activity to calm the child', 'Benzodiazepines are not used for ADHD.'],
+  ['It selectively blocks serotonin reuptake', 'SSRIs are not first line for ADHD.'],
+  ['It blocks D2 receptors to reduce hyperactivity', 'Antipsychotics are not first line for ADHD.'],
+  ['It is a nonstimulant that activates α1 receptors', 'Guanfacine and clonidine are α2 agonists and are second line.']
+ ], a:0,
+ k:'ADHD: symptoms before 12, ≥2 settings, ≥6 months; stimulants (methylphenidate, amphetamines ↑DA/NE) first line; atomoxetine, guanfacine/clonidine as alternatives.'
+},
+{
+ id:'ps50', s:'Psychiatry', d:'Behavioral science',
+ q:'A 3-year-old boy is evaluated because he speaks only a few words, does not respond to his name and rarely makes eye contact. He lines up his toy cars for hours and becomes very upset if they are moved. He flaps his hands when excited and covers his ears at loud noises. He insists on the same route to daycare. His hearing test is normal.',
+ ask:'Which statement about this condition is most accurate?',
+ c:[
+  ['It involves deficits in social communication plus restricted, repetitive behaviors, starting in early development', 'Correct. Autism spectrum disorder requires persistent deficits in social communication and interaction plus restricted, repetitive patterns of behavior, interests or activities (stereotyped movements, insistence on sameness, fixated interests, sensory sensitivities), present in early development. It is more common in boys and is linked with fragile X syndrome, tuberous sclerosis and older parental age. Early intensive behavioral therapy improves outcomes. Vaccines do not cause autism.'],
+  ['It is best treated with stimulants', 'Stimulants are for ADHD; behavioral therapy is first line for autism.'],
+  ['It is caused by childhood vaccines', 'Large studies show no link between vaccines and autism.'],
+  ['It shows regression of skills after normal development in girls with hand-wringing', 'This describes Rett syndrome (MECP2).'],
+  ['It requires intellectual disability for diagnosis', 'Many autistic people have average or above-average intelligence.'],
+  ['It is diagnosed only after age 12', 'Symptoms begin in early development.']
+ ], a:0,
+ k:'Autism spectrum disorder: social communication deficits + restricted/repetitive behaviors from early development; boys > girls; fragile X, TSC link; behavioral therapy; no vaccine link.'
+},
+{
+ id:'ps51', s:'Psychiatry', d:'Physiology',
+ q:'A 68-year-old woman with severe major depression has stopped eating and drinking and believes her body is rotting. She has not improved with two antidepressants and her weight has fallen to dangerous levels. She has capacity and consents to a course of a treatment given under general anesthesia with a muscle relaxant, in which a brief electrical stimulus causes a generalized seizure. After 6 sessions she is eating and her mood has improved. She notes some trouble remembering events from the weeks around treatment.',
+ ask:'Which statement about this treatment is most accurate?',
+ c:[
+  ['It acts slowly over months, like antidepressants', 'It often works faster than antidepressants.'],
+  ['It is contraindicated in pregnancy', 'ECT is considered safe in pregnancy.'],
+  ['It is given without anesthesia', 'It is given under general anesthesia with muscle relaxation.'],
+  ['It causes permanent dementia in most patients', 'Memory effects are usually temporary.'],
+  ['It works only for schizophrenia', 'It is used mainly for depression, catatonia and mania.'],
+  ['It is highly effective for severe or psychotic depression, and its main side effect is temporary memory loss', 'Correct. Electroconvulsive therapy induces a controlled generalized seizure under anesthesia and muscle relaxation. It works well and quickly for treatment-resistant, psychotic or catatonic depression, depression with high suicide risk or refusal to eat, and in pregnancy. Common side effects are transient anterograde and retrograde amnesia, headache and confusion. There are no absolute contraindications, but recent MI, stroke and raised intracranial pressure increase risk.']
+ ], a:5,
+ k:'ECT: severe, psychotic, catatonic or treatment-resistant depression, high suicide risk, pregnancy; fast; transient amnesia, headache; caution with ↑ICP, recent MI/stroke.'
+},
+{
+ id:'ps52', s:'Psychiatry', d:'Behavioral science',
+ q:'Two 11-year-old boys are evaluated for behavior problems. Boy A often loses his temper, argues with his parents and teachers, refuses to follow rules and blames others for his mistakes, but has never hurt anyone or broken any laws. Boy B has bullied classmates, injured a neighbor\'s cat, set fire to a dumpster, stolen from stores and broken into a car over the past year.',
+ ask:'Which statement best describes these boys?',
+ c:[
+  ['Boy A has conduct disorder; Boy B has oppositional defiant disorder', 'The labels are reversed.'],
+  ['Boy A has oppositional defiant disorder; Boy B has conduct disorder, which violates the rights of others and can progress to antisocial personality disorder', 'Correct. Oppositional defiant disorder: angry, irritable mood and argumentative, defiant behavior toward authority figures, without serious rule violations. Conduct disorder: repetitive violation of others\' rights or major social norms (aggression to people or animals, destruction of property, deceit or theft, serious rule violations). Conduct disorder in childhood is required for a later diagnosis of antisocial personality disorder (age ≥18). Treatment is mainly psychotherapy and parent training.'],
+  ['Boy B has intermittent explosive disorder', 'This involves sudden outbursts, not planned theft and fire setting.'],
+  ['Both boys have ADHD', 'ADHD involves inattention and hyperactivity, not defiance or rights violations.'],
+  ['Boy A has disruptive mood dysregulation disorder', 'DMDD requires severe, frequent outbursts with persistent irritability between them.'],
+  ['Both boys have antisocial personality disorder', 'This diagnosis requires age 18 or older.']
+ ], a:1,
+ k:'ODD: defiance and anger toward authority, no serious rights violations. Conduct disorder: aggression, destruction, theft, rule violations; precursor to antisocial personality disorder (≥18).'
+},
+{
+ id:'ps53', s:'Psychiatry', d:'Behavioral science',
+ q:'A 10-year-old boy has had repeated eye blinking, shoulder shrugging and facial grimacing since age 6. For the past 2 years he also makes throat-clearing and sniffing sounds and sometimes repeats words he hears. The movements and sounds come and go, he can hold them back briefly but feels an urge that builds up, and they decrease when he concentrates on a game. He also checks that doors are locked many times and has trouble paying attention in class.',
+ ask:'Which statement about this condition is most accurate?',
+ c:[
+  ['It needs both multiple motor tics and at least one vocal tic for more than a year, and it often occurs with OCD and ADHD', 'Correct. Tourette disorder requires multiple motor tics and at least one vocal tic for more than 1 year, starting before age 18. Tics are often preceded by an urge and can be briefly suppressed. Coprolalia is uncommon. It is often linked with OCD and ADHD. Treatment: behavioral therapy (habit reversal), α2 agonists (guanfacine, clonidine), and antipsychotics (e.g., aripiprazole) or VMAT inhibitors for severe cases.'],
+  ['Tics cannot be suppressed at all', 'Tics can be briefly suppressed.'],
+  ['It is caused by a structural brain lesion visible on MRI', 'MRI is usually normal.'],
+  ['It requires onset after age 18', 'Onset must be before age 18.'],
+  ['It is treated first with stimulants at high doses', 'Stimulants are not first line for tics.'],
+  ['Most patients have coprolalia', 'Coprolalia occurs in only a minority.']
+ ], a:0,
+ k:'Tourette: multiple motor + ≥1 vocal tic >1 year, onset <18; premonitory urge, suppressible; OCD and ADHD common; habit reversal, α2 agonists, antipsychotics.'
 }
 );
