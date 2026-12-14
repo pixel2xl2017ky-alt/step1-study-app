@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever you change the files listed in SHELL.
-const VERSION = 'v5';
+const VERSION = 'v7';
 const CACHE = 'step1-' + VERSION;
 const SHELL = [
   './',

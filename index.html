@@ -109,6 +109,10 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
 .ch li.off .t,.ch li.off .l{text-decoration:line-through;opacity:.45}
 .ch li.off .x{color:var(--ink);background:var(--soft)}
 .hint{margin:8px 0 0}
+[hidden]{display:none!important}
+.brk{border:1.5px solid var(--line);border-radius:12px;padding:20px;margin:4px 0 16px}
+.brk h2{margin:0 0 8px}
+.brk table{border-collapse:collapse;margin:12px 0}.brk td,.brk th{padding:6px 14px 6px 0;text-align:left}
 .ask{font-weight:600}
 table.labs{border-collapse:collapse;margin:0 0 18px;font-size:15px;font-variant-numeric:tabular-nums}
 table.labs th,table.labs td{padding:5px 14px 5px 0;border-bottom:1px solid var(--line);text-align:left}
@@ -162,14 +166,19 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
     <h3>New block</h3>
     <label>Systems</label>
     <div class="chips" id="bSys"></div>
-    <label for="bCount">Questions</label>
+    <label for="bCount" id="bCountL">Questions</label>
     <select id="bCount"><option>5</option><option selected>10</option><option>20</option><option>40</option><option value="999">All available</option></select>
     <label for="bBank">Question bank</label>
     <select id="bBank"><option value="own">Scenario questions (patient cases and experiments)</option><option value="mm">Quick review: short recall questions (MedMCQA)</option></select>
     <label for="bSrc">Pick from</label>
     <select id="bSrc"><option value="new">Not yet answered</option><option value="wrong">Answered wrong</option><option value="marked">Marked for review</option><option value="all">All questions</option></select>
     <label for="bMode">Mode</label>
-    <select id="bMode"><option value="tutor">Tutor: see answers as you go</option><option value="timed">Timed: 90 seconds a question, answers at the end</option></select>
+    <select id="bMode"><option value="tutor">Tutor: see answers as you go</option><option value="timed">Timed: 90 seconds a question, answers at the end</option><option value="exam">Exam simulation: blocks of 40 in 60 minutes, no going back</option></select>
+    <div id="bExam" hidden>
+      <label for="bBlocks">Exam length</label>
+      <select id="bBlocks"><option value="1">1 block (40 questions, 1 hour)</option><option value="2">2 blocks (80 questions)</option><option value="4">4 blocks (160 questions, half a test day)</option><option value="7">7 blocks (280 questions, a full test day)</option></select>
+      <p class="small">Like the real exam: each block has 60 minutes, you can move around within a block, and once a block ends you can't go back to it. Answers and explanations come at the end. You get 45 minutes of break time to share between blocks.</p>
+    </div>
     <div class="row"><button class="btn p" id="bStart">Start block</button></div>
     <p class="small" id="bMsg"></p>
   </aside>
@@ -351,11 +360,11 @@ let blk=null,qi=0,tick=null,picked=null,noteT=null;
 const pick=new Set(SYS);
 
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function startBlock(ids,mode){
+function startBlock(ids,mode,opt={}){
   clearInterval(tick);
   // Each question gets its own random choice order for this block, so the right answer isn't always in the same spot.
-  const order={};for(const id of ids){const q=Q.find(x=>x.id===id);order[id]=shuffle(q.c.map((_,i)=>i))}
-  blk={ids,mode,order,strike:{},picks:{},done:mode==='tutor'?{}:false,end:mode==='timed'?Date.now()+ids.length*90e3:0};
+  const order=opt.order||{};for(const id of ids)if(!order[id]){const q=Q.find(x=>x.id===id);order[id]=shuffle(q.c.map((_,i)=>i))}
+  blk={ids,mode,order,strike:{},picks:opt.picks||{},done:mode==='tutor'?{}:false,end:mode==='timed'?(opt.end||Date.now()+ids.length*90e3):0,exam:!!opt.exam};
   qi=0;picked=null;
   if(mode==='timed')tick=setInterval(()=>{if(Date.now()>=blk.end)finish();else timer()},1000);
   renderQ();
@@ -369,7 +378,76 @@ function finish(){
   clearInterval(tick);
   if(!blk||blk.mode!=='timed'||blk.done)return;
   for(const id of blk.ids)if(blk.picks[id]!=null)record(id,blk.picks[id]);
+  if(blk.exam){endExamBlock();return}
   blk.done=true;qi=0;renderQ();top();
+}
+
+// Exam simulation: several 40-question blocks of 60 minutes each. A finished block is locked until the whole exam ends.
+const BLOCK_N=40,BLOCK_MS=60*60e3,BREAK_MS=45*60e3;
+let exam=null;
+function saveExam(){
+  try{
+    if(exam&&exam.phase!=='done'){if(blk&&blk.exam){exam.live=blk.picks;exam.end=blk.end}localStorage.setItem('step1exam',JSON.stringify(exam))}
+    else localStorage.removeItem('step1exam');
+  }catch(e){}
+}
+function startExam(ids,nBlocks){
+  const blocks=[];for(let i=0;i<nBlocks&&i*BLOCK_N<ids.length;i++)blocks.push(ids.slice(i*BLOCK_N,(i+1)*BLOCK_N));
+  const order={};for(const id of ids){const q=Q.find(x=>x.id===id);order[id]=shuffle(q.c.map((_,i)=>i))}
+  exam={blocks,order,picks:{},cur:0,phase:'block',breakUsed:0,breakStart:0,live:{},end:0};
+  runExamBlock();
+}
+function runExamBlock(){
+  const ids=exam.blocks[exam.cur];
+  if(!exam.end)exam.end=Date.now()+(ids.length>=BLOCK_N?BLOCK_MS:ids.length*90e3);
+  exam.phase='block';
+  startBlock(ids,'timed',{exam:true,order:exam.order,picks:exam.live||{},end:exam.end});
+  saveExam();
+  if(Date.now()>=blk.end)finish();
+}
+function endExamBlock(){
+  Object.assign(exam.picks,blk.picks);
+  exam.live={};exam.end=0;exam.cur++;
+  if(exam.cur<exam.blocks.length){exam.phase='break';exam.breakStart=Date.now()}
+  else exam.phase='done';
+  saveExam();
+  if(exam.phase==='break')renderBreak();else examResults();
+  top();
+}
+const mmss=ms=>{const s=Math.max(0,Math.round(ms/1000));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function blockScores(){
+  return exam.blocks.slice(0,exam.phase==='done'?exam.blocks.length:exam.cur).map((ids,i)=>{
+    const right=ids.filter(id=>exam.picks[id]===Q.find(q=>q.id===id).a).length;
+    const blank=ids.filter(id=>exam.picks[id]==null).length;
+    return {i,n:ids.length,right,blank};
+  });
+}
+function renderBreak(){
+  clearInterval(tick);
+  const used=()=>exam.breakUsed+(Date.now()-exam.breakStart);
+  $('qMain').innerHTML=`<div class="brk">
+    <h2>Block ${exam.cur} of ${exam.blocks.length} is finished</h2>
+    <p>That block is now locked. You'll see your answers and the explanations when the exam ends.</p>
+    <p><b>Break time used:</b> <span class="timer" id="brkT" style="margin:0">${mmss(used())}</span> of 45:00 for the whole exam.</p>
+    <div class="row"><button class="btn p" id="xNext">Start block ${exam.cur+1}</button><button class="btn" id="xStop">End the exam now</button></div>
+  </div>`;
+  $('qNav').innerHTML='';
+  tick=setInterval(()=>{const el=$('brkT');if(!el)return;const u=used();el.textContent=mmss(u);el.style.color=u>BREAK_MS?'var(--red)':''},1000);
+}
+function examResults(){
+  clearInterval(tick);
+  const sc=blockScores();
+  const tot=sc.reduce((a,b)=>a+b.right,0),n=sc.reduce((a,b)=>a+b.n,0);
+  const ids=exam.blocks.slice(0,sc.length).flat();
+  exam.phase='done';const ex=exam;saveExam();
+  startBlock(ids,'timed',{order:ex.order,picks:ex.picks});clearInterval(tick);
+  blk.done=true;blk.review=sc;blk.score=[tot,n];qi=0;renderQ();top();
+}
+function resumeExam(){
+  try{exam=JSON.parse(localStorage.getItem('step1exam')||'null')}catch(e){exam=null}
+  if(!exam||!exam.blocks||exam.blocks.flat().some(id=>!Q.find(q=>q.id===id))){exam=null;return false}
+  if(exam.phase==='break')renderBreak();else runExamBlock();
+  return true;
 }
 function timer(){
   const el=$('tm');if(!el||!blk||blk.mode!=='timed'||blk.done)return;
@@ -399,8 +477,12 @@ function renderQ(){
   const marked=!!S.marks[id];
   const note=S.notes[id]||'';
   const report=`${REPO}/issues/new?title=${encodeURIComponent('Problem with question '+id)}&body=${encodeURIComponent('Question ID: '+id+'\n\nWhat is wrong (and a source, if you have one):\n')}`;
-  $('qMain').innerHTML=`
-   <div class="meta"><b style="color:var(--ink)">Question ${qi+1} of ${blk.ids.length}</b><span class="tag">${q.s}</span><span class="tag">${q.d}</span>${q.src?`<span class="tag">${q.src}</span>`:''}${timed?'<span class="timer" id="tm"></span>':blk.mode==='timed'?'<span class="timer">Block review</span>':''}</div>
+  const sum=blk.review&&qi===0?`<div class="brk"><h2>Exam finished: ${blk.score[0]} of ${blk.score[1]} correct (${blk.score[1]?Math.round(100*blk.score[0]/blk.score[1]):0}%)</h2>
+     <table><thead><tr><th scope="col">Block</th><th scope="col">Correct</th><th scope="col">Not answered</th></tr></thead><tbody>${blk.review.map(b=>`<tr><td>Block ${b.i+1}</td><td>${b.right} of ${b.n}</td><td>${b.blank}</td></tr>`).join('')}</tbody></table>
+     <p class="small">Every question from the exam is below with its explanation. Use the numbers on the side to jump around.</p></div>`:'';
+  const pos=blk.exam&&exam?`Block ${exam.cur+1} of ${exam.blocks.length} · `:'';
+  $('qMain').innerHTML=`${sum}
+   <div class="meta"><b style="color:var(--ink)">${pos}Question ${qi+1} of ${blk.ids.length}</b><span class="tag">${q.s}</span><span class="tag">${q.d}</span>${q.src?`<span class="tag">${q.src}</span>`:''}${timed?'<span class="timer" id="tm"></span>':blk.mode==='timed'?`<span class="timer">${blk.review?'Exam review':'Block review'}</span>`:''}</div>
    <div class="tools">
      <button class="tb ${marked?'on':''}" id="qMark" aria-pressed="${marked}">${marked?'⚑ Marked':'⚐ Mark for review'}</button>
      <button class="tb" id="qLab">Lab values</button>
@@ -422,7 +504,7 @@ function renderQ(){
      <button class="btn" id="qPrev" ${qi?'':'disabled'}>Previous</button>
      ${!r&&!timed?`<button class="btn p" id="qSub" ${sel==null?'disabled':''}>Submit answer</button>`:''}
      <button class="btn ${r||timed?'p':''}" id="qNext" ${qi<blk.ids.length-1?'':'disabled'}>Next</button>
-     ${timed?'<button class="btn" id="qEnd" style="margin-left:auto">End block and review</button>':''}
+     ${timed?`<button class="btn" id="qEnd" style="margin-left:auto">${blk.confirm?(blk.exam?'Yes, end this block (you can\'t come back)':'Yes, end the block'):(blk.exam?'End block':'End block and review')}</button>`:''}
    </div>`;
   $('qNav').innerHTML=blk.ids.map((x,i)=>{
     const qq=Q.find(y=>y.id===x);let c='';
@@ -434,22 +516,28 @@ function renderQ(){
 function toggleStrike(i){
   const id=blk.ids[qi],xs=struck(id);
   if(xs.has(i))xs.delete(i);else{xs.add(i);if(picked===i)picked=null;if(blk.mode==='timed'&&blk.picks[id]===i)delete blk.picks[id]}
+  if(blk.exam)saveExam();
   renderQ();
 }
 $('qMain').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
+  if(exam&&exam.phase==='break'){
+    if(b.id==='xNext'||b.id==='xStop'){exam.breakUsed+=Date.now()-exam.breakStart;b.id==='xNext'?runExamBlock():examResults()}
+    return;
+  }
   const id=blk.ids[qi];
   if(b.dataset.x!=null)toggleStrike(+b.dataset.x);
   else if(b.dataset.i!=null){
     const i=+b.dataset.i;
     struck(id).delete(i);
     if(blk.mode==='timed')blk.picks[id]=i;else picked=i;
+    blk.confirm=false;if(blk.exam)saveExam();
     renderQ();
   }else if(b.id==='qSub'){
     blk.picks[id]=picked;blk.done[id]=1;record(id,picked);picked=null;renderQ();top();
   }else if(b.id==='qNext'){qi++;picked=null;renderQ()}
   else if(b.id==='qPrev'){qi--;picked=null;renderQ()}
-  else if(b.id==='qEnd')finish();
+  else if(b.id==='qEnd'){if(blk.confirm)finish();else{blk.confirm=true;renderQ()}}
   else if(b.id==='qMark'){
     if(S.marks[id]){delete S.marks[id];local();persistDel('mark',id)}else{S.marks[id]=1;persist('mark',id,1)}
     renderQ();
@@ -466,7 +554,7 @@ $('qMain').addEventListener('input',e=>{
   local();clearTimeout(noteT);
   noteT=setTimeout(()=>{if(v)persist('note',id,v);else persistDel('note',id)},800);
 });
-$('qNav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.j;picked=null;renderQ()}});
+$('qNav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){blk.confirm=false;qi=+b.dataset.j;picked=null;renderQ()}});
 $('labs').addEventListener('click',e=>{if(e.target===$('labs')||e.target.id==='labClose')$('labs').close()});
 
 // Systems that have questions in the chosen bank, with how many each has
@@ -487,12 +575,18 @@ function pool(src){
   const bank=$('bBank').value;
   return Q.filter(q=>pick.has(q.s)&&((bank==='mm')===(q.src==='MedMCQA'))&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)||(src==='marked'&&S.marks[q.id])));
 }
+$('bMode').addEventListener('change',()=>{const x=$('bMode').value==='exam';$('bExam').hidden=!x;$('bCount').hidden=x;$('bCountL').hidden=x});
+let abandon=false;
 $('bStart').addEventListener('click',()=>{
-  const src=$('bSrc').value,n=+$('bCount').value;
+  if(exam&&exam.phase!=='done'&&!abandon){abandon=true;$('bMsg').textContent='An exam is in progress. Press Start block again to abandon it and start something new.';return}
+  abandon=false;
+  if(exam&&exam.phase!=='done'){exam=null;saveExam()}
+  const mode=$('bMode').value,nb=+$('bBlocks').value;
+  const src=$('bSrc').value,n=mode==='exam'?nb*BLOCK_N:+$('bCount').value;
   const p=shuffle(pool(src)).slice(0,n);
   if(!p.length){$('bMsg').textContent=src==='new'?'You have answered every question in these systems. Pick from all questions or wrong answers.':src==='marked'?'No marked questions in these systems. Tap "Mark for review" on a question to save it for later.':'No questions match. Try other systems or pick from all questions.';return}
-  $('bMsg').textContent=p.length<n&&n!==999?`Only ${p.length} matched, so the block has ${p.length}.`:'';
-  startBlock(p.map(q=>q.id),$('bMode').value);
+  $('bMsg').textContent=p.length<n&&n!==999?(mode==='exam'?`Only ${p.length} questions matched, so the exam has ${Math.ceil(p.length/BLOCK_N)} block${p.length>BLOCK_N?'s':''} (${p.length} questions).`:`Only ${p.length} matched, so the block has ${p.length}.`):'';
+  if(mode==='exam')startExam(p.map(q=>q.id),nb);else startBlock(p.map(q=>q.id),mode);
   $('qMain').scrollIntoView({block:'start'});
 });
 
@@ -595,7 +689,7 @@ addEventListener('hashchange',route);
 
 function renderAll(){top();renderChips();route()}
 const first=pool('new').length?pool('new'):Q;
-startBlock(shuffle(first.slice()).slice(0,10).map(q=>q.id),'tutor');
+if(!resumeExam())startBlock(shuffle(first.slice()).slice(0,10).map(q=>q.id),'tutor');
 renderAll();
 
 // Optional account sync: only runs when the page is hosted as a Claude artifact.

@@ -57,6 +57,15 @@ for (const q of [...own, ...mm]) {
     if (e.t === 'bar' && !(e.cats && e.y && e.series.every(s => s.vals.length === e.cats.length))) bad(id, 'bar graph needs one value per category in every series');
     if (e.t === 'ecg' && !RHYTHMS.includes(e.rhythm)) bad(id, `unknown EKG rhythm "${e.rhythm}"`);
   }
+  if (mine && Array.isArray(q.c)) {
+    // Exam wording rules: no negative questions, no "all/none of the above", no absolute words in choices.
+    if (/\b(EXCEPT|NOT|LEAST)\b/.test((q.ask || '') + ' ' + q.q)) bad(id, 'negative wording (EXCEPT, NOT or LEAST); ask for the best answer instead');
+    if (q.c.length > 8) bad(id, 'more than 8 answer choices');
+    q.c.forEach(([t], i) => {
+      if (/\b(all|none|both|neither) of the (above|choices)\b/i.test(t)) bad(id, `choice ${i + 1} uses "all/none of the above"`);
+      if (/\b(always|never)\b/i.test(t)) bad(id, `choice ${i + 1} uses an absolute word (always or never)`);
+    });
+  }
   if (mine && /\b(choice|option|answer) [A-F]\b|(?<!Rh)\([A-F]\)/.test((q.x || '') + q.k + q.c.map(c => c[1]).join(' ')))
     bad(id, 'refers to a choice by letter, but letters change when choices are shuffled');
 }
