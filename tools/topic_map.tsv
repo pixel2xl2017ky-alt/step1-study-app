@@ -278,1728 +278,1741 @@ et19	0	Ethics & communication	Ethics	Decline industry gifts and payments not tie
 gi20	0	Gastrointestinal	Biochemistry	Carcinoid syndrome diverts tryptophan to serotonin, which can cause niacin deficiency (pel
 hm16	0	Heme & onc	Pharmacology	PNH is treated with C5 inhibitors (eculizumab), which require meningococcal vaccination be
 ps13	0	Psychiatry	Physiology	Vomiting causes a chloride-depleted metabolic alkalosis with low urine chloride that respo
-bc14	1	Biochem & genetics	Biochemistry	DNA replication enzymes
+bc14	1	Biochem & genetics	Biochemistry	DNA ligase joins Okazaki fragments on the lagging strand by forming the final phosphodiest
 bc15	1	Biochem & genetics	Genetics	Hardy-Weinberg
-bc16	1	Biochem & genetics	Biochemistry	DNA repair: mismatch vs nucleotide excision
-bc17	1	Biochem & genetics	Genetics	Autosomal dominant penetrance
-bc18	1	Biochem & genetics	Biochemistry	Base excision repair
-bc19	1	Biochem & genetics	Genetics	Variable expressivity
-bc20	1	Biochem & genetics	Biochemistry	Transcription RNA polymerase and alpha-amanitin
-bc21	1	Biochem & genetics	Biochemistry	mRNA processing splicing snRNP
-bs19	1	Biostatistics & epidemiology	Biostatistics	Cross-sectional study design
-bs20	1	Biostatistics & epidemiology	Biostatistics	Cohort prospective relative risk
-bs21	1	Biostatistics & epidemiology	Biostatistics	Retrospective cohort
-bs22	1	Biostatistics & epidemiology	Biostatistics	Randomized controlled trial blinding
-bs23	1	Biostatistics & epidemiology	Biostatistics	Crossover trial
-bs24	1	Biostatistics & epidemiology	Biostatistics	Ecological study fallacy
-bs25	1	Biostatistics & epidemiology	Biostatistics	Meta-analysis and heterogeneity
-cv24	1	Cardiovascular	Pathology	Rheumatic heart disease: mitral stenosis
-cv25	1	Cardiovascular	Physiology	Wiggers diagram: timing of S1/S2 and valve events
-cv26	1	Cardiovascular	Biochemistry	Atherosclerosis: fatty streak and foam cell formation
-cv27	1	Cardiovascular	Anatomy	Coronary artery dominance and posterior descending artery
-cv28	1	Cardiovascular	Pathology	Acute rheumatic fever: Aschoff bodies
-cv29	1	Cardiovascular	Physiology	Pressure-volume loop: mitral regurgitation
-cv30	1	Cardiovascular	Pharmacology	Nitroglycerin mechanism and PDE5 inhibitor interaction
-cv31	1	Cardiovascular	Pathology	Dilated cardiomyopathy from alcohol
-cv32	1	Cardiovascular	Physiology	Pressure-volume loop: increased afterload
-cv33	1	Cardiovascular	Microbiology	Acute endocarditis Staphylococcus aureus
-cv34	1	Cardiovascular	Pathology	Restrictive cardiomyopathy: amyloid
-cv35	1	Cardiovascular	Histology	Hyaline arteriolosclerosis in diabetes and hypertension
-en15	1	Endocrine	Pathology	Follicular thyroid carcinoma vascular invasion
-en16	1	Endocrine	Physiology	Thyroid hormone synthesis TPO
-en17	1	Endocrine	Pharmacology	Methimazole vs propylthiouracil
-en18	1	Endocrine	Biochemistry	Diabetic complications: nonenzymatic glycation
+bc16	1	Biochem & genetics	Biochemistry	Lynch syndrome
+bc17	1	Biochem & genetics	Genetics	Incomplete penetrance
+bc18	1	Biochem & genetics	Biochemistry	Base excision repair uses glycosylases to remove damaged or mispaired bases
+bc19	1	Biochem & genetics	Genetics	Variable expressivity means people with the same genotype show the trait with different se
+bc20	1	Biochem & genetics	Biochemistry	α-Amanitin (death cap mushroom) inhibits eukaryotic RNA polymerase II, blocking mRNA synth
+bc21	1	Biochem & genetics	Biochemistry	snRNPs (with Sm proteins) form the spliceosome that removes introns from pre-mRNA
+bs19	1	Biostatistics & epidemiology	Biostatistics	Cross-sectional studies measure exposure and disease at one point in time
+bs20	1	Biostatistics & epidemiology	Biostatistics	In a prospective cohort, relative risk = incidence in exposed ÷ incidence in unexposed
+bs21	1	Biostatistics & epidemiology	Biostatistics	A retrospective cohort study identifies exposure from past records and then tracks outcome
+bs22	1	Biostatistics & epidemiology	Biostatistics	Blinding prevents observer and participant (response) bias by hiding group assignment
+bs23	1	Biostatistics & epidemiology	Biostatistics	In a crossover trial each participant receives every treatment in random order
+bs24	1	Biostatistics & epidemiology	Biostatistics	Ecological studies compare populations, not individuals
+bs25	1	Biostatistics & epidemiology	Biostatistics	In a meta-analysis, a pooled CI that crosses 1 is not significant, and high heterogeneity 
+cv24	1	Cardiovascular	Pathology	Rheumatic heart disease (after group A strep, via molecular mimicry) is the main cause of 
+cv25	1	Cardiovascular	Physiology	Isovolumetric contraction runs from mitral valve closure (S1) to aortic valve opening
+cv26	1	Cardiovascular	Biochemistry	Oxidized LDL enters macrophages through unregulated scavenger receptors, creating foam cel
+cv27	1	Cardiovascular	Anatomy	Coronary dominance is determined by the artery that gives off the posterior descending art
+cv28	1	Cardiovascular	Pathology	Acute rheumatic fever (Jones criteria
+cv29	1	Cardiovascular	Physiology	Mitral regurgitation removes true isovolumetric contraction (blood leaks to the atrium as 
+cv30	1	Cardiovascular	Pharmacology	Nitrates (NO → guanylyl cyclase → cGMP) and PDE-5 inhibitors (block cGMP breakdown) togeth
+cv31	1	Cardiovascular	Pathology	Dilated cardiomyopathy
+cv32	1	Cardiovascular	Physiology	Raising afterload makes the pressure-volume loop taller and narrower
+cv33	1	Cardiovascular	Microbiology	Staphylococcus aureus is the main cause of acute endocarditis, including tricuspid endocar
+cv34	1	Cardiovascular	Pathology	Cardiac amyloidosis causes restrictive cardiomyopathy
+cv35	1	Cardiovascular	Histology	Hyaline arteriolosclerosis (glassy pink thickening of arteriole walls) comes from protein 
+en15	1	Endocrine	Pathology	Follicular thyroid carcinoma is distinguished from follicular adenoma only by capsular or 
+en16	1	Endocrine	Physiology	Thyroid peroxidase oxidizes iodide, organifies tyrosine residues on thyroglobulin and coup
+en17	1	Endocrine	Pharmacology	Thionamides inhibit thyroid peroxidase
+en18	1	Endocrine	Biochemistry	Hemoglobin A1c forms by nonenzymatic glycation of hemoglobin and reflects 2–3 months of gl
 en19	1	Endocrine	Pathology	Anaplastic thyroid carcinoma
-en20	1	Endocrine	Physiology	Wolff-Chaikoff and Jod-Basedow effects
-en21	1	Endocrine	Histology	Hashimoto thyroiditis and lymphoma risk
-en22	1	Endocrine	Pathology	Thyroid storm
-en23	1	Endocrine	Physiology	Thyroid binding globulin changes
-en24	1	Endocrine	Anatomy	Thyroglossal duct cyst
-et20	1	Ethics & communication	Ethics	Informed consent elements
-et21	1	Ethics & communication	Behavioral science	Open-ended questions and reflective listening
-et22	1	Ethics & communication	Ethics	Informed consent for research
-et23	1	Ethics & communication	Ethics	Therapeutic privilege limits
-et24	1	Ethics & communication	Ethics	Emergency exception to consent
-et25	1	Ethics & communication	Behavioral science	Empathic response to anger
-et26	1	Ethics & communication	Ethics	Implied consent unconscious patient
-et27	1	Ethics & communication	Ethics	Assent from a 10-year-old
-et28	1	Ethics & communication	Ethics	Emancipated minors
-et29	1	Ethics & communication	Behavioral science	Difficult patient frustration
-gi21	1	Gastrointestinal	Pathology	Esophageal adenocarcinoma vs squamous
-gi22	1	Gastrointestinal	Physiology	Gastric acid secretion: parietal cell regulation (ACh, gastrin, histamine)
-gi23	1	Gastrointestinal	Microbiology	Hepatitis A fecal-oral
-gi24	1	Gastrointestinal	Histology	GERD and Barrett esophagus
+en20	1	Endocrine	Physiology	Jod-Basedow
+en21	1	Endocrine	Histology	Hashimoto thyroiditis shows lymphoid infiltrates with germinal centers and Hürthle cells, 
+en22	1	Endocrine	Pathology	Thyroid storm (fever, delirium, tachyarrhythmia, heart failure, GI and liver dysfunction a
+en23	1	Endocrine	Physiology	Estrogen (oral contraceptives, pregnancy) raises thyroxine-binding globulin, increasing to
+en24	1	Endocrine	Anatomy	Thyroglossal duct cysts are midline neck masses that move with swallowing and tongue protr
+et20	1	Ethics & communication	Ethics	Valid informed consent requires capacity, disclosure (nature of procedure, risks, benefits
+et21	1	Ethics & communication	Behavioral science	To explore nonadherence, use reflective listening and open-ended questions (for example "T
+et22	1	Ethics & communication	Ethics	Research informed consent requires disclosure of purpose, procedures, risks, benefits, alt
+et23	1	Ethics & communication	Ethics	A capable patient has the right to her diagnosis
+et24	1	Ethics & communication	Ethics	Emergency exception
+et25	1	Ethics & communication	Behavioral science	With an angry patient, acknowledge the emotion, apologize for the inconvenience when appro
+et26	1	Ethics & communication	Ethics	In an emergency, when a patient cannot consent and no surrogate is available, consent is i
+et27	1	Ethics & communication	Ethics	Pediatric research needs parental permission plus the child's assent when the child is abl
+et28	1	Ethics & communication	Ethics	Emancipated minors (married, parents, military, self-supporting and living apart) may cons
+et29	1	Ethics & communication	Behavioral science	For patients with many unexplained symptoms, use continuity, regularly scheduled visits, e
+gi21	1	Gastrointestinal	Pathology	Distal esophageal adenocarcinoma arises from Barrett metaplasia due to chronic GERD (risk
+gi22	1	Gastrointestinal	Physiology	Parietal cell acid
+gi23	1	Gastrointestinal	Microbiology	Hepatitis A
+gi24	1	Gastrointestinal	Histology	Barrett esophagus is intestinal metaplasia of the distal esophagus (columnar epithelium wi
 gi25	1	Gastrointestinal	Pathology	Mallory-Weiss tear
-gi26	1	Gastrointestinal	Anatomy	Celiac trunk branches and splenic artery
-gi27	1	Gastrointestinal	Biochemistry	Hepatic steatosis nonalcoholic
-gi28	1	Gastrointestinal	Pharmacology	Proton pump inhibitors and long-term risks
+gi26	1	Gastrointestinal	Anatomy	Celiac trunk
+gi27	1	Gastrointestinal	Biochemistry	Metabolic dysfunction-associated steatotic liver disease (formerly NAFLD) is driven by ins
+gi28	1	Gastrointestinal	Pharmacology	Long-term proton pump inhibitors can cause vitamin B12 deficiency (less acid to free B12 f
 gi29	1	Gastrointestinal	Pathology	Boerhaave syndrome
-gi30	1	Gastrointestinal	Physiology	Secretin response to duodenal acid
-gi31	1	Gastrointestinal	Microbiology	Hepatitis C chronic infection and genotypes
-gp21	1	General principles	Pharmacology	Bioavailability and first-pass metabolism
-gp22	1	General principles	Pathology	Muscarinic antagonists atropine toxicity
-gp23	1	General principles	Microbiology	Gram stain cell wall structure
-gp24	1	General principles	Histology	Reversible cell injury: swelling
-gp25	1	General principles	Pharmacology	Clearance and maintenance dose
-gp26	1	General principles	Physiology	Steady state after 4-5 half-lives
-gp27	1	General principles	Biochemistry	Toxicology: ethylene glycol fomepizole
-gp28	1	General principles	Pharmacology	Drug elimination in renal failure dose adjustment
-gp29	1	General principles	Pathology	Physostigmine for anticholinergic toxicity
+gi30	1	Gastrointestinal	Physiology	Secretin (duodenal S cells) responds to acid in the duodenum and stimulates bicarbonate se
+gi31	1	Gastrointestinal	Microbiology	Hepatitis C
+gp21	1	General principles	Pharmacology	Bioavailability F = (AUC oral/dose oral) ÷ (AUC IV/dose IV)
+gp22	1	General principles	Pharmacology	Anticholinergic toxidrome ("hot as a hare, dry as a bone, red as a beet, blind as a bat, m
+gp23	1	General principles	Microbiology	Gram-positive bacteria have thick peptidoglycan (with teichoic acids) that retains crystal
+gp24	1	General principles	Histology	Reversible injury
+gp25	1	General principles	Pharmacology	Maintenance dose rate = clearance × target steady-state concentration (÷ bioavailability f
+gp26	1	General principles	Physiology	With first-order kinetics, steady state is reached after about 4–5 half-lives regardless o
+gp27	1	General principles	Biochemistry	Cardiac markers
+gp28	1	General principles	Pharmacology	In kidney impairment, keep the loading dose (depends on Vd) but reduce or space out mainte
+gp29	1	General principles	Pharmacology	Physostigmine (tertiary amine, crosses blood-brain barrier) reverses central anticholinerg
 gp30	1	General principles	Microbiology	Bacterial growth curve
-gp31	1	General principles	Histology	Liquefactive necrosis brain
-gp32	1	General principles	Pharmacology	Partial agonist intrinsic activity
-hm17	1	Heme & onc	Pathology	Iron deficiency anemia and colon cancer
-hm18	1	Heme & onc	Pharmacology	Heparin vs low molecular weight heparin
+gp31	1	General principles	Histology	Brain infarcts (and abscesses) undergo liquefactive necrosis, leaving a cystic cavity with
+gp32	1	General principles	Pharmacology	Partial agonists (buprenorphine) have lower maximal efficacy than full agonists and act as
+hm17	1	Heme & onc	Pathology	Iron deficiency anemia (low ferritin, high TIBC, microcytosis, high RDW, thrombocytosis, p
+hm18	1	Heme & onc	Pharmacology	Unfractionated heparin
 hm19	1	Heme & onc	Biochemistry	Sideroblastic anemia
-hm20	1	Heme & onc	Pathology	Thalassemia beta major
-hm21	1	Heme & onc	Physiology	Hematopoiesis sites fetal to adult
-hm22	1	Heme & onc	Pathology	Alpha thalassemia HbH
+hm20	1	Heme & onc	Pathology	β-Thalassemia major
+hm21	1	Heme & onc	Physiology	Fetal blood formation
+hm22	1	Heme & onc	Pathology	α-Thalassemia
 hm23	1	Heme & onc	Histology	Hairy cell leukemia
 hm24	1	Heme & onc	Pathology	Aplastic anemia
-hm25	1	Heme & onc	Genetics	Hemochromatosis genetics
+hm25	1	Heme & onc	Genetics	Hereditary hemochromatosis (HFE C282Y, autosomal recessive, incomplete penetrance)
 hm26	1	Heme & onc	Pathology	Sickle cell disease complications
-im13	1	Immunology	Immunology	Innate vs adaptive immunity pattern recognition (TLRs)
-im14	1	Immunology	Immunology	MHC class I vs II antigen presentation
-im15	1	Immunology	Pharmacology	Cyclosporine calcineurin inhibition
-im16	1	Immunology	Immunology	T-cell activation costimulation CD28-B7
-im17	1	Immunology	Immunology	Th1 vs Th2 vs Th17 cytokines
-im18	1	Immunology	Immunology	Regulatory T cells FOXP3 and IPEX
-mu22	1	Multisystem	Microbiology	Sepsis in asplenia
+im13	1	Immunology	Immunology	Innate immunity senses pathogen-associated molecular patterns (such as LPS) through patter
+im14	1	Immunology	Immunology	MHC I (all nucleated cells)
+im15	1	Immunology	Pharmacology	Cyclosporine (binds cyclophilin) and tacrolimus (binds FKBP) inhibit calcineurin and IL-2 
+im16	1	Immunology	Immunology	Naive T-cell activation needs signal 1 (TCR with peptide-MHC) and signal 2 (CD28 with B7)
+im17	1	Immunology	Immunology	Th1 (IL-12 → T-bet → IFN-γ) activates macrophages against intracellular pathogens
+im18	1	Immunology	Immunology	Regulatory T cells (CD4+CD25+FOXP3+) suppress autoimmunity through IL-10, TGF-β and CTLA-4
+mu22	1	Multisystem	Microbiology	Asplenia raises the risk of overwhelming sepsis from encapsulated bacteria (pneumococcus, 
 mu23	1	Multisystem	Biochemistry	Marasmus
-mu24	1	Multisystem	Pathology	Sepsis definition and organ dysfunction
-mu25	1	Multisystem	Physiology	Heat exhaustion vs heat stroke in athlete
+mu24	1	Multisystem	Pathology	Septic shock
+mu25	1	Multisystem	Physiology	Heat stroke = core temperature above 40°C plus CNS dysfunction, with multiorgan injury (rh
 mu26	1	Multisystem	Microbiology	Toxic shock syndrome
-mu27	1	Multisystem	Biochemistry	Vitamin C deficiency in elderly
+mu27	1	Multisystem	Biochemistry	Scurvy (vitamin C deficiency)
 ms16	1	Musculoskeletal	Pathology	Osteoarthritis
-ms17	1	Musculoskeletal	Anatomy	Rotator cuff infraspinatus and suprascapular nerve
-ms18	1	Musculoskeletal	Pharmacology	NSAIDs and COX-2 selectivity
-ms19	1	Musculoskeletal	Pathology	Septic arthritis gonococcal
+ms17	1	Musculoskeletal	Anatomy	Suprascapular nerve
+ms18	1	Musculoskeletal	Pharmacology	COX-1
+ms19	1	Musculoskeletal	Pathology	Disseminated gonococcal infection
 ms20	1	Musculoskeletal	Physiology	Compartment syndrome
-ms21	1	Musculoskeletal	Biochemistry	Osteomalacia
+ms21	1	Musculoskeletal	Biochemistry	Osteomalacia (adult) and rickets (child)
 ms22	1	Musculoskeletal	Pathology	Reactive arthritis
-ms23	1	Musculoskeletal	Anatomy	Axillary nerve surgical neck fracture
+ms23	1	Musculoskeletal	Anatomy	Surgical neck fracture or anterior shoulder dislocation can injure the axillary nerve (del
 ne17	1	Neurology	Pathology	Glioblastoma
-ne18	1	Neurology	Physiology	Resting membrane potential and potassium
+ne18	1	Neurology	Physiology	Resting membrane potential is set mainly by K+ leak (near E_K)
 ne19	1	Neurology	Anatomy	Anterior spinal artery syndrome
-ne20	1	Neurology	Microbiology	Herpes simplex encephalitis temporal lobe
-ne21	1	Neurology	Pathology	Schwannoma vestibular
+ne20	1	Neurology	Microbiology	HSV-1 encephalitis
+ne21	1	Neurology	Pathology	Vestibular schwannoma
 ne22	1	Neurology	Histology	Meningioma
 ne23	1	Neurology	Pathology	Medulloblastoma
-ne24	1	Neurology	Physiology	Myelination and saltatory conduction
-ne25	1	Neurology	Anatomy	Syringomyelia cape distribution
-ne26	1	Neurology	Biochemistry	Phenylketonuria
+ne24	1	Neurology	Physiology	Myelin increases membrane resistance and lowers capacitance, lengthening the length consta
+ne25	1	Neurology	Anatomy	Syringomyelia
+ne26	1	Neurology	Biochemistry	PKU
 ne27	1	Neurology	Pathology	Ependymoma
-ps14	1	Psychiatry	Behavioral science	Major depressive disorder diagnosis criteria
+ps14	1	Psychiatry	Behavioral science	Major depressive disorder
 ps15	1	Psychiatry	Behavioral science	Persistent depressive disorder
-ps16	1	Psychiatry	Pharmacology	SNRIs
-ps17	1	Psychiatry	Behavioral science	Bipolar I mania
-ps18	1	Psychiatry	Behavioral science	Bipolar II and cyclothymia
-ps19	1	Psychiatry	Pathology	SSRIs sexual side effects and discontinuation
-rn14	1	Renal	Physiology	GFR determinants: afferent vs efferent constriction
-rn15	1	Renal	Pathology	Nephritic: IgA nephropathy after URI
-rn16	1	Renal	Anatomy	Ureter relation to uterine artery (water under bridge)
-rn17	1	Renal	Physiology	Filtration fraction with NSAIDs and ACE inhibitors
-rn18	1	Renal	Pathology	Nephritic: rapidly progressive crescentic GN
-rn19	1	Renal	Biochemistry	Kidney stones: calcium oxalate
-rn20	1	Renal	Physiology	Renal plasma flow from PAH clearance
-rn21	1	Renal	Microbiology	Urinary tract infection E. coli fimbriae
-rn22	1	Renal	Pathology	Nephritic: membranoproliferative GN with hepatitis C
-rp21	1	Reproductive	Pathology	Serous endometrial carcinoma
-rp22	1	Reproductive	Physiology	Menstrual cycle hormone curve and LH surge
-rp23	1	Reproductive	Microbiology	Neisseria gonorrhoeae antigenic variation
-rp24	1	Reproductive	Histology	Cervical intraepithelial neoplasia
+ps16	1	Psychiatry	Pharmacology	SNRIs (venlafaxine, duloxetine, levomilnacipran) treat depression, anxiety, neuropathic pa
+ps17	1	Psychiatry	Behavioral science	Bipolar I
+ps18	1	Psychiatry	Behavioral science	Bipolar II = hypomania (4 or more days, no marked impairment or psychosis) plus major depr
+ps19	1	Psychiatry	Pharmacology	SSRI/SNRI discontinuation syndrome (paroxetine, venlafaxine)
+rn14	1	Renal	Physiology	Afferent constriction
+rn15	1	Renal	Pathology	IgA nephropathy
+rn16	1	Renal	Anatomy	The ureter passes under the uterine artery ("water under the bridge") near the cervix, a c
+rn17	1	Renal	Physiology	In low renal perfusion, GFR depends on prostaglandin afferent dilation and angiotensin II 
+rn18	1	Renal	Pathology	Rapidly progressive GN = crescents (parietal epithelial cells, macrophages, fibrin)
+rn19	1	Renal	Physiology	Ammoniagenesis
+rn20	1	Renal	Physiology	Free water clearance = V − (U_osm × V/P_osm)
+rn21	1	Renal	Microbiology	Uropathogenic E
+rn22	1	Renal	Pathology	Membranoproliferative GN
+rp21	1	Reproductive	Pathology	Endometrial carcinoma
+rp22	1	Reproductive	Physiology	Follicular phase
+rp23	1	Reproductive	Microbiology	Neisseria gonorrhoeae
+rp24	1	Reproductive	Histology	Cervical intraepithelial neoplasia arises at the transformation zone from high-risk HPV (1
 rp25	1	Reproductive	Pathology	Leiomyoma
-rp26	1	Reproductive	Anatomy	Pelvic ligaments: suspensory ligament of ovary
-rp27	1	Reproductive	Pathology	Leiomyosarcoma
-rp28	1	Reproductive	Pharmacology	Oral contraceptive risks
-rp29	1	Reproductive	Physiology	Spermatogenesis: Sertoli and Leydig regulation
+rp26	1	Reproductive	Anatomy	Suspensory ligament of the ovary
+rp27	1	Reproductive	Pathology	Uterine leiomyosarcoma
+rp28	1	Reproductive	Pharmacology	Combined hormonal contraceptives raise VTE, stroke and MI risk
+rp29	1	Reproductive	Physiology	Leydig cells (LH) make testosterone
 rp30	1	Reproductive	Pathology	Adenomyosis
-rs19	1	Respiratory	Physiology	Lung compliance and surfactant (law of Laplace)
-rs20	1	Respiratory	Pathology	Centriacinar emphysema in smokers
-rs21	1	Respiratory	Microbiology	Streptococcus pneumoniae pneumonia (quellung)
-rs22	1	Respiratory	Anatomy	Bronchopulmonary segment aspiration site
-rs23	1	Respiratory	Physiology	Dead space: physiologic vs anatomic (Bohr)
-rs24	1	Respiratory	Pathology	Bronchiectasis after infection
-rs25	1	Respiratory	Histology	Asthma pathology: Curschmann spirals, Charcot-Leyden
-rs26	1	Respiratory	Microbiology	Klebsiella pneumonia currant jelly in alcohol use
-rs27	1	Respiratory	Physiology	Hypoventilation hypoxemia with normal A-a gradient
-sk12	1	Skin	Pathology	Squamous cell carcinoma of skin
-sk13	1	Skin	Microbiology	Impetigo and staphylococcal scalded skin
-sk14	1	Skin	Histology	Epidermal layers and keratinocyte maturation
+rs19	1	Respiratory	Physiology	Laplace
+rs20	1	Respiratory	Pathology	Centriacinar emphysema
+rs21	1	Respiratory	Microbiology	Streptococcus pneumoniae
+rs22	1	Respiratory	Anatomy	Aspiration sites
+rs23	1	Respiratory	Physiology	Bohr equation
+rs24	1	Respiratory	Pathology	Bronchiectasis
+rs25	1	Respiratory	Histology	Asthma pathology
+rs26	1	Respiratory	Microbiology	Klebsiella pneumoniae
+rs27	1	Respiratory	Physiology	Alveolar gas equation
+sk12	1	Skin	Pathology	Cutaneous squamous cell carcinoma
+sk13	1	Skin	Microbiology	Staphylococcal scalded skin syndrome
+sk14	1	Skin	Histology	Epidermis from bottom up
 sk15	1	Skin	Pathology	Keratoacanthoma
-sk16	1	Skin	Pharmacology	Topical retinoids and isotretinoin
-sk17	1	Skin	Microbiology	Erysipelas vs cellulitis
-bc22	2	Biochem & genetics	Genetics	Genomic imprinting Angelman
-bc23	2	Biochem & genetics	Biochemistry	Translation and antibiotic sites
+sk16	1	Skin	Pharmacology	Isotretinoin for severe nodulocystic acne
+sk17	1	Skin	Microbiology	Erysipelas
+bc22	2	Biochem & genetics	Genetics	Imprinting at 15q11–q13
+bc23	2	Biochem & genetics	Biochemistry	Protein synthesis inhibitors
 bc24	2	Biochem & genetics	Genetics	Uniparental disomy
-bc25	2	Biochem & genetics	Biochemistry	Post-translational modification
-bc26	2	Biochem & genetics	Genetics	X-linked recessive inheritance
-bc27	2	Biochem & genetics	Biochemistry	Purine synthesis and drugs
-bc28	2	Biochem & genetics	Biochemistry	Pyrimidine synthesis orotic aciduria
-bs26	2	Biostatistics & epidemiology	Biostatistics	Systematic review funnel plot
-bs27	2	Biostatistics & epidemiology	Biostatistics	Selection bias: Berkson
+bc25	2	Biochem & genetics	Biochemistry	Collagen types
+bc26	2	Biochem & genetics	Genetics	X-linked recessive
+bc27	2	Biochem & genetics	Biochemistry	Azathioprine → 6-mercaptopurine (purine analog that inhibits de novo purine synthesis)
+bc28	2	Biochem & genetics	Biochemistry	Orotic aciduria
+bs26	2	Biostatistics & epidemiology	Biostatistics	Publication bias
+bs27	2	Biostatistics & epidemiology	Biostatistics	Berkson bias
 bs28	2	Biostatistics & epidemiology	Biostatistics	Healthy worker effect
 bs29	2	Biostatistics & epidemiology	Biostatistics	Recall bias
-bs30	2	Biostatistics & epidemiology	Biostatistics	Observer bias
+bs30	2	Biostatistics & epidemiology	Biostatistics	Observer (assessor) bias occurs when the person measuring an outcome knows the exposure or
 bs31	2	Biostatistics & epidemiology	Biostatistics	Hawthorne effect
 bs32	2	Biostatistics & epidemiology	Biostatistics	Length-time bias
-cv36	2	Cardiovascular	Physiology	Pressure-volume loop: aortic regurgitation
+cv36	2	Cardiovascular	Physiology	Aortic regurgitation
 cv37	2	Cardiovascular	Pathology	Takotsubo cardiomyopathy
-cv38	2	Cardiovascular	Genetics	Long QT congenital (KCNQ1) and Jervell-Lange-Nielsen
-cv39	2	Cardiovascular	Physiology	Starling forces and edema formation
+cv38	2	Cardiovascular	Genetics	Congenital long QT
+cv39	2	Cardiovascular	Physiology	Net filtration = Kf[(Pc − Pi) − σ(πc − πi)]
 cv40	2	Cardiovascular	Pathology	Peripartum cardiomyopathy
-cv41	2	Cardiovascular	Biochemistry	Digoxin mechanism in heart failure
-cv42	2	Cardiovascular	Anatomy	Left anterior descending occlusion territory
-cv43	2	Cardiovascular	Physiology	Baroreceptor reflex after standing (orthostasis)
-cv44	2	Cardiovascular	Pathology	MI histology timeline: granulation tissue at 1-2 weeks
-cv45	2	Cardiovascular	Immunology	Vasculitis ANCA patterns
-cv46	2	Cardiovascular	Physiology	Carotid sinus massage response
-cv47	2	Cardiovascular	Pathology	Ventricular free wall rupture after MI
-en25	2	Endocrine	Pharmacology	Radioactive iodine
+cv41	2	Cardiovascular	Pharmacology	Digoxin inhibits Na+/K+-ATPase → ↑Na+ in → less Ca2+ out through NCX → ↑contractility
+cv42	2	Cardiovascular	Anatomy	ECG localization
+cv43	2	Cardiovascular	Physiology	Baroreceptor reflex
+cv44	2	Cardiovascular	Pathology	MI histology timeline
+cv45	2	Cardiovascular	Immunology	ANCA vasculitis (pauci-immune)
+cv46	2	Cardiovascular	Physiology	Carotid sinus massage ↑baroreceptor firing → ↑vagal tone → slowed AV nodal conduction
+cv47	2	Cardiovascular	Pathology	Free wall rupture
+en25	2	Endocrine	Pharmacology	Graves treatment
 en26	2	Endocrine	Pathology	Myxedema coma
-en27	2	Endocrine	Physiology	Cortisol actions and circadian rhythm
-en28	2	Endocrine	Genetics	MODY (glucokinase)
+en27	2	Endocrine	Physiology	Cortisol (morning peak)
+en28	2	Endocrine	Genetics	MODY
 en29	2	Endocrine	Pathology	Riedel thyroiditis
-en30	2	Endocrine	Physiology	Prolactin regulation by dopamine
-en31	2	Endocrine	Pharmacology	GLP-1 agonists
+en30	2	Endocrine	Physiology	Dopamine from the tuberoinfundibular pathway tonically inhibits prolactin
+en31	2	Endocrine	Pharmacology	GLP-1 receptor agonists
 en32	2	Endocrine	Pathology	Postpartum thyroiditis
-en33	2	Endocrine	Physiology	Growth hormone and IGF-1 regulation
-en34	2	Endocrine	Biochemistry	Diabetic complications: sorbitol pathway
-et30	2	Ethics & communication	Ethics	Minors and abortion parental notification
-et31	2	Ethics & communication	Ethics	Confidentiality with adolescent substance use
-et32	2	Ethics & communication	Ethics	Confidentiality with family members asking
-et33	2	Ethics & communication	Behavioral science	Shared decision making
-et34	2	Ethics & communication	Ethics	Confidentiality and HIV partner notification
-et35	2	Ethics & communication	Ethics	Reportable diseases and confidentiality
-et36	2	Ethics & communication	Ethics	Duty to warn vs patient self-harm
-et37	2	Ethics & communication	Behavioral science	Teach-back method
+en33	2	Endocrine	Physiology	GH
+en34	2	Endocrine	Biochemistry	Polyol pathway
+et30	2	Ethics & communication	Ethics	Minors can usually consent to contraception, STI care and prenatal care
+et31	2	Ethics & communication	Ethics	Keep adolescent disclosures about substance use, sexuality and mental health confidential 
+et32	2	Ethics & communication	Ethics	Share health information only with people the capable patient authorizes
+et33	2	Ethics & communication	Behavioral science	Shared decision-making
+et34	2	Ethics & communication	Ethics	HIV partner notification
+et35	2	Ethics & communication	Ethics	Reportable diseases (e
+et36	2	Ethics & communication	Ethics	Duty to warn/protect (Tarasoff)
+et37	2	Ethics & communication	Behavioral science	Teach-back
 et38	2	Ethics & communication	Ethics	Involuntary psychiatric hold
-et39	2	Ethics & communication	Ethics	Capacity fluctuating with delirium
-gi32	2	Gastrointestinal	Pathology	Esophageal varices portal hypertension
+et39	2	Ethics & communication	Ethics	Capacity is decision specific and can fluctuate (e
+gi32	2	Gastrointestinal	Pathology	Esophageal varices
 gi33	2	Gastrointestinal	Histology	Eosinophilic esophagitis
-gi34	2	Gastrointestinal	Anatomy	Superior mesenteric artery syndrome
+gi34	2	Gastrointestinal	Anatomy	SMA syndrome
 gi35	2	Gastrointestinal	Pathology	Plummer-Vinson syndrome
-gi36	2	Gastrointestinal	Physiology	Somatostatin inhibitory actions
-gi37	2	Gastrointestinal	Microbiology	Hepatitis D coinfection
+gi36	2	Gastrointestinal	Physiology	Somatostatin is a broad inhibitor (CCK, secretin, gastrin, insulin, glucagon, GH)
+gi37	2	Gastrointestinal	Microbiology	Hepatitis D
 gi38	2	Gastrointestinal	Pathology	Zenker diverticulum
 gi39	2	Gastrointestinal	Biochemistry	Reye syndrome
-gi40	2	Gastrointestinal	Physiology	Bile acid enterohepatic circulation
-gi41	2	Gastrointestinal	Pathology	Acute gastritis NSAIDs and stress ulcers (Curling, Cushing)
-gi42	2	Gastrointestinal	Histology	Chronic atrophic gastritis autoimmune
-gp33	2	General principles	Behavioral science	Developmental milestones infancy
+gi40	2	Gastrointestinal	Physiology	Bile acid sequestrants
+gi41	2	Gastrointestinal	Pathology	Stress ulcers
+gi42	2	Gastrointestinal	Histology	Autoimmune (type A) atrophic gastritis
+gp33	2	General principles	Behavioral science	Milestones
 gp34	2	General principles	Pathology	Drug-induced liver injury patterns
-gp35	2	General principles	Pharmacology	Noncompetitive antagonist curve
+gp35	2	General principles	Pharmacology	Noncompetitive antagonist
 gp36	2	General principles	Microbiology	Spore-forming bacteria
 gp37	2	General principles	Histology	Caseous necrosis
-gp38	2	General principles	Physiology	Nicotinic ganglionic blockers
-gp39	2	General principles	Pharmacology	Potency vs efficacy
-gp40	2	General principles	Pathology	Drug-induced agranulocytosis
-gp41	2	General principles	Pharmacology	Tachyphylaxis and receptor downregulation
-gp42	2	General principles	Microbiology	Exotoxin vs endotoxin
-gp43	2	General principles	Histology	Fat necrosis saponification
-gp44	2	General principles	Pharmacology	G-protein receptor types Gs Gi Gq
-hm27	2	Heme & onc	Pharmacology	Paclitaxel
-hm28	2	Heme & onc	Microbiology	Parvovirus B19 aplastic crisis
-hm29	2	Heme & onc	Pathology	Sickle cell trait renal papillary necrosis
-hm30	2	Heme & onc	Biochemistry	Folate deficiency in alcohol use
-hm31	2	Heme & onc	Pathology	Hemolytic anemia warm vs cold
-hm32	2	Heme & onc	Immunology	Blood transfusion and CMV-negative/irradiated products
-hm33	2	Heme & onc	Pathology	Microangiopathic hemolysis valves
-hm34	2	Heme & onc	Physiology	Erythropoietin and hypoxia
-hm35	2	Heme & onc	Pathology	Paroxysmal nocturnal hemoglobinuria
-im19	2	Immunology	Immunology	B-cell class switching CD40L
-im20	2	Immunology	Pathology	Primary immunodeficiency screening newborn TREC
+gp38	2	General principles	Physiology	Ganglionic blockers (hexamethonium, mecamylamine) remove the dominant autonomic tone
+gp39	2	General principles	Pharmacology	Potency = dose for a given effect (ED50
+gp40	2	General principles	Pathology	Drug-induced agranulocytosis (ANC <500)
+gp41	2	General principles	Pharmacology	Tachyphylaxis/tolerance to direct β-agonists
+gp42	2	General principles	Microbiology	Endotoxin (LPS, lipid A)
+gp43	2	General principles	Histology	Enzymatic fat necrosis (acute pancreatitis)
+gp44	2	General principles	Pharmacology	GPCR classes
+hm27	2	Heme & onc	Pharmacology	Taxanes (paclitaxel, docetaxel)
+hm28	2	Heme & onc	Microbiology	Parvovirus B19
+hm29	2	Heme & onc	Pathology	Sickle cell trait
+hm30	2	Heme & onc	Biochemistry	Folate deficiency (alcohol use, poor diet, pregnancy, methotrexate, phenytoin)
+hm31	2	Heme & onc	Pathology	Warm AIHA
+hm32	2	Heme & onc	Immunology	Blood product modifications
+hm33	2	Heme & onc	Pathology	Mechanical valve hemolysis
+hm34	2	Heme & onc	Physiology	EPO is made by renal peritubular interstitial fibroblasts in response to hypoxia (HIF stab
+hm35	2	Heme & onc	Pathology	PNH
+im19	2	Immunology	Immunology	Class switching needs CD40L (T cell)–CD40 (B cell) plus cytokines (IL-4 → IgE, IFN-γ → IgG
+im20	2	Immunology	Pathology	TREC newborn screening detects SCID (low/absent TRECs = few naive T cells)
 im21	2	Immunology	Immunology	Hyper-IgM syndrome
-im22	2	Immunology	Immunology	Common variable immunodeficiency
+im22	2	Immunology	Immunology	CVID
 im23	2	Immunology	Pharmacology	Tacrolimus
-mu28	2	Multisystem	Pathology	Systemic inflammatory response after burns
-mu29	2	Multisystem	Microbiology	Lemierre syndrome (Fusobacterium necrophorum)
-mu30	2	Multisystem	Genetics	Neurofibromatosis multisystem
-mu31	2	Multisystem	Pharmacology	Sympathomimetic toxidrome from cocaine
-mu32	2	Multisystem	Biochemistry	Thiamine deficiency wet beriberi
-mu33	2	Multisystem	Microbiology	Disseminated tuberculosis
+mu28	2	Multisystem	Pathology	SIRS after burns/trauma/pancreatitis
+mu29	2	Multisystem	Microbiology	Lemierre syndrome
+mu30	2	Multisystem	Genetics	NF1
+mu31	2	Multisystem	Pharmacology	Sympathomimetic toxidrome (cocaine, amphetamines)
+mu32	2	Multisystem	Biochemistry	Thiamine (B1) is a cofactor for PDH, α-KG dehydrogenase, transketolase, BCKDH
+mu33	2	Multisystem	Microbiology	Miliary TB
 ms24	2	Musculoskeletal	Pathology	Psoriatic arthritis
-ms25	2	Musculoskeletal	Histology	Bone histology osteons
-ms26	2	Musculoskeletal	Anatomy	Long thoracic nerve winged scapula
-ms27	2	Musculoskeletal	Pathology	Juvenile idiopathic arthritis
-ms28	2	Musculoskeletal	Immunology	Rheumatoid factor and anti-CCP
-ms29	2	Musculoskeletal	Microbiology	Lyme arthritis
-ms30	2	Musculoskeletal	Pathology	Systemic sclerosis CREST
+ms25	2	Musculoskeletal	Histology	Compact bone
+ms26	2	Musculoskeletal	Anatomy	Long thoracic nerve (C5–C7) → serratus anterior
+ms27	2	Musculoskeletal	Pathology	Oligoarticular JIA
+ms28	2	Musculoskeletal	Immunology	RA serology
+ms29	2	Musculoskeletal	Microbiology	Lyme disease stages
+ms30	2	Musculoskeletal	Pathology	Systemic sclerosis
 ms31	2	Musculoskeletal	Pharmacology	Colchicine
-ne28	2	Neurology	Immunology	Lambert-Eaton syndrome
-ne29	2	Neurology	Physiology	Neuromuscular junction transmission
+ne28	2	Neurology	Immunology	Lambert-Eaton
+ne29	2	Neurology	Physiology	NMJ
 ne30	2	Neurology	Pathology	Brain metastases
-ne31	2	Neurology	Anatomy	Subacute combined degeneration dorsal columns
-ne32	2	Neurology	Microbiology	Rabies Negri bodies
+ne31	2	Neurology	Anatomy	Subacute combined degeneration (B12, also copper or nitrous oxide)
+ne32	2	Neurology	Microbiology	Rabies
 ne33	2	Neurology	Pathology	Hemangioblastoma
-ne34	2	Neurology	Physiology	Sensory receptors: Pacinian vs Meissner
+ne34	2	Neurology	Physiology	Mechanoreceptors
 ne35	2	Neurology	Anatomy	Tabes dorsalis
-ne36	2	Neurology	Pathology	Subarachnoid hemorrhage berry aneurysm
-ne37	2	Neurology	Genetics	Myotonic dystrophy anticipation
-ps20	2	Psychiatry	Behavioral science	Schizophrenia positive and negative symptoms
-ps21	2	Psychiatry	Behavioral science	Brief psychotic disorder vs schizophreniform
+ne36	2	Neurology	Pathology	Saccular aneurysm
+ne37	2	Neurology	Genetics	Myotonic dystrophy type 1
+ps20	2	Psychiatry	Behavioral science	Schizophrenia
+ps21	2	Psychiatry	Behavioral science	Psychosis by duration
 ps22	2	Psychiatry	Behavioral science	Delusional disorder
 ps23	2	Psychiatry	Behavioral science	Schizoaffective disorder
-ps24	2	Psychiatry	Pharmacology	Tricyclic anticholinergic effects
-ps25	2	Psychiatry	Behavioral science	Generalized anxiety disorder
-rn23	2	Renal	Physiology	Glucose titration curve and splay
-rn24	2	Renal	Histology	Chronic pyelonephritis thyroidization
-rn25	2	Renal	Pharmacology	Thiazides and hypercalcemia, hyperglycemia
-rn26	2	Renal	Physiology	Proximal tubule reabsorption (Na, HCO3, glucose)
+ps24	2	Psychiatry	Pharmacology	TCA adverse effects ("3 Cs"
+ps25	2	Psychiatry	Behavioral science	GAD
+rn23	2	Renal	Physiology	Glucose titration
+rn24	2	Renal	Histology	Chronic pyelonephritis
+rn25	2	Renal	Pharmacology	Thiazides (NCC in DCT)
+rn26	2	Renal	Physiology	Proximal tubule reabsorbs ~65% Na/H2O, ~85% HCO3, ~100% glucose and amino acids, most phos
 rn27	2	Renal	Pathology	Alport syndrome
 rn28	2	Renal	Immunology	Lupus nephritis classes
-rn29	2	Renal	Physiology	Loop of Henle countercurrent multiplication
-rn30	2	Renal	Pathology	Nephrotic: membranous nephropathy (PLA2R)
-rn31	2	Renal	Physiology	Urea recycling and concentrating ability
-rp31	2	Reproductive	Microbiology	Chlamydia trachomatis lifecycle
-rp32	2	Reproductive	Genetics	5-alpha reductase deficiency
-rp33	2	Reproductive	Pathology	Ovarian serous cystadenocarcinoma CA-125
-rp34	2	Reproductive	Physiology	Placental hormones hCG and hPL
-rp35	2	Reproductive	Histology	Endometrial hyperplasia and carcinoma type I
-rp36	2	Reproductive	Pathology	Dysgerminoma
-rp37	2	Reproductive	Anatomy	Uterine anomalies Mullerian fusion
-rp38	2	Reproductive	Microbiology	Pelvic inflammatory disease and Fitz-Hugh-Curtis
+rn29	2	Renal	Physiology	Countercurrent multiplication
+rn30	2	Renal	Pathology	Membranous nephropathy
+rn31	2	Renal	Physiology	Urea recycling
+rp31	2	Reproductive	Microbiology	Chlamydia
+rp32	2	Reproductive	Genetics	5α-reductase deficiency
+rp33	2	Reproductive	Pathology	Serous carcinoma
+rp34	2	Reproductive	Physiology	Placental hormones
+rp35	2	Reproductive	Histology	Endometrial carcinoma type I (endometrioid)
+rp36	2	Reproductive	Pathology	Ovarian germ cell tumors
+rp37	2	Reproductive	Anatomy	Müllerian anomalies
+rp38	2	Reproductive	Microbiology	PID (Chlamydia, gonorrhea, anaerobes)
 rp39	2	Reproductive	Pathology	Ovarian torsion
-rs28	2	Respiratory	Pathology	Idiopathic pulmonary fibrosis honeycombing
-rs29	2	Respiratory	Pharmacology	Ipratropium and tiotropium muscarinic block
-rs30	2	Respiratory	Physiology	Diffusion limitation in exercise with fibrosis
-rs31	2	Respiratory	Microbiology	Mycoplasma pneumonia and cold agglutinins
-rs32	2	Respiratory	Pathology	Hypersensitivity pneumonitis (farmer's lung)
-rs33	2	Respiratory	Physiology	Right-to-left shunt not correcting with 100% oxygen
-rs34	2	Respiratory	Immunology	Sarcoidosis and hypercalcemia (1-alpha-hydroxylase)
-rs35	2	Respiratory	Pathology	Silicosis and tuberculosis risk
-sk18	2	Skin	Pathology	Melanoma subtypes acral lentiginous
-sk19	2	Skin	Immunology	Angioedema ACE inhibitor vs hereditary
-sk20	2	Skin	Pathology	Dysplastic nevus syndrome
-sk21	2	Skin	Microbiology	Tinea infections and KOH
+rs28	2	Respiratory	Pathology	IPF
+rs29	2	Respiratory	Pharmacology	Muscarinic antagonists
+rs30	2	Respiratory	Physiology	Diffusion limitation (fibrosis, emphysema)
+rs31	2	Respiratory	Microbiology	Mycoplasma pneumoniae
+rs32	2	Respiratory	Pathology	Hypersensitivity pneumonitis
+rs33	2	Respiratory	Physiology	Right-to-left shunt
+rs34	2	Respiratory	Immunology	Sarcoidosis
+rs35	2	Respiratory	Pathology	Silicosis (sandblasting, mining, foundries, quarrying)
+sk18	2	Skin	Pathology	Melanoma subtypes
+sk19	2	Skin	Immunology	Bradykinin-mediated angioedema (no urticaria/itch, unresponsive to antihistamines/epinephr
+sk20	2	Skin	Pathology	Dysplastic nevus syndrome (FAMMM)
+sk21	2	Skin	Microbiology	Tinea (dermatophytes
 sk22	2	Skin	Pathology	Atopic dermatitis
-bc29	3	Biochem & genetics	Genetics	X-linked dominant (hypophosphatemic rickets)
-bc30	3	Biochem & genetics	Biochemistry	Adenosine deaminase and purine salvage
-bc31	3	Biochem & genetics	Genetics	Mitochondrial heteroplasmy
-bc32	3	Biochem & genetics	Biochemistry	Glycolysis regulation
+bc29	3	Biochem & genetics	Genetics	X-linked dominant
+bc30	3	Biochem & genetics	Biochemistry	ADA deficiency
+bc31	3	Biochem & genetics	Genetics	Mitochondrial inheritance
+bc32	3	Biochem & genetics	Biochemistry	PFK-1 (rate-limiting glycolysis)
 bc33	3	Biochem & genetics	Genetics	Locus heterogeneity
-bc34	3	Biochem & genetics	Biochemistry	Pyruvate dehydrogenase deficiency
-bc35	3	Biochem & genetics	Biochemistry	TCA cycle cofactors
-bs33	3	Biostatistics & epidemiology	Biostatistics	Measurement bias
+bc34	3	Biochem & genetics	Biochemistry	PDH deficiency
+bc35	3	Biochem & genetics	Biochemistry	α-KG dehydrogenase and PDH share cofactors
+bs33	3	Biostatistics & epidemiology	Biostatistics	Measurement (information) bias
 bs34	3	Biostatistics & epidemiology	Biostatistics	Confounding by indication
 bs35	3	Biostatistics & epidemiology	Biostatistics	Effect modification
-bs36	3	Biostatistics & epidemiology	Biostatistics	Matching in case-control
-bs37	3	Biostatistics & epidemiology	Biostatistics	Randomization purpose
-bs38	3	Biostatistics & epidemiology	Biostatistics	Intention-to-treat vs per-protocol
-cv48	3	Cardiovascular	Pharmacology	Class IC antiarrhythmics in structural heart disease
-cv49	3	Cardiovascular	Pathology	Papillary muscle rupture after MI
-cv50	3	Cardiovascular	Physiology	Cardiac output by Fick principle
-cv51	3	Cardiovascular	Microbiology	Culture-negative endocarditis HACEK
-cv52	3	Cardiovascular	Pathology	Ventricular septal rupture after MI
-cv53	3	Cardiovascular	Physiology	Mean arterial pressure and pulse pressure in aging aorta
-cv54	3	Cardiovascular	Biochemistry	Statin myopathy
-cv55	3	Cardiovascular	Anatomy	Pericardial sinus anatomy (transverse sinus)
-cv56	3	Cardiovascular	Pathology	Left ventricular aneurysm after MI
-cv57	3	Cardiovascular	Physiology	Cardiac myocyte action potential phases
-cv58	3	Cardiovascular	Histology	Cardiac muscle intercalated disc structure
-cv59	3	Cardiovascular	Pathology	Reperfusion injury: contraction band necrosis
+bs36	3	Biostatistics & epidemiology	Biostatistics	Matching in case-control studies controls confounding by the matched variables (age, sex) 
+bs37	3	Biostatistics & epidemiology	Biostatistics	Randomization balances known and unknown confounders and prevents selection bias
+bs38	3	Biostatistics & epidemiology	Biostatistics	Intention-to-treat
+cv48	3	Cardiovascular	Pharmacology	Class IC (flecainide, propafenone)
+cv49	3	Cardiovascular	Pathology	Papillary muscle rupture
+cv50	3	Cardiovascular	Physiology	Fick principle
+cv51	3	Cardiovascular	Microbiology	Culture-negative endocarditis
+cv52	3	Cardiovascular	Pathology	Ventricular septal rupture post-MI (3–5 days)
+cv53	3	Cardiovascular	Physiology	Pulse pressure ≈ stroke volume / arterial compliance
+cv54	3	Cardiovascular	Biochemistry	Statin myopathy risk ↑ with CYP3A4 inhibitors (azoles, macrolides, protease inhibitors, gr
+cv55	3	Cardiovascular	Anatomy	Transverse pericardial sinus
+cv56	3	Cardiovascular	Pathology	True LV aneurysm (weeks–months post transmural MI)
+cv57	3	Cardiovascular	Physiology	Ventricular AP
+cv58	3	Cardiovascular	Histology	Intercalated discs
+cv59	3	Cardiovascular	Pathology	Reperfusion injury
 en35	3	Endocrine	Pathology	Toxic multinodular goiter
-en36	3	Endocrine	Physiology	Insulin secretion from beta cells (KATP)
-en37	3	Endocrine	Immunology	Graves TSH receptor antibodies (type II)
+en36	3	Endocrine	Physiology	Beta-cell insulin release
+en37	3	Endocrine	Immunology	Graves disease
 en38	3	Endocrine	Pathology	Congenital hypothyroidism
-en39	3	Endocrine	Physiology	Glucagon and counterregulation
-en40	3	Endocrine	Pharmacology	DPP-4 inhibitors
+en39	3	Endocrine	Physiology	Counterregulation to hypoglycemia
+en40	3	Endocrine	Pharmacology	DPP-4 inhibitors (-gliptins)
 en41	3	Endocrine	Histology	Papillary thyroid carcinoma
 en42	3	Endocrine	Pathology	Prolactinoma
-en43	3	Endocrine	Physiology	PTH and vitamin D axis
-et40	3	Ethics & communication	Ethics	Surrogate decision-making substituted judgment
+en43	3	Endocrine	Physiology	PTH
+et40	3	Ethics & communication	Ethics	Surrogate decision-making
 et41	3	Ethics & communication	Behavioral science	Health literacy
-et42	3	Ethics & communication	Ethics	Best interest standard
-et43	3	Ethics & communication	Ethics	Advance directives living will
-et44	3	Ethics & communication	Ethics	Healthcare power of attorney conflict with family
+et42	3	Ethics & communication	Ethics	Best-interest standard
+et43	3	Ethics & communication	Ethics	Living will
+et44	3	Ethics & communication	Ethics	Durable power of attorney for health care (health care proxy) designates the surrogate and
 et45	3	Ethics & communication	Behavioral science	Cultural humility
-et46	3	Ethics & communication	Ethics	POLST and DNR in operating room
-et47	3	Ethics & communication	Ethics	Withdrawal vs withholding life support
-et48	3	Ethics & communication	Ethics	Brain death determination
-gi43	3	Gastrointestinal	Pharmacology	H2 blockers cimetidine interactions
-gi44	3	Gastrointestinal	Microbiology	Hepatitis E in pregnancy
-gi45	3	Gastrointestinal	Pathology	Gastric adenocarcinoma intestinal vs diffuse (signet ring)
-gi46	3	Gastrointestinal	Anatomy	Inguinal hernia direct vs indirect
-gi47	3	Gastrointestinal	Physiology	Iron absorption in duodenum
-gi48	3	Gastrointestinal	Pathology	MALT lymphoma
-gi49	3	Gastrointestinal	Immunology	Celiac tissue transglutaminase and HLA-DQ2
-gi50	3	Gastrointestinal	Genetics	Hereditary nonpolyposis colon cancer genetics
-gi51	3	Gastrointestinal	Pathology	Gastrointestinal stromal tumor (c-KIT)
-gi52	3	Gastrointestinal	Microbiology	Shigella invasive dysentery
-gi53	3	Gastrointestinal	Physiology	Carbohydrate absorption: SGLT1 and GLUT5
-gp45	3	General principles	Pathology	Pharmacology in elderly Beers
-gp46	3	General principles	Physiology	Alpha-1 agonist phenylephrine reflex bradycardia
-gp47	3	General principles	Pharmacology	Indirect sympathomimetics cocaine and amphetamine
-gp48	3	General principles	Microbiology	Transformation natural competence
+et46	3	Ethics & communication	Ethics	DNR in the operating room
+et47	3	Ethics & communication	Ethics	Withholding = withdrawing (ethically and legally)
+et48	3	Ethics & communication	Ethics	Brain death
+gi43	3	Gastrointestinal	Pharmacology	Cimetidine
+gi44	3	Gastrointestinal	Microbiology	Hepatitis E
+gi45	3	Gastrointestinal	Pathology	Gastric adenocarcinoma
+gi46	3	Gastrointestinal	Anatomy	Direct inguinal hernia
+gi47	3	Gastrointestinal	Physiology	Iron absorption
+gi48	3	Gastrointestinal	Pathology	Gastric MALT lymphoma
+gi49	3	Gastrointestinal	Immunology	Celiac disease
+gi50	3	Gastrointestinal	Genetics	Hereditary diffuse gastric cancer
+gi51	3	Gastrointestinal	Pathology	GIST
+gi52	3	Gastrointestinal	Microbiology	Shigella
+gi53	3	Gastrointestinal	Physiology	Carbohydrate absorption
+gp45	3	General principles	Pathology	Pharmacology in older adults
+gp46	3	General principles	Physiology	Phenylephrine (α1 agonist)
+gp47	3	General principles	Pharmacology	Indirect sympathomimetics
+gp48	3	General principles	Microbiology	Transformation
 gp49	3	General principles	Histology	Fibrinoid necrosis
-gp50	3	General principles	Immunology	Vaccination schedules
-gp51	3	General principles	Pharmacology	Phase I vs phase II metabolism
-gp52	3	General principles	Pathology	Vancomycin red man and resistance
+gp50	3	General principles	Immunology	Vaccine contraindications
+gp51	3	General principles	Pharmacology	Phase I (CYP450 oxidation, reduction, hydrolysis)
+gp52	3	General principles	Pathology	Vancomycin
 gp53	3	General principles	Microbiology	Transduction
-gp54	3	General principles	Pharmacology	Slow acetylators isoniazid
-gp55	3	General principles	Biochemistry	Toxicology: arsenic
-hm36	3	Heme & onc	Pharmacology	Imatinib
+gp54	3	General principles	Pharmacology	Slow acetylators (NAT2)
+gp55	3	General principles	Biochemistry	Arsenic
+hm36	3	Heme & onc	Pharmacology	CML
 hm37	3	Heme & onc	Biochemistry	Pyruvate kinase deficiency
-hm38	3	Heme & onc	Pathology	Immune thrombocytopenia
-hm39	3	Heme & onc	Pathology	Von Willebrand disease
-hm40	3	Heme & onc	Behavioral science	Breaking news of a cancer diagnosis in hematology
+hm38	3	Heme & onc	Pathology	ITP
+hm39	3	Heme & onc	Pathology	von Willebrand disease
+hm40	3	Heme & onc	Behavioral science	Prognosis questions
 hm41	3	Heme & onc	Pathology	Bernard-Soulier
-hm42	3	Heme & onc	Pharmacology	Rituximab in lymphoma
-hm43	3	Heme & onc	Biochemistry	Lead poisoning basophilic stippling
+hm42	3	Heme & onc	Pharmacology	Rituximab (anti-CD20)
+hm43	3	Heme & onc	Biochemistry	Lead poisoning
 hm44	3	Heme & onc	Pathology	Glanzmann thrombasthenia
 im24	3	Immunology	Immunology	Selective IgA deficiency
-im25	3	Immunology	Immunology	Wiskott-Aldrich syndrome
+im25	3	Immunology	Immunology	Wiskott-Aldrich
 im26	3	Immunology	Immunology	Ataxia-telangiectasia
-im27	3	Immunology	Microbiology	Asplenia encapsulated organisms
-im28	3	Immunology	Immunology	Job syndrome (hyper-IgE)
-mu34	3	Multisystem	Pathology	Hypothermia multisystem effects
-mu35	3	Multisystem	Physiology	Trauma triad of death
-mu36	3	Multisystem	Microbiology	Lyme disease stages
+im27	3	Immunology	Microbiology	Asplenia
+im28	3	Immunology	Immunology	Hyper-IgE (Job) syndrome
+mu34	3	Multisystem	Pathology	Hypothermia
+mu35	3	Multisystem	Physiology	Lethal triad of trauma
+mu36	3	Multisystem	Microbiology	Lyme carditis (early disseminated)
 mu37	3	Multisystem	Biochemistry	Vitamin D toxicity
-mu38	3	Multisystem	Pathology	Anaphylaxis multisystem
-mu39	3	Multisystem	Microbiology	Brucellosis
-ms32	3	Musculoskeletal	Anatomy	Musculocutaneous nerve
+mu38	3	Multisystem	Pathology	Anaphylaxis
+mu39	3	Multisystem	Microbiology	Brucella
+ms32	3	Musculoskeletal	Anatomy	Musculocutaneous nerve (C5–C7)
 ms33	3	Musculoskeletal	Pathology	Sjögren syndrome
-ms34	3	Musculoskeletal	Physiology	Skeletal muscle contraction cross-bridge cycle
-ms35	3	Musculoskeletal	Anatomy	Anterior cruciate ligament injury
+ms34	3	Musculoskeletal	Physiology	Cross-bridge cycle
+ms35	3	Musculoskeletal	Anatomy	ACL
 ms36	3	Musculoskeletal	Pathology	Polymyalgia rheumatica
-ms37	3	Musculoskeletal	Genetics	Marfan fibrillin-1
+ms37	3	Musculoskeletal	Genetics	Marfan syndrome
 ms38	3	Musculoskeletal	Pathology	Fibromyalgia
-ms39	3	Musculoskeletal	Pharmacology	Probenecid in gout
-ne38	3	Neurology	Pathology	Subdural hematoma bridging veins
+ms39	3	Musculoskeletal	Pharmacology	Probenecid
+ne38	3	Neurology	Pathology	Subdural hematoma
 ne39	3	Neurology	Histology	Pilocytic astrocytoma
-ne40	3	Neurology	Physiology	Muscle spindle and Golgi tendon organ reflexes
-ne41	3	Neurology	Anatomy	Cauda equina vs conus medullaris
-ne42	3	Neurology	Pathology	Intraparenchymal hemorrhage Charcot-Bouchard
+ne40	3	Neurology	Physiology	Muscle spindle (parallel, Ia/II, length/stretch) → monosynaptic stretch reflex
+ne41	3	Neurology	Anatomy	Cauda equina syndrome (roots below L1-L2)
+ne42	3	Neurology	Pathology	Hypertensive intracerebral hemorrhage
 ne43	3	Neurology	Microbiology	West Nile virus
-ne44	3	Neurology	Pathology	Cerebral amyloid angiopathy lobar hemorrhage
-ne45	3	Neurology	Physiology	CSF production and flow
-ne46	3	Neurology	Anatomy	Uncal herniation CN III and Kernohan
+ne44	3	Neurology	Pathology	Cerebral amyloid angiopathy
+ne45	3	Neurology	Physiology	CSF
+ne46	3	Neurology	Anatomy	Uncal herniation
 ne47	3	Neurology	Biochemistry	Tay-Sachs
 ps26	3	Psychiatry	Behavioral science	Panic disorder
-ps27	3	Psychiatry	Pathology	Bupropion seizures
-ps28	3	Psychiatry	Behavioral science	Specific phobia and exposure therapy
+ps27	3	Psychiatry	Pathology	Bupropion (NDRI)
+ps28	3	Psychiatry	Behavioral science	Specific phobia
 ps29	3	Psychiatry	Behavioral science	Social anxiety disorder
-ps30	3	Psychiatry	Behavioral science	Obsessive-compulsive disorder
-rn32	3	Renal	Anatomy	Ureteral narrowing sites for stones
-rn33	3	Renal	Pathology	Nephrotic: FSGS in HIV and heroin
-rn34	3	Renal	Physiology	ADH and aquaporin-2 insertion
-rn35	3	Renal	Biochemistry	Kidney stones: uric acid
-rn36	3	Renal	Microbiology	Staphylococcus saprophyticus in young women
-rn37	3	Renal	Physiology	Aldosterone actions on principal and intercalated cells
-rn38	3	Renal	Pathology	Nephrotic: diabetic nephropathy Kimmelstiel-Wilson
-rn39	3	Renal	Genetics	ADPKD PKD1 vs PKD2
-rn40	3	Renal	Physiology	Potassium shifts: insulin, beta agonists, acidosis
-rp40	3	Reproductive	Physiology	Physiologic changes of pregnancy (cardiac output, GFR)
+ps30	3	Psychiatry	Behavioral science	OCD
+rn32	3	Renal	Anatomy	Ureteral narrowing sites (stone impaction)
+rn33	3	Renal	Pathology	FSGS
+rn34	3	Renal	Physiology	ADH
+rn35	3	Renal	Biochemistry	Uric acid stones
+rn36	3	Renal	Microbiology	S saprophyticus
+rn37	3	Renal	Physiology	Aldosterone
+rn38	3	Renal	Pathology	Diabetic nephropathy
+rn39	3	Renal	Genetics	ADPKD
+rn40	3	Renal	Physiology	Shift K⁺ into cells
+rp40	3	Reproductive	Physiology	Pregnancy physiology
 rp41	3	Reproductive	Pathology	Krukenberg tumor
-rp42	3	Reproductive	Immunology	Rh immune globulin prophylaxis timing
-rp43	3	Reproductive	Histology	Mature cystic teratoma
+rp42	3	Reproductive	Immunology	Rh prophylaxis
+rp43	3	Reproductive	Histology	Mature cystic teratoma (dermoid)
 rp44	3	Reproductive	Pharmacology	Clomiphene
-rp45	3	Reproductive	Pathology	Meigs syndrome fibroma
-rp46	3	Reproductive	Physiology	Lactation: prolactin and oxytocin
+rp45	3	Reproductive	Pathology	Meigs syndrome
+rp46	3	Reproductive	Physiology	Lactation
 rp47	3	Reproductive	Anatomy	Pudendal nerve block
 rp48	3	Reproductive	Pathology	Sertoli-Leydig cell tumor
-rs36	3	Respiratory	Microbiology	Tuberculosis primary Ghon complex
-rs37	3	Respiratory	Physiology	Hypoxic pulmonary vasoconstriction
-rs38	3	Respiratory	Anatomy	Diaphragm innervation C3-C5 referred shoulder pain
+rs36	3	Respiratory	Microbiology	Primary TB
+rs37	3	Respiratory	Physiology	Hypoxic pulmonary vasoconstriction diverts blood from poorly ventilated alveoli (unique to
+rs38	3	Respiratory	Anatomy	Phrenic nerve (C3–C5)
 rs39	3	Respiratory	Pathology	Coal workers' pneumoconiosis
-rs40	3	Respiratory	Histology	Chronic bronchitis: Reid index
-rs41	3	Respiratory	Physiology	Oxygen-hemoglobin curve shift: 2,3-BPG and temperature
-rs42	3	Respiratory	Microbiology	Tuberculosis reactivation apex
-rs43	3	Respiratory	Pathology	Berylliosis granulomas
-rs44	3	Respiratory	Physiology	Fetal hemoglobin affinity
-sk23	3	Skin	Histology	Melanocytes and albinism vs vitiligo
+rs40	3	Respiratory	Histology	Chronic bronchitis
+rs41	3	Respiratory	Physiology	Right shift (↓affinity, ↑P50, ↑unloading)
+rs42	3	Respiratory	Microbiology	Secondary (reactivation) TB
+rs43	3	Respiratory	Pathology	Berylliosis
+rs44	3	Respiratory	Physiology	HbF (α2γ2)
+sk23	3	Skin	Histology	Albinism
 sk24	3	Skin	Pharmacology	Terbinafine
 sk25	3	Skin	Pathology	Pityriasis rosea
-sk26	3	Skin	Microbiology	Tinea versicolor Malassezia
+sk26	3	Skin	Microbiology	Tinea versicolor
 sk27	3	Skin	Pathology	Urticaria
 bc36	4	Biochem & genetics	Genetics	Pleiotropy
-bc37	4	Biochem & genetics	Biochemistry	Electron transport uncouplers
+bc37	4	Biochem & genetics	Biochemistry	Uncouplers (2,4-DNP, high-dose aspirin, thermogenin/UCP1 in brown fat)
 bc38	4	Biochem & genetics	Genetics	Mosaicism
-bc39	4	Biochem & genetics	Biochemistry	Gluconeogenesis
+bc39	4	Biochem & genetics	Biochemistry	Ethanol metabolism ↑NADH/NAD+
 bc40	4	Biochem & genetics	Biochemistry	Pentose phosphate pathway
 bc41	4	Biochem & genetics	Genetics	Robertsonian translocation
-bc42	4	Biochem & genetics	Biochemistry	Glycogen storage: Pompe
-bs39	4	Biostatistics & epidemiology	Biostatistics	Survival curves Kaplan-Meier
-bs40	4	Biostatistics & epidemiology	Biostatistics	Hazard ratio interpretation
-bs41	4	Biostatistics & epidemiology	Biostatistics	Odds ratio approximates RR rare disease
-bs42	4	Biostatistics & epidemiology	Biostatistics	Absolute vs relative risk communication
-bs43	4	Biostatistics & epidemiology	Biostatistics	Number needed to harm
-bs44	4	Biostatistics & epidemiology	Biostatistics	Likelihood ratios
-bs45	4	Biostatistics & epidemiology	Biostatistics	Pretest probability and Bayes
-cv60	4	Cardiovascular	Physiology	Pacemaker cell If current and autonomic effects
-cv61	4	Cardiovascular	Pathology	Stable angina vs unstable angina pathophysiology
-cv62	4	Cardiovascular	Biochemistry	Ezetimibe mechanism
-cv63	4	Cardiovascular	Physiology	Venous return curve and mean systemic filling pressure
-cv64	4	Cardiovascular	Pathology	Prinzmetal (vasospastic) angina
-cv65	4	Cardiovascular	Anatomy	Heart borders on chest radiograph
-cv66	4	Cardiovascular	Microbiology	Streptococcus gallolyticus endocarditis and colon cancer
-cv67	4	Cardiovascular	Physiology	Exercise hemodynamics in healthy adult
-cv68	4	Cardiovascular	Pathology	Abdominal aortic aneurysm risk factors
-cv69	4	Cardiovascular	Pharmacology	Adenosine for SVT
-cv70	4	Cardiovascular	Physiology	Coronary blood flow timing in diastole
-cv71	4	Cardiovascular	Pathology	Thoracic aortic aneurysm: tertiary syphilis
-en44	4	Endocrine	Anatomy	Ectopic parathyroid in mediastinum
+bc42	4	Biochem & genetics	Biochemistry	Pompe (GSD II)
+bs39	4	Biostatistics & epidemiology	Biostatistics	Kaplan-Meier
+bs40	4	Biostatistics & epidemiology	Biostatistics	Hazard ratio
+bs41	4	Biostatistics & epidemiology	Biostatistics	Odds ratio approximates RR rare disease  [not written: blocked]
+bs42	4	Biostatistics & epidemiology	Biostatistics	Absolute vs relative risk communication  [not written: blocked]
+bs43	4	Biostatistics & epidemiology	Biostatistics	Number needed to harm  [not written: blocked]
+bs44	4	Biostatistics & epidemiology	Biostatistics	Likelihood ratios  [not written: blocked]
+bs45	4	Biostatistics & epidemiology	Biostatistics	Pretest probability and Bayes  [not written: blocked]
+cv60	4	Cardiovascular	Physiology	Pacemaker cell If current and autonomic effects  [not written: blocked]
+cv61	4	Cardiovascular	Pathology	Stable angina vs unstable angina pathophysiology  [not written: blocked]
+cv62	4	Cardiovascular	Biochemistry	Ezetimibe mechanism  [not written: blocked]
+cv63	4	Cardiovascular	Physiology	Venous return curve and mean systemic filling pressure  [not written: blocked]
+cv64	4	Cardiovascular	Pathology	Vasospastic (Prinzmetal) angina
+cv65	4	Cardiovascular	Anatomy	PA chest x-ray borders
+cv66	4	Cardiovascular	Microbiology	Streptococcus gallolyticus (S bovis)
+cv67	4	Cardiovascular	Physiology	Exercise
+cv68	4	Cardiovascular	Pathology	AAA
+cv69	4	Cardiovascular	Pharmacology	Adenosine
+cv70	4	Cardiovascular	Physiology	Left coronary flow occurs mainly in diastole (systolic compression)
+cv71	4	Cardiovascular	Pathology	Syphilitic aortitis
+en44	4	Endocrine	Anatomy	Pharyngeal pouches
 en45	4	Endocrine	Pathology	Pituitary apoplexy
 en46	4	Endocrine	Physiology	Calcitonin
-en47	4	Endocrine	Behavioral science	Diabetes self-management adherence
-en48	4	Endocrine	Pharmacology	Thiazolidinediones PPAR-gamma
+en47	4	Endocrine	Behavioral science	Stages of change
+en48	4	Endocrine	Pharmacology	Thiazolidinediones (pioglitazone, rosiglitazone)
 en49	4	Endocrine	Pathology	Craniopharyngioma
-en50	4	Endocrine	Physiology	Hypothalamic-pituitary axis feedback
-en51	4	Endocrine	Biochemistry	Metformin contraindications
+en50	4	Endocrine	Physiology	Cushing workup
+en51	4	Endocrine	Biochemistry	Metformin
 en52	4	Endocrine	Pathology	Empty sella
-en53	4	Endocrine	Physiology	Hyperosmolar hyperglycemic state
-et49	4	Ethics & communication	Behavioral science	Spiritual history
-et50	4	Ethics & communication	Ethics	Organ donation request process
-et51	4	Ethics & communication	Ethics	Futile treatment requests
-et52	4	Ethics & communication	Behavioral science	Discussing obesity nonjudgmentally
-et53	4	Ethics & communication	Ethics	Physician-assisted death legal limits
+en53	4	Endocrine	Physiology	HHS
+et49	4	Ethics & communication	Behavioral science	Spiritual history (FICA
+et50	4	Ethics & communication	Ethics	Organ donation
+et51	4	Ethics & communication	Ethics	Requests for nonbeneficial ("futile") treatment
+et52	4	Ethics & communication	Behavioral science	Discussing weight
+et53	4	Ethics & communication	Ethics	Medical aid in dying (some US states)
 et54	4	Ethics & communication	Ethics	Palliative sedation
-et55	4	Ethics & communication	Ethics	Hospice eligibility discussion
-et56	4	Ethics & communication	Behavioral science	Sexual history taking
-et57	4	Ethics & communication	Ethics	Religious objections in adults
-et58	4	Ethics & communication	Ethics	Jehovah's Witness child emergency
-gi54	4	Gastrointestinal	Histology	Microscopic colitis
-gi55	4	Gastrointestinal	Pathology	Menetrier disease
-gi56	4	Gastrointestinal	Anatomy	Femoral hernia
-gi57	4	Gastrointestinal	Biochemistry	Dubin-Johnson syndrome
-gi58	4	Gastrointestinal	Pathology	Ulcerative colitis pathology and toxic megacolon
-gi59	4	Gastrointestinal	Microbiology	Salmonella typhi typhoid
-gi60	4	Gastrointestinal	Physiology	Lactose intolerance hydrogen breath test
-gi61	4	Gastrointestinal	Pathology	Crohn disease fistulas and granulomas
-gi62	4	Gastrointestinal	Pharmacology	Misoprostol
-gi63	4	Gastrointestinal	Histology	Juvenile polyps
-gi64	4	Gastrointestinal	Pathology	Diverticulosis and diverticulitis
-gp56	4	General principles	Histology	Dysplasia vs anaplasia
-gp57	4	General principles	Pharmacology	Pharmacogenomics: CYP2D6 codeine ultra-rapid metabolizers
-gp58	4	General principles	Pathology	Tetracyclines teeth and photosensitivity
-gp59	4	General principles	Physiology	Beta-blocker selectivity
-gp60	4	General principles	Pharmacology	Teratogenic period
-gp61	4	General principles	Microbiology	Transposons
-gp62	4	General principles	Histology	Psammoma bodies
-gp63	4	General principles	Pathology	Fluoroquinolones tendon rupture
-gp64	4	General principles	Pharmacology	Clinical trial phases
-gp65	4	General principles	Behavioral science	Developmental milestones toddler
-gp66	4	General principles	Microbiology	Bacterial capsule and vaccines
-gp67	4	General principles	Pharmacology	Penicillin mechanism and beta-lactamase
-hm45	4	Heme & onc	Physiology	Myoglobin vs hemoglobin oxygen binding (cooperativity)
+et55	4	Ethics & communication	Ethics	Hospice
+et56	4	Ethics & communication	Behavioral science	Sexual history
+et57	4	Ethics & communication	Ethics	Capable adults may refuse life-saving treatment (e
+et58	4	Ethics & communication	Ethics	Minors
+gi54	4	Gastrointestinal	Histology	Microscopic colitis (collagenous, lymphocytic)
+gi55	4	Gastrointestinal	Pathology	Ménétrier disease
+gi56	4	Gastrointestinal	Anatomy	Femoral canal
+gi57	4	Gastrointestinal	Biochemistry	Hereditary hyperbilirubinemias
+gi58	4	Gastrointestinal	Pathology	Ulcerative colitis
+gi59	4	Gastrointestinal	Microbiology	Typhoid (S Typhi)
+gi60	4	Gastrointestinal	Physiology	Lactose intolerance
+gi61	4	Gastrointestinal	Pathology	Crohn disease
+gi62	4	Gastrointestinal	Pharmacology	Misoprostol (PGE1 analog)
+gi63	4	Gastrointestinal	Histology	Juvenile polyp
+gi64	4	Gastrointestinal	Pathology	Colonic diverticulosis
+gp56	4	General principles	Histology	Hyperplasia (↑number) → metaplasia (cell type swap) → dysplasia (atypia, loss of maturatio
+gp57	4	General principles	Pharmacology	Pharmacogenomics: CYP2D6 codeine ultra-rapid metabolizers  [not written: blocked]
+gp58	4	General principles	Pathology	Tetracyclines teeth and photosensitivity  [not written: blocked]
+gp59	4	General principles	Physiology	Beta-blocker selectivity  [not written: blocked]
+gp60	4	General principles	Pharmacology	Teratogenic period  [not written: blocked]
+gp61	4	General principles	Microbiology	Transposition
+gp62	4	General principles	Histology	Psammoma bodies = laminated dystrophic calcification
+gp63	4	General principles	Pathology	Fluoroquinolones
+gp64	4	General principles	Pharmacology	Trial phases
+gp65	4	General principles	Behavioral science	Age 2 milestones
+gp66	4	General principles	Microbiology	Polysaccharide capsules are T-independent antigens (weak in children <2)
+gp67	4	General principles	Pharmacology	Penicillins block PBP transpeptidases
+hm45	4	Heme & onc	Physiology	Myoglobin
 hm46	4	Heme & onc	Pathology	Factor V Leiden
 hm47	4	Heme & onc	Microbiology	Babesiosis
-hm48	4	Heme & onc	Pathology	Prothrombin mutation
-hm49	4	Heme & onc	Pharmacology	Trastuzumab and HER2
-hm50	4	Heme & onc	Pathology	Antithrombin deficiency and heparin resistance
-hm51	4	Heme & onc	Histology	Blood smear cell identification
+hm48	4	Heme & onc	Pathology	Prothrombin G20210A
+hm49	4	Heme & onc	Pharmacology	Trastuzumab
+hm50	4	Heme & onc	Pathology	Antithrombin deficiency
+hm51	4	Heme & onc	Histology	Smear ID
 hm52	4	Heme & onc	Genetics	Fanconi anemia
-hm53	4	Heme & onc	Pathology	Protein C deficiency warfarin necrosis
+hm53	4	Heme & onc	Pathology	Warfarin-induced skin necrosis
 im29	4	Immunology	Immunology	Chediak-Higashi
-im30	4	Immunology	Genetics	X-linked SCID IL-2R gamma
-im31	4	Immunology	Immunology	Chronic mucocutaneous candidiasis
-im32	4	Immunology	Immunology	IL-12 receptor deficiency mycobacteria
-im33	4	Immunology	Immunology	Terminal complement deficiency Neisseria
-im34	4	Immunology	Pharmacology	Azathioprine
+im30	4	Immunology	Genetics	X-linked SCID
+im31	4	Immunology	Immunology	Chronic mucocutaneous candidiasis = defective Th17 (IL-17) defense
+im32	4	Immunology	Immunology	IL-12/IFN-gamma axis
+im33	4	Immunology	Immunology	C5–C9 (MAC) deficiency → recurrent Neisseria
+im34	4	Immunology	Pharmacology	Azathioprine → 6-MP (purine antimetabolite)
 mu40	4	Multisystem	Physiology	Malignant hyperthermia
-mu41	4	Multisystem	Biochemistry	Refeeding hypophosphatemia
+mu41	4	Multisystem	Physiology	Thyrotoxic periodic paralysis
 mu42	4	Multisystem	Microbiology	Leptospirosis
-mu43	4	Multisystem	Pathology	Hemophagocytic lymphohistiocytosis
-mu44	4	Multisystem	Biochemistry	Bariatric surgery deficiencies
-ms40	4	Musculoskeletal	Anatomy	Meniscal tear and unhappy triad
-ms41	4	Musculoskeletal	Pathology	Polymyositis vs inclusion body myositis
-ms42	4	Musculoskeletal	Biochemistry	Allopurinol and febuxostat with azathioprine
+mu43	4	Multisystem	Pathology	HLH
+mu44	4	Multisystem	Biochemistry	After gastric bypass
+ms40	4	Musculoskeletal	Anatomy	"Unhappy triad"
+ms41	4	Musculoskeletal	Pathology	Inclusion body myositis
+ms42	4	Musculoskeletal	Biochemistry	Xanthine oxidase inhibitors (allopurinol, febuxostat) block hypoxanthine → xanthine → uric
 ms43	4	Musculoskeletal	Pathology	Osteoporosis
-ms44	4	Musculoskeletal	Anatomy	Scaphoid fracture avascular necrosis
-ms45	4	Musculoskeletal	Physiology	Smooth muscle contraction myosin light-chain kinase
+ms44	4	Musculoskeletal	Anatomy	Scaphoid fracture
+ms45	4	Musculoskeletal	Physiology	Smooth muscle contraction
 ms46	4	Musculoskeletal	Pathology	Osteopetrosis
-ms47	4	Musculoskeletal	Pharmacology	TNF inhibitors
-ne48	4	Neurology	Pathology	Watershed infarct
-ne49	4	Neurology	Behavioral science	Sleep deprivation effects
+ms47	4	Musculoskeletal	Pharmacology	TNF-alpha inhibitors (infliximab, adalimumab, certolizumab, golimumab, etanercept decoy re
+ne48	4	Neurology	Pathology	Watershed infarcts
+ne49	4	Neurology	Behavioral science	Sleep deprivation
 ne50	4	Neurology	Physiology	Blood-brain barrier
-ne51	4	Neurology	Pathology	Transient ischemic attack carotid stenosis
+ne51	4	Neurology	Pathology	Carotid stenosis TIA
 ne52	4	Neurology	Anatomy	Central cord syndrome
-ne53	4	Neurology	Microbiology	Polio anterior horn
-ne54	4	Neurology	Pathology	Multiple sclerosis
-ne55	4	Neurology	Physiology	Intracranial pressure: Cushing reflex
+ne53	4	Neurology	Microbiology	Poliovirus
+ne54	4	Neurology	Pathology	MS
+ne55	4	Neurology	Physiology	Cushing reflex
 ne56	4	Neurology	Histology	Oligodendroglioma
-ne57	4	Neurology	Pathology	Progressive multifocal leukoencephalopathy JC virus
-ne58	4	Neurology	Anatomy	Facial nerve lesion upper vs lower motor neuron (Bell palsy)
-ps31	4	Psychiatry	Behavioral science	Post-traumatic stress disorder vs acute stress disorder
-ps32	4	Psychiatry	Biochemistry	Disulfiram
+ne57	4	Neurology	Pathology	PML
+ne58	4	Neurology	Anatomy	Facial palsy
+ps31	4	Psychiatry	Behavioral science	Trauma-related disorders
+ps32	4	Psychiatry	Biochemistry	Disulfiram inhibits aldehyde dehydrogenase → acetaldehyde accumulates → flushing, nausea, 
 ps33	4	Psychiatry	Behavioral science	Adjustment disorder
 ps34	4	Psychiatry	Behavioral science	Somatic symptom disorder
 ps35	4	Psychiatry	Pharmacology	Mirtazapine
-ps36	4	Psychiatry	Behavioral science	Conversion disorder
-rn41	4	Renal	Pathology	Nephrotic: renal amyloidosis
-rn42	4	Renal	Physiology	Calcium handling: PTH distal reabsorption
-rn43	4	Renal	Histology	Juxtaglomerular apparatus macula densa
-rn44	4	Renal	Pharmacology	Amiloride for lithium-induced nephrogenic DI
-rn45	4	Renal	Pathology	Nephrotic syndrome hypercoagulability renal vein thrombosis
-rn46	4	Renal	Physiology	Phosphate handling and FGF23
-rn47	4	Renal	Anatomy	Renal fascia and left renal vein nutcracker
-rn48	4	Renal	Physiology	Anion gap calculation and differential
-rn49	4	Renal	Pathology	Acute interstitial nephritis from drugs
-rp49	4	Reproductive	Microbiology	Bacterial vaginosis clue cells
+ps36	4	Psychiatry	Behavioral science	Conversion (functional neurological symptom) disorder
+rn41	4	Renal	Pathology	AA amyloidosis
+rn42	4	Renal	Physiology	Calcium reabsorption
+rn43	4	Renal	Histology	JGA
+rn44	4	Renal	Pharmacology	Lithium-induced nephrogenic DI
+rn45	4	Renal	Pathology	Nephrotic syndrome
+rn46	4	Renal	Physiology	FGF23 (osteocytes, klotho)
+rn47	4	Renal	Anatomy	Nutcracker syndrome
+rn48	4	Renal	Physiology	Anion gap = Na − (Cl + HCO3), normal ~8–12
+rn49	4	Renal	Pathology	Acute interstitial nephritis
+rp49	4	Reproductive	Microbiology	Bacterial vaginosis
 rp50	4	Reproductive	Pathology	Choriocarcinoma
-rp51	4	Reproductive	Physiology	Puberty Tanner staging
-rp52	4	Reproductive	Behavioral science	Sexual dysfunction counseling
+rp51	4	Reproductive	Physiology	Female puberty sequence
+rp52	4	Reproductive	Behavioral science	Erectile dysfunction
 rp53	4	Reproductive	Pathology	Placenta previa
 rp54	4	Reproductive	Histology	Fibrocystic change
 rp55	4	Reproductive	Microbiology	Trichomoniasis
 rp56	4	Reproductive	Pathology	Placental abruption
 rp57	4	Reproductive	Anatomy	Prostate zones
-rs45	4	Respiratory	Genetics	Alpha-1 antitrypsin PiZZ liver disease
-rs46	4	Respiratory	Behavioral science	Smoking cessation varenicline mechanism
-rs47	4	Respiratory	Microbiology	Histoplasmosis Ohio/Mississippi
-rs48	4	Respiratory	Pathology	Pulmonary embolism: V/Q mismatch and infarct
-rs49	4	Respiratory	Physiology	CO2 transport as bicarbonate (chloride shift)
-rs50	4	Respiratory	Anatomy	Pleural reflection and thoracentesis site
-rs51	4	Respiratory	Pathology	Fat embolism after femur fracture
-rs52	4	Respiratory	Physiology	Haldane and Bohr effects
-sk28	4	Skin	Genetics	Epidermolysis bullosa simplex (keratin 5/14)
+rs45	4	Respiratory	Genetics	Alpha-1 antitrypsin deficiency (PiZZ, codominant)
+rs46	4	Respiratory	Behavioral science	Varenicline
+rs47	4	Respiratory	Microbiology	Histoplasma
+rs48	4	Respiratory	Pathology	PE
+rs49	4	Respiratory	Physiology	CO2 transport
+rs50	4	Respiratory	Anatomy	Thoracentesis
+rs51	4	Respiratory	Pathology	Fat embolism syndrome
+rs52	4	Respiratory	Physiology	Bohr effect
+sk28	4	Skin	Genetics	Epidermolysis bullosa
 sk29	4	Skin	Microbiology	Molluscum contagiosum
-sk30	4	Skin	Pathology	Stevens-Johnson and TEN
+sk30	4	Skin	Pathology	SJS (<10% BSA)/TEN (>30%)
 sk31	4	Skin	Histology	Langerhans cells
 sk32	4	Skin	Pathology	Erythema nodosum
-sk33	4	Skin	Microbiology	Varicella and herpes zoster
-bc43	5	Biochem & genetics	Genetics	Trisomy 18 Edwards
-bc44	5	Biochem & genetics	Biochemistry	Glycogen storage: Cori
-bc45	5	Biochem & genetics	Genetics	Trisomy 13 Patau
+sk33	4	Skin	Microbiology	VZV
+bc43	5	Biochem & genetics	Genetics	Trisomy 18 (Edwards)
+bc44	5	Biochem & genetics	Biochemistry	GSD III (Cori)
+bc45	5	Biochem & genetics	Genetics	Trisomy 13 (Patau)
 bc46	5	Biochem & genetics	Biochemistry	Fatty acid synthesis
-bc47	5	Biochem & genetics	Biochemistry	Fatty acid oxidation carnitine deficiency
+bc47	5	Biochem & genetics	Biochemistry	Carnitine deficiency
 bc48	5	Biochem & genetics	Genetics	Cri-du-chat
-bc49	5	Biochem & genetics	Biochemistry	Ketogenesis in starvation
-bc50	5	Biochem & genetics	Genetics	Williams syndrome deletion
-bs46	5	Biostatistics & epidemiology	Biostatistics	ROC curves
-bs47	5	Biostatistics & epidemiology	Biostatistics	Parallel vs serial testing
-bs48	5	Biostatistics & epidemiology	Biostatistics	Accuracy vs precision
-bs49	5	Biostatistics & epidemiology	Biostatistics	Reliability inter-rater kappa
-bs50	5	Biostatistics & epidemiology	Biostatistics	Validity of a test
-bs51	5	Biostatistics & epidemiology	Biostatistics	Incidence rate calculation
-bs52	5	Biostatistics & epidemiology	Biostatistics	Point prevalence calculation
-cv72	5	Cardiovascular	Histology	Endothelial Weibel-Palade bodies
+bc49	5	Biochem & genetics	Biochemistry	Ketogenesis
+bc50	5	Biochem & genetics	Genetics	Williams syndrome
+bs46	5	Biostatistics & epidemiology	Biostatistics	ROC curve
+bs47	5	Biostatistics & epidemiology	Biostatistics	Serial testing (both must be positive)
+bs48	5	Biostatistics & epidemiology	Biostatistics	Precision = reproducibility (↓ by random error)
+bs49	5	Biostatistics & epidemiology	Biostatistics	Cohen kappa = (observed − expected agreement)/(1 − expected)
+bs50	5	Biostatistics & epidemiology	Biostatistics	Reliability = reproducibility (test-retest, inter-rater)
+bs51	5	Biostatistics & epidemiology	Biostatistics	Incidence rate = new cases / person-time at risk (exclude existing cases
+bs52	5	Biostatistics & epidemiology	Biostatistics	Point prevalence = existing cases / population at one time
+cv72	5	Cardiovascular	Histology	Weibel-Palade bodies
 cv73	5	Cardiovascular	Pathology	Giant cell arteritis
-cv74	5	Cardiovascular	Physiology	Valsalva maneuver effects on murmurs
-cv75	5	Cardiovascular	Immunology	Kawasaki IVIG and aspirin
+cv74	5	Cardiovascular	Physiology	HCM murmur ↑ with ↓LV volume (Valsalva strain, standing) and ↓ with ↑preload/afterload (sq
+cv75	5	Cardiovascular	Immunology	Kawasaki disease
 cv76	5	Cardiovascular	Genetics	Brugada syndrome
 cv77	5	Cardiovascular	Pathology	Takayasu arteritis
-cv78	5	Cardiovascular	Physiology	Splitting of S2: paradoxical split in LBBB
-cv79	5	Cardiovascular	Biochemistry	PCSK9 inhibitors
-cv80	5	Cardiovascular	Anatomy	Embryology: truncus arteriosus and conotruncal septum
-cv81	5	Cardiovascular	Pathology	Polyarteritis nodosa with hepatitis B
-cv82	5	Cardiovascular	Physiology	Fixed split S2 in atrial septal defect
-cv83	5	Cardiovascular	Pathology	Granulomatosis with polyangiitis
-en54	5	Endocrine	Pharmacology	Bromocriptine/cabergoline
-en55	5	Endocrine	Pathology	Waterhouse-Friderichsen
+cv78	5	Cardiovascular	Physiology	Paradoxical splitting (A2 after P2
+cv79	5	Cardiovascular	Biochemistry	PCSK9 inhibitors (alirocumab, evolocumab
+cv80	5	Cardiovascular	Anatomy	Conotruncal defects (neural crest)
+cv81	5	Cardiovascular	Pathology	Polyarteritis nodosa
+cv82	5	Cardiovascular	Physiology	ASD
+cv83	5	Cardiovascular	Pathology	GPA
+en54	5	Endocrine	Pharmacology	Prolactinoma
+en55	5	Endocrine	Pathology	Waterhouse-Friderichsen syndrome
 en56	5	Endocrine	Physiology	Hypoglycemia unawareness
-en57	5	Endocrine	Histology	Adrenal cortex zones
+en57	5	Endocrine	Histology	Adrenal cortex "GFR"
 en58	5	Endocrine	Pathology	Adrenal crisis after steroid withdrawal
-en59	5	Endocrine	Physiology	Sick euthyroid syndrome
-en60	5	Endocrine	Biochemistry	11-beta hydroxylase deficiency
+en59	5	Endocrine	Physiology	Euthyroid sick syndrome
+en60	5	Endocrine	Biochemistry	CAH
 en61	5	Endocrine	Pathology	Adrenal incidentaloma
-en62	5	Endocrine	Pharmacology	Octreotide for acromegaly
-en63	5	Endocrine	Physiology	Hypocalcemia after thyroidectomy (Chvostek)
-et59	5	Ethics & communication	Ethics	Pregnant patient refusing cesarean
-et60	5	Ethics & communication	Behavioral science	Nonadherence exploration
-et61	5	Ethics & communication	Ethics	Conscientious objection and referral
-et62	5	Ethics & communication	Ethics	Gifts from patients
-et63	5	Ethics & communication	Ethics	Relationship with patients boundaries
-et64	5	Ethics & communication	Behavioral science	Motivational interviewing for alcohol
-et65	5	Ethics & communication	Ethics	Treating family members
-et66	5	Ethics & communication	Ethics	Social media professionalism
-et67	5	Ethics & communication	Ethics	Impaired colleague reporting
-et68	5	Ethics & communication	Behavioral science	Patient grieving a loss
-gi65	5	Gastrointestinal	Physiology	Migrating motor complex and motilin
-gi66	5	Gastrointestinal	Microbiology	Campylobacter
-gi67	5	Gastrointestinal	Anatomy	Gut rotation and malrotation volvulus
+en62	5	Endocrine	Pharmacology	Octreotide/lanreotide (somatostatin analogs)
+en63	5	Endocrine	Physiology	Post-thyroidectomy hypocalcemia (hypoparathyroidism)
+et59	5	Ethics & communication	Ethics	A pregnant patient with capacity may refuse treatment, even if it endangers the fetus
+et60	5	Ethics & communication	Behavioral science	Nonadherence
+et61	5	Ethics & communication	Ethics	Conscientious objection
+et62	5	Ethics & communication	Ethics	Patient gifts
+et63	5	Ethics & communication	Ethics	Romantic relationships with current patients are unethical (power imbalance)
+et64	5	Ethics & communication	Behavioral science	Health misinformation
+et65	5	Ethics & communication	Ethics	Treating family/self
+et66	5	Ethics & communication	Ethics	Social media
+et67	5	Ethics & communication	Ethics	Treating self/family
+et68	5	Ethics & communication	Behavioral science	Normal grief
+gi65	5	Gastrointestinal	Physiology	Migrating motor complex
+gi66	5	Gastrointestinal	Microbiology	Campylobacter jejuni
+gi67	5	Gastrointestinal	Anatomy	Malrotation
 gi68	5	Gastrointestinal	Pathology	Angiodysplasia
 gi69	5	Gastrointestinal	Biochemistry	Crigler-Najjar type 1
-gi70	5	Gastrointestinal	Physiology	Gastric emptying and diabetic gastroparesis
-gi71	5	Gastrointestinal	Pathology	Ischemic colitis watershed
-gi72	5	Gastrointestinal	Microbiology	Vibrio parahaemolyticus raw shellfish
-gi73	5	Gastrointestinal	Histology	Serrated polyps
+gi70	5	Gastrointestinal	Physiology	Diabetic gastroparesis
+gi71	5	Gastrointestinal	Pathology	Ischemic colitis
+gi72	5	Gastrointestinal	Microbiology	Vibrio parahaemolyticus
+gi73	5	Gastrointestinal	Histology	Sessile serrated lesion
 gi74	5	Gastrointestinal	Pathology	Acute mesenteric ischemia
-gi75	5	Gastrointestinal	Anatomy	Pyloric and duodenal atresia (double bubble)
-gp68	5	General principles	Pathology	Ethambutol optic neuritis
-gp69	5	General principles	Histology	Cell cycle checkpoints
-gp70	5	General principles	Pharmacology	Cephalosporin generations
-gp71	5	General principles	Physiology	Isoproterenol hemodynamics
-gp72	5	General principles	Microbiology	Obligate intracellular bacteria
-gp73	5	General principles	Pharmacology	Carbapenems
-gp74	5	General principles	Pathology	NRTIs and lactic acidosis
-gp75	5	General principles	Histology	Cytoskeleton intermediate filaments
+gi75	5	Gastrointestinal	Anatomy	Duodenal atresia
+gp68	5	General principles	Pathology	Ethambutol
+gp69	5	General principles	Histology	G1 checkpoint
+gp70	5	General principles	Pharmacology	Cephalosporins
+gp71	5	General principles	Physiology	Isoproterenol
+gp72	5	General principles	Microbiology	Obligate intracellular bacteria (Rickettsia, Chlamydia, Coxiella)
+gp73	5	General principles	Pharmacology	Imipenem + cilastatin (inhibits renal dehydropeptidase I)
+gp74	5	General principles	Pathology	NRTIs inhibit mitochondrial DNA polymerase gamma → lactic acidosis, microvesicular steatos
+gp75	5	General principles	Histology	Intermediate filament markers
 gp76	5	General principles	Pharmacology	Aztreonam
-gp77	5	General principles	Biochemistry	Free radical injury
-gp78	5	General principles	Microbiology	Biofilm
-gp79	5	General principles	Pharmacology	Aminoglycoside mechanism and anaerobes
+gp77	5	General principles	Biochemistry	Reperfusion injury
+gp78	5	General principles	Microbiology	Biofilms (S epidermidis, S aureus, Pseudomonas, viridans strep on devices/valves)
+gp79	5	General principles	Pharmacology	Aminoglycosides
 hm54	5	Heme & onc	Biochemistry	Cancer cachexia
-hm55	5	Heme & onc	Pathology	Vitamin K deficiency newborn
-hm56	5	Heme & onc	Pharmacology	Etoposide topoisomerase II
-hm57	5	Heme & onc	Pathology	Acute lymphoblastic leukemia children
-hm58	5	Heme & onc	Immunology	Graft-versus-host disease
-hm59	5	Heme & onc	Pathology	Acute myeloid leukemia
-hm60	5	Heme & onc	Biochemistry	Methotrexate leucovorin rescue
-hm61	5	Heme & onc	Physiology	Coagulation cascade intrinsic vs extrinsic
-hm62	5	Heme & onc	Pathology	Adult T-cell leukemia HTLV-1
+hm55	5	Heme & onc	Pathology	Vitamin K deficiency bleeding (newborn)
+hm56	5	Heme & onc	Pharmacology	Etoposide/teniposide
+hm57	5	Heme & onc	Pathology	B-ALL
+hm58	5	Heme & onc	Immunology	GVHD
+hm59	5	Heme & onc	Pathology	APL (AML M3)
+hm60	5	Heme & onc	Biochemistry	Methotrexate
+hm61	5	Heme & onc	Physiology	PT = extrinsic (VII) + common (X, V, II, I)
+hm62	5	Heme & onc	Pathology	Adult T-cell leukemia/lymphoma
 im35	5	Immunology	Immunology	C3 deficiency
-im36	5	Immunology	Immunology	Complement pathways classical vs alternative
-im37	5	Immunology	Immunology	Opsonization and splenic function
-im38	5	Immunology	Immunology	Antibody structure Fab and Fc
+im36	5	Immunology	Immunology	Complement
+im37	5	Immunology	Immunology	Asplenia
+im38	5	Immunology	Immunology	Antibody
 im39	5	Immunology	Biochemistry	Mycophenolate
 mu45	5	Multisystem	Microbiology	Dengue
-mu46	5	Multisystem	Genetics	Tuberous sclerosis multisystem
-mu47	5	Multisystem	Pathology	Sarcoidosis multisystem
+mu46	5	Multisystem	Genetics	Tuberous sclerosis (TSC1 hamartin/TSC2 tuberin, AD)
+mu47	5	Multisystem	Pathology	Sarcoidosis
 mu48	5	Multisystem	Microbiology	Zika
-mu49	5	Multisystem	Physiology	Aging physiology and frailty
+mu49	5	Multisystem	Physiology	Normal aging
 mu50	5	Multisystem	Biochemistry	Iodine deficiency
-ms48	5	Musculoskeletal	Anatomy	Hip dislocation sciatic nerve
+ms48	5	Musculoskeletal	Anatomy	Posterior hip dislocation (dashboard)
 ms49	5	Musculoskeletal	Pathology	Osteogenesis imperfecta
-ms50	5	Musculoskeletal	Histology	Cartilage types
+ms50	5	Musculoskeletal	Histology	Cartilage
 ms51	5	Musculoskeletal	Pathology	Achondroplasia
-ms52	5	Musculoskeletal	Immunology	SLE autoantibodies and complement
-ms53	5	Musculoskeletal	Anatomy	Femoral neck fracture avascular necrosis
-ms54	5	Musculoskeletal	Pathology	Osteomyelitis Staph aureus and Salmonella in sickle cell
+ms52	5	Musculoskeletal	Immunology	SLE labs
+ms53	5	Musculoskeletal	Anatomy	Displaced femoral neck (intracapsular) fracture → disrupts medial circumflex femoral arter
+ms54	5	Musculoskeletal	Pathology	Osteomyelitis
 ms55	5	Musculoskeletal	Microbiology	Necrotizing fasciitis
-ne59	5	Neurology	Pathology	Huntington disease caudate atrophy
-ne60	5	Neurology	Physiology	Sleep stages EEG
-ne61	5	Neurology	Immunology	Neuromyelitis optica aquaporin-4
-ne62	5	Neurology	Pathology	Lewy body dementia
-ne63	5	Neurology	Anatomy	Hypoglossal nerve lesion tongue deviation
-ne64	5	Neurology	Microbiology	Toxoplasma brain abscess in HIV
-ne65	5	Neurology	Pathology	Frontotemporal dementia Pick bodies
+ne59	5	Neurology	Genetics	SMA
+ne60	5	Neurology	Physiology	Sleep EEG
+ne61	5	Neurology	Immunology	NMO
+ne62	5	Neurology	Pathology	Dementia with Lewy bodies
+ne63	5	Neurology	Anatomy	CN XII LMN lesion
+ne64	5	Neurology	Microbiology	CNS toxoplasmosis (CD4 <100)
+ne65	5	Neurology	Pathology	Frontotemporal dementia
 ne66	5	Neurology	Physiology	Pupillary light reflex
 ne67	5	Neurology	Biochemistry	Krabbe disease
-ne68	5	Neurology	Anatomy	Trochlear nerve palsy head tilt
+ne68	5	Neurology	Anatomy	CN IV (superior oblique
 ps37	5	Psychiatry	Behavioral science	Illness anxiety disorder
-ps38	5	Psychiatry	Behavioral science	Factitious disorder vs malingering
-ps39	5	Psychiatry	Pathology	Trazodone priapism
-ps40	5	Psychiatry	Behavioral science	Borderline personality disorder and DBT
-ps41	5	Psychiatry	Behavioral science	Antisocial personality disorder
-rn50	5	Renal	Physiology	Normal anion gap acidosis from diarrhea
-rn51	5	Renal	Biochemistry	Kidney stones: cystine
+ps38	5	Psychiatry	Behavioral science	Intentional symptoms
+ps39	5	Psychiatry	Pathology	Trazodone
+ps40	5	Psychiatry	Behavioral science	Borderline personality disorder
+ps41	5	Psychiatry	Behavioral science	Antisocial PD
+rn50	5	Renal	Physiology	Normal anion gap acidosis
+rn51	5	Renal	Biochemistry	Cystinuria
 rn52	5	Renal	Pathology	Renal papillary necrosis
-rn53	5	Renal	Microbiology	BK virus in renal transplant
-rn54	5	Renal	Physiology	Metabolic alkalosis with diuretics (contraction)
-rn55	5	Renal	Immunology	Renal transplant acute cellular rejection
-rn56	5	Renal	Physiology	Respiratory alkalosis from anxiety and hypocalcemia symptoms
-rn57	5	Renal	Pathology	Acute pyelonephritis WBC casts
-rn58	5	Renal	Behavioral science	Enuresis behavioral management
-rp58	5	Reproductive	Physiology	Estrogen and progesterone actions on endometrium
-rp59	5	Reproductive	Pathology	Placenta accreta
-rp60	5	Reproductive	Pharmacology	Letrozole and aromatase inhibitors
+rn53	5	Renal	Microbiology	BK virus (polyomavirus)
+rn54	5	Renal	Physiology	Contraction alkalosis (loop/thiazide diuretics)
+rn55	5	Renal	Immunology	Acute cellular rejection
+rn56	5	Renal	Physiology	Respiratory alkalosis (hyperventilation)
+rn57	5	Renal	Pathology	Acute pyelonephritis
+rn58	5	Renal	Behavioral science	Nocturnal enuresis (≥5 years)
+rp58	5	Reproductive	Physiology	Endometrium
+rp59	5	Reproductive	Pathology	Placenta accreta spectrum (accreta → increta → percreta)
+rp60	5	Reproductive	Pharmacology	Aromatase inhibitors (letrozole, anastrozole, exemestane)
 rp61	5	Reproductive	Microbiology	Candida vaginitis
-rp62	5	Reproductive	Pathology	HELLP syndrome
-rp63	5	Reproductive	Physiology	Erection and ejaculation autonomic control
+rp62	5	Reproductive	Pathology	HELLP
+rp63	5	Reproductive	Physiology	Male sexual response
 rp64	5	Reproductive	Histology	Intraductal papilloma
-rp65	5	Reproductive	Pathology	Eclampsia magnesium
-rp66	5	Reproductive	Anatomy	Lymphatic drainage testes vs scrotum
-rp67	5	Reproductive	Pathology	Recurrent pregnancy loss antiphospholipid
-rs53	5	Respiratory	Microbiology	Blastomycosis broad-based budding
-rs54	5	Respiratory	Physiology	Central chemoreceptors and chronic CO2 retention (oxygen-induced hypercapnia)
-rs55	5	Respiratory	Pathology	Pulmonary hypertension: BMPR2
-rs56	5	Respiratory	Histology	Type II pneumocytes and lamellar bodies
-rs57	5	Respiratory	Microbiology	Coccidioidomycosis Southwest
-rs58	5	Respiratory	Physiology	Restrictive pattern: increased FEV1/FVC with low TLC
-rs59	5	Respiratory	Pathology	Lobar pneumonia stages (red, gray hepatization)
-rs60	5	Respiratory	Pharmacology	Montelukast leukotriene receptor
-rs61	5	Respiratory	Physiology	Flow-volume loop: fixed upper airway obstruction
-sk34	5	Skin	Pharmacology	Topical corticosteroid potencies
+rp65	5	Reproductive	Pathology	Eclampsia
+rp66	5	Reproductive	Anatomy	Lymphatic drainage
+rp67	5	Reproductive	Pathology	Antiphospholipid syndrome
+rs53	5	Respiratory	Microbiology	Blastomyces
+rs54	5	Respiratory	Physiology	Oxygen-induced hypercapnia in COPD
+rs55	5	Respiratory	Pathology	PAH
+rs56	5	Respiratory	Histology	Type II pneumocytes
+rs57	5	Respiratory	Microbiology	Coccidioides
+rs58	5	Respiratory	Physiology	Restrictive disease
+rs59	5	Respiratory	Pathology	Lobar pneumonia stages
+rs60	5	Respiratory	Pharmacology	Aspirin-exacerbated respiratory disease
+rs61	5	Respiratory	Physiology	Flow-volume loops
+sk34	5	Skin	Pharmacology	Topical steroids
 sk35	5	Skin	Pathology	Rosacea
-sk36	5	Skin	Physiology	Burns depth classification
-sk37	5	Skin	Pathology	Acne vulgaris pathogenesis
-sk38	5	Skin	Microbiology	Measles Koplik spots
+sk36	5	Skin	Physiology	Burns
+sk37	5	Skin	Pathology	Acne
+sk38	5	Skin	Microbiology	Measles
 bc51	6	Biochem & genetics	Biochemistry	Cholesterol synthesis
-bc52	6	Biochem & genetics	Genetics	Fragile X premutation
-bc53	6	Biochem & genetics	Biochemistry	Lipoprotein metabolism
-bc54	6	Biochem & genetics	Biochemistry	Urea cycle OTC deficiency
-bc55	6	Biochem & genetics	Genetics	Trinucleotide repeat expansion
-bc56	6	Biochem & genetics	Biochemistry	Maple syrup urine disease
-bc57	6	Biochem & genetics	Genetics	Point mutation types: missense nonsense
-bs53	6	Biostatistics & epidemiology	Biostatistics	Mortality rate vs case fatality rate
-bs54	6	Biostatistics & epidemiology	Biostatistics	Standardized mortality ratio
-bs55	6	Biostatistics & epidemiology	Biostatistics	Attack rate in outbreak
-bs56	6	Biostatistics & epidemiology	Biostatistics	Epidemic curves point-source
-bs57	6	Biostatistics & epidemiology	Biostatistics	Herd immunity threshold
+bc52	6	Biochem & genetics	Genetics	FMR1 CGG
+bc53	6	Biochem & genetics	Biochemistry	Type I hyperlipoproteinemia
+bc54	6	Biochem & genetics	Biochemistry	OTC deficiency
+bc55	6	Biochem & genetics	Genetics	Trinucleotide repeat diseases
+bc56	6	Biochem & genetics	Biochemistry	MSUD
+bc57	6	Biochem & genetics	Genetics	Point mutations
+bs53	6	Biostatistics & epidemiology	Biostatistics	Case fatality rate = deaths from disease / cases (severity)
+bs54	6	Biostatistics & epidemiology	Biostatistics	SMR = observed/expected deaths (adjusted for age/sex)
+bs55	6	Biostatistics & epidemiology	Biostatistics	Attack rate = ill / exposed (cumulative incidence in outbreak)
+bs56	6	Biostatistics & epidemiology	Biostatistics	Epidemic curves
+bs57	6	Biostatistics & epidemiology	Biostatistics	Herd immunity threshold = 1 − 1/R0
 bs58	6	Biostatistics & epidemiology	Biostatistics	Screening criteria
-cv84	6	Cardiovascular	Physiology	Jugular venous waveform: cannon a waves
-cv85	6	Cardiovascular	Microbiology	Coxsackie B myocarditis
-cv86	6	Cardiovascular	Pathology	Eosinophilic granulomatosis with polyangiitis
-cv87	6	Cardiovascular	Pharmacology	Hydralazine and isosorbide dinitrate
-cv88	6	Cardiovascular	Physiology	Hemorrhage: compensatory responses
-cv89	6	Cardiovascular	Pathology	IgA vasculitis (Henoch-Schönlein purpura)
-cv90	6	Cardiovascular	Biochemistry	Niacin flushing and prostaglandins
-cv91	6	Cardiovascular	Anatomy	Transposition of the great arteries
-cv92	6	Cardiovascular	Physiology	Autoregulation of cerebral and coronary flow
-cv93	6	Cardiovascular	Pathology	Buerger disease (thromboangiitis obliterans)
-cv94	6	Cardiovascular	Histology	Purkinje fiber histology and conduction velocity
-cv95	6	Cardiovascular	Pathology	Hypertensive emergency: hyperplastic arteriolosclerosis
-en64	6	Endocrine	Anatomy	Recurrent laryngeal nerve in thyroidectomy
+cv84	6	Cardiovascular	Physiology	JVP
+cv85	6	Cardiovascular	Microbiology	Viral myocarditis
+cv86	6	Cardiovascular	Pathology	EGPA
+cv87	6	Cardiovascular	Pharmacology	Hydralazine (arteriolar, ↓afterload
+cv88	6	Cardiovascular	Physiology	Hemorrhage
+cv89	6	Cardiovascular	Pathology	IgA vasculitis (HSP)
+cv90	6	Cardiovascular	Biochemistry	Niacin
+cv91	6	Cardiovascular	Anatomy	Transposition of great arteries
+cv92	6	Cardiovascular	Physiology	Autoregulation
+cv93	6	Cardiovascular	Pathology	Buerger disease
+cv94	6	Cardiovascular	Histology	Purkinje fibers
+cv95	6	Cardiovascular	Pathology	Hypertensive emergency
+en64	6	Endocrine	Anatomy	Recurrent laryngeal nerve
 en65	6	Endocrine	Pathology	Neuroblastoma
-en66	6	Endocrine	Physiology	Secondary hyperparathyroidism in CKD
-en67	6	Endocrine	Pathology	MEN1 (pituitary, parathyroid, pancreas)
-en68	6	Endocrine	Pharmacology	Glucocorticoid side effects
-en69	6	Endocrine	Physiology	Primary vs secondary adrenal insufficiency (hyperpigmentation)
+en66	6	Endocrine	Physiology	Secondary hyperparathyroidism (CKD)
+en67	6	Endocrine	Pathology	MEN1 (menin, chr 11)
+en68	6	Endocrine	Pharmacology	Glucocorticoid adverse effects
+en69	6	Endocrine	Physiology	Primary adrenal insufficiency
 en70	6	Endocrine	Genetics	Pendred syndrome
-en71	6	Endocrine	Pathology	MEN2B marfanoid
-en72	6	Endocrine	Histology	Thyroid follicle histology
-et69	6	Ethics & communication	Ethics	Sexual harassment by supervisor
-et70	6	Ethics & communication	Ethics	Conflict of interest research funding
-et71	6	Ethics & communication	Ethics	Research ethics IRB vulnerable populations
-et72	6	Ethics & communication	Behavioral science	Discussing a terminal prognosis (SPIKES ask-tell-ask)
-et73	6	Ethics & communication	Ethics	Research placebo use ethics
-et74	6	Ethics & communication	Ethics	Recruitment coercion
-et75	6	Ethics & communication	Ethics	Disclosure of genetic results to relatives
-et76	6	Ethics & communication	Behavioral science	Silence and pauses
-et77	6	Ethics & communication	Ethics	Incidental findings disclosure
-gi76	6	Gastrointestinal	Physiology	Swallowing: upper esophageal sphincter
-gi77	6	Gastrointestinal	Pathology	Small bowel obstruction from adhesions
+en71	6	Endocrine	Pathology	MEN2B (RET)
+en72	6	Endocrine	Histology	Thyroid histology
+et69	6	Ethics & communication	Ethics	Sexual harassment report
+et70	6	Ethics & communication	Ethics	Conflicts of interest
+et71	6	Ethics & communication	Ethics	Vulnerable research populations (prisoners, children, pregnant women/fetuses, adults lacki
+et72	6	Ethics & communication	Behavioral science	Request for nonindicated test
+et73	6	Ethics & communication	Ethics	Placebo controls when effective treatment exists
+et74	6	Ethics & communication	Ethics	Research recruitment
+et75	6	Ethics & communication	Ethics	Genetic results
+et76	6	Ethics & communication	Behavioral science	Using silence
+et77	6	Ethics & communication	Ethics	Incidental findings
+gi76	6	Gastrointestinal	Physiology	Receptive relaxation/accommodation
+gi77	6	Gastrointestinal	Pathology	Small bowel obstruction
 gi78	6	Gastrointestinal	Pharmacology	Sucralfate
-gi79	6	Gastrointestinal	Microbiology	Enterotoxigenic E. coli traveler's diarrhea
-gi80	6	Gastrointestinal	Pathology	Volvulus sigmoid
-gi81	6	Gastrointestinal	Histology	Alcoholic hepatitis Mallory bodies AST:ALT
-gi82	6	Gastrointestinal	Physiology	Vitamin B12 absorption intrinsic factor
-gi83	6	Gastrointestinal	Behavioral science	Anorexia vs bulimia GI signs
+gi79	6	Gastrointestinal	Microbiology	ETEC
+gi80	6	Gastrointestinal	Pathology	Sigmoid volvulus
+gi81	6	Gastrointestinal	Histology	Alcoholic hepatitis
+gi82	6	Gastrointestinal	Physiology	B12 absorption
+gi83	6	Gastrointestinal	Behavioral science	Bulimia nervosa
 gi84	6	Gastrointestinal	Pathology	Intussusception
-gi85	6	Gastrointestinal	Microbiology	Yersinia pseudoappendicitis
-gp80	6	General principles	Pathology	Abacavir HLA-B*5701
-gp81	6	General principles	Physiology	Cholinergic agonists bethanechol
-gp82	6	General principles	Histology	Plasma membrane composition
+gi85	6	Gastrointestinal	Microbiology	Yersinia enterocolitica
+gp80	6	General principles	Pathology	HLA-drug hypersensitivity
+gp81	6	General principles	Physiology	Direct cholinergic agonists
+gp82	6	General principles	Histology	Plasma membrane
 gp83	6	General principles	Pharmacology	Macrolides
-gp84	6	General principles	Microbiology	Viral replication RNA vs DNA
-gp85	6	General principles	Pathology	Irreversible injury membrane damage
+gp84	6	General principles	Microbiology	Positive-sense RNA = mRNA (naked RNA infectious)
+gp85	6	General principles	Pathology	Irreversible injury
 gp86	6	General principles	Pharmacology	Clindamycin
-gp87	6	General principles	Histology	Endoplasmic reticulum and Golgi
-gp88	6	General principles	Behavioral science	Adolescent development HEADSS
+gp87	6	General principles	Histology	Microvilli/stereocilia
+gp88	6	General principles	Behavioral science	Adolescent interview
 gp89	6	General principles	Pharmacology	Linezolid
-gp90	6	General principles	Pathology	Dystrophic vs metastatic calcification
-hm63	6	Heme & onc	Pathology	Polycythemia vera JAK2
-hm64	6	Heme & onc	Pharmacology	Irinotecan topoisomerase I
+gp90	6	General principles	Pathology	Dystrophic calcification
+hm63	6	Heme & onc	Pathology	Polycythemia vera
+hm64	6	Heme & onc	Pharmacology	Irinotecan/topotecan
 hm65	6	Heme & onc	Pathology	Essential thrombocythemia
-hm66	6	Heme & onc	Biochemistry	5-fluorouracil
-hm67	6	Heme & onc	Pathology	Myelofibrosis teardrop cells
-hm68	6	Heme & onc	Microbiology	EBV lymphoma in immunosuppressed
-hm69	6	Heme & onc	Histology	Lymph node architecture
+hm66	6	Heme & onc	Biochemistry	5-FU → 5-FdUMP inhibits thymidylate synthase (ternary complex with methylene-THF)
+hm67	6	Heme & onc	Pathology	Primary myelofibrosis
+hm68	6	Heme & onc	Microbiology	PTLD
+hm69	6	Heme & onc	Histology	Lymph node
 hm70	6	Heme & onc	Pathology	Burkitt lymphoma
 hm71	6	Heme & onc	Pharmacology	Bevacizumab
-im40	6	Immunology	Immunology	Immunoglobulin isotypes functions
-im41	6	Immunology	Immunology	Vaccines live attenuated vs inactivated
-im42	6	Immunology	Pharmacology	Sirolimus
-im43	6	Immunology	Immunology	Conjugate vaccine T-dependent response
-im44	6	Immunology	Immunology	Passive vs active immunity
-mu51	6	Multisystem	Microbiology	Ebola
+im40	6	Immunology	Immunology	Isotypes
+im41	6	Immunology	Immunology	Live attenuated vaccines (MMR, varicella, yellow fever, intranasal flu, oral polio, rotavi
+im42	6	Immunology	Pharmacology	Sirolimus/everolimus
+im43	6	Immunology	Immunology	T-independent (polysaccharide)
+im44	6	Immunology	Immunology	Passive immunity
+mu51	6	Multisystem	Microbiology	Ebola (filovirus, filamentous −ssRNA)
 mu52	6	Multisystem	Pathology	IgG4-related disease
-mu53	6	Multisystem	Biochemistry	Total parenteral nutrition complications
-mu54	6	Multisystem	Microbiology	Typhus
-mu55	6	Multisystem	Pharmacology	Calcium channel blocker overdose (hyperglycemia, high-dose insulin)
-mu56	6	Multisystem	Pathology	Amyloidosis multisystem
-ms56	6	Musculoskeletal	Biochemistry	Collagen synthesis steps
-ms57	6	Musculoskeletal	Pathology	Vertebral osteomyelitis (Pott)
-ms58	6	Musculoskeletal	Anatomy	Obturator nerve
-ms59	6	Musculoskeletal	Physiology	Muscle fiber types I vs II
+mu53	6	Multisystem	Biochemistry	TPN complications
+mu54	6	Multisystem	Microbiology	Epidemic typhus
+mu55	6	Multisystem	Pharmacology	Non-DHP CCB toxicity (verapamil, diltiazem)
+mu56	6	Multisystem	Pathology	AL amyloidosis
+ms56	6	Musculoskeletal	Biochemistry	Collagen
+ms57	6	Musculoskeletal	Pathology	Pott disease
+ms58	6	Musculoskeletal	Anatomy	Obturator nerve (L2–L4)
+ms59	6	Musculoskeletal	Physiology	Type I
 ms60	6	Musculoskeletal	Pathology	Ewing sarcoma
 ms61	6	Musculoskeletal	Pharmacology	Rituximab
-ms62	6	Musculoskeletal	Anatomy	Superior gluteal nerve Trendelenburg
+ms62	6	Musculoskeletal	Anatomy	Superior gluteal nerve (L4–S1)
 ms63	6	Musculoskeletal	Pathology	Giant cell tumor of bone
-ne69	6	Neurology	Pathology	Creutzfeldt-Jakob disease
-ne70	6	Neurology	Histology	Ischemic stroke timeline red neurons
-ne71	6	Neurology	Physiology	Vestibular system and nystagmus
+ne69	6	Neurology	Pathology	CJD (prion)
+ne70	6	Neurology	Histology	Ischemic stroke histology
+ne71	6	Neurology	Physiology	BPPV
 ne72	6	Neurology	Pathology	Vascular dementia
-ne73	6	Neurology	Anatomy	Abducens palsy raised ICP
-ne74	6	Neurology	Pathology	Spinal muscular atrophy
+ne73	6	Neurology	Anatomy	CN VI (lateral rectus)
+ne74	6	Neurology	Pathology	SMA
 ne75	6	Neurology	Microbiology	Neurocysticercosis
-ne76	6	Neurology	Physiology	Pain pathways and gate control
+ne76	6	Neurology	Physiology	Pain
 ne77	6	Neurology	Pathology	Friedreich ataxia
-ne78	6	Neurology	Anatomy	Visual field defects: pituitary bitemporal hemianopia
-ps42	6	Psychiatry	Behavioral science	Cluster A personality disorders
-ps43	6	Psychiatry	Pharmacology	Valproate and lamotrigine in bipolar
-ps44	6	Psychiatry	Behavioral science	Cluster C personality disorders
-ps45	6	Psychiatry	Behavioral science	Narcissistic and histrionic personality
-ps46	6	Psychiatry	Behavioral science	Defense mechanisms immature
-ps47	6	Psychiatry	Pathology	Atypical antipsychotics metabolic syndrome
-rn59	6	Renal	Physiology	Delta-delta mixed disorder
-rn60	6	Renal	Pathology	Kidney stones: struvite Proteus
-rn61	6	Renal	Anatomy	Kidney embryology: ureteric bud and metanephric mesenchyme
-rn62	6	Renal	Physiology	Psychogenic polydipsia vs diabetes insipidus water deprivation
-rn63	6	Renal	Pathology	Renal cell carcinoma VHL
-rn64	6	Renal	Physiology	Hyponatremia correction and osmotic demyelination
-rn65	6	Renal	Pharmacology	Sevelamer and calcium binders
-rn66	6	Renal	Histology	Podocyte effacement electron microscopy
-rn67	6	Renal	Physiology	Hypernatremia in elderly
-rp68	6	Reproductive	Physiology	Fetal lung maturity lecithin-sphingomyelin
-rp69	6	Reproductive	Microbiology	Herpes simplex genital
-rp70	6	Reproductive	Pathology	Breast fibroadenoma
+ne78	6	Neurology	Anatomy	Visual fields
+ps42	6	Psychiatry	Behavioral science	Cluster A ("weird")
+ps43	6	Psychiatry	Pharmacology	Bipolar anticonvulsants
+ps44	6	Psychiatry	Behavioral science	Cluster C ("worried")
+ps45	6	Psychiatry	Behavioral science	Cluster B ("wild")
+ps46	6	Psychiatry	Behavioral science	Immature defenses
+ps47	6	Psychiatry	Pathology	Atypical antipsychotic metabolic syndrome
+rn59	6	Renal	Physiology	Delta-delta
+rn60	6	Renal	Pathology	Struvite stones
+rn61	6	Renal	Anatomy	Kidney development
+rn62	6	Renal	Physiology	Water deprivation test
+rn63	6	Renal	Pathology	VHL (3p)
+rn64	6	Renal	Physiology	Osmotic demyelination (central pontine myelinolysis)
+rn65	6	Renal	Pharmacology	Sevelamer
+rn66	6	Renal	Histology	Minimal change disease
+rn67	6	Renal	Physiology	Hypernatremia = water deficit + no access to water/impaired thirst (elderly, infants, intu
+rp68	6	Reproductive	Physiology	Fetal lung maturity
+rp69	6	Reproductive	Microbiology	Genital herpes
+rp70	6	Reproductive	Pathology	Fibroadenoma
 rp71	6	Reproductive	Histology	Seminoma
-rp72	6	Reproductive	Genetics	Fragile X macroorchidism
+rp72	6	Reproductive	Genetics	Fragile X
 rp73	6	Reproductive	Pathology	Phyllodes tumor
-rp74	6	Reproductive	Physiology	Postpartum physiology
-rp75	6	Reproductive	Pharmacology	Tamoxifen and raloxifene
-rp76	6	Reproductive	Pathology	Ductal carcinoma in situ comedo
-rs62	6	Respiratory	Pathology	Lung abscess from aspiration (right lower lobe)
-rs63	6	Respiratory	Microbiology	Aspergilloma and ABPA
-rs64	6	Respiratory	Anatomy	Tracheoesophageal fistula types
-rs65	6	Respiratory	Physiology	Lung volumes: FRC and elastic recoil balance
-rs66	6	Respiratory	Pathology	Squamous cell lung cancer and PTHrP hypercalcemia
-rs67	6	Respiratory	Microbiology	Pseudomonas in cystic fibrosis
-rs68	6	Respiratory	Physiology	Work of breathing in obstructive disease
-rs69	6	Respiratory	Pathology	Pancoast tumor and Horner syndrome
-sk39	6	Skin	Histology	Skin junctions: desmosomes vs hemidesmosomes
+rp74	6	Reproductive	Physiology	Postpartum
+rp75	6	Reproductive	Pharmacology	SERMs
+rp76	6	Reproductive	Pathology	DCIS
+rs62	6	Respiratory	Pathology	Lung abscess
+rs63	6	Respiratory	Microbiology	ABPA
+rs64	6	Respiratory	Anatomy	TE fistula
+rs65	6	Respiratory	Physiology	FRC = ERV + RV
+rs66	6	Respiratory	Pathology	Squamous cell lung cancer
+rs67	6	Respiratory	Microbiology	Cystic fibrosis
+rs68	6	Respiratory	Physiology	Work of breathing = elastic + resistive
+rs69	6	Respiratory	Pathology	Pancoast tumor
+sk39	6	Skin	Histology	Merkel cell carcinoma
 sk40	6	Skin	Pathology	Hidradenitis suppurativa
-sk41	6	Skin	Microbiology	Erythema infectiosum parvovirus
+sk41	6	Skin	Microbiology	Erythrasma
 sk42	6	Skin	Pathology	Vitiligo
-sk43	6	Skin	Pharmacology	Minoxidil topical and finasteride for hair loss
-bc58	7	Biochem & genetics	Biochemistry	Tyrosinemia
-bc59	7	Biochem & genetics	Genetics	Frameshift mutation
-bc60	7	Biochem & genetics	Biochemistry	Albinism and catecholamines from tyrosine
+sk43	6	Skin	Pharmacology	Androgenetic alopecia
+bc58	7	Biochem & genetics	Biochemistry	Tyrosinemia type I
+bc59	7	Biochem & genetics	Genetics	Frameshift (indel not a multiple of 3) → misread codons, early stop → absent protein (Duch
+bc60	7	Biochem & genetics	Biochemistry	Albinism
 bc61	7	Biochem & genetics	Biochemistry	Niemann-Pick
-bc62	7	Biochem & genetics	Genetics	Splice-site mutation
-bc63	7	Biochem & genetics	Biochemistry	Fabry disease
+bc62	7	Biochem & genetics	Genetics	Splice-site mutation (GT…AG intron borders) → intron retained in mRNA → abnormal or absent
+bc63	7	Biochem & genetics	Biochemistry	Fabry
 bc64	7	Biochem & genetics	Genetics	Loss of heterozygosity
-bs59	7	Biostatistics & epidemiology	Biostatistics	Primary, secondary, tertiary prevention
+bs59	7	Biostatistics & epidemiology	Biostatistics	Prevention levels
 bs60	7	Biostatistics & epidemiology	Biostatistics	Quaternary prevention
-bs61	7	Biostatistics & epidemiology	Biostatistics	Null hypothesis and p-values
-bs62	7	Biostatistics & epidemiology	Biostatistics	Statistical power
-bs63	7	Biostatistics & epidemiology	Biostatistics	Type I error multiple comparisons
-bs64	7	Biostatistics & epidemiology	Biostatistics	t-test vs ANOVA vs chi-square
-bs65	7	Biostatistics & epidemiology	Biostatistics	Correlation coefficient
-cv96	7	Cardiovascular	Physiology	Poiseuille law and vessel radius
-cv97	7	Cardiovascular	Pathology	Cardiac myxoma
-cv98	7	Cardiovascular	Physiology	Bezold-Jarisch/vasovagal syncope
-cv99	7	Cardiovascular	Anatomy	Ventricular septal defect: membranous
-cv100	7	Cardiovascular	Biochemistry	Fibrates and gemfibrozil-statin interaction
-cv101	7	Cardiovascular	Pathology	Infective endocarditis: subacute viridans on damaged valve
-cv102	7	Cardiovascular	Physiology	Heart sound S3 vs S4 physiology
-cv103	7	Cardiovascular	Microbiology	Prosthetic valve endocarditis Staph epidermidis
+bs61	7	Biostatistics & epidemiology	Biostatistics	p-value = probability of a result at least this extreme if the null hypothesis is true
+bs62	7	Biostatistics & epidemiology	Biostatistics	Power = 1 − β
+bs63	7	Biostatistics & epidemiology	Biostatistics	Multiple comparisons inflate type I error (20 tests at 0
+bs64	7	Biostatistics & epidemiology	Biostatistics	t-test
+bs65	7	Biostatistics & epidemiology	Biostatistics	Correlation r
+cv96	7	Cardiovascular	Physiology	Poiseuille
+cv97	7	Cardiovascular	Pathology	Atrial myxoma
+cv98	7	Cardiovascular	Physiology	Vasovagal syncope
+cv99	7	Cardiovascular	Anatomy	VSD (membranous most common)
+cv100	7	Cardiovascular	Biochemistry	Fibrates
+cv101	7	Cardiovascular	Pathology	Subacute endocarditis
+cv102	7	Cardiovascular	Physiology	S4
+cv103	7	Cardiovascular	Microbiology	Early prosthetic valve endocarditis
 cv104	7	Cardiovascular	Pathology	Libman-Sacks endocarditis
-cv105	7	Cardiovascular	Pharmacology	Direct thrombin inhibitor dabigatran reversal (idarucizumab)
-cv106	7	Cardiovascular	Physiology	Hypertrophy: concentric vs eccentric remodeling
-cv107	7	Cardiovascular	Pathology	Nonbacterial thrombotic endocarditis in cancer
-en73	7	Endocrine	Physiology	Dexamethasone suppression test interpretation
-en74	7	Endocrine	Biochemistry	17-alpha hydroxylase deficiency
+cv105	7	Cardiovascular	Pharmacology	Dabigatran (direct thrombin inhibitor) → reverse with idarucizumab (or dialysis)
+cv106	7	Cardiovascular	Physiology	Concentric hypertrophy (pressure overload
+cv107	7	Cardiovascular	Pathology	Marantic (nonbacterial thrombotic) endocarditis
+en73	7	Endocrine	Physiology	Vitamin D
+en74	7	Endocrine	Biochemistry	17α-hydroxylase deficiency
 en75	7	Endocrine	Pathology	Insulinoma
-en76	7	Endocrine	Physiology	SIADH vs cerebral salt wasting
+en76	7	Endocrine	Physiology	Cerebral salt wasting vs SIADH
 en77	7	Endocrine	Pharmacology	Fludrocortisone
 en78	7	Endocrine	Pathology	Glucagonoma
-en79	7	Endocrine	Physiology	Water deprivation test interpretation
+en79	7	Endocrine	Physiology	Water deprivation test
 en80	7	Endocrine	Pathology	VIPoma
-en81	7	Endocrine	Anatomy	Pituitary embryology Rathke pouch
-en82	7	Endocrine	Physiology	Vitamin D 1-alpha hydroxylation
-et78	7	Ethics & communication	Ethics	Truth-telling family requests to withhold diagnosis
-et79	7	Ethics & communication	Behavioral science	Hostile family member at bedside
+en81	7	Endocrine	Anatomy	Craniopharyngioma
+en82	7	Endocrine	Physiology	Vitamin D
+et78	7	Ethics & communication	Ethics	Family asks to withhold diagnosis
+et79	7	Ethics & communication	Behavioral science	Angry family
 et80	7	Ethics & communication	Ethics	Cultural requests for family-centered disclosure
-et81	7	Ethics & communication	Ethics	Medical errors apology laws
+et81	7	Ethics & communication	Ethics	Just culture
 et82	7	Ethics & communication	Ethics	Wrong-site surgery prevention
-et83	7	Ethics & communication	Behavioral science	Patient flirting with physician
-et84	7	Ethics & communication	Ethics	Duty to treat infectious patients
-et85	7	Ethics & communication	Ethics	Resource allocation scarce ventilators
-et86	7	Ethics & communication	Ethics	EMTALA stabilization
-et87	7	Ethics & communication	Behavioral science	Disclosing a diagnosis to a deaf patient
-gi86	7	Gastrointestinal	Anatomy	Omphalocele vs gastroschisis
+et83	7	Ethics & communication	Behavioral science	Patient flirts
+et84	7	Ethics & communication	Ethics	Duty to treat
+et85	7	Ethics & communication	Ethics	Scarce resource allocation (crisis standards)
+et86	7	Ethics & communication	Ethics	EMTALA
+et87	7	Ethics & communication	Behavioral science	Deaf patient
+gi86	7	Gastrointestinal	Anatomy	Omphalocele
 gi87	7	Gastrointestinal	Biochemistry	Orlistat
 gi88	7	Gastrointestinal	Pathology	Appendicitis
-gi89	7	Gastrointestinal	Physiology	Fat digestion: pancreatic lipase and micelles
-gi90	7	Gastrointestinal	Pathology	Familial adenomatous polyposis
-gi91	7	Gastrointestinal	Histology	Gastric layers and cells (chief, parietal)
+gi89	7	Gastrointestinal	Physiology	Fat digestion
+gi90	7	Gastrointestinal	Pathology	FAP
+gi91	7	Gastrointestinal	Histology	Gastric body
 gi92	7	Gastrointestinal	Microbiology	Rotavirus
-gi93	7	Gastrointestinal	Pharmacology	Bismuth and H. pylori quadruple therapy
-gi94	7	Gastrointestinal	Pathology	Lynch syndrome microsatellite instability
-gi95	7	Gastrointestinal	Physiology	Secretory vs osmotic diarrhea stool osmotic gap
+gi93	7	Gastrointestinal	Pharmacology	H
+gi94	7	Gastrointestinal	Pathology	Hereditary pancreatitis
+gi95	7	Gastrointestinal	Physiology	Stool osmotic gap = 290 − 2(Na + K)
 gi96	7	Gastrointestinal	Anatomy	Portosystemic anastomoses
-gp91	7	General principles	Microbiology	Viral envelope and ether sensitivity
-gp92	7	General principles	Physiology	Edema types
-gp93	7	General principles	Pharmacology	Sulfonamides and trimethoprim
-gp94	7	General principles	Histology	Lysosome and autophagy
-gp95	7	General principles	Pharmacology	Metronidazole disulfiram-like
-gp96	7	General principles	Pathology	Acute inflammation vascular changes
-gp97	7	General principles	Microbiology	Antigenic variation mechanisms
-gp98	7	General principles	Pharmacology	Antituberculosis drugs rifampin orange
+gp91	7	General principles	Microbiology	Enveloped viruses (host membrane lipid) are killed by ether/detergent, drying and acid
+gp92	7	General principles	Physiology	Edema
+gp93	7	General principles	Pharmacology	TMP-SMX
+gp94	7	General principles	Histology	Autophagy
+gp95	7	General principles	Pharmacology	Metronidazole + alcohol → disulfiram-like reaction (ALDH inhibition → acetaldehyde)
+gp96	7	General principles	Pathology	Acute inflammation
+gp97	7	General principles	Microbiology	Antigenic variation
+gp98	7	General principles	Pharmacology	Rifampin
 gp99	7	General principles	Histology	Peroxisome
-gp100	7	General principles	Biochemistry	Atrophy ubiquitin-proteasome
-gp101	7	General principles	Physiology	Shock stages
-gp102	7	General principles	Pharmacology	Antifungals amphotericin B
-hm72	7	Heme & onc	Pathology	Diffuse large B-cell lymphoma
-hm73	7	Heme & onc	Physiology	Platelet adhesion vWF and GPIb
-hm74	7	Heme & onc	Genetics	Philadelphia chromosome detection FISH
-hm75	7	Heme & onc	Pathology	Follicular lymphoma t(14;18)
-hm76	7	Heme & onc	Biochemistry	6-mercaptopurine and TPMT
-hm77	7	Heme & onc	Pathology	Mantle cell lymphoma t(11;14)
-hm78	7	Heme & onc	Pharmacology	Erythropoiesis-stimulating agents
-hm79	7	Heme & onc	Pathology	Marginal zone lymphoma
+gp100	7	General principles	Biochemistry	Atrophy
+gp101	7	General principles	Physiology	Hypovolemic shock
+gp102	7	General principles	Pharmacology	Amphotericin B
+hm72	7	Heme & onc	Pathology	DLBCL
+hm73	7	Heme & onc	Physiology	Platelet adhesion
+hm74	7	Heme & onc	Genetics	CML
+hm75	7	Heme & onc	Pathology	Follicular lymphoma
+hm76	7	Heme & onc	Biochemistry	6-MP/azathioprine
+hm77	7	Heme & onc	Pathology	Mantle cell lymphoma
+hm78	7	Heme & onc	Pharmacology	ESAs (epoetin, darbepoetin)
+hm79	7	Heme & onc	Pathology	MALT (marginal zone) lymphoma
 hm80	7	Heme & onc	Pathology	Waldenström macroglobulinemia
-im45	7	Immunology	Immunology	Type I hypersensitivity mast cell degranulation
-im46	7	Immunology	Histology	Thymus histology Hassall corpuscles
-im47	7	Immunology	Immunology	Type II hypersensitivity examples
-im48	7	Immunology	Immunology	Type III serum sickness
+im45	7	Immunology	Immunology	Type I hypersensitivity
+im46	7	Immunology	Histology	Thymus
+im47	7	Immunology	Immunology	Type II hypersensitivity
+im48	7	Immunology	Immunology	Serum sickness
 im49	7	Immunology	Immunology	Arthus reaction
 im50	7	Immunology	Pharmacology	Basiliximab
-mu57	7	Multisystem	Physiology	Fever pathophysiology
+mu57	7	Multisystem	Physiology	Fever
 mu58	7	Multisystem	Microbiology	Ehrlichiosis
-mu59	7	Multisystem	Biochemistry	Alcohol use nutritional deficiencies
-mu60	7	Multisystem	Pathology	Hemochromatosis bronze diabetes
+mu59	7	Multisystem	Biochemistry	Alcohol use
+mu60	7	Multisystem	Pathology	Hemochromatosis
 mu61	7	Multisystem	Microbiology	Tularemia
 mu62	7	Multisystem	Biochemistry	Ketogenic diet
 ms64	7	Musculoskeletal	Pathology	Osteochondroma
-ms65	7	Musculoskeletal	Anatomy	Femoral nerve
+ms65	7	Musculoskeletal	Anatomy	Femoral nerve (L2–L4)
 ms66	7	Musculoskeletal	Pharmacology	Leflunomide
 ms67	7	Musculoskeletal	Pathology	Chondrosarcoma
-ms68	7	Musculoskeletal	Physiology	Bone remodeling osteoblast RANKL
+ms68	7	Musculoskeletal	Physiology	Bone remodeling
 ms69	7	Musculoskeletal	Biochemistry	Ehlers-Danlos
 ms70	7	Musculoskeletal	Pathology	Osteoid osteoma
-ms71	7	Musculoskeletal	Anatomy	Tibial nerve tarsal tunnel
-ne79	7	Neurology	Genetics	Fragile X tremor-ataxia
-ne80	7	Neurology	Pathology	Neurofibromatosis type 1
-ne81	7	Neurology	Physiology	Hypothalamic nuclei functions
+ms71	7	Musculoskeletal	Anatomy	Tarsal tunnel syndrome
+ne79	7	Neurology	Genetics	FXTAS
+ne80	7	Neurology	Pathology	NF1
+ne81	7	Neurology	Physiology	Hypothalamus
 ne82	7	Neurology	Microbiology	Naegleria fowleri
-ne83	7	Neurology	Pathology	Neurofibromatosis type 2
-ne84	7	Neurology	Anatomy	Visual field: Meyer loop quadrantanopia
-ne85	7	Neurology	Histology	Neuron types and Nissl substance
-ne86	7	Neurology	Pathology	Sturge-Weber syndrome
-ne87	7	Neurology	Physiology	Visual phototransduction
+ne83	7	Neurology	Pathology	NF2
+ne84	7	Neurology	Anatomy	Meyer loop (temporal lobe)
+ne85	7	Neurology	Histology	Nissl substance = rough ER in soma/dendrites (absent from axon hillock/axon)
+ne86	7	Neurology	Pathology	Sturge-Weber
+ne87	7	Neurology	Physiology	Phototransduction
 ne88	7	Neurology	Biochemistry	Metachromatic leukodystrophy
-ne89	7	Neurology	Pathology	Von Hippel-Lindau CNS
-ps48	7	Psychiatry	Behavioral science	Defense mechanisms mature (sublimation)
+ne89	7	Neurology	Pathology	VHL
+ps48	7	Psychiatry	Behavioral science	Mature defenses
 ps49	7	Psychiatry	Behavioral science	ADHD
 ps50	7	Psychiatry	Behavioral science	Autism spectrum disorder
-ps51	7	Psychiatry	Physiology	Electroconvulsive therapy effects
-ps52	7	Psychiatry	Behavioral science	Oppositional defiant vs conduct disorder
-ps53	7	Psychiatry	Behavioral science	Tourette disorder
-rn68	7	Renal	Pathology	Renal cell carcinoma paraneoplastic polycythemia
+ps51	7	Psychiatry	Physiology	ECT
+ps52	7	Psychiatry	Behavioral science	ODD
+ps53	7	Psychiatry	Behavioral science	Tourette
+rn68	7	Renal	Pathology	RCC (clear cell, proximal tubule, VHL/3p, smoking)
 rn69	7	Renal	Biochemistry	Tumor lysis syndrome
-rn70	7	Renal	Physiology	Body fluid compartments shift with saline vs water
-rn71	7	Renal	Microbiology	Schistosoma haematobium bladder
-rn72	7	Renal	Pathology	Wilms tumor WAGR
-rn73	7	Renal	Physiology	Type 4 RTA hypoaldosteronism
-rn74	7	Renal	Anatomy	Bladder exstrophy and urachal remnant
-rn75	7	Renal	Pathology	Urothelial carcinoma and smoking/aniline dyes
-rn76	7	Renal	Physiology	Type 2 RTA Fanconi syndrome
-rp77	7	Reproductive	Microbiology	Chancroid Haemophilus ducreyi
-rp78	7	Reproductive	Anatomy	Inguinal canal contents
-rp79	7	Reproductive	Pathology	Invasive lobular carcinoma E-cadherin
-rp80	7	Reproductive	Physiology	Menopause vasomotor symptoms
+rn70	7	Renal	Physiology	Isotonic saline stays in ECF (¼ plasma, ¾ interstitial) → ~250 mL/L in plasma
+rn71	7	Renal	Microbiology	Schistosoma haematobium
+rn72	7	Renal	Pathology	Wilms tumor
+rn73	7	Renal	Physiology	Type 4 RTA
+rn74	7	Renal	Anatomy	Urachus (from allantois) → median umbilical ligament
+rn75	7	Renal	Pathology	Urothelial carcinoma
+rn76	7	Renal	Physiology	Type 2 RTA / Fanconi
+rp77	7	Reproductive	Microbiology	Chancroid
+rp78	7	Reproductive	Anatomy	Indirect inguinal hernia
+rp79	7	Reproductive	Pathology	Invasive lobular carcinoma
+rp80	7	Reproductive	Physiology	Menopause
 rp81	7	Reproductive	Histology	Leydig cell tumor
 rp82	7	Reproductive	Pathology	Inflammatory breast cancer
-rp83	7	Reproductive	Microbiology	Lymphogranuloma venereum
-rp84	7	Reproductive	Physiology	Male hypogonadism primary vs secondary
-rp85	7	Reproductive	Pathology	Paget disease of the breast
-rs70	7	Respiratory	Histology	Club (Clara) cells
-rs71	7	Respiratory	Physiology	Exercise ventilation response
-rs72	7	Respiratory	Microbiology	Influenza antigenic shift vs drift
-rs73	7	Respiratory	Pathology	Superior vena cava syndrome
-rs74	7	Respiratory	Physiology	Pulmonary vascular resistance vs lung volume
-rs75	7	Respiratory	Anatomy	Lung lobes and fissures auscultation
-rs76	7	Respiratory	Microbiology	RSV bronchiolitis in infant
-rs77	7	Respiratory	Pathology	Carcinoid tumor of bronchus
-rs78	7	Respiratory	Physiology	Respiratory acidosis compensation (acute vs chronic)
-sk44	7	Skin	Immunology	Drug reaction with eosinophilia (DRESS)
+rp83	7	Reproductive	Microbiology	LGV
+rp84	7	Reproductive	Physiology	Primary hypogonadism
+rp85	7	Reproductive	Pathology	Paget disease of the nipple
+rs70	7	Respiratory	Histology	Club cells
+rs71	7	Respiratory	Physiology	Moderate exercise
+rs72	7	Respiratory	Microbiology	Influenza
+rs73	7	Respiratory	Pathology	SVC syndrome
+rs74	7	Respiratory	Physiology	PVR is lowest at FRC
+rs75	7	Respiratory	Anatomy	Right lung
+rs76	7	Respiratory	Microbiology	RSV
+rs77	7	Respiratory	Pathology	Bronchial carcinoid
+rs78	7	Respiratory	Physiology	Respiratory acidosis
+sk44	7	Skin	Immunology	DRESS
 sk45	7	Skin	Pathology	Melasma
-sk46	7	Skin	Microbiology	Roseola HHV-6
-sk47	7	Skin	Pathology	Cherry and spider angiomas
-sk48	7	Skin	Histology	Hair follicle and sebaceous glands
+sk46	7	Skin	Microbiology	Roseola
+sk47	7	Skin	Pathology	Spider angiomas
+sk48	7	Skin	Histology	Sebaceous glands
 sk49	7	Skin	Biochemistry	Porphyria cutanea tarda
-bc65	8	Biochem & genetics	Biochemistry	Hurler vs Hunter
+bc65	8	Biochem & genetics	Biochemistry	Hurler (MPS I)
 bc66	8	Biochem & genetics	Genetics	Linkage disequilibrium
-bc67	8	Biochem & genetics	Biochemistry	Vitamin B1 beriberi
-bc68	8	Biochem & genetics	Biochemistry	Vitamin B2 riboflavin
-bc69	8	Biochem & genetics	Genetics	Genetic counseling consanguinity
-bc70	8	Biochem & genetics	Biochemistry	Vitamin B6 sideroblastic
-bc71	8	Biochem & genetics	Genetics	Prenatal screening quad screen
-bs66	8	Biostatistics & epidemiology	Biostatistics	Linear regression interpretation
-bs67	8	Biostatistics & epidemiology	Biostatistics	Normal distribution standard deviation
-bs68	8	Biostatistics & epidemiology	Biostatistics	Skewed distributions mean median mode
-bs69	8	Biostatistics & epidemiology	Biostatistics	Standard error of the mean
-bs70	8	Biostatistics & epidemiology	Biostatistics	Confidence interval width and sample size
-bs71	8	Biostatistics & epidemiology	Biostatistics	Sample size determinants
-bs72	8	Biostatistics & epidemiology	Biostatistics	Clinical vs statistical significance
-cv108	8	Cardiovascular	Immunology	Myocarditis eosinophilic hypersensitivity
-cv109	8	Cardiovascular	Physiology	Ejection fraction calculation from volumes
+bc67	8	Biochem & genetics	Biochemistry	Thiamine (B1)
+bc68	8	Biochem & genetics	Biochemistry	Riboflavin (B2) → FAD/FMN
+bc69	8	Biochem & genetics	Genetics	Consanguinity ↑ risk of autosomal recessive disease (shared rare alleles)
+bc70	8	Biochem & genetics	Biochemistry	Vitamin B6 (isoniazid)
+bc71	8	Biochem & genetics	Genetics	Quad screen
+bs66	8	Biostatistics & epidemiology	Biostatistics	Linear regression coefficient
+bs67	8	Biostatistics & epidemiology	Biostatistics	Normal distribution
+bs68	8	Biostatistics & epidemiology	Biostatistics	Right (positive) skew
+bs69	8	Biostatistics & epidemiology	Biostatistics	SEM = SD/√n
+bs70	8	Biostatistics & epidemiology	Biostatistics	CI width ∝ SD/√n
+bs71	8	Biostatistics & epidemiology	Biostatistics	Sample size ↑ with smaller effect size, higher power, lower α, more variability, rarer out
+bs72	8	Biostatistics & epidemiology	Biostatistics	Statistical significance ≠ clinical significance
+cv108	8	Cardiovascular	Immunology	Hypersensitivity myocarditis
+cv109	8	Cardiovascular	Physiology	SV = EDV − ESV
 cv110	8	Cardiovascular	Pathology	Constrictive pericarditis
-cv111	8	Cardiovascular	Genetics	Noonan syndrome pulmonic stenosis
-cv112	8	Cardiovascular	Physiology	Shock types: cardiogenic hemodynamics (PCWP)
-cv113	8	Cardiovascular	Pathology	Acute pericarditis ECG and viral cause
-cv114	8	Cardiovascular	Biochemistry	Warfarin and vitamin K-dependent factors
-cv115	8	Cardiovascular	Anatomy	Patent foramen ovale and paradoxical embolism
-cv116	8	Cardiovascular	Physiology	Shock types: hypovolemic hemodynamics
-cv117	8	Cardiovascular	Pathology	Mitral valve prolapse: myxomatous degeneration
-cv118	8	Cardiovascular	Histology	Elastic artery vs muscular artery histology
-cv119	8	Cardiovascular	Pathology	Aortic regurgitation from aortic root dilation
-en83	8	Endocrine	Pharmacology	Ketoconazole steroidogenesis
+cv111	8	Cardiovascular	Genetics	Noonan syndrome
+cv112	8	Cardiovascular	Physiology	Cardiogenic shock
+cv113	8	Cardiovascular	Pathology	Acute pericarditis
+cv114	8	Cardiovascular	Biochemistry	Warfarin
+cv115	8	Cardiovascular	Anatomy	PFO
+cv116	8	Cardiovascular	Physiology	Neurogenic shock
+cv117	8	Cardiovascular	Pathology	MVP
+cv118	8	Cardiovascular	Histology	Elastic arteries (aorta, pulmonary trunk)
+cv119	8	Cardiovascular	Pathology	Aortic regurgitation
+en83	8	Endocrine	Pharmacology	Ketoconazole
 en84	8	Endocrine	Pathology	Somatostatinoma
-en85	8	Endocrine	Biochemistry	Steroid hormone receptor intracellular signaling
-en86	8	Endocrine	Physiology	Familial hypocalciuric hypercalcemia
-en87	8	Endocrine	Pathology	Type 1 diabetes autoimmune insulitis
-en88	8	Endocrine	Histology	Pituitary acidophils and basophils
-en89	8	Endocrine	Physiology	Pseudohypoparathyroidism Albright
-en90	8	Endocrine	Pathology	Type 2 diabetes islet amyloid
+en85	8	Endocrine	Biochemistry	Steroid receptors (glucocorticoid, mineralocorticoid, androgen, progesterone)
+en86	8	Endocrine	Physiology	FHH
+en87	8	Endocrine	Pathology	Type 1 DM
+en88	8	Endocrine	Histology	Anterior pituitary
+en89	8	Endocrine	Physiology	Pseudohypoparathyroidism 1A
+en90	8	Endocrine	Pathology	Type 2 DM
 en91	8	Endocrine	Pharmacology	Bisphosphonates
-en92	8	Endocrine	Physiology	Exogenous thyroid hormone (factitious) low thyroglobulin
-et88	8	Ethics & communication	Ethics	Patient abandonment and ending relationship
-et89	8	Ethics & communication	Ethics	Requests for antibiotics for viral illness
-et90	8	Ethics & communication	Ethics	Request for opioids drug seeking
-et91	8	Ethics & communication	Behavioral science	Communicating risk using absolute numbers
-et92	8	Ethics & communication	Ethics	Requests for second opinion
-et93	8	Ethics & communication	Ethics	Patient requests own medical records
+en92	8	Endocrine	Physiology	Factitious thyrotoxicosis
+et88	8	Ethics & communication	Ethics	Ending a patient relationship
+et89	8	Ethics & communication	Ethics	Patient requests antibiotics for viral illness
+et90	8	Ethics & communication	Ethics	Suspected opioid misuse
+et91	8	Ethics & communication	Behavioral science	Communicate risk with absolute numbers and common denominators (e
+et92	8	Ethics & communication	Ethics	Second opinions
+et93	8	Ethics & communication	Ethics	Patients have a right to their medical records (HIPAA, ~30 days, reasonable fee)
 et94	8	Ethics & communication	Ethics	HIPAA minimum necessary
-et95	8	Ethics & communication	Behavioral science	Anticipatory guidance in parenting
-et96	8	Ethics & communication	Ethics	Domestic violence screening and reporting
-et97	8	Ethics & communication	Ethics	Intimate partner violence safety planning
-gi97	8	Gastrointestinal	Pathology	Peutz-Jeghers syndrome
-gi98	8	Gastrointestinal	Microbiology	Norovirus outbreak cruise
-gi99	8	Gastrointestinal	Histology	Peyer patches M cells
-gi100	8	Gastrointestinal	Pathology	Colorectal cancer right vs left presentation
-gi101	8	Gastrointestinal	Physiology	Bilirubin metabolism and urobilinogen
-gi102	8	Gastrointestinal	Biochemistry	Fructose intolerance aldolase B
-gi103	8	Gastrointestinal	Pathology	Cirrhosis complications: spontaneous bacterial peritonitis
-gi104	8	Gastrointestinal	Anatomy	Hepatic lobule zones
+et95	8	Ethics & communication	Behavioral science	Anticipatory guidance 9–12 months
+et96	8	Ethics & communication	Ethics	IPV in competent adult
+et97	8	Ethics & communication	Ethics	Caregiver strain in dementia
+gi97	8	Gastrointestinal	Pathology	Peutz-Jeghers
+gi98	8	Gastrointestinal	Microbiology	Norovirus
+gi99	8	Gastrointestinal	Histology	Peyer patches (ileum GALT)
+gi100	8	Gastrointestinal	Pathology	Right colon cancer
+gi101	8	Gastrointestinal	Physiology	Bilirubin
+gi102	8	Gastrointestinal	Biochemistry	Hereditary fructose intolerance
+gi103	8	Gastrointestinal	Pathology	SBP
+gi104	8	Gastrointestinal	Anatomy	Hepatic lobule
 gi105	8	Gastrointestinal	Microbiology	Giardia
-gi106	8	Gastrointestinal	Physiology	Dumping syndrome after gastrectomy
-gi107	8	Gastrointestinal	Pathology	Hepatocellular carcinoma AFP
-gp103	8	General principles	Pathology	Chemical mediators of inflammation
-gp104	8	General principles	Microbiology	Prion biology
-gp105	8	General principles	Pharmacology	Azoles ergosterol synthesis
+gi106	8	Gastrointestinal	Physiology	Dumping syndrome
+gi107	8	Gastrointestinal	Pathology	HCC
+gp103	8	General principles	Pathology	Inflammatory mediators
+gp104	8	General principles	Microbiology	Prions
+gp105	8	General principles	Pharmacology	Azoles
 gp106	8	General principles	Histology	Mitochondria
-gp107	8	General principles	Pathology	Chronic inflammation granulomas
-gp108	8	General principles	Pharmacology	Echinocandins
-gp109	8	General principles	Microbiology	Fungal dimorphism
-gp110	8	General principles	Physiology	Hypothermia and frostbite
-gp111	8	General principles	Pharmacology	Acyclovir and ganciclovir
+gp107	8	General principles	Pathology	Granulomas
+gp108	8	General principles	Pharmacology	Echinocandins (caspofungin, micafungin)
+gp109	8	General principles	Microbiology	Dimorphic fungi
+gp110	8	General principles	Physiology	Hypothermia
+gp111	8	General principles	Pharmacology	Acyclovir (HSV/VZV TK) → crystal nephropathy
 gp112	8	General principles	Histology	Cell junctions
-gp113	8	General principles	Pathology	Wound healing growth factors
-gp114	8	General principles	Pharmacology	Oseltamivir
-hm81	8	Heme & onc	Immunology	Cold agglutinin Mycoplasma
-hm82	8	Heme & onc	Biochemistry	Iron overload chelation deferoxamine
+gp113	8	General principles	Pathology	Wound healing
+gp114	8	General principles	Pharmacology	Oseltamivir/zanamivir
+hm81	8	Heme & onc	Immunology	Cold agglutinin disease
+hm82	8	Heme & onc	Biochemistry	Transfusional iron overload
 hm83	8	Heme & onc	Pathology	MGUS
 hm84	8	Heme & onc	Physiology	Fibrinolysis
 hm85	8	Heme & onc	Pathology	Langerhans cell histiocytosis
 hm86	8	Heme & onc	Pharmacology	Tranexamic acid
-hm87	8	Heme & onc	Pathology	Hemophagocytic lymphohistiocytosis
-hm88	8	Heme & onc	Behavioral science	Fear of needles in transfusion-dependent teen
+hm87	8	Heme & onc	Pathology	Acquired hemophilia A
+hm88	8	Heme & onc	Behavioral science	Needle phobia (blood-injection-injury, vasovagal)
 hm89	8	Heme & onc	Pathology	Leukemoid reaction vs CML
-im51	8	Immunology	Immunology	Type IV tuberculin test
-im52	8	Immunology	Immunology	Acute transplant rejection
-im53	8	Immunology	Immunology	Chronic transplant rejection
-im54	8	Immunology	Immunology	HLA associations (B27, DR3, DR4)
+im51	8	Immunology	Immunology	TST
+im52	8	Immunology	Immunology	HLA (chr 6) inherited as haplotypes
+im53	8	Immunology	Immunology	Chronic rejection
+im54	8	Immunology	Immunology	HLA
 im55	8	Immunology	Pharmacology	Belatacept
-mu63	8	Multisystem	Physiology	Dehydration in infants
+mu63	8	Multisystem	Physiology	Infants
 mu64	8	Multisystem	Microbiology	Plague
-mu65	8	Multisystem	Pathology	Vasculitis multisystem
-mu66	8	Multisystem	Genetics	Marfan vs Ehlers-Danlos vs homocystinuria
-mu67	8	Multisystem	Biochemistry	Vegan B12 deficiency
-ms72	8	Musculoskeletal	Histology	Sarcomere bands in contraction
-ms73	8	Musculoskeletal	Pathology	Multiple myeloma bone lesions (lytic)
+mu65	8	Multisystem	Pathology	GPA
+mu66	8	Multisystem	Genetics	Homocystinuria (CBS deficiency, AR)
+mu67	8	Multisystem	Biochemistry	Vegan diet → B12 deficiency
+ms72	8	Musculoskeletal	Histology	Sliding filaments
+ms73	8	Musculoskeletal	Pathology	Myeloma bone disease
 ms74	8	Musculoskeletal	Anatomy	De Quervain tenosynovitis
-ms75	8	Musculoskeletal	Pathology	Bone metastases prostate blastic
-ms76	8	Musculoskeletal	Immunology	Drug-induced lupus anti-histone
-ms77	8	Musculoskeletal	Microbiology	Gas gangrene Clostridium perfringens
-ms78	8	Musculoskeletal	Pathology	Lipoma vs liposarcoma
-ms79	8	Musculoskeletal	Pharmacology	Denosumab
-ne90	8	Neurology	Anatomy	Thalamic nuclei VPL/VPM
-ne91	8	Neurology	Physiology	Taste and smell pathways
-ne92	8	Neurology	Pathology	Migraine pathophysiology
+ms75	8	Musculoskeletal	Pathology	Prostate cancer bone metastases
+ms76	8	Musculoskeletal	Immunology	Drug-induced lupus
+ms77	8	Musculoskeletal	Microbiology	Gas gangrene
+ms78	8	Musculoskeletal	Pathology	Liposarcoma
+ms79	8	Musculoskeletal	Anatomy	DDH
+ne90	8	Neurology	Anatomy	Thalamus
+ne91	8	Neurology	Physiology	Smell
+ne92	8	Neurology	Pathology	Migraine
 ne93	8	Neurology	Immunology	Anti-NMDA receptor encephalitis
-ne94	8	Neurology	Microbiology	Haemophilus influenzae meningitis
+ne94	8	Neurology	Microbiology	H
 ne95	8	Neurology	Pathology	Cluster headache
-ne96	8	Neurology	Anatomy	Cerebellar vermis vs hemisphere lesion
-ne97	8	Neurology	Physiology	Normal pressure hydrocephalus
+ne96	8	Neurology	Anatomy	Cerebellar vermis → truncal ataxia, wide-based gait (alcohol)
+ne97	8	Neurology	Physiology	NPH
 ne98	8	Neurology	Pathology	Trigeminal neuralgia
-ne99	8	Neurology	Anatomy	Basal ganglia direct vs indirect pathway
+ne99	8	Neurology	Anatomy	Basal ganglia
 ps54	8	Psychiatry	Pharmacology	Methylphenidate
 ps55	8	Psychiatry	Behavioral science	Separation anxiety disorder
 ps56	8	Psychiatry	Behavioral science	Anorexia nervosa
 ps57	8	Psychiatry	Behavioral science	Bulimia nervosa
-ps58	8	Psychiatry	Pathology	Tardive dyskinesia and VMAT2 inhibitors
-rn77	8	Renal	Immunology	Anti-PLA2R and immune complex staining patterns
-rn78	8	Renal	Physiology	Bartter syndrome
-rn79	8	Renal	Pathology	Hydronephrosis from posterior urethral valves
+ps58	8	Psychiatry	Pathology	Tardive dyskinesia
+rn77	8	Renal	Immunology	Membranous nephropathy
+rn78	8	Renal	Physiology	Bartter
+rn79	8	Renal	Pathology	Posterior urethral valves
 rn80	8	Renal	Physiology	Liddle syndrome
-rn81	8	Renal	Biochemistry	Cystinuria transporter
+rn81	8	Renal	Biochemistry	Cystinuria
 rn82	8	Renal	Pathology	Renal oncocytoma
-rn83	8	Renal	Microbiology	Leptospirosis renal failure
-rn84	8	Renal	Physiology	Erythropoietin production in CKD
-rn85	8	Renal	Pathology	Hemolytic uremic syndrome after E. coli O157
-rp86	8	Reproductive	Anatomy	Hypospadias vs epispadias
-rp87	8	Reproductive	Pathology	Male breast cancer BRCA2
-rp88	8	Reproductive	Histology	Ovarian follicle histology
-rp89	8	Reproductive	Physiology	Exogenous testosterone and infertility
-rp90	8	Reproductive	Pathology	Testicular lymphoma older men
+rn83	8	Renal	Microbiology	Leptospirosis
+rn84	8	Renal	Physiology	Renal glucose
+rn85	8	Renal	Pathology	HUS
+rp86	8	Reproductive	Anatomy	Hypospadias
+rp87	8	Reproductive	Pathology	Male breast cancer
+rp88	8	Reproductive	Histology	Ovarian follicles
+rp89	8	Reproductive	Physiology	Exogenous testosterone/anabolic steroids
+rp90	8	Reproductive	Pathology	Testicular lymphoma
 rp91	8	Reproductive	Microbiology	Granuloma inguinale
-rp92	8	Reproductive	Pharmacology	Finasteride
+rp92	8	Reproductive	Microbiology	Acute bacterial prostatitis
 rp93	8	Reproductive	Pathology	Prostate adenocarcinoma
-rp94	8	Reproductive	Immunology	Antisperm antibodies after vasectomy
-rs79	8	Respiratory	Pharmacology	Omalizumab anti-IgE
+rp94	8	Reproductive	Immunology	Antisperm antibodies
+rs79	8	Respiratory	Pharmacology	Omalizumab
 rs80	8	Respiratory	Pathology	Mesothelioma
-rs81	8	Respiratory	Physiology	Methemoglobinemia (nitrates, dapsone) and methylene blue
-rs82	8	Respiratory	Microbiology	Bordetella pertussis toxin
-rs83	8	Respiratory	Histology	Respiratory epithelium transition
-rs84	8	Respiratory	Pathology	Large cell carcinoma
-rs85	8	Respiratory	Physiology	Anemia: normal PaO2, low oxygen content
-rs86	8	Respiratory	Anatomy	Hilum structures relation (RALS)
+rs81	8	Respiratory	Pharmacology	EGFR-mutant lung adenocarcinoma (nonsmokers, women, East Asian)
+rs82	8	Respiratory	Microbiology	Pertussis
+rs83	8	Respiratory	Histology	Airway
+rs84	8	Respiratory	Pathology	Large cell lung carcinoma
+rs85	8	Respiratory	Physiology	O2 content = 1
+rs86	8	Respiratory	Anatomy	Hilum
 sk50	8	Skin	Pathology	Pyogenic granuloma
 sk51	8	Skin	Microbiology	Hand-foot-mouth disease
-sk52	8	Skin	Pathology	Kaposi sarcoma HHV-8
-sk53	8	Skin	Pharmacology	Methotrexate and biologics in psoriasis
+sk52	8	Skin	Pathology	Kaposi sarcoma
+sk53	8	Skin	Pharmacology	Psoriasis biologics
 sk54	8	Skin	Microbiology	Scabies
-bc72	9	Biochem & genetics	Biochemistry	Vitamin B12 vs folate in neural tube
-bc73	9	Biochem & genetics	Genetics	Carrier screening ethnicity-based
-bc74	9	Biochem & genetics	Biochemistry	Biotin deficiency raw eggs
-bc75	9	Biochem & genetics	Biochemistry	Vitamin A toxicity
-bc76	9	Biochem & genetics	Genetics	Neurofibromatosis expressivity
-bc77	9	Biochem & genetics	Biochemistry	Vitamin E deficiency neuropathy
-bc78	9	Biochem & genetics	Genetics	Retinoblastoma two-hit
-bc79	9	Biochem & genetics	Biochemistry	Vitamin K
-bs73	9	Biostatistics & epidemiology	Biostatistics	Phase IV postmarketing surveillance
-bs74	9	Biostatistics & epidemiology	Biostatistics	Reporting rates VAERS
-bs75	9	Biostatistics & epidemiology	Biostatistics	Vaccine efficacy calculation
-bs76	9	Biostatistics & epidemiology	Biostatistics	Disease surveillance notifiable
+bc72	9	Biochem & genetics	Biochemistry	Folate
+bc73	9	Biochem & genetics	Genetics	Carrier screening
+bc74	9	Biochem & genetics	Biochemistry	Biotin (B7)
+bc75	9	Biochem & genetics	Biochemistry	Hypervitaminosis A
+bc76	9	Biochem & genetics	Genetics	NF1
+bc77	9	Biochem & genetics	Biochemistry	Vitamin E deficiency (fat malabsorption)
+bc78	9	Biochem & genetics	Genetics	Beckwith-Wiedemann (11p15 imprinting, IGF2 excess)
+bc79	9	Biochem & genetics	Biochemistry	Tangier disease
+bs73	9	Biostatistics & epidemiology	Biostatistics	Phase IV = postmarketing surveillance, detects rare/long-term adverse effects (rule of thr
+bs74	9	Biostatistics & epidemiology	Biostatistics	Passive surveillance (e
+bs75	9	Biostatistics & epidemiology	Biostatistics	Vaccine efficacy = (ARU − ARV)/ARU = 1 − RR (a relative risk reduction)
+bs76	9	Biostatistics & epidemiology	Biostatistics	Notifiable diseases must be reported to public health without patient consent
 bs77	9	Biostatistics & epidemiology	Biostatistics	Social determinants of health
-bs78	9	Biostatistics & epidemiology	Biostatistics	Health disparities
-cv120	9	Cardiovascular	Physiology	Pulmonary capillary wedge pressure in mitral stenosis
-cv121	9	Cardiovascular	Pharmacology	Factor Xa inhibitors and andexanet
-cv122	9	Cardiovascular	Microbiology	Diphtheria myocarditis
-cv123	9	Cardiovascular	Pathology	Coarctation of the aorta in adult
-cv124	9	Cardiovascular	Physiology	Squatting and handgrip effects on HCM murmur
-cv125	9	Cardiovascular	Anatomy	Aortic arch derivatives: recurrent laryngeal nerve
-cv126	9	Cardiovascular	Pathology	Deep vein thrombosis and pulmonary embolism (Virchow triad)
-cv127	9	Cardiovascular	Physiology	Excitation-contraction coupling, calcium-induced calcium release
-cv128	9	Cardiovascular	Biochemistry	Familial dysbetalipoproteinemia (ApoE)
-cv129	9	Cardiovascular	Pathology	Varicose veins and venous insufficiency
-cv130	9	Cardiovascular	Physiology	Pulsus paradoxus mechanism
-cv131	9	Cardiovascular	Pathology	Raynaud phenomenon
+bs78	9	Biostatistics & epidemiology	Biostatistics	Health disparities persisting after adjusting for access suggest bias in care delivery
+cv120	9	Cardiovascular	Physiology	Mitral stenosis
+cv121	9	Cardiovascular	Pharmacology	Direct Xa inhibitor reversal
+cv122	9	Cardiovascular	Pathology	Cardiac rhabdomyoma
+cv123	9	Cardiovascular	Pathology	Coarctation
+cv124	9	Cardiovascular	Physiology	Coronary steal
+cv125	9	Cardiovascular	Anatomy	Left RLN loops under the aortic arch
+cv126	9	Cardiovascular	Pathology	Virchow triad
+cv127	9	Cardiovascular	Physiology	Cardiac E-C coupling
+cv128	9	Cardiovascular	Biochemistry	Type III dysbetalipoproteinemia
+cv129	9	Cardiovascular	Pathology	Varicose veins
+cv130	9	Cardiovascular	Physiology	Pulsus paradoxus (>10 mm Hg inspiratory SBP drop)
+cv131	9	Cardiovascular	Pathology	Raynaud
 en93	9	Endocrine	Pathology	Parathyroid carcinoma
-en94	9	Endocrine	Immunology	Autoimmune polyendocrine syndrome
-en95	9	Endocrine	Physiology	Insulin resistance and metabolic syndrome
-en96	9	Endocrine	Pathology	Levothyroxine overdose
-en97	9	Endocrine	Pharmacology	Demeclocycline
-en98	9	Endocrine	Biochemistry	cAMP vs tyrosine kinase hormone signaling
-en99	9	Endocrine	Physiology	Gestational diabetes and fetal macrosomia
-en100	9	Endocrine	Pathology	Sulfonylureas hypoglycemia
-en101	9	Endocrine	Anatomy	Adrenal blood supply and venous drainage
-et98	9	Ethics & communication	Ethics	Child neglect reporting
-et99	9	Ethics & communication	Behavioral science	Interprofessional conflict with nurse
-et100	9	Ethics & communication	Ethics	Elder financial abuse
-et101	9	Ethics & communication	Ethics	Firearm safety counseling
-et102	9	Ethics & communication	Ethics	Sterilization request in young adult
-et103	9	Ethics & communication	Behavioral science	Apologizing for long waits
+en94	9	Endocrine	Immunology	APS-2
+en95	9	Endocrine	Physiology	Metabolic syndrome
+en96	9	Endocrine	Pharmacology	T3 upregulates cardiac β1 receptors → tachycardia
+en97	9	Endocrine	Pharmacology	Demeclocycline treats chronic SIADH by causing nephrogenic DI (↓ ADH action)
+en98	9	Endocrine	Physiology	cAMP (Gs) hormones
+en99	9	Endocrine	Physiology	Gestational diabetes
+en100	9	Endocrine	Pharmacology	Sulfonylureas close β-cell K-ATP channels → insulin release
+en101	9	Endocrine	Anatomy	Left adrenal and gonadal veins → left renal vein
+et98	9	Ethics & communication	Ethics	Child neglect is the most common maltreatment
+et99	9	Ethics & communication	Ethics	Respond to safety concerns from team members with respect and in private
+et100	9	Ethics & communication	Ethics	Elder abuse includes financial exploitation
+et101	9	Ethics & communication	Behavioral science	Lethal means counseling
+et102	9	Ethics & communication	Ethics	Competent adults consent to sterilization alone
+et103	9	Ethics & communication	Behavioral science	For an angry, waiting patient
 et104	9	Ethics & communication	Ethics	Mature minor doctrine
-et105	9	Ethics & communication	Ethics	Court-ordered treatment
-et106	9	Ethics & communication	Ethics	Prisoners' rights to care
-gi108	9	Gastrointestinal	Histology	Brunner glands in duodenum
-gi109	9	Gastrointestinal	Pharmacology	Ondansetron 5-HT3
-gi110	9	Gastrointestinal	Pathology	Hepatic hemangioma and adenoma (OCP)
-gi111	9	Gastrointestinal	Physiology	Short bowel syndrome adaptation
-gi112	9	Gastrointestinal	Microbiology	Entamoeba liver abscess
-gi113	9	Gastrointestinal	Pathology	Budd-Chiari syndrome
+et105	9	Ethics & communication	Ethics	Court-ordered treatment limits autonomy, but clinicians still address concerns and side ef
+et106	9	Ethics & communication	Ethics	Prisoners
+gi108	9	Gastrointestinal	Histology	Brunner glands
+gi109	9	Gastrointestinal	Pharmacology	Ondansetron
+gi110	9	Gastrointestinal	Pathology	Hepatic adenoma
+gi111	9	Gastrointestinal	Physiology	Cholera toxin
+gi112	9	Gastrointestinal	Microbiology	Amebic liver abscess
+gi113	9	Gastrointestinal	Pathology	Budd-Chiari
 gi114	9	Gastrointestinal	Biochemistry	Essential fructosuria
-gi115	9	Gastrointestinal	Anatomy	Epiploic foramen and Pringle maneuver
-gi116	9	Gastrointestinal	Pathology	Autoimmune hepatitis
-gi117	9	Gastrointestinal	Genetics	Gardner syndrome
-gi118	9	Gastrointestinal	Physiology	Gastrin-releasing peptide and vagotomy effects
-gp115	9	General principles	Microbiology	Sterilization and disinfection
-gp116	9	General principles	Behavioral science	Aging changes in sleep and cognition
-gp117	9	General principles	Pharmacology	HIV integrase inhibitors
-gp118	9	General principles	Pathology	Hypertrophy vs hyperplasia
-gp119	9	General principles	Histology	Collagen types
-gp120	9	General principles	Immunology	Inflammation acute phase reactants
-gp121	9	General principles	Pharmacology	HIV protease inhibitors
-gp122	9	General principles	Microbiology	Culture media selective
+gi115	9	Gastrointestinal	Anatomy	Pringle maneuver
+gi116	9	Gastrointestinal	Immunology	Autoimmune hepatitis
+gi117	9	Gastrointestinal	Genetics	FAP/Gardner (APC, AD)
+gi118	9	Gastrointestinal	Physiology	Vagus → GRP → G cells (gastrin)
+gp115	9	General principles	Microbiology	Spores need sterilization
+gp116	9	General principles	Behavioral science	Normal aging
+gp117	9	General principles	Pharmacology	Integrase inhibitors (-tegravir) block proviral integration
+gp118	9	General principles	Pathology	Hypertrophy = ↑ cell size (permanent cells such as myocytes)
+gp119	9	General principles	Biochemistry	Collagen
+gp120	9	General principles	Immunology	IL-6 drives acute phase
+gp121	9	General principles	Pharmacology	Ritonavir/cobicistat boost PIs by inhibiting CYP3A4 (interactions
+gp122	9	General principles	Microbiology	Media
 gp123	9	General principles	Physiology	Heat stroke
-gp124	9	General principles	Pharmacology	Hepatitis C direct acting antivirals
-gp125	9	General principles	Pathology	Tumor grade vs stage
-hm90	9	Heme & onc	Biochemistry	Hydroxyurea in polycythemia
-hm91	9	Heme & onc	Histology	Spleen red and white pulp
-hm92	9	Heme & onc	Pathology	Transfusion reactions: febrile and hemolytic
-hm93	9	Heme & onc	Pharmacology	Desmopressin in von Willebrand disease
-hm94	9	Heme & onc	Pathology	TRALI vs TACO
-hm95	9	Heme & onc	Microbiology	Malaria vivax dormant hypnozoites
-hm96	9	Heme & onc	Pathology	Splenectomy and asplenia
+gp124	9	General principles	Pharmacology	HCV DAAs
+gp125	9	General principles	Pathology	Grade = differentiation (histology)
+hm90	9	Heme & onc	Pharmacology	Hydroxyurea
+hm91	9	Heme & onc	Histology	Spleen
+hm92	9	Heme & onc	Immunology	Acute hemolytic transfusion reaction
+hm93	9	Heme & onc	Pharmacology	vWD type 1
+hm94	9	Heme & onc	Pathology	TRALI
+hm95	9	Heme & onc	Microbiology	P
+hm96	9	Heme & onc	Immunology	Asplenia
 hm97	9	Heme & onc	Genetics	Hemophilia B
-hm98	9	Heme & onc	Physiology	Iron studies interpretation
-im56	9	Immunology	Immunology	Superantigens
-im57	9	Immunology	Immunology	Cytokines: IL-1 and IL-6 fever
-im58	9	Immunology	Immunology	TNF-alpha and cachexia
-im59	9	Immunology	Pathology	Hypogammaglobulinemia after rituximab
-im60	9	Immunology	Immunology	Interferons gamma
+hm98	9	Heme & onc	Pathology	Iron studies
+im56	9	Immunology	Immunology	Superantigens (TSST-1, SPE) bridge MHC II and TCR Vβ → polyclonal T-cell activation → cyto
+im57	9	Immunology	Immunology	IL-2
+im58	9	Immunology	Immunology	Cachexia
+im59	9	Immunology	Immunology	Rituximab (anti-CD20) → B-cell depletion → secondary hypogammaglobulinemia, recurrent sino
+im60	9	Immunology	Immunology	IL-12/IFN-γ axis defects
 mu68	9	Multisystem	Microbiology	Strongyloides hyperinfection
-mu69	9	Multisystem	Pathology	Paraneoplastic syndromes summary
-mu70	9	Multisystem	Microbiology	Trichinosis
-mu71	9	Multisystem	Biochemistry	Isoniazid overdose seizures pyridoxine
-mu72	9	Multisystem	Physiology	Acid-base in vomiting vs diarrhea comparison
-mu73	9	Multisystem	Microbiology	Schistosomiasis
+mu69	9	Multisystem	Pathology	SCLC paraneoplastic
+mu70	9	Multisystem	Microbiology	Trichinella
+mu71	9	Multisystem	Pharmacology	Isoniazid depletes B6 → neuropathy (and seizures in overdose, treated with IV pyridoxine)
+mu72	9	Multisystem	Physiology	Vomiting
+mu73	9	Multisystem	Microbiology	S
 ms80	9	Musculoskeletal	Anatomy	Lateral epicondylitis
 ms81	9	Musculoskeletal	Pathology	Rhabdomyosarcoma
-ms82	9	Musculoskeletal	Physiology	Calcium and phosphate in bone mineralization
-ms83	9	Musculoskeletal	Anatomy	Anterior shoulder dislocation
-ms84	9	Musculoskeletal	Pathology	Fibrous dysplasia McCune-Albright
-ms85	9	Musculoskeletal	Genetics	Duchenne carriers
-ms86	9	Musculoskeletal	Pathology	Mixed connective tissue disease
-ms87	9	Musculoskeletal	Pharmacology	Muscle relaxants baclofen and cyclobenzaprine
-ne100	9	Neurology	Pathology	Febrile seizure
-ne101	9	Neurology	Histology	Schwann cells vs oligodendrocytes
-ne102	9	Neurology	Physiology	Idiopathic intracranial hypertension
-ne103	9	Neurology	Pathology	Status epilepticus
-ne104	9	Neurology	Microbiology	Listeria meningitis
-ne105	9	Neurology	Anatomy	Hippocampus and Korsakoff mammillary bodies
-ne106	9	Neurology	Pathology	Concussion and diffuse axonal injury
-ne107	9	Neurology	Physiology	Glaucoma open angle vs closed angle
-ne108	9	Neurology	Behavioral science	Delirium vs dementia distinction in hospital
-ne109	9	Neurology	Biochemistry	Adrenoleukodystrophy
+ms82	9	Musculoskeletal	Biochemistry	Hypophosphatasia
+ms83	9	Musculoskeletal	Anatomy	Anterior shoulder dislocation (abduction + external rotation)
+ms84	9	Musculoskeletal	Pathology	McCune-Albright
+ms85	9	Musculoskeletal	Genetics	DMD carriers
+ms86	9	Musculoskeletal	Immunology	MCTD
+ms87	9	Musculoskeletal	Pharmacology	Baclofen
+ne100	9	Neurology	Pathology	Simple febrile seizure
+ne101	9	Neurology	Histology	Schwann cells
+ne102	9	Neurology	Pharmacology	IIH
+ne103	9	Neurology	Pharmacology	Status epilepticus (≥5 min)
+ne104	9	Neurology	Microbiology	Listeria
+ne105	9	Neurology	Anatomy	Korsakoff
+ne106	9	Neurology	Pathology	Diffuse axonal injury
+ne107	9	Neurology	Pharmacology	Acute angle-closure glaucoma
+ne108	9	Neurology	Pathology	Delirium
+ne109	9	Neurology	Genetics	X-linked ALD
 ps59	9	Psychiatry	Behavioral science	Binge eating disorder
-ps60	9	Psychiatry	Behavioral science	Normal grief vs prolonged grief
-ps61	9	Psychiatry	Behavioral science	Postpartum depression vs blues vs psychosis
-ps62	9	Psychiatry	Pharmacology	Naltrexone and acamprosate
-ps63	9	Psychiatry	Behavioral science	Insomnia CBT-I
-ps64	9	Psychiatry	Behavioral science	Gender dysphoria respectful care
-rn86	9	Renal	Physiology	Renal handling of drugs: secretion of organic acids
-rn87	9	Renal	Anatomy	Potter sequence oligohydramnios
-rn88	9	Renal	Pharmacology	Cinacalcet calcimimetic
-rn89	9	Renal	Physiology	Prerenal azotemia BUN/creatinine ratio
-rn90	9	Renal	Pathology	Renal infarct from atrial fibrillation
-rn91	9	Renal	Histology	Proximal tubule brush border
-rn92	9	Renal	Physiology	Postrenal obstruction physiology
+ps60	9	Psychiatry	Behavioral science	Prolonged grief disorder
+ps61	9	Psychiatry	Behavioral science	Postpartum blues (≤2 wk, self-limited), postpartum depression (SSRIs, zuranolone), postpar
+ps62	9	Psychiatry	Pharmacology	Alcohol relapse prevention
+ps63	9	Psychiatry	Behavioral science	Chronic insomnia
+ps64	9	Psychiatry	Behavioral science	Gender dysphoria
+rn86	9	Renal	Physiology	Proximal tubule OATs secrete PAH, penicillin, methotrexate, diuretics
+rn87	9	Renal	Pathology	Potter sequence
+rn88	9	Renal	Pharmacology	Cinacalcet
+rn89	9	Renal	Physiology	Prerenal azotemia
+rn90	9	Renal	Pathology	Renal infarct
+rn91	9	Renal	Histology	PCT
+rn92	9	Renal	Pathology	Postrenal AKI
 rn93	9	Renal	Pathology	Myeloma cast nephropathy
-rn94	9	Renal	Physiology	Contrast nephropathy
-rp95	9	Reproductive	Physiology	Pregnancy test hCG doubling
+rn94	9	Renal	Pathology	Contrast-associated AKI
+rp95	9	Reproductive	Physiology	Early viable pregnancy
 rp96	9	Reproductive	Pathology	Cryptorchidism
-rp97	9	Reproductive	Anatomy	Mullerian agenesis (MRKH)
-rp98	9	Reproductive	Microbiology	Congenital TORCH: toxoplasmosis
-rp99	9	Reproductive	Pathology	Varicocele infertility
-rp100	9	Reproductive	Histology	Seminiferous tubule histology
-rp101	9	Reproductive	Physiology	Polyhydramnios esophageal atresia
-rp102	9	Reproductive	Pathology	Hydrocele
-rp103	9	Reproductive	Behavioral science	Contraception counseling adolescents
-rp104	9	Reproductive	Pathology	Vulvar lichen sclerosus
-rs87	9	Respiratory	Microbiology	Diphtheria pseudomembrane
-rs88	9	Respiratory	Physiology	Diving and decompression sickness
-rs89	9	Respiratory	Pathology	Lung metastases (cannonball)
-rs90	9	Respiratory	Immunology	Goodpasture lung hemorrhage pattern
-rs91	9	Respiratory	Physiology	Obesity hypoventilation syndrome
-rs92	9	Respiratory	Pathology	Pneumothorax spontaneous in tall young men
-rs93	9	Respiratory	Microbiology	Chlamydia psittaci from birds
-rs94	9	Respiratory	Behavioral science	Tobacco cessation counseling 5 As
-rs95	9	Respiratory	Physiology	Pleural effusion: transudate vs exudate (Light)
+rp97	9	Reproductive	Anatomy	MRKH
+rp98	9	Reproductive	Microbiology	Congenital toxoplasmosis
+rp99	9	Reproductive	Anatomy	Varicocele
+rp100	9	Reproductive	Histology	Spermatogenesis
+rp101	9	Reproductive	Physiology	TTTS
+rp102	9	Reproductive	Anatomy	Hydrocele
+rp103	9	Reproductive	Pharmacology	Adolescent contraception
+rp104	9	Reproductive	Pathology	Lichen sclerosus
+rs87	9	Respiratory	Microbiology	Diphtheria
+rs88	9	Respiratory	Physiology	Decompression sickness
+rs89	9	Respiratory	Pathology	Cannonball lung metastases
+rs90	9	Respiratory	Immunology	Goodpasture
+rs91	9	Respiratory	Physiology	Obesity hypoventilation
+rs92	9	Respiratory	Pathology	Primary spontaneous pneumothorax
+rs93	9	Respiratory	Microbiology	Psittacosis
+rs94	9	Respiratory	Behavioral science	5 A's
+rs95	9	Respiratory	Physiology	Light criteria
 sk55	9	Skin	Pathology	Mycosis fungoides
-sk56	9	Skin	Histology	Dermal collagen in keloids
-sk57	9	Skin	Pathology	Xeroderma pigmentosum
+sk56	9	Skin	Pathology	Keloid
+sk57	9	Skin	Genetics	Xeroderma pigmentosum
 sk58	9	Skin	Microbiology	Sporotrichosis
-sk59	9	Skin	Pathology	Pressure ulcers staging
-bc80	10	Biochem & genetics	Biochemistry	Copper deficiency
-bc81	10	Biochem & genetics	Genetics	Hereditary breast-ovarian cancer testing
+sk59	9	Skin	Pathology	Pressure injury stages
+bc80	10	Biochem & genetics	Biochemistry	Copper deficiency (bariatric surgery, excess zinc via metallothionein)
+bc81	10	Biochem & genetics	Genetics	BRCA1/2
 bc82	10	Biochem & genetics	Biochemistry	Selenium
-bc83	10	Biochem & genetics	Genetics	Pharmacogenomic testing TPMT
-bc84	10	Biochem & genetics	Biochemistry	Ethanol metabolism NADH
-bc85	10	Biochem & genetics	Genetics	Nondisjunction meiosis I vs II
-bc86	10	Biochem & genetics	Biochemistry	Enzyme kinetics Lineweaver-Burk noncompetitive
-bs79	10	Biostatistics & epidemiology	Biostatistics	Quality improvement PDSA
+bc83	10	Biochem & genetics	Pharmacology	CYP2D6 ultrarapid metabolizers → codeine → excess morphine → respiratory depression
+bc84	10	Biochem & genetics	Biochemistry	Cori cycle
+bc85	10	Biochem & genetics	Genetics	Nondisjunction
+bc86	10	Biochem & genetics	Biochemistry	Noncompetitive inhibition
+bs79	10	Biostatistics & epidemiology	Biostatistics	PDSA
 bs80	10	Biostatistics & epidemiology	Biostatistics	Root cause analysis
 bs81	10	Biostatistics & epidemiology	Biostatistics	Swiss cheese model
-bs82	10	Biostatistics & epidemiology	Biostatistics	Checklists and timeouts
-bs83	10	Biostatistics & epidemiology	Biostatistics	Run charts and control charts
-bs84	10	Biostatistics & epidemiology	Biostatistics	Population pyramid
-bs85	10	Biostatistics & epidemiology	Biostatistics	Life expectancy measures (DALY/QALY)
-cv132	10	Cardiovascular	Histology	Cystic medial degeneration in Marfan
-cv133	10	Cardiovascular	Physiology	Fetal circulation: ductus venosus and foramen ovale
-cv134	10	Cardiovascular	Pathology	Chagas cardiomyopathy
-cv135	10	Cardiovascular	Biochemistry	Lipoprotein lipase deficiency hyperchylomicronemia
-cv136	10	Cardiovascular	Anatomy	Esophageal compression by enlarged left atrium
-cv137	10	Cardiovascular	Physiology	Microcirculation: lymphatic obstruction edema
-cv138	10	Cardiovascular	Pathology	Cardiac sarcoidosis heart block
-cv139	10	Cardiovascular	Microbiology	Syphilitic aortitis tree-bark aorta
-cv140	10	Cardiovascular	Physiology	Renin-angiotensin response to hypotension
+bs82	10	Biostatistics & epidemiology	Biostatistics	FMEA
+bs83	10	Biostatistics & epidemiology	Biostatistics	Control chart
+bs84	10	Biostatistics & epidemiology	Biostatistics	Population pyramids
+bs85	10	Biostatistics & epidemiology	Biostatistics	DALY = YLL + YLD (burden lost)
+cv132	10	Cardiovascular	Pathology	Marfan
+cv133	10	Cardiovascular	Physiology	Fetal circulation
+cv134	10	Cardiovascular	Microbiology	Chagas (T
+cv135	10	Cardiovascular	Biochemistry	Type I hyperchylomicronemia
+cv136	10	Cardiovascular	Anatomy	Left atrium = most posterior chamber, next to esophagus
+cv137	10	Cardiovascular	Physiology	Lymphedema
+cv138	10	Cardiovascular	Pathology	Cardiac sarcoidosis
+cv139	10	Cardiovascular	Pathology	Cholesterol embolization
+cv140	10	Cardiovascular	Physiology	Hypovolemia → renin (↓ perfusion, ↓ macula densa NaCl, β1) → AT II (vasoconstriction, effe
 cv141	10	Cardiovascular	Pathology	Hemochromatosis cardiomyopathy
-cv142	10	Cardiovascular	Pharmacology	Clopidogrel and CYP2C19 poor metabolizers
-cv143	10	Cardiovascular	Pathology	Sudden cardiac death: ventricular fibrillation in ischemia
-en102	10	Endocrine	Physiology	Hypercalcemia of malignancy
-en103	10	Endocrine	Pathology	SGLT2 inhibitors euglycemic DKA
-en104	10	Endocrine	Behavioral science	Body image and weight stigma counseling
-en105	10	Endocrine	Pharmacology	Teriparatide
-en106	10	Endocrine	Physiology	Insulin types rapid vs long-acting
-en107	10	Endocrine	Pathology	Ectopic ACTH from small cell carcinoma
-en108	10	Endocrine	Histology	Islet cell types
-en109	10	Endocrine	Physiology	Hyperthyroidism from struma ovarii
-en110	10	Endocrine	Pathology	Diabetic ketoacidosis precipitated by infection
-en111	10	Endocrine	Biochemistry	Ketone body formation in DKA
-et107	10	Ethics & communication	Behavioral science	Responding to a patient's complaint about a colleague
-et108	10	Ethics & communication	Ethics	Patients without insurance and charity care
-et109	10	Ethics & communication	Ethics	Undocumented patients care
-et110	10	Ethics & communication	Behavioral science	Patient requesting alternative medicine
-et111	10	Ethics & communication	Ethics	Clinical trial access requests
-et112	10	Ethics & communication	Ethics	Off-label prescribing disclosure
-et113	10	Ethics & communication	Ethics	Telemedicine consent
-et114	10	Ethics & communication	Behavioral science	Elderly patient with hearing loss communication
-et115	10	Ethics & communication	Ethics	Pharmaceutical representative interactions
-et116	10	Ethics & communication	Ethics	Medical student role clarity with patients
+cv142	10	Cardiovascular	Pharmacology	Clopidogrel
+cv143	10	Cardiovascular	Physiology	Sudden cardiac death
+en102	10	Endocrine	Pathology	Hypercalcemia of malignancy
+en103	10	Endocrine	Pharmacology	SGLT2 inhibitors
+en104	10	Endocrine	Behavioral science	Weight stigma harms care
+en105	10	Endocrine	Pharmacology	Teriparatide (intermittent PTH analog)
+en106	10	Endocrine	Pharmacology	Insulin
+en107	10	Endocrine	Pathology	Nelson syndrome
+en108	10	Endocrine	Histology	Islets
+en109	10	Endocrine	Pathology	Low neck uptake thyrotoxicosis
+en110	10	Endocrine	Physiology	DKA
+en111	10	Endocrine	Biochemistry	Ketogenesis
+et107	10	Ethics & communication	Ethics	Complaints about colleagues
+et108	10	Ethics & communication	Ethics	Uninsured patients
+et109	10	Ethics & communication	Ethics	Undocumented patients
+et110	10	Ethics & communication	Behavioral science	Patient choosing alternative medicine
+et111	10	Ethics & communication	Ethics	Investigational drug requests
+et112	10	Ethics & communication	Ethics	Off-label prescribing
+et113	10	Ethics & communication	Ethics	Telemedicine
+et114	10	Ethics & communication	Behavioral science	Hearing loss
+et115	10	Ethics & communication	Ethics	Self-referral conflict of interest
+et116	10	Ethics & communication	Ethics	Students
 gi119	10	Gastrointestinal	Histology	Paneth cells
-gi120	10	Gastrointestinal	Pathology	Primary biliary cholangitis
-gi121	10	Gastrointestinal	Microbiology	Bacillus cereus fried rice
-gi122	10	Gastrointestinal	Immunology	Autoimmune gastritis anti-parietal cell
-gi123	10	Gastrointestinal	Pathology	Gallstones cholesterol vs pigment
-gi124	10	Gastrointestinal	Physiology	Salivary secretion composition
-gi125	10	Gastrointestinal	Anatomy	Pectinate line hemorrhoids
+gi120	10	Gastrointestinal	Pathology	PBC
+gi121	10	Gastrointestinal	Microbiology	B
+gi122	10	Gastrointestinal	Immunology	Autoimmune gastritis
+gi123	10	Gastrointestinal	Pathology	Cholesterol stones
+gi124	10	Gastrointestinal	Physiology	Saliva
+gi125	10	Gastrointestinal	Anatomy	Pectinate line
 gi126	10	Gastrointestinal	Pathology	Acute cholecystitis
-gi127	10	Gastrointestinal	Microbiology	Clostridium perfringens food poisoning
-gi128	10	Gastrointestinal	Pharmacology	Metoclopramide D2 prokinetic
-gi129	10	Gastrointestinal	Histology	Hepatocyte sinusoid Ito cells
-gp126	10	General principles	Histology	Extracellular matrix elastin
-gp127	10	General principles	Pharmacology	Antiparasitic praziquantel and mebendazole
-gp128	10	General principles	Microbiology	Catalase and coagulase tests
-gp129	10	General principles	Biochemistry	Aging and telomeres
-gp130	10	General principles	Pathology	Neoplasia benign vs malignant features
-gp131	10	General principles	Pharmacology	Antimalarials chloroquine and primaquine
-gp132	10	General principles	Histology	Microtubule drugs
-gp133	10	General principles	Microbiology	Hemolysis patterns
-gp134	10	General principles	Pharmacology	Toxicology: iron overdose
-gp135	10	General principles	Physiology	Electrical injury
-gp136	10	General principles	Pathology	Thrombosis vs embolism
-gp137	10	General principles	Pharmacology	Toxicology: carbon monoxide
-hm99	10	Heme & onc	Pathology	Tumor markers and paraneoplastic syndromes
-hm100	10	Heme & onc	Biochemistry	Heme synthesis and acute intermittent porphyria
-hm101	10	Heme & onc	Pathology	Hallmarks of cancer: oncogenes vs tumor suppressors
+gi127	10	Gastrointestinal	Microbiology	C
+gi128	10	Gastrointestinal	Pharmacology	Metoclopramide
+gi129	10	Gastrointestinal	Histology	Hepatic stellate (Ito) cells
+gp126	10	General principles	Biochemistry	Elastin
+gp127	10	General principles	Pharmacology	Praziquantel (↑ Ca2+ permeability)
+gp128	10	General principles	Microbiology	Catalase+ = staph
+gp129	10	General principles	Biochemistry	Telomerase
+gp130	10	General principles	Pathology	Malignancy = invasion and metastasis
+gp131	10	General principles	Pharmacology	Chloroquine
+gp132	10	General principles	Pharmacology	Microtubule drugs
+gp133	10	General principles	Microbiology	Hemolysis
+gp134	10	General principles	Physiology	Hypothermia
+gp135	10	General principles	Pathology	Electrical injury
+gp136	10	General principles	Pathology	Thrombus in life
+gp137	10	General principles	Pathology	Acute radiation syndrome
+hm99	10	Heme & onc	Pathology	Tumor markers monitor rather than screen
+hm100	10	Heme & onc	Biochemistry	AIP
+hm101	10	Heme & onc	Genetics	Oncogenes
 hm102	10	Heme & onc	Pharmacology	Fondaparinux
-hm103	10	Heme & onc	Pathology	Metastasis routes
-hm104	10	Heme & onc	Pathology	Carcinogens: aflatoxin, vinyl chloride
-hm105	10	Heme & onc	Biochemistry	Folate and B12 one-carbon metabolism
-hm106	10	Heme & onc	Physiology	Reticulocyte production index
-hm107	10	Heme & onc	Pathology	Oncogenic viruses
+hm103	10	Heme & onc	Pathology	Metastasis
+hm104	10	Heme & onc	Pathology	Carcinogens
+hm105	10	Heme & onc	Biochemistry	B12
+hm106	10	Heme & onc	Physiology	RPI = (retic% × Hct/45)/maturation time
+hm107	10	Heme & onc	Microbiology	Oncogenic viruses
 im61	10	Immunology	Immunology	NK cells
-im62	10	Immunology	Microbiology	Infections in neutropenia
-im63	10	Immunology	Immunology	Thymus development positive/negative selection
-im64	10	Immunology	Immunology	AIRE and autoimmunity
-im65	10	Immunology	Immunology	Anergy and peripheral tolerance
-im66	10	Immunology	Pharmacology	IVIG
-mu74	10	Multisystem	Pathology	Obesity complications
-mu75	10	Multisystem	Biochemistry	Acetaminophen plus alcohol
-mu76	10	Multisystem	Microbiology	Infections in transplant patients
-mu77	10	Multisystem	Pharmacology	Cholinergic toxidrome nerve agents
-mu78	10	Multisystem	Physiology	Altitude illness
+im62	10	Immunology	Microbiology	Neutropenic fever
+im63	10	Immunology	Immunology	Thymus
+im64	10	Immunology	Genetics	APS-1 (AIRE, AR, Finnish)
+im65	10	Immunology	Immunology	Anergy
+im66	10	Immunology	Immunology	IVIG
+mu74	10	Multisystem	Pathology	Obesity → OSA/OHS, GERD, OA, T2DM, MASLD, gallstones, PCOS, IIH, cancers (endometrial, bre
+mu75	10	Multisystem	Pharmacology	APAP + chronic alcohol/fasting
+mu76	10	Multisystem	Microbiology	Post-transplant infections
+mu77	10	Multisystem	Pharmacology	Organophosphate/nerve agent
+mu78	10	Multisystem	Physiology	Altitude
 mu79	10	Multisystem	Pathology	Systemic mastocytosis
 ms88	10	Musculoskeletal	Anatomy	Thoracic outlet syndrome
-ms89	10	Musculoskeletal	Pathology	Antiphospholipid syndrome thrombosis
-ms90	10	Musculoskeletal	Biochemistry	Alkaptonuria ochronosis
-ms91	10	Musculoskeletal	Pathology	Becker muscular dystrophy
-ms92	10	Musculoskeletal	Anatomy	Lumbar disc herniation L5-S1
-ms93	10	Musculoskeletal	Physiology	Exercise muscle adaptation
+ms89	10	Musculoskeletal	Immunology	Antiphospholipid syndrome
+ms90	10	Musculoskeletal	Biochemistry	Alkaptonuria
+ms91	10	Musculoskeletal	Genetics	Becker
+ms92	10	Musculoskeletal	Anatomy	Lumbar disc
+ms93	10	Musculoskeletal	Physiology	Endurance
 ms94	10	Musculoskeletal	Pathology	Charcot joint
-ms95	10	Musculoskeletal	Pharmacology	Pegloticase
-ne110	10	Neurology	Pathology	Osmotic demyelination central pontine
-ne111	10	Neurology	Anatomy	Wernicke vs Broca aphasia
-ne112	10	Neurology	Physiology	Ménière disease
-ne113	10	Neurology	Pathology	Macular degeneration
-ne114	10	Neurology	Microbiology	Clostridium botulinum infant
-ne115	10	Neurology	Pathology	Retinal detachment and central retinal artery occlusion
-ne116	10	Neurology	Anatomy	Conduction aphasia arcuate fasciculus
-ne117	10	Neurology	Physiology	Benign paroxysmal positional vertigo
+ms95	10	Musculoskeletal	Pharmacology	Pegloticase (uricase
+ne110	10	Neurology	Pathology	NPH
+ne111	10	Neurology	Anatomy	Wernicke (superior temporal)
+ne112	10	Neurology	Pathology	Ménière
+ne113	10	Neurology	Pathology	AMD
+ne114	10	Neurology	Microbiology	Infant botulism
+ne115	10	Neurology	Pathology	CRAO
+ne116	10	Neurology	Anatomy	Conduction aphasia
+ne117	10	Neurology	Physiology	BPPV
 ne118	10	Neurology	Histology	Microglia
 ne119	10	Neurology	Pathology	Diabetic retinopathy
-ne120	10	Neurology	Genetics	Rett syndrome
-ps65	10	Psychiatry	Behavioral science	Classical vs operant conditioning
+ne120	10	Neurology	Genetics	Rett
+ps65	10	Psychiatry	Behavioral science	Classical conditioning
 ps66	10	Psychiatry	Behavioral science	Reinforcement schedules
-ps67	10	Psychiatry	Pathology	Lithium toxicity and nephrogenic DI
-ps68	10	Psychiatry	Behavioral science	Dissociative identity and depersonalization
-ps69	10	Psychiatry	Behavioral science	Alcohol use disorder screening CAGE
-rn95	10	Renal	Genetics	Tuberous sclerosis angiomyolipoma
+ps67	10	Psychiatry	Pharmacology	Lithium
+ps68	10	Psychiatry	Behavioral science	Dissociative identity disorder (multiple identities, amnesia, childhood trauma)
+ps69	10	Psychiatry	Behavioral science	CAGE (Cut, Annoyed, Guilty, Eye-opener)
+rn95	10	Renal	Pathology	Angiomyolipoma
 rn96	10	Renal	Pathology	Multicystic dysplastic kidney
-rn97	10	Renal	Physiology	Chronic kidney disease mineral bone disease
-rn98	10	Renal	Biochemistry	Hyperoxaluria after bowel resection
-rn99	10	Renal	Microbiology	Candida in urine catheters
-rn100	10	Renal	Physiology	Uremia: pericarditis and platelet dysfunction
-rn101	10	Renal	Pathology	Autosomal recessive polycystic kidney disease with Potter sequence
-rn102	10	Renal	Anatomy	Pelvic splanchnic nerves and micturition
-rn103	10	Renal	Physiology	Acetazolamide and normal anion gap acidosis
+rn97	10	Renal	Physiology	CKD-MBD
+rn98	10	Renal	Physiology	Hypomagnesemia (alcohol, diarrhea, PPI, diuretics, cisplatin) → refractory hypokalemia (RO
+rn99	10	Renal	Microbiology	Asymptomatic candiduria with catheter
+rn100	10	Renal	Pathology	Uremia
+rn101	10	Renal	Genetics	ARPKD
+rn102	10	Renal	Anatomy	Micturition
+rn103	10	Renal	Pharmacology	Acetazolamide
 rp105	10	Reproductive	Microbiology	Congenital rubella
 rp106	10	Reproductive	Anatomy	Gartner duct cyst
-rp107	10	Reproductive	Physiology	Gynecomastia causes
-rp108	10	Reproductive	Pathology	Bartholin cyst
-rp109	10	Reproductive	Histology	Endometrial proliferative vs secretory
+rp107	10	Reproductive	Pathology	Gynecomastia
+rp108	10	Reproductive	Pathology	Bartholin gland (4 and 8 o'clock)
+rp109	10	Reproductive	Histology	Endometrium
 rp110	10	Reproductive	Pharmacology	Tamsulosin
-rp111	10	Reproductive	Pathology	Vaginal clear cell adenocarcinoma DES
-rp112	10	Reproductive	Physiology	Leuprolide continuous vs pulsatile
-rp113	10	Reproductive	Pathology	Endometritis postpartum
-rs96	10	Respiratory	Pathology	Nasal polyps and aspirin-exacerbated respiratory disease
-rs97	10	Respiratory	Genetics	Kartagener syndrome situs inversus
-rs98	10	Respiratory	Microbiology	Coxiella burnetii Q fever
-rs99	10	Respiratory	Physiology	Cor pulmonale from COPD
-rs100	10	Respiratory	Pathology	Acute epiglottitis
-rs101	10	Respiratory	Histology	Alveolar macrophages and hemosiderin-laden "heart failure cells"
-rs102	10	Respiratory	Physiology	Atelectasis postoperative
+rp111	10	Reproductive	Pathology	In utero DES
+rp112	10	Reproductive	Pharmacology	GnRH
+rp113	10	Reproductive	Microbiology	Postpartum endometritis
+rs96	10	Respiratory	Immunology	AERD (Samter)
+rs97	10	Respiratory	Genetics	LAM
+rs98	10	Respiratory	Microbiology	Q fever
+rs99	10	Respiratory	Physiology	Cor pulmonale
+rs100	10	Respiratory	Microbiology	Epiglottitis
+rs101	10	Respiratory	Pathology	Heart failure cells
+rs102	10	Respiratory	Physiology	Postop atelectasis
 rs103	10	Respiratory	Anatomy	Pulmonary sequestration
-sk60	10	Skin	Genetics	Hereditary hemorrhagic telangiectasia
-sk61	10	Skin	Microbiology	Cutaneous anthrax
-sk62	10	Skin	Pathology	Wound healing phases
+sk60	10	Skin	Genetics	HHT (Osler-Weber-Rendu)
+sk61	10	Skin	Microbiology	Anthrax
+sk62	10	Skin	Pathology	Wound healing
 sk63	10	Skin	Pharmacology	Dapsone
-sk64	10	Skin	Histology	Seborrheic keratosis and Leser-Trélat
-sk65	10	Skin	Pathology	Hypertrophic scar vs keloid
-bc87	11	Biochem & genetics	Biochemistry	Lab techniques PCR
-bc88	11	Biochem & genetics	Genetics	Penetrance in BRCA
-bc89	11	Biochem & genetics	Biochemistry	Lab techniques Western blot vs ELISA
-bc90	11	Biochem & genetics	Genetics	Gene therapy viral vectors
-bc91	11	Biochem & genetics	Biochemistry	Lab techniques Southern/Northern
-bc92	11	Biochem & genetics	Genetics	Epigenetics DNA methylation
-bc93	11	Biochem & genetics	Biochemistry	CRISPR and gene editing
-bs86	11	Biostatistics & epidemiology	Biostatistics	Health insurance Medicare vs Medicaid
-bs87	11	Biostatistics & epidemiology	Biostatistics	Cost-effectiveness analysis
-bs88	11	Biostatistics & epidemiology	Biostatistics	Bradford Hill causation criteria
-bs89	11	Biostatistics & epidemiology	Biostatistics	Absolute risk increase calculation
-bs90	11	Biostatistics & epidemiology	Biostatistics	Positive predictive value in screening program
-bs91	11	Biostatistics & epidemiology	Biostatistics	Cutoff and false positives in mammography
-bs92	11	Biostatistics & epidemiology	Biostatistics	Interim analysis stopping rules
-cv144	11	Cardiovascular	Physiology	Natriuretic peptides in heart failure
-cv145	11	Cardiovascular	Immunology	Cardiac transplant chronic rejection (graft vasculopathy)
-cv146	11	Cardiovascular	Genetics	Williams syndrome supravalvular aortic stenosis
-cv147	11	Cardiovascular	Pathology	Beta-blocker overdose treatment with glucagon
-cv148	11	Cardiovascular	Physiology	Clonidine rebound hypertension
-cv149	11	Cardiovascular	Biochemistry	Lipoprotein(a)
-cv150	11	Cardiovascular	Pathology	Calcium channel blocker classes: dihydropyridine edema
-cv151	11	Cardiovascular	Anatomy	Subclavian steal syndrome
-cv152	11	Cardiovascular	Physiology	Minoxidil and reflex tachycardia
-cv153	11	Cardiovascular	Pathology	Verapamil constipation and AV nodal effects
-cv154	11	Cardiovascular	Physiology	Ivabradine If channel
-cv155	11	Cardiovascular	Histology	Capillary types: continuous, fenestrated, sinusoidal
-en112	11	Endocrine	Physiology	Euthyroid goiter iodine deficiency
-en113	11	Endocrine	Pathology	Carcinoid tumor of the appendix
+sk64	10	Skin	Pathology	Seborrheic keratosis
+sk65	10	Skin	Pathology	Pyoderma gangrenosum
+bc87	11	Biochem & genetics	Biochemistry	PCR
+bc88	11	Biochem & genetics	Genetics	Incomplete (age-dependent) penetrance
+bc89	11	Biochem & genetics	Biochemistry	ELISA
+bc90	11	Biochem & genetics	Genetics	Gene therapy vectors
+bc91	11	Biochem & genetics	Biochemistry	Southern = DNA (deletions, RFLP, repeats)
+bc92	11	Biochem & genetics	Genetics	Epigenetics
+bc93	11	Biochem & genetics	Genetics	CRISPR-Cas9
+bs86	11	Biostatistics & epidemiology	Behavioral science	Medicare
+bs87	11	Biostatistics & epidemiology	Biostatistics	ICER = Δcost/ΔQALY
+bs88	11	Biostatistics & epidemiology	Biostatistics	Bradford Hill
+bs89	11	Biostatistics & epidemiology	Biostatistics	ARI = risk exposed − risk unexposed
+bs90	11	Biostatistics & epidemiology	Biostatistics	PPV = TP/(TP+FP)
+bs91	11	Biostatistics & epidemiology	Biostatistics	Lower cutoff (more positives)
+bs92	11	Biostatistics & epidemiology	Biostatistics	Interim analyses
+cv144	11	Cardiovascular	Physiology	ANP/BNP
+cv145	11	Cardiovascular	Immunology	Chronic heart transplant rejection
+cv146	11	Cardiovascular	Genetics	Williams
+cv147	11	Cardiovascular	Pharmacology	β-blocker overdose
+cv148	11	Cardiovascular	Pharmacology	Clonidine
+cv149	11	Cardiovascular	Biochemistry	Lp(a)
+cv150	11	Cardiovascular	Pharmacology	Dihydropyridine CCB edema
+cv151	11	Cardiovascular	Anatomy	Subclavian steal
+cv152	11	Cardiovascular	Pharmacology	Minoxidil
+cv153	11	Cardiovascular	Pharmacology	Verapamil/diltiazem
+cv154	11	Cardiovascular	Pharmacology	Ivabradine
+cv155	11	Cardiovascular	Histology	Capillaries
+en112	11	Endocrine	Physiology	ADH
+en113	11	Endocrine	Pathology	Appendiceal carcinoid
 en114	11	Endocrine	Pharmacology	Pegvisomant
-en115	11	Endocrine	Genetics	Neonatal diabetes KATP mutation
-en116	11	Endocrine	Physiology	Leptin and ghrelin appetite regulation
-en117	11	Endocrine	Pathology	Liraglutide pancreatitis risk
-en118	11	Endocrine	Anatomy	Pancreatic islet development
-en119	11	Endocrine	Physiology	Catecholamine synthesis in adrenal medulla (PNMT)
-en120	11	Endocrine	Pathology	Primary hypoparathyroidism after surgery
-en121	11	Endocrine	Pharmacology	Glucocorticoid taper and HPA suppression
-et117	11	Ethics & communication	Ethics	Chaperones for sensitive exams
-et118	11	Ethics & communication	Behavioral science	Adolescent interview alone
-et119	11	Ethics & communication	Ethics	Feeding tubes in advanced dementia
-et120	11	Ethics & communication	Ethics	Double effect in terminal care
-et121	11	Ethics & communication	Ethics	Euthanasia requests response
-et122	11	Ethics & communication	Behavioral science	Using family as interpreters
-et123	11	Ethics & communication	Ethics	Disclosure of prognosis uncertainty
-et124	11	Ethics & communication	Ethics	Abuse of power in hierarchy (speaking up)
+en115	11	Endocrine	Genetics	Neonatal diabetes (<6 mo)
+en116	11	Endocrine	Physiology	Leptin (fat)
+en117	11	Endocrine	Pharmacology	Wolff-Chaikoff
+en118	11	Endocrine	Anatomy	Pancreas
+en119	11	Endocrine	Biochemistry	Catecholamines
+en120	11	Endocrine	Physiology	Post-thyroidectomy hypoparathyroidism
+en121	11	Endocrine	Pharmacology	Levothyroxine absorption ↓
+et117	11	Ethics & communication	Ethics	Sensitive exams
+et118	11	Ethics & communication	Behavioral science	Adolescent visit
+et119	11	Ethics & communication	Ethics	Advanced dementia
+et120	11	Ethics & communication	Ethics	Request for hastened death
+et121	11	Ethics & communication	Ethics	Request to hasten death
+et122	11	Ethics & communication	Behavioral science	Use professional interpreters, not family (especially minors)
+et123	11	Ethics & communication	Behavioral science	Discussing prognosis
+et124	11	Ethics & communication	Ethics	Speak up across hierarchy for safety (CUS, stop the line)
 et125	11	Ethics & communication	Ethics	Pediatric vaccine refusal
-et126	11	Ethics & communication	Behavioral science	Addressing vaccine hesitancy
-gi130	11	Gastrointestinal	Pathology	Ascending cholangitis Charcot triad
-gi131	11	Gastrointestinal	Physiology	Gut-brain: GLP-1 incretin effect
-gi132	11	Gastrointestinal	Biochemistry	Vitamin A, D, E, K deficiencies in fat malabsorption
+et126	11	Ethics & communication	Behavioral science	Vaccine hesitancy
+gi130	11	Gastrointestinal	Pathology	Ascending cholangitis
+gi131	11	Gastrointestinal	Physiology	Incretin effect
+gi132	11	Gastrointestinal	Biochemistry	Fat malabsorption → ↓ A (night blindness, Bitot spots), D (osteomalacia), E (ataxia, hemol
 gi133	11	Gastrointestinal	Pathology	Gallstone ileus
-gi134	11	Gastrointestinal	Microbiology	Listeria from deli meats
+gi134	11	Gastrointestinal	Microbiology	Vibrio vulnificus
 gi135	11	Gastrointestinal	Anatomy	Annular pancreas
-gi136	11	Gastrointestinal	Pathology	Acute pancreatitis causes and enzymes
-gi137	11	Gastrointestinal	Physiology	Hepatic encephalopathy ammonia
-gi138	11	Gastrointestinal	Histology	Colon crypt histology vs small intestine villi
+gi136	11	Gastrointestinal	Pathology	Acute pancreatitis
+gi137	11	Gastrointestinal	Physiology	Hepatic encephalopathy
+gi138	11	Gastrointestinal	Histology	Small intestine
 gi139	11	Gastrointestinal	Pathology	Chronic pancreatitis
-gi140	11	Gastrointestinal	Microbiology	Ascaris and hookworm
-gp138	11	General principles	Histology	Proteasome
+gi140	11	Gastrointestinal	Microbiology	Hookworm
+gp138	11	General principles	Biochemistry	Ubiquitin-proteasome
 gp139	11	General principles	Microbiology	Zoonoses
-gp140	11	General principles	Pharmacology	Toxicology: anticholinergic plants
-gp141	11	General principles	Pathology	Radiation injury
-gp142	11	General principles	Behavioral science	Learning theory in patient education
-gp143	11	General principles	Pharmacology	Toxicology: beta-blocker vs calcium channel blocker
+gp140	11	General principles	Pharmacology	Anticholinergic toxidrome (jimsonweed, atropine, diphenhydramine)
+gp141	11	General principles	Pathology	Pit viper envenomation
+gp142	11	General principles	Behavioral science	Patient education
+gp143	11	General principles	Pharmacology	Superwarfarin (brodifacoum)
 gp144	11	General principles	Physiology	Drowning
 gp145	11	General principles	Histology	Stem cells
-gp146	11	General principles	Microbiology	Vector-borne diseases
-gp147	11	General principles	Pharmacology	Toxicology: opioid naloxone
-gp148	11	General principles	Pathology	Iatrogenic infections central line
-gp149	11	General principles	Pharmacology	Toxicology: lithium dialysis
+gp146	11	General principles	Microbiology	Vectors
+gp147	11	General principles	Pharmacology	Opioid overdose
+gp148	11	General principles	Microbiology	CLABSI
+gp149	11	General principles	Pharmacology	Theophylline
 hm108	11	Heme & onc	Pharmacology	Bortezomib
-hm109	11	Heme & onc	Pathology	Cyclophosphamide hemorrhagic cystitis mesna
-hm110	11	Heme & onc	Immunology	Autoimmune hemolytic anemia Coombs test
-hm111	11	Heme & onc	Pathology	Cisplatin nephrotoxicity
-hm112	11	Heme & onc	Microbiology	Visceral leishmaniasis
-hm113	11	Heme & onc	Pathology	Doxorubicin cardiotoxicity dexrazoxane
-hm114	11	Heme & onc	Biochemistry	2,3-BPG and red cell glycolysis
-hm115	11	Heme & onc	Pharmacology	Tumor lysis prevention rasburicase
-hm116	11	Heme & onc	Pathology	Bleomycin pulmonary fibrosis
-im67	11	Immunology	Immunology	Fas-FasL autoimmune lymphoproliferative syndrome
-im68	11	Immunology	Immunology	Flow cytometry CD markers
-im69	11	Immunology	Genetics	22q11 cardiac and immune
-im70	11	Immunology	Immunology	Immune response to HIV CD4 decline
+hm109	11	Heme & onc	Pharmacology	Cyclophosphamide/ifosfamide
+hm110	11	Heme & onc	Immunology	Warm AIHA
+hm111	11	Heme & onc	Pharmacology	Cisplatin
+hm112	11	Heme & onc	Microbiology	Visceral leishmaniasis (L
+hm113	11	Heme & onc	Pharmacology	Anthracyclines
+hm114	11	Heme & onc	Biochemistry	PK deficiency
+hm115	11	Heme & onc	Pharmacology	Tumor lysis prevention
+hm116	11	Heme & onc	Pharmacology	Bleomycin
+im67	11	Immunology	Immunology	ALPS
+im68	11	Immunology	Immunology	CD markers
+im69	11	Immunology	Genetics	22q11 deletion
+im70	11	Immunology	Immunology	HIV
 im71	11	Immunology	Immunology	Latex allergy
-mu80	11	Multisystem	Microbiology	Infections in diabetes (mucormycosis)
-mu81	11	Multisystem	Biochemistry	Methemoglobinemia from benzocaine
-mu82	11	Multisystem	Genetics	Fabry multisystem
-mu83	11	Multisystem	Microbiology	Fever of unknown origin
-mu84	11	Multisystem	Pathology	Iron overdose phases
-mu85	11	Multisystem	Biochemistry	Lead in children chelation
-ms96	11	Musculoskeletal	Anatomy	Developmental dysplasia of hip
+mu80	11	Multisystem	Microbiology	Mucormycosis
+mu81	11	Multisystem	Biochemistry	Methemoglobinemia (benzocaine, dapsone, nitrites)
+mu82	11	Multisystem	Genetics	Fabry
+mu83	11	Multisystem	Pathology	FUO
+mu84	11	Multisystem	Pharmacology	Iron overdose
+mu85	11	Multisystem	Pharmacology	Lead
+ms96	11	Musculoskeletal	Anatomy	Legg-Calvé-Perthes
 ms97	11	Musculoskeletal	Pathology	Baker cyst
-ms98	11	Musculoskeletal	Histology	Muscle biopsy perifascicular atrophy
+ms98	11	Musculoskeletal	Histology	Steroid myopathy
 ms99	11	Musculoskeletal	Pathology	Osgood-Schlatter
-ms100	11	Musculoskeletal	Immunology	Seronegative spondyloarthropathy
-ms101	11	Musculoskeletal	Anatomy	Slipped capital femoral epiphysis
-ms102	11	Musculoskeletal	Pathology	Nursemaid elbow
-ms103	11	Musculoskeletal	Microbiology	Prosthetic joint infection
-ne121	11	Neurology	Pathology	Cataracts
-ne122	11	Neurology	Anatomy	Gerstmann syndrome
+ms100	11	Musculoskeletal	Immunology	Enteropathic arthritis (IBD)
+ms101	11	Musculoskeletal	Anatomy	SCFE
+ms102	11	Musculoskeletal	Anatomy	Nursemaid elbow
+ms103	11	Musculoskeletal	Microbiology	Late prosthetic joint infection
+ne121	11	Neurology	Pathology	Cataract
+ne122	11	Neurology	Anatomy	Gerstmann syndrome (dominant angular gyrus)
 ne123	11	Neurology	Physiology	Succinylcholine hyperkalemia
 ne124	11	Neurology	Pathology	Cholesteatoma
-ne125	11	Neurology	Microbiology	Leprosy neuropathy
+ne125	11	Neurology	Microbiology	Leprosy
 ne126	11	Neurology	Immunology	Paraneoplastic cerebellar degeneration
-ne127	11	Neurology	Pathology	Phenytoin toxicity gingival hyperplasia
-ne128	11	Neurology	Anatomy	Locked-in syndrome basilar artery
-ne129	11	Neurology	Physiology	Local anesthetics and pH
-ne130	11	Neurology	Pathology	Carbamazepine SJS and HLA-B*1502
+ne127	11	Neurology	Pathology	Phenytoin
+ne128	11	Neurology	Anatomy	Locked-in syndrome
+ne129	11	Neurology	Physiology	Local anesthetics
+ne130	11	Neurology	Pharmacology	Topiramate
 ps70	11	Psychiatry	Pharmacology	Buspirone
-ps71	11	Psychiatry	Behavioral science	Opioid intoxication and withdrawal
-ps72	11	Psychiatry	Behavioral science	Cocaine intoxication
-ps73	11	Psychiatry	Behavioral science	Amphetamine and methamphetamine
-ps74	11	Psychiatry	Behavioral science	PCP intoxication
-ps75	11	Psychiatry	Pathology	Benzodiazepine overdose flumazenil
+ps71	11	Psychiatry	Behavioral science	Opioid withdrawal
+ps72	11	Psychiatry	Behavioral science	Cocaine
+ps73	11	Psychiatry	Behavioral science	Amphetamine/methamphetamine
+ps74	11	Psychiatry	Behavioral science	PCP
+ps75	11	Psychiatry	Pharmacology	Benzodiazepine overdose
 rn104	11	Renal	Pathology	Medullary sponge kidney
-rn105	11	Renal	Physiology	Mannitol osmotic diuretic
-rn106	11	Renal	Immunology	Cryoglobulinemia hep C
-rn107	11	Renal	Pathology	Loop diuretics ototoxicity and hypocalcemia
-rn108	11	Renal	Physiology	Tolvaptan V2 antagonist
-rn109	11	Renal	Pharmacology	Probenecid tubular secretion
-rn110	11	Renal	Histology	Transitional epithelium
-rn111	11	Renal	Physiology	Desmopressin for nocturnal enuresis
+rn105	11	Renal	Physiology	Mannitol
+rn106	11	Renal	Immunology	Mixed cryoglobulinemia
+rn107	11	Renal	Pharmacology	Loop diuretics
+rn108	11	Renal	Physiology	Tolvaptan
+rn109	11	Renal	Pharmacology	Trimethoprim
+rn110	11	Renal	Histology	Urothelium
+rn111	11	Renal	Physiology	Hypercalcemia → nephrogenic DI
 rn112	11	Renal	Pathology	Aminoglycoside nephrotoxicity
 rp114	11	Reproductive	Microbiology	Congenital CMV
-rp115	11	Reproductive	Genetics	BRCA1 and ovarian cancer
+rp115	11	Reproductive	Physiology	OHSS
 rp116	11	Reproductive	Pathology	Asherman syndrome
-rp117	11	Reproductive	Anatomy	Perineal body and episiotomy
-rp118	11	Reproductive	Physiology	Oxytocin and uterine atony
+rp117	11	Reproductive	Anatomy	Perineal body
+rp118	11	Reproductive	Physiology	Uterine atony
 rp119	11	Reproductive	Pathology	Premature ovarian insufficiency
 rp120	11	Reproductive	Histology	Placental villi
-rp121	11	Reproductive	Microbiology	Group B strep screening
-rp122	11	Reproductive	Pathology	Teratogens: isotretinoin
-rs104	11	Respiratory	Microbiology	Staph aureus pneumonia after influenza
-rs105	11	Respiratory	Pathology	Croup (parainfluenza) steeple sign
-rs106	11	Respiratory	Physiology	Sleep apnea: obstructive physiology and polycythemia
-rs107	11	Respiratory	Pathology	Transient tachypnea of newborn vs RDS
-rs108	11	Respiratory	Microbiology	Nocardia vs Actinomyces
-rs109	11	Respiratory	Physiology	Albuterol beta-2 agonist and hypokalemia
-rs110	11	Respiratory	Pharmacology	Roflumilast PDE-4
-rs111	11	Respiratory	Pathology	Bronchopulmonary dysplasia
-rs112	11	Respiratory	Physiology	Bosentan endothelin antagonist
-sk66	11	Skin	Microbiology	Lyme erythema migrans
+rp121	11	Reproductive	Microbiology	GBS
+rp122	11	Reproductive	Pharmacology	ACE inhibitor/ARB fetopathy (2nd–3rd trimester)
+rs104	11	Respiratory	Microbiology	Post-influenza pneumonia
+rs105	11	Respiratory	Pathology	Croup
+rs106	11	Respiratory	Physiology	OSA
+rs107	11	Respiratory	Pathology	TTN
+rs108	11	Respiratory	Microbiology	Nocardia
+rs109	11	Respiratory	Physiology	β2 agonists
+rs110	11	Respiratory	Pharmacology	Roflumilast
+rs111	11	Respiratory	Pathology	BPD
+rs112	11	Respiratory	Pharmacology	Bosentan
+sk66	11	Skin	Microbiology	Sporotrichosis
 sk67	11	Skin	Pathology	Ichthyosis vulgaris
 sk68	11	Skin	Immunology	Fixed drug eruption
 sk69	11	Skin	Pathology	Necrobiosis lipoidica
-sk70	11	Skin	Microbiology	Leishmaniasis cutaneous
-bc94	12	Biochem & genetics	Biochemistry	Protein folding chaperones
-bc95	12	Biochem & genetics	Genetics	Microarray copy number
-bc96	12	Biochem & genetics	Biochemistry	Starvation metabolic phases
-bc97	12	Biochem & genetics	Genetics	Whole exome sequencing
-bc98	12	Biochem & genetics	Biochemistry	Insulin effects on metabolic enzymes
-bc99	12	Biochem & genetics	Genetics	Lysosomal enzyme trafficking defects
-bc100	12	Biochem & genetics	Biochemistry	Fed vs fasting liver
-bs93	12	Biostatistics & epidemiology	Biostatistics	Subgroup analysis pitfalls
+sk70	11	Skin	Microbiology	Cutaneous leishmaniasis
+bc94	12	Biochem & genetics	Biochemistry	Chaperones (HSP70, HSP90, HSP60 chaperonins)
+bc95	12	Biochem & genetics	Genetics	Chromosomal microarray
+bc96	12	Biochem & genetics	Biochemistry	Starvation
+bc97	12	Biochem & genetics	Genetics	Whole-exome sequencing
+bc98	12	Biochem & genetics	Biochemistry	Insulin → dephosphorylation activates glycogen synthase, PK, PFK-2, ACC, PDH, HMG-CoA redu
+bc99	12	Biochem & genetics	Biochemistry	Acute intermittent porphyria
+bc100	12	Biochem & genetics	Biochemistry	Fed liver
+bs93	12	Biostatistics & epidemiology	Biostatistics	Subgroup analyses
 bs94	12	Biostatistics & epidemiology	Biostatistics	Composite endpoints
-bs95	12	Biostatistics & epidemiology	Biostatistics	Surrogate endpoints
-bs96	12	Biostatistics & epidemiology	Biostatistics	Noninferiority margins
+bs95	12	Biostatistics & epidemiology	Biostatistics	Surrogate endpoints (A1c, LDL, PVCs) may not predict hard outcomes (CAST)
+bs96	12	Biostatistics & epidemiology	Biostatistics	Noninferiority
 bs97	12	Biostatistics & epidemiology	Biostatistics	Survivorship bias
-bs98	12	Biostatistics & epidemiology	Biostatistics	Publication bias
-cv156	12	Cardiovascular	Pathology	Amiodarone toxicities: thyroid, lung, liver
-cv157	12	Cardiovascular	Microbiology	Bartonella endocarditis in homeless patients
-cv158	12	Cardiovascular	Physiology	Ranolazine late sodium current
-cv159	12	Cardiovascular	Pathology	Hydralazine drug-induced lupus
-cv160	12	Cardiovascular	Pharmacology	Aspirin irreversible COX-1 inhibition
-cv161	12	Cardiovascular	Biochemistry	Abetalipoproteinemia (MTP)
-cv162	12	Cardiovascular	Physiology	Dobutamine vs dopamine vs norepinephrine in shock
-cv163	12	Cardiovascular	Pathology	ACE inhibitor cough and angioedema (bradykinin)
-cv164	12	Cardiovascular	Anatomy	Persistent truncus arteriosus in 22q11
-cv165	12	Cardiovascular	Physiology	SGLT2 inhibitors in heart failure
-cv166	12	Cardiovascular	Pathology	Sodium nitroprusside cyanide toxicity
-en122	12	Endocrine	Physiology	Hormone changes in starvation
-en123	12	Endocrine	Pathology	Thyroid lymphoma
-en124	12	Endocrine	Histology	Parathyroid chief and oxyphil cells
-en125	12	Endocrine	Biochemistry	Glycogen metabolism in liver vs muscle
-en126	12	Endocrine	Physiology	Calcitriol in hypoparathyroidism
-en127	12	Endocrine	Pathology	Hypopituitarism after head trauma
-en128	12	Endocrine	Pharmacology	Amylin analog pramlintide
-en129	12	Endocrine	Physiology	Androgens from adrenal (DHEA) in adrenarche
-en130	12	Endocrine	Pathology	Nelson syndrome
-et127	12	Ethics & communication	Ethics	Adolescent pregnancy confidentiality
-et128	12	Ethics & communication	Ethics	Genetic testing of minors for adult-onset disease
-et129	12	Ethics & communication	Ethics	Partner notification STIs
-et130	12	Ethics & communication	Behavioral science	Burnout and physician wellbeing
-et131	12	Ethics & communication	Ethics	Reporting unsafe drivers (seizure)
-et132	12	Ethics & communication	Ethics	Duty after hours coverage
-et133	12	Ethics & communication	Ethics	Fairness in organ allocation
-et134	12	Ethics & communication	Behavioral science	Feedback to learners
-et135	12	Ethics & communication	Ethics	Mandatory reporting of gunshot wounds
+bs98	12	Biostatistics & epidemiology	Biostatistics	Regression to the mean
+cv156	12	Cardiovascular	Pharmacology	Amiodarone
+cv157	12	Cardiovascular	Microbiology	Culture-negative endocarditis
+cv158	12	Cardiovascular	Pharmacology	Ranolazine
+cv159	12	Cardiovascular	Pathology	PAD
+cv160	12	Cardiovascular	Pharmacology	Aspirin
+cv161	12	Cardiovascular	Biochemistry	Abetalipoproteinemia
+cv162	12	Cardiovascular	Pharmacology	Shock pressors
+cv163	12	Cardiovascular	Pharmacology	ACE inhibitor cough and angioedema
+cv164	12	Cardiovascular	Physiology	AVNRT
+cv165	12	Cardiovascular	Pharmacology	SGLT2 inhibitors
+cv166	12	Cardiovascular	Pharmacology	Nitroprusside
+en122	12	Endocrine	Physiology	Starvation/anorexia
+en123	12	Endocrine	Pathology	Primary thyroid lymphoma (DLBCL/MALT)
+en124	12	Endocrine	Histology	Parathyroid
+en125	12	Endocrine	Biochemistry	Liver has glucose-6-phosphatase → releases glucose
+en126	12	Endocrine	Pharmacology	Hypoparathyroidism
+en127	12	Endocrine	Pathology	Post-TBI hypopituitarism
+en128	12	Endocrine	Pharmacology	Pramlintide
+en129	12	Endocrine	Physiology	Premature adrenarche
+en130	12	Endocrine	Physiology	Gestational transient thyrotoxicosis
+et127	12	Ethics & communication	Ethics	Adolescent pregnancy
+et128	12	Ethics & communication	Ethics	Predictive testing of minors for adult-onset disease without childhood treatment (Huntingt
+et129	12	Ethics & communication	Ethics	STIs/HIV
+et130	12	Ethics & communication	Behavioral science	Physician burnout
+et131	12	Ethics & communication	Ethics	Unsafe driving (seizures, dementia)
+et132	12	Ethics & communication	Ethics	Duty continues until care is formally handed off
+et133	12	Ethics & communication	Ethics	Organ allocation
+et134	12	Ethics & communication	Behavioral science	Feedback
+et135	12	Ethics & communication	Ethics	Gunshot wounds
 gi141	12	Gastrointestinal	Physiology	Hepatorenal syndrome
-gi142	12	Gastrointestinal	Pathology	Pancreatic adenocarcinoma Trousseau and Courvoisier
+gi142	12	Gastrointestinal	Pathology	Pancreatic head adenocarcinoma
 gi143	12	Gastrointestinal	Pharmacology	Loperamide
-gi144	12	Gastrointestinal	Biochemistry	Zinc deficiency acrodermatitis
-gi145	12	Gastrointestinal	Anatomy	Lymphatic drainage of the GI tract
+gi144	12	Gastrointestinal	Biochemistry	Zinc deficiency/acrodermatitis enteropathica (ZIP4, AR)
+gi145	12	Gastrointestinal	Anatomy	Dentate line
 gi146	12	Gastrointestinal	Pathology	Pancreatic pseudocyst
-gi147	12	Gastrointestinal	Histology	Esophageal histology
-gi148	12	Gastrointestinal	Microbiology	Tapeworm and cysticercosis
-gi149	12	Gastrointestinal	Physiology	Octreotide for variceal bleeding
-gi150	12	Gastrointestinal	Pathology	Neonatal jaundice physiologic vs biliary atresia
-gp150	12	General principles	Biochemistry	Hyaline change and lipofuscin
-gp151	12	General principles	Histology	Signal transduction receptor tyrosine kinase
-gp152	12	General principles	Microbiology	Healthcare-associated infections MRSA
-gp153	12	General principles	Pharmacology	Toxicology: mercury
-gp154	12	General principles	Pathology	Amyloid types AL vs ATTR
-gp155	12	General principles	Physiology	Pharmacokinetics in pregnancy
-gp156	12	General principles	Pharmacology	Drug interaction grapefruit CYP3A4
-gp157	12	General principles	Histology	Nuclear pore and protein targeting
-gp158	12	General principles	Microbiology	Antimicrobial resistance mechanisms
-gp159	12	General principles	Pathology	Apoptosis extrinsic pathway
-gp160	12	General principles	Pharmacology	Placebo and nocebo
-hm117	12	Heme & onc	Histology	Bone marrow biopsy hypocellular
-hm118	12	Heme & onc	Pathology	Vincristine neuropathy
-hm119	12	Heme & onc	Genetics	Sickle cell point mutation
-hm120	12	Heme & onc	Pathology	Checkpoint inhibitors immune toxicity
-hm121	12	Heme & onc	Physiology	Blood transfusion compatibility ABO
-hm122	12	Heme & onc	Pathology	All-trans retinoic acid differentiation syndrome
-hm123	12	Heme & onc	Biochemistry	Methemoglobin reductase
-hm124	12	Heme & onc	Pharmacology	Filgrastim
-hm125	12	Heme & onc	Pathology	Megaloblastic anemia from drugs
-im72	12	Immunology	Immunology	Food allergy oral challenge
+gi147	12	Gastrointestinal	Histology	Esophagus
+gi148	12	Gastrointestinal	Microbiology	Taenia solium
+gi149	12	Gastrointestinal	Pharmacology	Variceal bleeding
+gi150	12	Gastrointestinal	Pathology	Neonatal jaundice
+gp150	12	General principles	Pathology	Lipofuscin
+gp151	12	General principles	Biochemistry	RTK
+gp152	12	General principles	Microbiology	MRSA
+gp153	12	General principles	Pathology	Mercury vapor (thermometers, gauges)
+gp154	12	General principles	Pathology	ATTR amyloid
+gp155	12	General principles	Pharmacology	Pregnancy PK
+gp156	12	General principles	Pharmacology	Grapefruit
+gp157	12	General principles	Biochemistry	Protein targeting
+gp158	12	General principles	Microbiology	Resistance
+gp159	12	General principles	Immunology	Inflammasome (NLRP3) → caspase-1 → IL-1β/IL-18 + gasdermin D pores → pyroptosis
+gp160	12	General principles	Behavioral science	Placebo (benefit from expectation/conditioning, endogenous opioids) and nocebo (adverse ef
+hm117	12	Heme & onc	Pathology	MDS
+hm118	12	Heme & onc	Pharmacology	Vincristine
+hm119	12	Heme & onc	Genetics	HbS
+hm120	12	Heme & onc	Immunology	Checkpoint inhibitors (PD-1, PD-L1, CTLA-4)
+hm121	12	Heme & onc	Immunology	ABO
+hm122	12	Heme & onc	Pharmacology	APL differentiation syndrome (ATRA/arsenic)
+hm123	12	Heme & onc	Pathology	Thymoma
+hm124	12	Heme & onc	Pharmacology	Filgrastim (G-CSF)
+hm125	12	Heme & onc	Pharmacology	Drug megaloblastic anemia
+im72	12	Immunology	Immunology	Food allergy
 im73	12	Immunology	Immunology	Allergic rhinitis
-im74	12	Immunology	Pharmacology	Omalizumab vs dupilumab
-im75	12	Immunology	Immunology	Contrast reaction anaphylactoid
-im76	12	Immunology	Immunology	Bee sting venom immunotherapy
-mu86	12	Multisystem	Microbiology	HIV opportunistic infection timeline
-mu87	12	Multisystem	Physiology	Starvation physiology
-mu88	12	Multisystem	Pathology	Warfarin overdose
-mu89	12	Multisystem	Biochemistry	Carbon monoxide plus cyanide in fires
-mu90	12	Multisystem	Microbiology	Histoplasmosis disseminated in AIDS
-ms104	12	Musculoskeletal	Biochemistry	Muscle metabolism McArdle
-ms105	12	Musculoskeletal	Pathology	Methotrexate toxicities
-ms106	12	Musculoskeletal	Anatomy	Legg-Calvé-Perthes
-ms107	12	Musculoskeletal	Physiology	Costochondritis vs cardiac
-ms108	12	Musculoskeletal	Pathology	Hydroxychloroquine retinopathy
+im74	12	Immunology	Pharmacology	Dupilumab
+im75	12	Immunology	Immunology	Contrast reactions
+im76	12	Immunology	Immunology	Venom immunotherapy
+mu86	12	Multisystem	Microbiology	HIV OIs
+mu87	12	Multisystem	Immunology	Relapsing polychondritis
+mu88	12	Multisystem	Genetics	FMF
+mu89	12	Multisystem	Immunology	Adult-onset Still disease
+mu90	12	Multisystem	Microbiology	Disseminated histoplasmosis (AIDS, Ohio/Mississippi)
+ms104	12	Musculoskeletal	Biochemistry	McArdle (GSD V)
+ms105	12	Musculoskeletal	Pharmacology	Methotrexate
+ms106	12	Musculoskeletal	Anatomy	Carpal tunnel
+ms107	12	Musculoskeletal	Pathology	Costochondritis
+ms108	12	Musculoskeletal	Pharmacology	Hydroxychloroquine retinopathy
 ms109	12	Musculoskeletal	Pharmacology	Abatacept
-ms110	12	Musculoskeletal	Anatomy	Lunate dislocation and median nerve
-ms111	12	Musculoskeletal	Pathology	Glucocorticoids avascular necrosis
-ne131	12	Neurology	Biochemistry	Neurotransmitter synthesis: dopamine/serotonin
-ne132	12	Neurology	Anatomy	Lacunar pure motor internal capsule
-ne133	12	Neurology	Physiology	Inhaled anesthetics blood-gas solubility
+ms110	12	Musculoskeletal	Anatomy	Lunate dislocation
+ms111	12	Musculoskeletal	Pathology	Femoral head AVN
+ne131	12	Neurology	Biochemistry	Catecholamines/serotonin
+ne132	12	Neurology	Anatomy	Lacunar stroke
+ne133	12	Neurology	Pharmacology	Inhaled anesthetics
 ne134	12	Neurology	Pathology	Valproate hepatotoxicity
-ne135	12	Neurology	Histology	Wallerian degeneration
-ne136	12	Neurology	Pathology	Lamotrigine rash
-ne137	12	Neurology	Microbiology	Brain abscess Streptococcus anginosus
-ne138	12	Neurology	Anatomy	Horner syndrome pathway
-ne139	12	Neurology	Physiology	Pyridostigmine vs edrophonium
-ne140	12	Neurology	Pathology	Topiramate kidney stones
-ps76	12	Psychiatry	Behavioral science	Cannabis hyperemesis and intoxication
-ps77	12	Psychiatry	Behavioral science	Hallucinogens LSD
-ps78	12	Psychiatry	Pharmacology	Ketamine and esketamine
-ps79	12	Psychiatry	Behavioral science	Benzodiazepine withdrawal
-ps80	12	Psychiatry	Behavioral science	Stages of change in substance use
-rn113	12	Renal	Biochemistry	Hartnup disease
-rn114	12	Renal	Physiology	NSAID afferent vasoconstriction in elderly
-rn115	12	Renal	Microbiology	Klebsiella and Proteus urease
-rn116	12	Renal	Pathology	Cyclosporine/tacrolimus nephrotoxicity
-rn117	12	Renal	Physiology	Fenoldopam D1 agonist
-rn118	12	Renal	Anatomy	Retroperitoneal organs
-rn119	12	Renal	Pathology	Analgesic nephropathy
-rn120	12	Renal	Physiology	Urine anion gap in normal-gap acidosis
-rp123	12	Reproductive	Physiology	Terbutaline tocolysis
-rp124	12	Reproductive	Pharmacology	Sildenafil and nitrates
-rp125	12	Reproductive	Pathology	Teratogens: valproate neural tube
-rp126	12	Reproductive	Anatomy	Urethral injury in pelvic fracture
-rp127	12	Reproductive	Pathology	Teratogens: warfarin
-rp128	12	Reproductive	Histology	Breast lobule myoepithelial cells
+ne135	12	Neurology	Histology	Axon cut
+ne136	12	Neurology	Pharmacology	Lamotrigine
+ne137	12	Neurology	Microbiology	Brain abscess
+ne138	12	Neurology	Anatomy	Horner (ptosis, miosis, ± anhidrosis)
+ne139	12	Neurology	Pharmacology	Pyridostigmine
+ne140	12	Neurology	Genetics	CMT1A
+ps76	12	Psychiatry	Behavioral science	Cannabinoid hyperemesis
+ps77	12	Psychiatry	Behavioral science	LSD/psilocybin
+ps78	12	Psychiatry	Pharmacology	Esketamine/ketamine
+ps79	12	Psychiatry	Pathology	Benzodiazepine withdrawal
+ps80	12	Psychiatry	Behavioral science	Trichotillomania
+rn113	12	Renal	Biochemistry	Hartnup
+rn114	12	Renal	Physiology	NSAID AKI
+rn115	12	Renal	Microbiology	Emphysematous pyelonephritis
+rn116	12	Renal	Pharmacology	Calcineurin inhibitor nephrotoxicity
+rn117	12	Renal	Pharmacology	Fenoldopam
+rn118	12	Renal	Anatomy	Retroperitoneal (SAD PUCKER)
+rn119	12	Renal	Genetics	Nephronophthisis
+rn120	12	Renal	Pathology	Fibromuscular dysplasia
+rp123	12	Reproductive	Pharmacology	Tocolytics
+rp124	12	Reproductive	Genetics	CBAVD
+rp125	12	Reproductive	Pharmacology	Valproate
+rp126	12	Reproductive	Anatomy	Pelvic fracture → posterior (membranous) urethral injury
+rp127	12	Reproductive	Pharmacology	Warfarin embryopathy (wk 6–12)
+rp128	12	Reproductive	Histology	Breast myoepithelial cells
 rp129	12	Reproductive	Microbiology	Congenital syphilis
-rp130	12	Reproductive	Physiology	Magnesium toxicity
-rp131	12	Reproductive	Pathology	Teratogens: lithium Ebstein
-rs113	12	Respiratory	Microbiology	SARS-CoV-2 ACE2 receptor
-rs114	12	Respiratory	Histology	Goblet cell metaplasia in smokers
-rs115	12	Respiratory	Pathology	Inhaled corticosteroids thrush
-rs116	12	Respiratory	Physiology	Sildenafil in pulmonary hypertension
-rs117	12	Respiratory	Anatomy	Congenital diaphragmatic hernia pulmonary hypoplasia
-rs118	12	Respiratory	Microbiology	Anaerobic aspiration pneumonia
-rs119	12	Respiratory	Pathology	Theophylline toxicity and CYP1A2
-rs120	12	Respiratory	Physiology	Pseudoephedrine sympathomimetic
-sk71	12	Skin	Pharmacology	Ivermectin and permethrin
-sk72	12	Skin	Pathology	Sarcoidosis skin lupus pernio
-sk73	12	Skin	Histology	Lichen planus and hepatitis C
-sk74	12	Skin	Microbiology	Pediculosis
-sk75	12	Skin	Pathology	Epidermolysis bullosa
+rp130	12	Reproductive	Pharmacology	Magnesium toxicity (oliguria)
+rp131	12	Reproductive	Pharmacology	Lithium in pregnancy
+rs113	12	Respiratory	Microbiology	SARS-CoV-2
+rs114	12	Respiratory	Histology	Pulmonary alveolar proteinosis
+rs115	12	Respiratory	Pharmacology	ICS
+rs116	12	Respiratory	Physiology	Lung P-V curves
+rs117	12	Respiratory	Pathology	CDH
+rs118	12	Respiratory	Microbiology	Aspiration lung abscess
+rs119	12	Respiratory	Pathology	Pulmonary hamartoma
+rs120	12	Respiratory	Pharmacology	Pseudoephedrine
+sk71	12	Skin	Microbiology	Cutaneous larva migrans
+sk72	12	Skin	Pathology	Sarcoidosis skin
+sk73	12	Skin	Pathology	Lichen planus
+sk74	12	Skin	Microbiology	Head lice
+sk75	12	Skin	Microbiology	Ecthyma gangrenosum
+bs99	12	Biostatistics & epidemiology	Biostatistics	LR+ = sens/(1−spec)
+bs100	12	Biostatistics & epidemiology	Biostatistics	Cluster randomized trial
+bs101	12	Biostatistics & epidemiology	Biostatistics	Case-crossover
+bs102	12	Biostatistics & epidemiology	Biostatistics	ITT (as randomized) preserves randomization, conservative with crossover
+cv167	12	Cardiovascular	Biochemistry	Lp(a)
+cv168	12	Cardiovascular	Pharmacology	Ezetimibe
+cv169	12	Cardiovascular	Microbiology	IE dental prophylaxis (amoxicillin)
+cv170	12	Cardiovascular	Physiology	POTS
+gp161	12	General principles	Pharmacology	Spare receptors
+gp162	12	General principles	Pharmacology	Gray baby syndrome
+gp163	12	General principles	Pharmacology	Obesity dosing
+gp164	12	General principles	Pharmacology	Prodrugs
+rp132	12	Reproductive	Pathology	Peyronie disease
