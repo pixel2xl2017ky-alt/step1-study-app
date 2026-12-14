@@ -1331,5 +1331,587 @@ window.ORIGINAL_QUESTIONS.push(
   ['Cryptococcus neoformans; fluconazole', 'Large encapsulated yeast; meningitis.']
  ], a:0,
  k:'Disseminated histoplasmosis (AIDS, Ohio/Mississippi): tiny intracellular yeast in macrophages, pancytopenia, HSM; urine antigen; liposomal amphotericin B then itraconazole.'
+},
+{
+ id:'ms104', s:'Musculoskeletal', d:'Biochemistry',
+ q:'A 19-year-old man has had painful muscle cramps and fatigue within minutes of intense exercise since his early teens. If he rests briefly and then continues more slowly, he can exercise longer ("second wind"). After a sprint he once passed dark urine. During a forearm exercise test, his venous lactate does not rise while ammonia rises normally.',
+ labs:[['Creatine kinase (resting)','1,200 U/L'],['Blood glucose','normal']],
+ ask:'Which enzyme is deficient?',
+ c:[
+  ['Hepatic glucose-6-phosphatase', 'Von Gierke: fasting hypoglycemia.'],
+  ['Acid α-glucosidase', 'Pompe: cardiomegaly, hypotonia.'],
+  ['Carnitine palmitoyltransferase II', 'Rhabdomyolysis with prolonged exercise or fasting; lactate rises normally.'],
+  ['Debranching enzyme', 'Cori disease: liver and muscle involvement with hypoglycemia.'],
+  ['Muscle glycogen phosphorylase (myophosphorylase)', 'Correct. McArdle disease (glycogen storage disease type V, AR, PYGM): muscle cannot break down glycogen, so no lactate is made during ischemic exercise. Early exercise intolerance, cramps, myoglobinuria; "second wind" as blood glucose and fatty acids become available. Glycogen accumulates in muscle; liver and blood glucose are normal. Sucrose before exercise helps.'],
+  ['Myoadenylate deaminase', 'Ammonia would not rise.']
+ ], a:4,
+ k:'McArdle (GSD V): myophosphorylase deficiency → exercise cramps, myoglobinuria, no lactate rise, second wind; normal glucose.'
+},
+{
+ id:'ms105', s:'Musculoskeletal', d:'Pharmacology',
+ q:'A 63-year-old woman has taken weekly methotrexate for rheumatoid arthritis for 5 years. She has had mouth sores, and her latest labs show elevated liver enzymes. She now has 3 weeks of dry cough and dyspnea; chest CT shows bilateral ground-glass opacities. She has chronic kidney disease (eGFR 32) and recently started trimethoprim-sulfamethoxazole for a UTI.',
+ labs:[['WBC','2,100/mm³'],['Platelets','68,000/mm³'],['MCV','104 fL'],['ALT','98 U/L']],
+ ask:'Which statement best explains her toxicity?',
+ c:[
+  ['Methotrexate inhibits dihydrofolate reductase; reduced renal clearance and an interacting antifolate raised levels, causing myelosuppression, mucositis, hepatotoxicity and pneumonitis', 'Correct. Methotrexate toxicities: myelosuppression, mucositis, macrocytosis, hepatotoxicity (fibrosis), pneumonitis, teratogenicity, nephrotoxicity at high doses. Renal impairment and drugs that reduce clearance or add antifolate effect (TMP-SMX, NSAIDs, PPIs, penicillins) raise toxicity. Folic acid supplementation reduces side effects; leucovorin rescues acute toxicity.'],
+  ['Folic acid worsens methotrexate toxicity', 'Folic acid reduces side effects.'],
+  ['Methotrexate inhibits thymidylate synthase directly', 'It inhibits DHFR (and indirectly thymidylate synthesis).'],
+  ['Methotrexate is hepatically cleared, so kidney disease does not matter', 'It is renally cleared.'],
+  ['TMP-SMX caused an allergic pneumonitis unrelated to methotrexate', 'The combination raises methotrexate toxicity.'],
+  ['Her findings reflect rheumatoid lung only', 'Cytopenias and mucositis point to drug toxicity.']
+ ], a:0,
+ k:'Methotrexate: DHFR inhibitor; myelosuppression, mucositis, hepatotoxicity, pneumonitis; ↑ with CKD, TMP-SMX, NSAIDs; folic acid, leucovorin rescue.'
+},
+{
+ id:'ms106', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 52-year-old woman who works on an assembly line has had numbness and tingling in her right thumb, index, middle and half of the ring finger for 4 months, worse at night and relieved by shaking her hand. She has hypothyroidism and diabetes. Tapping the volar wrist reproduces tingling, and holding the wrists flexed for 60 seconds does too. There is mild thenar atrophy and weak thumb abduction. Sensation over the thenar eminence is normal.',
+ ask:'Why is sensation over the thenar eminence spared?',
+ c:[
+  ['The recurrent branch carries thenar skin sensation', 'The recurrent branch is motor.'],
+  ['The palmar cutaneous branch of the median nerve arises proximal to the wrist and passes superficial to the flexor retinaculum, outside the carpal tunnel', 'Correct. Carpal tunnel syndrome: compression of the median nerve under the flexor retinaculum (transverse carpal ligament). Symptoms in the lateral 3½ digits, nocturnal paresthesias, Tinel and Phalen signs, thenar weakness (recurrent branch: abductor pollicis brevis, opponens, flexor pollicis brevis). Risk factors: repetitive wrist use, pregnancy, hypothyroidism, diabetes, RA, acromegaly, ATTR amyloid, dialysis. Treat with splints, steroid injection, or release.'],
+  ['The ulnar nerve supplies the thenar eminence', 'The ulnar nerve supplies the hypothenar region.'],
+  ['The anterior interosseous nerve supplies thenar skin', 'It is purely motor.'],
+  ['The radial nerve supplies the whole palm', 'Radial supplies the dorsal hand.'],
+  ['The median nerve is compressed at the elbow', 'Pronator syndrome would affect the palmar branch.']
+ ], a:1,
+ k:'Carpal tunnel: median nerve under flexor retinaculum; lateral 3½ digits, Tinel/Phalen, thenar weakness; palmar cutaneous branch spared (superficial).'
+},
+{
+ id:'ms107', s:'Musculoskeletal', d:'Pathology',
+ q:'A 28-year-old woman has had sharp left anterior chest pain for 1 week after a bout of coughing from a cold. The pain is worse with deep breaths and twisting and is localized. Pressing on the left 3rd and 4th costosternal junctions reproduces the pain exactly. There is no swelling. Vital signs are normal. ECG and troponin are normal.',
+ ask:'Which diagnosis and management are most appropriate?',
+ c:[
+  ['Pericarditis; colchicine', 'No diffuse ST elevations or positional relief.'],
+  ['Tietze syndrome with swelling; steroids', 'No swelling.'],
+  ['Herpes zoster; acyclovir', 'No dermatomal rash.'],
+  ['Pulmonary embolism; anticoagulation', 'No risk factors or hypoxemia.'],
+  ['Acute coronary syndrome; cardiac catheterization', 'ECG and troponin normal, low risk.'],
+  ['Costochondritis; reassurance, NSAIDs and activity modification', 'Correct. Costochondritis: inflammation of costochondral/costosternal junctions (usually 2nd–5th), reproducible point tenderness, no swelling (Tietze syndrome has swelling). Common after coughing or strain. A diagnosis of exclusion when cardiac or pulmonary causes are possible; reproducible pain lowers but does not exclude MI risk in older patients. Benign and self-limited.']
+ ], a:5,
+ k:'Costochondritis: reproducible costosternal tenderness without swelling (Tietze has swelling); exclude cardiac causes; NSAIDs.'
+},
+{
+ id:'ms108', s:'Musculoskeletal', d:'Pharmacology',
+ q:'A 55-year-old woman has taken hydroxychloroquine for lupus for 9 years at a dose above 5 mg/kg/day. She has chronic kidney disease and takes tamoxifen. She notices trouble reading because parts of words are missing. Optical coherence tomography shows thinning of the parafoveal outer retina, and fundus exam shows a bull\'s-eye pattern of pigment change around the macula.',
+ ask:'Which statement about this toxicity is correct?',
+ c:[
+  ['Hydroxychloroquine causes cataracts mainly', 'Steroids do.'],
+  ['Hydroxychloroquine retinopathy is dose- and duration-dependent, can progress even after stopping, and needs annual screening after 5 years (earlier with risk factors)', 'Correct. Hydroxychloroquine accumulates in retinal pigment epithelium. Risk factors: dose >5 mg/kg/day actual body weight, duration >5 years, kidney disease, tamoxifen, existing retinal disease. Early detection with OCT and visual fields prevents severe vision loss. Other effects: GI upset, rare cardiomyopathy, QT prolongation, hypoglycemia, skin hyperpigmentation. It reduces lupus flares and mortality.'],
+  ['The retinal damage reverses fully when the drug is stopped', 'It is often irreversible and may progress.'],
+  ['Screening is unnecessary because retinopathy is rare at any dose', 'Screening is needed.'],
+  ['Kidney disease lowers the risk', 'Kidney disease raises risk.'],
+  ['The toxicity is caused by optic neuritis', 'It is a maculopathy.']
+ ], a:1,
+ k:'Hydroxychloroquine retinopathy: bull\'s-eye maculopathy; risk dose >5 mg/kg/day, >5 years, CKD, tamoxifen; OCT screening; often irreversible.'
+},
+{
+ id:'ms109', s:'Musculoskeletal', d:'Pharmacology',
+ q:'A 49-year-old woman with rheumatoid arthritis has active disease despite methotrexate and one TNF inhibitor. She has had recurrent cellulitis. Her rheumatologist chooses a biologic fusion protein made of the extracellular domain of CTLA-4 linked to an IgG Fc portion.',
+ ask:'How does this drug reduce inflammation?',
+ c:[
+  ['It blocks IL-1 receptors', 'Anakinra.'],
+  ['It inhibits JAK kinases', 'Tofacitinib.'],
+  ['It blocks the IL-6 receptor', 'Tocilizumab.'],
+  ['It depletes CD20+ B cells', 'Rituximab.'],
+  ['It binds TNF-α', 'TNF inhibitors.'],
+  ['It binds CD80 and CD86 on antigen-presenting cells, blocking CD28 costimulation needed to fully activate naive T cells', 'Correct. Abatacept (CTLA-4-Ig) prevents the second signal (B7–CD28), causing T-cell anergy. Used in RA and juvenile idiopathic arthritis. Risks: infections; screen for TB and hepatitis B; avoid combining with TNF inhibitors (more infections). Belatacept is a related drug for transplant rejection.']
+ ], a:5,
+ k:'Abatacept: CTLA-4-Ig binds CD80/86 → blocks CD28 costimulation → T-cell anergy; RA, JIA; infection risk.'
+},
+{
+ id:'ms110', s:'Musculoskeletal', d:'Anatomy',
+ q:'A 27-year-old man falls onto an outstretched, hyperextended hand while snowboarding. His wrist is swollen and painful, and he has numbness of the thumb, index and middle fingers. Lateral wrist radiograph shows a bone displaced volarly out of line with the radius and capitate ("spilled teacup"); the capitate stays aligned with the radius.',
+ ask:'Which bone is dislocated and why does it cause numbness?',
+ c:[
+  ['The hamate hook fractures and compresses the median nerve', 'Hook of hamate injuries affect the ulnar nerve.'],
+  ['The pisiform dislocates into the carpal tunnel', 'Pisiform is in the flexor carpi ulnaris tendon.'],
+  ['The trapezium dislocates and compresses the radial nerve', 'Radial nerve is dorsal.'],
+  ['The lunate dislocates volarly into the carpal tunnel and compresses the median nerve', 'Correct. Lunate dislocation is the most commonly dislocated carpal bone; on the lateral view it tilts volarly like a spilled teacup. It can cause acute carpal tunnel syndrome and lunate avascular necrosis (Kienböck disease). Needs urgent reduction. The scaphoid is the most commonly fractured carpal bone (anatomic snuffbox tenderness; AVN of proximal pole).'],
+  ['The scaphoid fractures and compresses the ulnar nerve', 'Scaphoid fracture affects snuffbox; ulnar nerve is in Guyon canal.'],
+  ['The radial head dislocates', 'At the elbow.']
+ ], a:3,
+ k:'Lunate dislocation: FOOSH, spilled teacup on lateral x-ray, acute median nerve compression (carpal tunnel), Kienböck AVN; scaphoid = most fractured.'
+},
+{
+ id:'ms111', s:'Musculoskeletal', d:'Pathology',
+ q:'A 34-year-old woman with lupus nephritis took high-dose prednisone for 8 months. She now has 2 months of deep right groin pain worse with weight bearing, and limited internal rotation of the hip. Plain radiographs are normal. MRI of the hips shows a band-like low-signal area in the right femoral head with a "double-line sign."',
+ ask:'What is the mechanism of her hip condition?',
+ c:[
+  ['Stress fracture from osteoporosis', 'MRI pattern fits AVN.'],
+  ['Infection of the joint by Staphylococcus aureus', 'Not suggested.'],
+  ['Inflammatory synovitis from lupus', 'Lupus arthritis is nonerosive and in small joints.'],
+  ['Glucocorticoids cause fat cell enlargement in the marrow, raised intraosseous pressure and microvascular compromise, leading to osteonecrosis of the femoral head', 'Correct. Avascular necrosis of the femoral head: risk factors include glucocorticoids (most common nontraumatic cause), alcohol, sickle cell disease, SLE/antiphospholipid, trauma (femoral neck fracture; medial circumflex femoral artery), Caisson disease, Gaucher. MRI is most sensitive early. Treat with core decompression early or arthroplasty late.'],
+  ['Osteoarthritis from cartilage loss', 'Radiographs show joint space narrowing.'],
+  ['Slipped capital femoral epiphysis', 'Adolescents.']
+ ], a:3,
+ k:'Femoral head AVN: steroids, alcohol, sickle cell, SLE, trauma; MRI double-line sign; groin pain; core decompression or arthroplasty.'
+},
+{
+ id:'ne131', s:'Neurology', d:'Biochemistry',
+ q:'A neuroscience lab traces neurotransmitter synthesis in brain slices. Labeled tyrosine is converted into a catecholamine, and labeled tryptophan into an indolamine. One rate-limiting enzyme needs tetrahydrobiopterin (BH4). A child with a defect in BH4 synthesis has high phenylalanine despite normal phenylalanine hydroxylase, plus low levels of both neurotransmitters, causing movement problems and seizures.',
+ ask:'Why does BH4 deficiency lower both neurotransmitters?',
+ c:[
+  ['BH4 is required for vesicular storage', 'VMAT does not need BH4.'],
+  ['BH4 is a cofactor for tyrosine hydroxylase (dopamine synthesis) and tryptophan hydroxylase (serotonin synthesis), as well as phenylalanine hydroxylase', 'Correct. Pathways: phenylalanine → tyrosine (PAH, BH4) → L-DOPA (tyrosine hydroxylase, BH4, rate limiting) → dopamine (aromatic L-amino acid decarboxylase, B6) → norepinephrine (dopamine β-hydroxylase, vitamin C, copper) → epinephrine (PNMT, SAM, cortisol-induced). Tryptophan → 5-HTP (tryptophan hydroxylase, BH4) → serotonin (decarboxylase, B6) → melatonin. BH4 deficiency ("malignant PKU") needs BH4 plus L-DOPA and 5-HTP.'],
+  ['BH4 is a cofactor for PNMT', 'PNMT uses SAM.'],
+  ['BH4 is required for monoamine oxidase', 'MAO degrades monoamines.'],
+  ['BH4 is needed for dopamine β-hydroxylase only', 'That needs vitamin C and copper.'],
+  ['BH4 is needed for the decarboxylase step', 'That needs vitamin B6.']
+ ], a:1,
+ k:'Catecholamines/serotonin: BH4 for PAH, tyrosine hydroxylase, tryptophan hydroxylase; B6 decarboxylase; vitamin C/Cu DBH; SAM PNMT; BH4 deficiency = malignant PKU.'
+},
+{
+ id:'ne132', s:'Neurology', d:'Anatomy',
+ q:'A 69-year-old man with long-standing poorly controlled hypertension wakes with weakness of his right face, arm and leg equally. He has no numbness, visual loss, aphasia or neglect. His speech is slightly slurred but language is intact. MRI shows a 1-cm infarct.',
+ ask:'Where is the infarct, and what vascular change caused it?',
+ c:[
+  ['The left anterior cerebral artery territory', 'Leg more than arm.'],
+  ['The right pons from basilar occlusion', 'Would cause left-sided weakness.'],
+  ['The spinal cord from anterior spinal artery occlusion', 'Face would be spared.'],
+  ['The posterior limb of the left internal capsule, from lipohyalinosis of a lenticulostriate branch of the middle cerebral artery', 'Correct. Lacunar infarcts (<15 mm) result from small-vessel disease (lipohyalinosis, microatheroma) of penetrating arteries in hypertension and diabetes. Classic syndromes: pure motor (posterior limb of internal capsule), pure sensory (VPL/VPM thalamus), ataxic hemiparesis, dysarthria-clumsy hand, sensorimotor. No cortical signs (aphasia, neglect, field cuts).'],
+  ['The left motor cortex from an embolus', 'Cortical lesion would affect face and arm more than leg, with aphasia.'],
+  ['The left thalamus from a hemorrhage', 'Pure sensory syndrome.']
+ ], a:3,
+ k:'Lacunar stroke: lipohyalinosis of penetrating arteries (HTN, DM); pure motor (posterior limb internal capsule), pure sensory (thalamus); no cortical signs.'
+},
+{
+ id:'ne133', s:'Neurology', d:'Pharmacology',
+ q:'An anesthesiologist compares two inhaled anesthetics. Agent 1 has a blood/gas partition coefficient of 0.45 and a minimum alveolar concentration (MAC) of 6%. Agent 2 has a blood/gas coefficient of 2.4 and a MAC of 0.75%.',
+ ask:'Which statement about these agents is correct?',
+ c:[
+  ['High cardiac output speeds induction', 'It slows induction.'],
+  ['Agent 1 has faster induction and recovery (low blood solubility), while agent 2 is more potent (lower MAC)', 'Correct. Low blood/gas solubility means arterial partial pressure rises quickly, so induction and recovery are rapid (desflurane, nitrous oxide). Potency is inversely related to MAC (and related to lipid solubility, oil/gas coefficient). High cardiac output slows induction (more uptake into blood). Toxicities: malignant hyperthermia (volatiles), hepatotoxicity (halothane), nephrotoxicity (methoxyflurane), diffusion hypoxia (N₂O).'],
+  ['Agent 1 is more potent because it has a higher MAC', 'Higher MAC = less potent.'],
+  ['Agent 2 has faster induction because it is more soluble in blood', 'Higher blood solubility slows induction.'],
+  ['Blood solubility determines potency', 'Lipid solubility relates to potency.'],
+  ['Both have equal potency', 'MACs differ.']
+ ], a:1,
+ k:'Inhaled anesthetics: low blood/gas → fast on/off; potency = 1/MAC (lipid solubility); ↑CO slows induction; MH, halothane hepatitis, N₂O diffusion hypoxia.'
+},
+{
+ id:'ne134', s:'Neurology', d:'Pathology',
+ q:'A 2-year-old boy with intractable epilepsy and developmental delay is started on valproate in addition to two other anticonvulsants. Six weeks later he has vomiting, lethargy and jaundice. He has a known mutation in mitochondrial DNA polymerase gamma (POLG). Liver biopsy shows microvesicular steatosis.',
+ labs:[['ALT','860 U/L'],['Bilirubin','4.2 mg/dL'],['INR','2.6'],['Ammonia','148 µmol/L'],['Glucose','52 mg/dL']],
+ ask:'Which mechanism best explains the liver injury?',
+ c:[
+  ['Viral hepatitis', 'Not suggested.'],
+  ['Valproate impairs mitochondrial β-oxidation (in part by depleting carnitine and forming toxic metabolites), which is especially harmful in children with mitochondrial disease', 'Correct. Valproate hepatotoxicity: highest risk in children <2 years, on multiple anticonvulsants, with mitochondrial disorders (POLG mutations; contraindicated). Microvesicular steatosis, liver failure. Hyperammonemia occurs even without liver failure (carnitine depletion, urea cycle inhibition). Other effects: pancreatitis, neural tube defects, tremor, weight gain, thrombocytopenia. L-carnitine may help.'],
+  ['Hemochromatosis', 'Iron overload, not acute.'],
+  ['Acetaminophen overdose', 'Centrilobular necrosis, not microvesicular steatosis.'],
+  ['An immune-mediated hypersensitivity hepatitis with eosinophilia', 'Pattern fits mitochondrial toxicity.'],
+  ['Biliary obstruction from gallstones', 'No obstruction.']
+ ], a:1,
+ k:'Valproate hepatotoxicity: <2 y, polytherapy, POLG mitochondrial disease; microvesicular steatosis, hyperammonemia (carnitine); also NTDs, pancreatitis.'
+},
+{
+ id:'ne135', s:'Neurology', d:'Histology',
+ q:'A 25-year-old man cuts the median nerve at the wrist with broken glass. Two weeks later, a biopsy of the nerve distal to the cut shows breakdown of axons and myelin into ovoids, macrophages clearing debris, and Schwann cells proliferating in columns within intact basal lamina tubes. The neuron cell bodies in the spinal cord show swelling, a nucleus displaced to the edge and loss of Nissl substance.',
+ ask:'What processes are shown?',
+ c:[
+  ['Schwannoma formation', 'Benign tumor.'],
+  ['Apoptosis of the entire neuron', 'The neuron survives and reacts.'],
+  ['Neurofibrillary tangles', 'Alzheimer.'],
+  ['Wallerian degeneration of the distal segment and central chromatolysis of the cell body, with Schwann cells forming bands of Büngner that guide regrowth', 'Correct. After axon transection: distal axon and myelin degenerate (Wallerian degeneration), macrophages clear debris; Schwann cells proliferate in endoneurial tubes (bands of Büngner) and secrete growth factors. The cell body shows axonal reaction (central chromatolysis: swelling, peripheral nucleus, dispersed Nissl from increased protein synthesis). PNS axons regrow ~1 mm/day; CNS regeneration fails (oligodendrocyte inhibitors, glial scar).'],
+  ['Demyelination with intact axons', 'Axons are broken down.'],
+  ['Red neurons from ischemia', 'Eosinophilic shrunken neurons after hypoxia.']
+ ], a:3,
+ k:'Axon cut: Wallerian degeneration distally, central chromatolysis in soma, Schwann cell bands of Büngner; PNS regrows ~1 mm/day, CNS does not.'
+},
+{
+ id:'ne136', s:'Neurology', d:'Pharmacology',
+ q:'A 27-year-old woman with bipolar depression starts an anticonvulsant. Her physician increased the dose quickly, and she also takes valproate. Three weeks later she has fever, painful mouth sores, red eyes and a spreading dusky rash with blisters covering 12% of her body surface. Nikolsky sign is positive.',
+ ask:'Which factor most increased her risk of this reaction?',
+ c:[
+  ['Low starting dose', 'Low doses reduce risk.'],
+  ['HLA-B*57:01', 'Abacavir hypersensitivity.'],
+  ['Rapid dose escalation of lamotrigine together with valproate, which inhibits lamotrigine glucuronidation and raises its levels', 'Correct. Lamotrigine (Na⁺ channel blocker, also reduces glutamate release) is used for focal and generalized seizures and bipolar depression. Its main risk is SJS/TEN, increased by rapid titration, high starting doses and valproate (doubles lamotrigine levels). Slow titration lowers risk. Stop the drug at the first sign of a rash.'],
+  ['Taking lamotrigine with food', 'Food does not matter.'],
+  ['Female sex is the main cause', 'Titration and valproate are key.'],
+  ['Coadministration with lithium', 'Lithium does not raise lamotrigine levels.']
+ ], a:2,
+ k:'Lamotrigine: SJS/TEN risk ↑ with rapid titration and valproate (↓glucuronidation); slow titration; bipolar depression and seizures.'
+},
+{
+ id:'ne137', s:'Neurology', d:'Microbiology',
+ q:'A 45-year-old man with poor dentition and a recent dental abscess has had headache for 2 weeks, low-grade fever and new left arm weakness. MRI shows a ring-enhancing lesion in the right frontal lobe with surrounding edema and restricted diffusion in the center. Aspirated pus grows gram-positive cocci in chains that are small-colony, microaerophilic and have a caramel odor. He has no heart murmur.',
+ ask:'Which organism is most likely?',
+ c:[
+  ['Streptococcus anginosus group (S. milleri)', 'Correct. Viridans strep of the S. anginosus group (S. intermedius, S. constellatus, S. anginosus) characteristically cause abscesses (brain, liver, lung) rather than endocarditis. Brain abscess sources: contiguous spread (dental, sinus, ear → frontal/temporal), hematogenous (endocarditis, lung), trauma/surgery (S. aureus). Often polymicrobial with anaerobes. Treat with drainage plus ceftriaxone and metronidazole.'],
+  ['Toxoplasma gondii', 'Multiple lesions in AIDS.'],
+  ['Neisseria meningitidis', 'Gram-negative diplococci.'],
+  ['Enterococcus faecalis', 'GU/GI source; endocarditis.'],
+  ['Streptococcus pneumoniae', 'Causes meningitis more than abscess.'],
+  ['Listeria monocytogenes', 'Gram-positive rods.']
+ ], a:0,
+ k:'Brain abscess: S. anginosus group (dental/sinus), often polymicrobial with anaerobes; ring-enhancing, restricted diffusion; drainage + ceftriaxone + metronidazole.'
+},
+{
+ id:'ne138', s:'Neurology', d:'Anatomy',
+ q:'A 49-year-old woman has sudden neck pain on the left after a chiropractic manipulation, followed by a left droopy eyelid and small left pupil. The left pupil dilates more slowly than the right in dim light. She sweats normally on her face. She has no weakness or numbness. MRI/MRA shows a dissection of the left internal carotid artery.',
+ ask:'Why is facial sweating preserved?',
+ c:[
+  ['The lesion is in the stellate ganglion', 'Would cause anhidrosis.'],
+  ['The lesion is in the parasympathetic Edinger-Westphal nucleus', 'Would dilate the pupil.'],
+  ['The lesion is in the oculomotor nerve', 'CN III palsy causes a dilated pupil.'],
+  ['The lesion is in third-order (postganglionic) fibers traveling along the internal carotid artery, while sudomotor fibers to the face travel with the external carotid', 'Correct. Sympathetic pathway to the eye: 1st order (hypothalamus → ciliospinal center C8–T2), 2nd order (preganglionic, over lung apex → superior cervical ganglion), 3rd order (postganglionic along internal carotid → long ciliary nerves to dilator and Müller muscle). Facial sweat fibers follow the external carotid, so ICA dissection causes Horner without anhidrosis. Central and preganglionic lesions (Wallenberg, Pancoast) cause anhidrosis.'],
+  ['The lesion is in the hypothalamus', 'Central lesions cause anhidrosis.'],
+  ['The lesion is a Pancoast tumor at the lung apex', 'Preganglionic: anhidrosis present.']
+ ], a:3,
+ k:'Horner (ptosis, miosis, ± anhidrosis): 3-neuron chain; ICA dissection = postganglionic, sweating spared (ECA fibers); Pancoast/Wallenberg → anhidrosis.'
+},
+{
+ id:'ne139', s:'Neurology', d:'Pharmacology',
+ q:'A 32-year-old woman has drooping eyelids and double vision that worsen by evening, and fatigable proximal weakness. Acetylcholine receptor antibodies are positive. She is started on an oral drug that is a quaternary amine cholinesterase inhibitor. A week later she has abdominal cramps, diarrhea, excess salivation and sweating, while her weakness is better.',
+ ask:'Why does the drug improve strength without causing confusion?',
+ c:[
+  ['It blocks muscarinic receptors', 'It increases muscarinic effects.'],
+  ['It inhibits acetylcholinesterase, increasing ACh at the neuromuscular junction, and as a charged quaternary amine it does not cross the blood-brain barrier', 'Correct. Pyridostigmine (oral, longer-acting) treats myasthenia gravis symptoms; muscarinic side effects (cramps, diarrhea, salivation, bradycardia) can be blocked with glycopyrrolate. Edrophonium (very short-acting) was used diagnostically. Neostigmine reverses neuromuscular blockade. Physostigmine (tertiary) crosses the BBB for anticholinergic toxicity. Overdose: cholinergic crisis (worsening weakness).'],
+  ['It is a direct nicotinic agonist', 'It is a cholinesterase inhibitor.'],
+  ['It is lipophilic and enters the CNS', 'It does not cross the BBB.'],
+  ['It removes acetylcholine receptor antibodies', 'That is plasmapheresis.'],
+  ['It irreversibly inhibits cholinesterase', 'Pyridostigmine is reversible.']
+ ], a:1,
+ k:'Pyridostigmine: reversible quaternary AChE inhibitor for MG (no CNS entry); muscarinic side effects (glycopyrrolate); edrophonium diagnostic; physostigmine crosses BBB.'
+},
+{
+ id:'ne140', s:'Neurology', d:'Genetics',
+ q:'A 17-year-old boy has trouble running and frequent ankle sprains. Exam shows high arches, hammer toes, thin lower legs ("inverted champagne bottle"), foot drop with a high-stepping gait, absent ankle reflexes and reduced vibration sense in the feet. His mother and maternal grandfather have similar feet. Nerve conduction studies show uniformly slowed conduction velocities (18 m/s) in all nerves.',
+ ask:'What is the most likely genetic cause?',
+ c:[
+  ['Deletion of SMN1', 'Spinal muscular atrophy: lower motor neuron, no sensory loss.'],
+  ['Antibodies against gangliosides', 'Acquired (Guillain-Barré variants).'],
+  ['Deletion of PMP22', 'Causes pressure palsies.'],
+  ['Dystrophin mutation', 'Myopathy.'],
+  ['Duplication of the PMP22 gene, causing a demyelinating hereditary neuropathy (Charcot-Marie-Tooth type 1A)', 'Correct. CMT is the most common inherited neuropathy. CMT1A (AD) = PMP22 duplication on chromosome 17 (demyelinating, uniformly slow conduction). Deletion of PMP22 causes hereditary neuropathy with liability to pressure palsies. CMT2 is axonal (MFN2). Features: distal weakness and atrophy, pes cavus, hammer toes, foot drop, areflexia. Avoid vincristine (can cause severe neuropathy).'],
+  ['Expansion of a GAA repeat in frataxin', 'Friedreich ataxia: ataxia, cardiomyopathy.']
+ ], a:4,
+ k:'CMT1A: AD PMP22 duplication → demyelinating neuropathy (pes cavus, hammer toes, foot drop, stork legs, slow NCV); deletion → HNPP; avoid vincristine.'
+},
+{
+ id:'ps76', s:'Psychiatry', d:'Behavioral science',
+ q:'A 24-year-old man has had episodes every few weeks for a year of severe nausea, repeated vomiting and abdominal pain lasting 2–3 days. He finds relief only by taking long hot showers, sometimes for hours. Between episodes he feels well. He has used cannabis several times a day for 4 years. Upper endoscopy, abdominal imaging and labs between episodes are normal.',
+ ask:'Which management is most effective long term?',
+ c:[
+  ['Cholecystectomy', 'Gallbladder is normal.'],
+  ['Stopping cannabis use, since this is cannabinoid hyperemesis syndrome and symptoms resolve with sustained abstinence', 'Correct. Cannabinoid hyperemesis syndrome: chronic heavy use, cyclic vomiting and compulsive hot bathing (thermoregulatory effect via TRPV1). Antiemetics often fail; topical capsaicin, haloperidol or benzodiazepines help acutely. Cannabis intoxication: euphoria, conjunctival injection, dry mouth, increased appetite, tachycardia, slowed time perception, paranoia; withdrawal: irritability, insomnia, anorexia. THC acts on CB1 receptors (Gi).'],
+  ['Laparoscopy to find adhesions', 'Imaging is normal.'],
+  ['Increasing cannabis to control nausea', 'Worsens the syndrome.'],
+  ['Daily ondansetron indefinitely', 'Often ineffective; abstinence is key.'],
+  ['Long-term proton pump inhibitor therapy', 'No acid disease.']
+ ], a:1,
+ k:'Cannabinoid hyperemesis: chronic cannabis, cyclic vomiting, relief with hot showers; abstinence cures; capsaicin/haloperidol acutely.'
+},
+{
+ id:'ps77', s:'Psychiatry', d:'Behavioral science',
+ q:'A 20-year-old college student is brought in by friends after taking a substance on blotter paper at a concert 4 hours ago. He says he can "hear colors" and that the walls are breathing. He is anxious but oriented and knows the effects are from the drug. Pulse is 108/min, BP 138/86 mm Hg, temperature 37.5°C. Pupils are dilated. He has no nystagmus, and he is not aggressive. Weeks later he reports brief recurrences of visual trails when he is not using drugs.',
+ ask:'At which receptor does the drug primarily act?',
+ c:[
+  ['Agonism at serotonin 5-HT2A receptors', 'Correct. LSD (and psilocybin, mescaline) are 5-HT2A agonists. Intoxication: perceptual distortions, synesthesia, mydriasis, mild sympathetic signs, anxiety ("bad trip") with preserved orientation. Persistent perceptual disturbances (hallucinogen persisting perception disorder, flashbacks) may occur. Management: calm environment, reassurance, benzodiazepines if needed. No withdrawal syndrome.'],
+  ['μ-opioid agonism', 'Miosis, sedation.'],
+  ['Muscarinic antagonism', 'Dry, flushed skin, delirium.'],
+  ['CB1 agonism', 'Cannabis.'],
+  ['NMDA receptor antagonism', 'PCP/ketamine; nystagmus, violence.'],
+  ['Dopamine reuptake inhibition', 'Cocaine; more sympathetic.']
+ ], a:0,
+ k:'LSD/psilocybin: 5-HT2A agonists; perceptual distortions, synesthesia, mydriasis, preserved orientation; HPPD flashbacks; reassurance ± benzodiazepines.'
+},
+{
+ id:'ps78', s:'Psychiatry', d:'Pharmacology',
+ q:'A 38-year-old woman with major depression has not responded to two antidepressants at adequate doses. She now has suicidal thoughts. Her psychiatrist prescribes a nasal spray given in a certified clinic, with observation for 2 hours after each dose. Within a day her mood improves. During the observation period she feels detached from her body and her BP rises to 152/94 mm Hg.',
+ ask:'What is the mechanism of the drug?',
+ c:[
+  ['5-HT1A partial agonism', 'Buspirone.'],
+  ['Dopamine D2 antagonism', 'Antipsychotics.'],
+  ['GABA-A positive modulation', 'Brexanolone (postpartum depression) acts here.'],
+  ['NMDA receptor antagonism, which causes a glutamate surge and rapid synaptogenesis through BDNF and mTOR signaling', 'Correct. Esketamine (S-enantiomer of ketamine) is used for treatment-resistant depression and depression with suicidal ideation, with rapid onset (hours). Adverse effects: dissociation, sedation, hypertension, abuse potential (REMS, supervised dosing). Ketamine is also a dissociative anesthetic that preserves airway reflexes and raises BP (sympathomimetic); emergence reactions.'],
+  ['Serotonin reuptake inhibition', 'Takes weeks.'],
+  ['MAO inhibition', 'Oral, slow onset.']
+ ], a:3,
+ k:'Esketamine/ketamine: NMDA antagonist → glutamate surge, BDNF/mTOR; rapid antidepressant for TRD/suicidality; dissociation, ↑BP, supervised.'
+},
+{
+ id:'ps79', s:'Psychiatry', d:'Pathology',
+ q:'A 58-year-old woman who has taken high-dose alprazolam daily for 10 years for anxiety is admitted for hip surgery. Her medication was not continued. On day 2 she has tremor, sweating, anxiety, insomnia, sensitivity to light and sound, and tachycardia. On day 3 she has a generalized seizure. She does not drink alcohol.',
+ ask:'What explains her symptoms and how should they be prevented?',
+ c:[
+  ['Serotonin syndrome; give cyproheptadine', 'No serotonergic drug.'],
+  ['Opioid withdrawal; give methadone', 'Seizures are not a feature of opioid withdrawal.'],
+  ['Alcohol withdrawal', 'She does not drink.'],
+  ['Postoperative delirium; give haloperidol only', 'Does not address withdrawal and lowers seizure threshold.'],
+  ['Abrupt benzodiazepine withdrawal unmasks downregulated GABA-A function, causing CNS hyperexcitability; restart a benzodiazepine and later taper slowly, often with a long-acting agent', 'Correct. Chronic benzodiazepine use leads to GABA-A receptor tolerance. Abrupt stopping, especially of short-acting drugs (alprazolam), causes anxiety, insomnia, tremor, perceptual disturbances, seizures and delirium (like alcohol withdrawal; potentially fatal). Prevent by continuing the drug or tapering slowly (switch to diazepam or clonazepam).'],
+  ['Fat embolism after hip surgery', 'Petechiae, hypoxemia, confusion.']
+ ], a:4,
+ k:'Benzodiazepine withdrawal: tremor, anxiety, insomnia, seizures, delirium (worse with short-acting); continue or taper slowly with long-acting agent.'
+},
+{
+ id:'ps80', s:'Psychiatry', d:'Behavioral science',
+ q:'A 15-year-old girl is brought by her mother because of a bald patch on her scalp. She admits she pulls out hair when stressed or bored, feels tension before and relief after pulling, and has tried many times to stop. She sometimes chews the hair. Exam shows an irregular patch with broken hairs of varying lengths; the scalp is normal without scaling or inflammation. She has occasional epigastric pain.',
+ ask:'Which statement about her condition is correct?',
+ c:[
+  ['It is an autoimmune attack on hair follicles', 'That is alopecia areata.'],
+  ['It is a psychotic disorder needing antipsychotics', 'Not psychotic.'],
+  ['It is a fungal infection that needs griseofulvin', 'No scaling or inflammation.'],
+  ['It resolves reliably on its own within weeks', 'It is often chronic without treatment.'],
+  ['Trichotillomania is an obsessive-compulsive related disorder; habit reversal training (cognitive behavioral therapy) is first-line, and swallowed hair can form a trichobezoar', 'Correct. Trichotillomania: recurrent hair pulling causing hair loss, repeated attempts to stop, distress. Hairs of different lengths with no inflammation (vs alopecia areata: smooth patches, exclamation point hairs; tinea capitis: scaling). Treatment: habit reversal therapy; N-acetylcysteine or SSRIs sometimes. Trichophagia can cause trichobezoar (Rapunzel syndrome) with abdominal pain and obstruction.'],
+  ['It is caused by androgens', 'Androgenetic alopecia has a pattern.']
+ ], a:4,
+ k:'Trichotillomania: OCD-related; hairs of varying length, no inflammation; habit reversal training; trichobezoar risk.'
+},
+{
+ id:'rn113', s:'Renal', d:'Biochemistry',
+ q:'A 9-year-old boy has a red, scaly rash on his face, neck and forearms that worsens with sun exposure. He has had episodes of unsteady gait and mood changes. His diet is adequate. Urine amino acid analysis shows high levels of neutral amino acids (tryptophan, alanine, serine, phenylalanine) with normal cystine, ornithine, lysine and arginine. Plasma levels of these neutral amino acids are low.',
+ ask:'What explains his rash?',
+ c:[
+  ['Defective transport of neutral amino acids in the kidney and intestine reduces tryptophan available to make niacin', 'Correct. Hartnup disease: AR defect in SLC6A19 (B0AT1), the neutral amino acid transporter in the proximal tubule and small intestine. Tryptophan loss causes niacin (B3) deficiency → pellagra-like features (photosensitive dermatitis, ataxia, psychiatric symptoms, diarrhea). Treat with a high-protein diet and nicotinamide. Cystinuria affects dibasic amino acids (COLA).'],
+  ['Generalized proximal tubule dysfunction', 'Fanconi syndrome causes glucosuria, phosphaturia, all amino acids.'],
+  ['Defective dibasic amino acid transport', 'That is cystinuria.'],
+  ['Porphyrin accumulation from a heme synthesis defect', 'Porphyria; amino acids would be normal.'],
+  ['Phenylalanine hydroxylase deficiency', 'PKU: high plasma phenylalanine.'],
+  ['Defective DNA repair', 'Xeroderma pigmentosum.']
+ ], a:0,
+ k:'Hartnup: neutral amino acid transporter (SLC6A19) defect → tryptophan loss → niacin deficiency (pellagra-like); nicotinamide.'
+},
+{
+ id:'rn114', s:'Renal', d:'Physiology',
+ q:'An 81-year-old woman with heart failure, on furosemide and lisinopril, starts taking ibuprofen 800 mg three times a day for knee pain. Five days later her urine output falls and she gains 2 kg.',
+ labs:[['Creatinine','2.4 mg/dL (baseline 1.1)'],['Potassium','5.9 mEq/L'],['BUN/creatinine','26'],['FENa','0.6% (on diuretic)'],['Urinalysis','bland']],
+ ask:'What is the mechanism of her kidney injury?',
+ c:[
+  ['NSAIDs increase renin release', 'They lower renin.'],
+  ['NSAIDs block prostaglandin-mediated afferent arteriolar dilation that maintains GFR when renal perfusion is reduced, while ACE inhibition removes efferent constriction', 'Correct. In low effective circulating volume (heart failure, cirrhosis, CKD, diuretics, old age), GFR depends on prostaglandins (afferent dilation) and angiotensin II (efferent constriction). NSAIDs + ACE inhibitor/ARB + diuretic ("triple whammy") cause hemodynamic AKI and hyperkalemia (NSAIDs lower renin/aldosterone). NSAIDs also cause sodium retention (edema, worse HF), AIN and papillary necrosis.'],
+  ['NSAIDs cause crystal precipitation', 'Not typical.'],
+  ['NSAIDs cause immune-complex glomerulonephritis', 'Sediment is bland.'],
+  ['NSAIDs obstruct the ureters', 'No obstruction.'],
+  ['NSAIDs constrict the efferent arteriole', 'They impair afferent dilation.']
+ ], a:1,
+ k:'NSAID AKI: loss of prostaglandin afferent dilation in low-flow states; triple whammy (NSAID + ACEi/ARB + diuretic); hyperkalemia, Na retention.'
+},
+{
+ id:'rn115', s:'Renal', d:'Microbiology',
+ q:'A 61-year-old woman with poorly controlled type 2 diabetes (A1c 11.2%) has had fever, right flank pain, vomiting and confusion for 3 days. BP is 86/50 mm Hg. CT shows gas within the right renal parenchyma and perinephric space. Urine and blood cultures grow a lactose-fermenting gram-negative rod.',
+ labs:[['Glucose','468 mg/dL'],['WBC','24,600/mm³'],['Creatinine','2.9 mg/dL'],['Platelets','82,000/mm³']],
+ ask:'Which factors explain gas formation in this infection?',
+ c:[
+  ['Pseudomonas pyocyanin production', 'Not gas-forming.'],
+  ['Clostridium perfringens spores from soil', 'Gram-positive rod; not this setting.'],
+  ['High tissue glucose lets facultative anaerobes such as E. coli ferment glucose, producing CO₂ and hydrogen in poorly perfused tissue', 'Correct. Emphysematous pyelonephritis: necrotizing gas-forming kidney infection, almost always in diabetics (or with obstruction). Organisms: E. coli (most), Klebsiella, Proteus. High glucose, impaired perfusion and immune dysfunction drive fermentation. High mortality; treat with IV antibiotics, glucose control, percutaneous drainage or nephrectomy.'],
+  ['Air introduced by catheterization', 'Not the explanation for parenchymal gas.'],
+  ['Urease splits urea into ammonia gas', 'Urease forms struvite stones, not parenchymal gas.'],
+  ['Fungal fermentation by Candida only', 'Rare; E. coli is most common.']
+ ], a:2,
+ k:'Emphysematous pyelonephritis: diabetics; E. coli/Klebsiella ferment glucose → gas in renal tissue; antibiotics + drainage/nephrectomy.'
+},
+{
+ id:'rn116', s:'Renal', d:'Pharmacology',
+ q:'A 52-year-old man had a kidney transplant 2 years ago and takes tacrolimus, mycophenolate and prednisone. His creatinine has slowly risen from 1.2 to 1.9 mg/dL. He has new hypertension, tremor and hyperkalemia. Biopsy shows arteriolar hyalinosis (nodular hyaline deposits in the arteriolar media), striped interstitial fibrosis and isometric vacuolization of tubular cells, without rejection.',
+ labs:[['Tacrolimus trough','high'],['Potassium','5.7 mEq/L'],['Magnesium','1.3 mg/dL'],['Glucose','176 mg/dL']],
+ ask:'What is the mechanism of the kidney injury?',
+ c:[
+  ['Antibody-mediated rejection with C4d deposition', 'No rejection on biopsy.'],
+  ['BK virus nephropathy', 'Viral inclusions would be seen.'],
+  ['Recurrent diabetic nephropathy', 'Takes many years.'],
+  ['Mycophenolate causes crystal nephropathy', 'Mycophenolate causes GI upset and cytopenias.'],
+  ['Prednisone causes interstitial nephritis', 'Not typical.'],
+  ['Calcineurin inhibitors constrict the afferent arteriole (more endothelin and thromboxane, less NO) and cause chronic tubulointerstitial and arteriolar damage', 'Correct. Cyclosporine and tacrolimus (calcineurin inhibitors → ↓NFAT → ↓IL-2) cause dose-related nephrotoxicity: acute afferent vasoconstriction and chronic arteriolar hyalinosis and striped fibrosis. Also hyperkalemia, hypomagnesemia, hypertension, tremor, diabetes (tacrolimus), gingival hyperplasia and hirsutism (cyclosporine). Both are CYP3A4 substrates (azoles, macrolides, grapefruit raise levels).']
+ ], a:5,
+ k:'Calcineurin inhibitor nephrotoxicity: afferent vasoconstriction, arteriolar hyalinosis, striped fibrosis; hyperK, hypoMg, HTN, tremor; CYP3A4 interactions.'
+},
+{
+ id:'rn117', s:'Renal', d:'Pharmacology',
+ q:'A 58-year-old man with a hypertensive emergency (BP 228/136 mm Hg) and acute kidney injury needs IV blood pressure control. The team chooses a drug that lowers BP while increasing renal blood flow and sodium excretion. It acts at a G-protein-coupled receptor that raises cAMP in vascular smooth muscle. It can raise intraocular pressure.',
+ ask:'Which drug is this?',
+ c:[
+  ['Hydralazine, a direct arteriolar dilator', 'Mechanism unclear; reflex tachycardia.'],
+  ['Esmolol, a β1 blocker', 'Short-acting β1 blocker.'],
+  ['Fenoldopam, a selective dopamine D1 receptor agonist', 'Correct. Fenoldopam (D1 agonist: Gs, ↑cAMP) dilates renal, mesenteric and coronary arteries, increasing renal blood flow and natriuresis. Used for severe hypertension, especially with kidney injury. Side effects: hypotension, tachycardia, headache, flushing, increased intraocular pressure (avoid in glaucoma), hypokalemia.'],
+  ['Labetalol, an α1/β blocker', 'Does not increase renal blood flow by D1.'],
+  ['Nitroprusside, an NO donor', 'Raises cGMP; cyanide risk.'],
+  ['Clevidipine, a calcium channel blocker', 'L-type Ca²⁺ channel blocker.']
+ ], a:2,
+ k:'Fenoldopam: D1 agonist (↑cAMP) → renal/mesenteric vasodilation, natriuresis; hypertensive emergency with AKI; ↑IOP, hypokalemia.'
+},
+{
+ id:'rn118', s:'Renal', d:'Anatomy',
+ q:'A 35-year-old man is in a car crash and has a seat-belt injury. CT shows a retroperitoneal hematoma. The surgeon explains that structures located behind the peritoneum can bleed without causing peritoneal signs early, and blood may track along the psoas muscle and flank (Grey Turner sign).',
+ ask:'Which set of organs lies entirely or largely in the retroperitoneum?',
+ c:[
+  ['Ovaries and uterus only', 'Pelvic organs; ovaries are intraperitoneal.'],
+  ['First part of the duodenum and tail of the pancreas', 'These are intraperitoneal.'],
+  ['Liver, gallbladder and sigmoid colon', 'Intraperitoneal.'],
+  ['Appendix and cecum', 'Intraperitoneal (cecum variably).'],
+  ['Stomach, jejunum, transverse colon and spleen', 'Intraperitoneal.'],
+  ['Kidneys, ureters, adrenal glands, pancreas (except the tail), duodenum (2nd–4th parts), ascending and descending colon, aorta, IVC, esophagus (thoracic), and rectum (part)', 'Correct. Retroperitoneal mnemonic SAD PUCKER: Suprarenal glands, Aorta/IVC, Duodenum (2nd–4th), Pancreas (except tail), Ureters, Colon (ascending, descending), Kidneys, Esophagus, Rectum (part). Retroperitoneal injuries (duodenal rupture, pancreatic trauma, renal injury) may present late; Grey Turner sign (flank ecchymosis) suggests retroperitoneal bleeding.']
+ ], a:5,
+ k:'Retroperitoneal (SAD PUCKER): suprarenals, aorta/IVC, duodenum 2–4, pancreas (not tail), ureters, ascending/descending colon, kidneys, esophagus, rectum.'
+},
+{
+ id:'rn119', s:'Renal', d:'Genetics',
+ q:'A 13-year-old girl has fatigue, poor growth, excessive thirst and wetting the bed for 2 years. She has no hypertension. Her urine is dilute with no blood or protein. Ultrasound shows normal-sized or small kidneys with increased echogenicity and several small cysts at the corticomedullary junction. Her brother had kidney failure at 15 and also has retinal degeneration. Her parents are healthy.',
+ labs:[['Creatinine','2.6 mg/dL'],['Urine osmolality','180 mOsm/kg'],['Hemoglobin','9.4 g/dL']],
+ ask:'What is the most likely diagnosis?',
+ c:[
+  ['Medullary sponge kidney', 'Normal function, stones.'],
+  ['Primary polydipsia', 'Creatinine would be normal.'],
+  ['Central diabetes insipidus', 'Would not cause kidney failure.'],
+  ['Alport syndrome', 'Hematuria, hearing loss.'],
+  ['Nephronophthisis, an autosomal recessive ciliopathy causing tubulointerstitial fibrosis and corticomedullary cysts that leads to kidney failure in childhood', 'Correct. Nephronophthisis (NPHP genes, primary cilia defects): polyuria, polydipsia (urinary concentrating defect), salt wasting, anemia and growth failure before kidney failure in the teens. Kidneys are normal/small (unlike PKD). Extrarenal features in syndromic forms: retinal degeneration (Senior-Løken), liver fibrosis, cerebellar defects (Joubert). Autosomal dominant tubulointerstitial kidney disease is the adult-onset, AD counterpart.'],
+  ['Autosomal dominant polycystic kidney disease', 'Enlarged kidneys; hypertension; adult onset.']
+ ], a:4,
+ k:'Nephronophthisis: AR ciliopathy; polyuria, salt wasting, anemia, growth failure, small echogenic kidneys with corticomedullary cysts → ESRD in teens; Senior-Løken (retina).'
+},
+{
+ id:'rn120', s:'Renal', d:'Pathology',
+ q:'A 31-year-old woman has new hypertension (168/104 mm Hg) that is hard to control on 3 drugs. She does not smoke. She has had headaches and pulsatile tinnitus. An abdominal bruit is heard in the right upper quadrant. Potassium is 3.3 mEq/L and plasma renin activity is high. CT angiography shows a "string of beads" appearance of the mid to distal right renal artery.',
+ ask:'What is the underlying vascular process?',
+ c:[
+  ['Pheochromocytoma', 'Episodic symptoms, high metanephrines.'],
+  ['Primary aldosteronism', 'Renin would be low.'],
+  ['Polyarteritis nodosa', 'Inflammatory microaneurysms, systemic symptoms.'],
+  ['Takayasu arteritis', 'Granulomatous large-vessel vasculitis with elevated ESR.'],
+  ['Atherosclerosis at the renal artery ostium', 'Older smokers; proximal.'],
+  ['Fibromuscular dysplasia, a nonatherosclerotic, noninflammatory disease of medial smooth muscle and fibrous tissue causing alternating stenoses and dilations', 'Correct. Fibromuscular dysplasia: mostly young to middle-aged women; renal arteries (renovascular hypertension) and carotid/vertebral arteries (headache, pulsatile tinnitus, dissection, stroke); mid-to-distal segments (atherosclerosis affects the ostium in older patients). Renal ischemia → ↑renin → secondary hyperaldosteronism (hypokalemia). Treat with angioplasty (stent rarely needed).']
+ ], a:5,
+ k:'Fibromuscular dysplasia: young women, string of beads (mid/distal renal, carotid), renovascular HTN (↑renin, hypokalemia), dissection; angioplasty.'
+},
+{
+ id:'rp123', s:'Reproductive', d:'Pharmacology',
+ q:'A 29-year-old woman at 30 weeks of pregnancy has regular painful contractions every 4 minutes and cervical dilation to 2 cm. She is given betamethasone and a drug to delay delivery for 48 hours. Within 30 minutes she has tremor, palpitations, pulse 132/min, and later her glucose is 184 mg/dL and potassium 3.1 mEq/L.',
+ ask:'Which drug most likely caused these effects, and why?',
+ c:[
+  ['Oxytocin', 'Stimulates contractions.'],
+  ['A β2-adrenergic agonist (terbutaline), which relaxes the myometrium by raising cAMP but also stimulates heart rate, glycogenolysis and potassium uptake into cells', 'Correct. Tocolytics delay preterm delivery to allow steroids (fetal lung maturity) and magnesium (neuroprotection <32 weeks) to act. Terbutaline (β2 agonist): tachycardia, hyperglycemia, hypokalemia, pulmonary edema. Nifedipine (Ca²⁺ channel blocker): hypotension, headache. Indomethacin (COX inhibitor; <32 weeks): oligohydramnios, premature ductus closure. Magnesium: weak tocolytic, toxicity.'],
+  ['Betamethasone alone', 'Can raise glucose but not cause tremor and hypokalemia acutely.'],
+  ['Nifedipine, a calcium channel blocker', 'Hypotension and headache.'],
+  ['Magnesium sulfate', 'Flushing, weakness, respiratory depression.'],
+  ['Indomethacin, a COX inhibitor', 'Does not cause tachycardia and hyperglycemia.']
+ ], a:1,
+ k:'Tocolytics: terbutaline (β2; tachycardia, hyperglycemia, hypokalemia), nifedipine (hypotension), indomethacin (<32 wk; ductus closure, oligohydramnios); give betamethasone.'
+},
+{
+ id:'rp124', s:'Reproductive', d:'Genetics',
+ q:'A 31-year-old man and his wife have been unable to conceive for 2 years. He is otherwise healthy except for chronic sinus infections. Semen analysis shows low volume (0.8 mL), acidic pH and no sperm. Fructose is absent from the semen. Exam shows normal testes, but the vas deferens cannot be felt on either side. Testosterone, LH and FSH are normal. Testicular biopsy shows normal spermatogenesis.',
+ ask:'What is the most likely genetic cause and its implication?',
+ c:[
+  ['Androgen insensitivity syndrome', 'Female phenotype.'],
+  ['Klinefelter syndrome (47,XXY)', 'Small testes, high FSH/LH.'],
+  ['Mutations in CFTR causing congenital bilateral absence of the vas deferens; sperm can be retrieved surgically for IVF, and the partner should be tested for CFTR carrier status', 'Correct. CBAVD causes obstructive azoospermia; seminal vesicles (which make fructose and alkaline fluid) are often absent too, so semen is low-volume, acidic and fructose-negative. Most men carry two CFTR mutations (often milder ones). Spermatogenesis is normal, so testicular/epididymal sperm extraction with ICSI works. Test the partner because a child could have cystic fibrosis.'],
+  ['Kallmann syndrome', 'Low LH and FSH.'],
+  ['Y chromosome microdeletion causing failed spermatogenesis', 'Biopsy shows normal spermatogenesis.'],
+  ['Primary ciliary dyskinesia with immotile sperm', 'Sperm would be present.']
+ ], a:2,
+ k:'CBAVD: CFTR mutations; obstructive azoospermia, low-volume acidic fructose-negative semen, normal testes/hormones; sperm retrieval + ICSI; test partner.'
+},
+{
+ id:'rp125', s:'Reproductive', d:'Pharmacology',
+ q:'A 26-year-old woman with juvenile myoclonic epilepsy has taken a broad-spectrum anticonvulsant for 8 years. She plans to become pregnant next year. Her neurologist discusses switching medications and starting high-dose folic acid before conception. An ultrasound in a prior pregnancy of a woman on the same drug showed a lumbosacral open spinal defect.',
+ ask:'Which drug and which embryologic failure are linked?',
+ c:[
+  ['Ethosuximide, which causes cleft lip only', 'Not the main concern.'],
+  ['Carbamazepine, which has no teratogenic effects', 'Carbamazepine also raises NTD risk.'],
+  ['Levetiracetam, which causes limb defects', 'Considered relatively safe.'],
+  ['Valproate, which raises the risk of neural tube defects from failure of the neural tube to close (around week 4), as well as cognitive impairment', 'Correct. Valproate is the most teratogenic anticonvulsant: neural tube defects (spina bifida; inhibits folate metabolism/histone deacetylase), cardiac defects, craniofacial changes, lower IQ and autism risk. Avoid in women of childbearing potential when possible; lamotrigine or levetiracetam are safer. Folic acid (0.4–4 mg) before conception lowers NTD risk. Elevated AFP indicates open NTDs.'],
+  ['Lamotrigine, which causes Ebstein anomaly', 'Lithium causes Ebstein anomaly.'],
+  ['Phenytoin, which causes neural tube defects primarily', 'Phenytoin causes fetal hydantoin syndrome (nail/digit hypoplasia, facial changes).']
+ ], a:3,
+ k:'Valproate: highest teratogenic risk (NTDs, cardiac, ↓IQ, autism); switch to lamotrigine/levetiracetam; folic acid preconception.'
+},
+{
+ id:'rp126', s:'Reproductive', d:'Anatomy',
+ q:'A 32-year-old man has a pelvic fracture from a motorcycle crash. He cannot void and there is blood at the urethral meatus. Rectal exam shows a high-riding, boggy prostate. Retrograde urethrogram shows contrast leaking above the urogenital diaphragm.',
+ ask:'Which part of the urethra is injured, and what should be avoided?',
+ c:[
+  ['The bladder dome; laparotomy is unnecessary', 'Leak is above the urogenital diaphragm from the urethra.'],
+  ['The penile (spongy) urethra; place a Foley catheter immediately', 'Catheterization may worsen injury.'],
+  ['The prostatic urethra from BPH', 'Traumatic injury.'],
+  ['The posterior (membranous/prostatomembranous) urethra; blind urethral catheterization should be avoided until a retrograde urethrogram is done', 'Correct. Pelvic fractures shear the membranous urethra at the urogenital diaphragm, causing a high-riding prostate and blood at the meatus; urine leaks into the retropubic space. Straddle injuries damage the anterior (bulbar) urethra, with urine tracking under Colles fascia into the scrotum, perineum and anterior abdominal wall (not thighs). Suprapubic catheter if urethral injury.'],
+  ['The ureter at the pelvic brim', 'Would not cause blood at the meatus.'],
+  ['The bulbar urethra from a straddle injury; catheterize at once', 'Mechanism is pelvic fracture.']
+ ], a:3,
+ k:'Pelvic fracture → posterior (membranous) urethral injury: blood at meatus, high-riding prostate; RUG before catheter; straddle → anterior (bulbar).'
+},
+{
+ id:'rp127', s:'Reproductive', d:'Pharmacology',
+ q:'A 30-year-old woman with a mechanical mitral valve takes warfarin. She learns she is 10 weeks pregnant. Her cardiologist discusses switching to low-molecular-weight heparin during the first trimester because of the risk of fetal effects.',
+ ask:'What fetal effect is warfarin associated with in early pregnancy, and why is heparin preferred?',
+ c:[
+  ['Renal tubular dysgenesis', 'ACE inhibitors.'],
+  ['Warfarin embryopathy (nasal hypoplasia, stippled epiphyses) from impaired vitamin K-dependent bone proteins; heparins do not cross the placenta', 'Correct. Warfarin crosses the placenta: exposure in weeks 6–12 causes embryopathy (nasal hypoplasia, chondrodysplasia punctata/stippled epiphyses), later exposure causes CNS abnormalities and fetal hemorrhage. Heparin and LMWH are large, charged molecules that do not cross the placenta. Mechanical valves are a special case where risks are weighed carefully. Direct oral anticoagulants are avoided in pregnancy.'],
+  ['Discolored teeth', 'Tetracyclines.'],
+  ['Ebstein anomaly', 'Lithium.'],
+  ['Phocomelia', 'Thalidomide.'],
+  ['Neural tube defects from folate antagonism', 'Valproate, methotrexate.']
+ ], a:1,
+ k:'Warfarin embryopathy (wk 6–12): nasal hypoplasia, stippled epiphyses; later CNS/bleeding; heparin/LMWH do not cross placenta.'
+},
+{
+ id:'rp128', s:'Reproductive', d:'Histology',
+ q:'A pathologist compares two breast biopsies. In the benign one (a fibroadenoma), ducts are lined by two cell layers: inner luminal epithelial cells and an outer layer of cells positive for p63 and smooth muscle actin, surrounded by an intact basement membrane. In the second biopsy, nests of atypical cells infiltrate the stroma, and p63 staining shows no outer layer around them.',
+ ask:'What is the significance of the outer layer?',
+ c:[
+  ['They are lymphocytes infiltrating the duct', 'Not immune cells.'],
+  ['They are adipocytes', 'Not adipose.'],
+  ['They produce milk proteins under prolactin', 'Luminal cells produce milk.'],
+  ['Their absence indicates fibrocystic change', 'Absence suggests invasion.'],
+  ['Myoepithelial cells contract to eject milk (under oxytocin) and their presence around glands marks a benign or in situ lesion; their absence suggests invasive carcinoma', 'Correct. Breast ducts and lobules have luminal cells (milk production, ER/PR) and myoepithelial cells (contractile, p63/SMA/calponin positive) on a basement membrane. Oxytocin acts on myoepithelial cells for milk let-down. In DCIS the myoepithelial layer is preserved; invasive carcinoma lacks it. The same principle (loss of basal cells) is used in prostate cancer.'],
+  ['They are fibroblasts of the stroma', 'Epithelial origin with contractile proteins.']
+ ], a:4,
+ k:'Breast myoepithelial cells: p63/SMA+, contract for milk let-down (oxytocin); preserved in benign and DCIS, absent in invasive carcinoma.'
+},
+{
+ id:'rp129', s:'Reproductive', d:'Microbiology',
+ q:'A 3-week-old boy has a persistent runny nose with bloody discharge ("snuffles"), a rash on his palms and soles with peeling, an enlarged liver and spleen, and refuses to move his arms. Radiographs show periostitis and metaphyseal lesions of the long bones. His mother had no prenatal care. Her nontreponemal test is reactive at a high titer.',
+ ask:'Which long-term findings will develop if the infant is untreated?',
+ c:[
+  ['Limb hypoplasia and skin scarring', 'Congenital varicella.'],
+  ['Hydrops fetalis from anemia', 'Parvovirus B19.'],
+  ['Notched upper incisors, interstitial keratitis and sensorineural deafness (Hutchinson triad), saber shins and saddle nose', 'Correct. Congenital syphilis (Treponema pallidum crosses the placenta at any stage): early (<2 years) rhinitis, rash on palms/soles, hepatosplenomegaly, periostitis, pseudoparalysis (Parrot). Late: Hutchinson teeth, mulberry molars, interstitial keratitis, CN VIII deafness, saber shins, saddle nose, frontal bossing. Prevent with prenatal screening and penicillin; treat infants with IV penicillin G.'],
+  ['Hydrocephalus and chorioretinitis with diffuse calcifications', 'Congenital toxoplasmosis.'],
+  ['Periventricular calcifications and hearing loss', 'Congenital CMV.'],
+  ['Cataracts and patent ductus arteriosus', 'Congenital rubella.']
+ ], a:2,
+ k:'Congenital syphilis: early snuffles, palm/sole rash, periostitis; late Hutchinson teeth, interstitial keratitis, CN VIII deafness, saber shins, saddle nose; penicillin.'
+},
+{
+ id:'rp130', s:'Reproductive', d:'Pharmacology',
+ q:'A 34-year-old woman at 36 weeks with severe preeclampsia receives an IV infusion of magnesium sulfate. She has oliguria (urine output 15 mL/h). Six hours later she is drowsy, with slurred speech and a respiratory rate of 9/min. Patellar reflexes are absent.',
+ labs:[['Magnesium','10.2 mg/dL (therapeutic ~5–8)'],['Creatinine','1.6 mg/dL']],
+ ask:'Which treatment should be given first, and what is the mechanism?',
+ c:[
+  ['Naloxone', 'Not an opioid.'],
+  ['Sodium bicarbonate', 'Not indicated.'],
+  ['Physostigmine', 'Not the antidote.'],
+  ['Flumazenil', 'Not a benzodiazepine.'],
+  ['IV calcium gluconate, which antagonizes magnesium at the neuromuscular junction and cardiac membranes; stop the infusion', 'Correct. Magnesium is renally cleared; oliguria causes accumulation. Toxicity progresses: loss of deep tendon reflexes (first sign, monitor), respiratory depression, cardiac conduction block and arrest. Magnesium blocks presynaptic calcium channels (less ACh release) and NMDA receptors. Treat with IV calcium gluconate, stop magnesium, support breathing; dialysis if needed. Magnesium prevents eclamptic seizures and provides fetal neuroprotection <32 weeks.'],
+  ['Increase the magnesium infusion', 'Worsens toxicity.']
+ ], a:4,
+ k:'Magnesium toxicity (oliguria): loss of DTRs → respiratory depression → cardiac arrest; stop infusion, IV calcium gluconate.'
+},
+{
+ id:'rp131', s:'Reproductive', d:'Pharmacology',
+ q:'A newborn has cyanosis and a large heart on chest x-ray ("box-shaped"). Echocardiogram shows the tricuspid valve leaflets displaced downward into the right ventricle, creating an "atrialized" portion of the RV, with severe tricuspid regurgitation and an atrial septal defect with right-to-left flow. The mother took a mood stabilizer throughout pregnancy for bipolar I disorder.',
+ ask:'Which drug is classically associated with this defect?',
+ c:[
+  ['Carbamazepine', 'NTDs, craniofacial defects.'],
+  ['Lithium', 'Correct. First-trimester lithium exposure is linked to Ebstein anomaly (apical displacement of the tricuspid valve, atrialized RV, tricuspid regurgitation, often ASD/PFO and WPW). The absolute risk is lower than once thought; fetal echocardiography is offered. Lithium also causes neonatal hypotonia, hypothyroidism and nephrogenic DI. Clearance rises in pregnancy and falls after delivery, so levels need close monitoring.'],
+  ['Isotretinoin', 'Craniofacial, cardiac outflow defects.'],
+  ['Lamotrigine', 'Possible oral clefts.'],
+  ['Valproate', 'Neural tube defects.'],
+  ['Phenytoin', 'Fetal hydantoin syndrome.']
+ ], a:1,
+ k:'Lithium in pregnancy: Ebstein anomaly (apically displaced tricuspid, atrialized RV), neonatal hypothyroidism, DI; fetal echo.'
+},
+{
+ id:'rp132', s:'Reproductive', d:'Pathology',
+ q:'A 56-year-old man has had a painful curvature of his penis to the left during erection for 8 months, making intercourse difficult. He has diabetes and Dupuytren contracture of both palms. Exam shows a firm palpable plaque on the dorsolateral shaft. He has no history of priapism. Penile ultrasound shows a dense plaque in the tunica albuginea.',
+ ask:'What is the underlying process?',
+ c:[
+  ['Congenital chordee', 'Present from birth with hypospadias.'],
+  ['Localized fibrosis of the tunica albuginea, likely from repeated microtrauma with abnormal TGF-β-driven healing, related to Dupuytren contracture', 'Correct. Peyronie disease: fibrous plaque in the tunica albuginea causing penile curvature, pain and erectile dysfunction. Associated with Dupuytren contracture (palmar fascia fibrosis), diabetes, age. Acute phase is painful; the chronic phase stabilizes. Treatment: observation, intralesional collagenase or verapamil, traction, surgery.'],
+  ['Balanitis', 'Inflammation of the glans.'],
+  ['Squamous cell carcinoma of the penis', 'Would be a skin lesion; HPV-related.'],
+  ['Penile fracture', 'Sudden pain, swelling and a snap.'],
+  ['Priapism with corporal fibrosis', 'No priapism.']
+ ], a:1,
+ k:'Peyronie disease: fibrous plaque in tunica albuginea → painful curvature, ED; linked to Dupuytren, diabetes; collagenase, surgery.'
 }
 );
