@@ -52,6 +52,7 @@ for (const q of [...own, ...mm]) {
     if (mine) q.c.forEach((c, i) => { if (!c[1] || c[1].length < 8) bad(id, `choice ${i + 1} has no explanation`) });
     if (!Number.isInteger(q.a) || q.a < 0 || q.a >= q.c.length) bad(id, 'answer position "a" is out of range');
   }
+  if (q.df != null && !['easy', 'medium', 'hard'].includes(q.df)) bad(id, 'difficulty "df" must be easy, medium or hard');
   if (!q.k || q.k.length < 20) bad(id, 'educational objective "k" missing or too short');
   if (q.labs && !(Array.isArray(q.labs) && q.labs.every(r => Array.isArray(r) && r.length === 2 && r[0] && r[1])))
     bad(id, 'labs must be a list of [test, result] pairs');
@@ -91,6 +92,19 @@ for (const f of swFiles) if (/^\.\/(images|audio)\//.test(f) && !usedMedia.has(f
 for (const dir of ['images', 'audio']) for (const f of fs.existsSync(path.join(root, dir)) ? fs.readdirSync(path.join(root, dir)) : [])
   if (/\.(jpg|png|mp3)$/.test(f) && !usedMedia.has(`./${dir}/${f}`)) bad(dir, `${f} is not used by any question`);
 console.log(`${own.length} questions written for this app, ${mm.length} from MedMCQA.`);
+
+// Estimated difficulty by system, using the same rule as the app (stats.js), to help keep blocks balanced.
+const sbox = { window: { STEP1_SHARED: {}, addEventListener() {} }, localStorage: { getItem: () => null, setItem() {} }, setTimeout: () => 0, navigator: {} };
+sbox.addEventListener = () => {};
+vm.createContext(sbox);
+vm.runInContext(fs.readFileSync(path.join(root, 'stats.js'), 'utf8'), sbox, { filename: 'stats.js' });
+const level = q => sbox.window.Stats.diff(q).level;
+const bySys = {};
+for (const q of own) { const r = bySys[q.s] || (bySys[q.s] = { easy: 0, medium: 0, hard: 0 }); r[level(q)]++; }
+const tot = { easy: 0, medium: 0, hard: 0 };
+console.log('\nEstimated difficulty of the questions written for this app (easy / medium / hard):');
+for (const [s, r] of Object.entries(bySys).sort()) { console.log(`  ${s.padEnd(30)} ${r.easy} / ${r.medium} / ${r.hard}`); for (const k in r) tot[k] += r[k]; }
+console.log(`  ${'All'.padEnd(30)} ${tot.easy} / ${tot.medium} / ${tot.hard}`);
 if (problems.length) {
   console.log(`\n${problems.length} problem(s):`);
   problems.forEach(p => console.log('  ' + p));
