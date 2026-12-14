@@ -560,19 +560,19 @@ window.ORIGINAL_QUESTIONS.push(
 },
 {
  id:'en23', s:'Endocrine', d:'Physiology',
- q:'A 31-year-old woman is seen for a routine visit. She started an oral contraceptive containing ethinyl estradiol and a progestin 6 months ago. She feels well, with no palpitations, weight change, heat or cold intolerance, change in bowel habits, or fatigue. Her menstrual periods are light and regular. She has no history of thyroid disease, and her mother has hypothyroidism. She takes no other medications or supplements. Pulse is 72/min and blood pressure is 114/72 mm Hg. Her thyroid is normal in size without nodules. Skin, hair and reflexes are normal. A laboratory panel ordered by another physician at an employment health screening showed a high total thyroxine level, and she is worried she has a thyroid disease. Repeat testing is shown. Her physician explains that the abnormal value can be explained by a change in a plasma protein.',
- labs:[['TSH','1.8 µU/mL (normal 0.4–4.0)'],['Total T4','14.2 µg/dL (normal 5–12)'],['Free T4','1.2 ng/dL (normal 0.9–1.7)'],['Total T3','210 ng/dL (normal 80–180)'],['Thyroid peroxidase antibodies','Negative']],
- ask:'Which change best explains these results?',
+ q:'A 10-year-old boy is brought to the clinic for evaluation of a goiter and trouble paying attention in school. He has had a fast heartbeat when running but no weight loss, heat intolerance or diarrhea. His height is at the 10th percentile and his bone age is 1.5 years behind his chronologic age. His mother and maternal uncle had goiters and were treated for "hyperthyroidism" with radioactive iodine in their 20s, after which both needed very high doses of levothyroxine and still felt tired. Pulse is 104/min. The thyroid is diffusely enlarged and nontender. There is no proptosis. MRI of the pituitary is normal. A TRH stimulation test produces a normal TSH rise. Sequencing shows a heterozygous missense variant in the ligand-binding domain of the thyroid hormone receptor β gene.',
+ labs:[['TSH','4.8 µU/mL (normal 0.5–4.5)'],['Free T4','3.4 ng/dL (normal 0.9–1.7)'],['Free T3','7.9 pg/mL (normal 2.3–4.2)'],['α-subunit to TSH molar ratio','Normal'],['Sex hormone–binding globulin','Normal'],['TSH receptor antibodies','Negative']],
+ ask:'Which mechanism best explains the combination of high thyroid hormone levels with a TSH that is not suppressed?',
  c:[
-  ['Increased peripheral conversion of T4 to T3', 'This would not raise total T4.'],
-  ['Estrogen decreased thyroxine-binding globulin', 'Androgens, glucocorticoids and nephrotic syndrome lower TBG, reducing total T4.'],
-  ['Subclinical hyperthyroidism', 'This has a low TSH with normal free T4.'],
-  ['Estrogen increased hepatic production and reduced clearance of thyroxine-binding globulin', 'Correct. More TBG binds more T4, so total T4 rises while free T4 and TSH stay normal. Pregnancy does the same, which is why levothyroxine needs rise in pregnancy.'],
-  ['Painless thyroiditis', 'Thyroiditis changes free hormone and TSH.'],
-  ['Resistance to thyroid hormone', 'This has high free T4 with an inappropriately normal or high TSH.'],
-  ['Estrogen stimulated the TSH receptor', 'TSH-receptor stimulation would raise free T4 and suppress TSH.']
+  ['Deiodinase deficiency preventing conversion of T4 to T3', 'Deiodinase defects would lower T3 relative to T4; both are high here.'],
+  ['Stimulating antibodies against the TSH receptor', 'Graves disease suppresses TSH, and antibodies are negative.'],
+  ['Increased thyroxine-binding globulin raising total hormone levels', 'Binding protein excess raises total, not free, hormone and leaves TSH normal and patients euthyroid.'],
+  ['Reduced response of the pituitary and hypothalamus (and some tissues) to T3 because of a defective nuclear thyroid hormone receptor, so negative feedback requires higher hormone levels', 'Correct. Resistance to thyroid hormone (usually autosomal dominant THRB variants that act in a dominant negative way) blunts T3 action at the receptor. The pituitary, which relies on TRβ, needs more hormone to suppress TSH, so T4 and T3 rise with a normal or high TSH. Tissues relying more on TRα, such as the heart, may show thyrotoxic features (tachycardia, attention problems), while others show hypothyroid features (short stature, delayed bone age). Ablating the gland is harmful, as his relatives found.'],
+  ['Autonomous hyperfunctioning thyroid nodule', 'Autonomous nodules suppress TSH.'],
+  ['Thyroid peroxidase deficiency increasing hormone synthesis', 'TPO defects reduce synthesis and cause congenital hypothyroidism.'],
+  ['A TSH-secreting pituitary adenoma escaping feedback', 'A TSHoma would show a high α-subunit/TSH ratio, a blunted TRH response and usually a visible adenoma.']
  ], a:3,
- k:'Estrogen (oral contraceptives, pregnancy) raises thyroxine-binding globulin, increasing total T4 and T3 while free T4 and TSH stay normal. Free T4 and TSH reflect true thyroid status.'
+ k:'Resistance to thyroid hormone (THRB): ↑free T4/T3 with normal/↑TSH, normal TRH response and α-subunit; mixed hyper/hypothyroid features. Differ from TSHoma (↑α-subunit, adenoma).'
 },
 {
  id:'en24', s:'Endocrine', d:'Anatomy',
@@ -1143,20 +1143,19 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Unfractionated heparin: antithrombin inhibits thrombin and Xa equally, IV, aPTT monitoring, protamine reversal, safe in kidney failure. LMWH: mainly anti-Xa, subcutaneous, predictable, anti-Xa monitoring, renally cleared, less HIT.'
 },
 {
- id:'hm19', s:'Heme & onc', d:'Biochemistry',
- q:'A 46-year-old man with alcohol use disorder comes to the clinic because of fatigue for 2 months. He drinks about a pint of vodka daily and eats poorly. He has no bleeding. He takes no medications. Pulse is 96/min and blood pressure is 132/80 mm Hg. Conjunctivae are pale. There is mild hepatomegaly without jaundice. A complete blood count shows anemia with a dimorphic population of red cells: most are normal-sized, but a significant fraction are small and pale. Iron studies show high serum iron and ferritin. A bone marrow aspirate stained with Prussian blue shows nucleated red cell precursors with blue granules forming a ring around the nucleus. The hematologist explains that the condition reflects a problem in an enzyme that needs a vitamin cofactor whose deficiency is common with heavy alcohol use, and that the anemia often improves when alcohol is stopped and the vitamin is given.',
- labs:[['Hemoglobin','9.1 g/dL'],['Mean corpuscular volume','84 fL'],['Red cell distribution width','22%'],['Serum iron','210 µg/dL'],['Transferrin saturation','68%'],['Ferritin','780 ng/mL'],['Lead level','2 µg/dL'],['Reticulocyte count','0.6%'],['AST','92 U/L'],['ALT','38 U/L']],
- ask:'Which enzyme step is most likely impaired?',
+ id:'hm19', s:'Heme & onc', d:'Immunology',
+ q:'A 63-year-old woman with myelodysplastic syndrome receives her monthly transfusion of 2 units of packed red cells at an infusion center. The units are ABO and Rh compatible. About 50 minutes into the second unit, she develops chills and her temperature rises from 37.0°C to 38.6°C. Pulse rises from 84/min to 104/min; blood pressure stays at 132/80 mm Hg. She has no rash, wheezing, back pain, chest pain or shortness of breath, and oxygen saturation stays at 97% on room air. The transfusion is stopped. A repeat clerical check confirms the correct unit and patient. Plasma is not pink, the direct antiglobulin test is negative, and urine shows no hemoglobin. A Gram stain and culture of the bag later show no organisms. Her symptoms resolve over 2 hours with acetaminophen. She has received many units before, some of them not leukoreduced.',
+ ask:'Which mechanism best explains this reaction, and how can it best be prevented?',
  c:[
-  ['Thymidylate synthase', 'This is impaired in folate deficiency, causing megaloblastic anemia.'],
-  ['δ-Aminolevulinic acid synthase, which needs pyridoxal phosphate (vitamin B6)', 'Correct. ALA synthase is the first, rate-limiting step of heme synthesis in mitochondria and requires B6. Without heme, iron builds up in mitochondria around the nucleus (ring sideroblasts). Alcohol, isoniazid, lead and copper deficiency are acquired causes.'],
-  ['ALA dehydratase, which needs thiamine', 'ALA dehydratase is inhibited by lead and does not require thiamine.'],
-  ['Uroporphyrinogen decarboxylase', 'Deficiency causes porphyria cutanea tarda.'],
-  ['Ferrochelatase, which needs folate', 'Ferrochelatase does not require folate; lead inhibits it.'],
-  ['Methionine synthase, which needs vitamin B12', 'This causes megaloblastic anemia, not ring sideroblasts.'],
-  ['Porphobilinogen deaminase', 'Deficiency causes acute intermittent porphyria, not sideroblastic anemia.']
+  ['Donor anti-HLA antibodies injuring recipient lung capillaries; use male-only plasma donors', 'TRALI causes hypoxemia and pulmonary edema.'],
+  ['Cytokines released by donor white cells during storage, and recipient antibodies against donor leukocyte HLA antigens; use leukoreduced (prestorage filtered) products', 'Correct. A febrile nonhemolytic transfusion reaction is a temperature rise of at least 1°C during or within hours of transfusion without hemolysis, sepsis or lung injury. It comes from cytokines (IL-1, IL-6, TNF) that donor leukocytes release into stored products and from recipient anti-HLA antibodies (formed after prior transfusions or pregnancies) reacting with donor leukocytes. Prestorage leukoreduction prevents most cases. It is a diagnosis of exclusion: hemolysis and bacterial contamination must be ruled out.'],
+  ['ABO-incompatible red cells lysed by complement; improve bedside identification', 'Clerical checks, DAT and plasma color exclude acute hemolysis.'],
+  ['Bacterial contamination of the unit; culture future units', 'Bag cultures were negative, and she was not hypotensive.'],
+  ['IgE antibodies to donor plasma proteins; give antihistamines before future transfusions', 'Allergic reactions cause urticaria and itching, not fever.'],
+  ['Circulatory overload from rapid infusion; give diuretics and slow infusions', 'TACO causes hypertension, dyspnea and pulmonary edema, not isolated fever.'],
+  ['Anti-IgA antibodies in an IgA-deficient recipient; use washed products', 'This causes anaphylaxis, with hypotension and bronchospasm.']
  ], a:1,
- k:'Sideroblastic anemia: defective heme synthesis leaves iron trapped in mitochondria (ring sideroblasts on Prussian blue), with high iron and ferritin. Causes: X-linked ALA synthase defects, alcohol, B6 deficiency or isoniazid, lead, copper deficiency, myelodysplasia.'
+ k:'Febrile nonhemolytic transfusion reaction: fever/chills within hours, no hemolysis; donor leukocyte cytokines + recipient anti-HLA; prevent with leukoreduction; exclude hemolysis/sepsis.'
 },
 {
  id:'hm20', s:'Heme & onc', d:'Pathology',

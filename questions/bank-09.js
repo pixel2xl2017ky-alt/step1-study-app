@@ -61,17 +61,18 @@ window.ORIGINAL_QUESTIONS.push(
 },
 {
  id:'bc76', s:'Biochem & genetics', d:'Genetics',
- q:'A 38-year-old woman brings her two children for evaluation. She has a few café-au-lait macules and several small soft skin nodules on her trunk and has never had complications. Her 12-year-old son has more than 10 café-au-lait macules, axillary freckling, iris Lisch nodules and a large plexiform neurofibroma of the thigh. Her 8-year-old daughter has an optic pathway glioma causing vision loss. Genetic testing shows that all three carry the same pathogenic NF1 variant on chromosome 17.',
- ask:'Which genetic principle best explains the different severity among these family members?',
+ q:'A geneticist compares two families with osteogenesis imperfecta, both caused by heterozygous variants in COL1A1, which encodes the α1 chain of type I collagen. Each type I collagen molecule is a triple helix made of two α1 chains and one α2 chain, and glycine must occupy every third position for the helix to fold. In Family A, the mother and two of her children have blue sclerae, mild short stature and a few fractures in childhood; they have a nonsense variant that leads to nonsense-mediated decay of the mutant mRNA, and their cells make about half the normal amount of structurally normal collagen. In Family B, a newborn has many fractures at birth, short bowed limbs and a soft skull; the parents are unaffected, and the infant has a new heterozygous missense variant that replaces a glycine in the helical region with a bulkier amino acid. Fibroblasts from the infant make normal amounts of α1 chains, but most of the assembled collagen molecules are abnormal and are degraded or folded poorly.',
+ ask:'Which concept best explains why the Family B variant causes much more severe disease than the Family A variant?',
  c:[
-  ['Incomplete penetrance', 'Penetrance is the share of carriers who show any phenotype; all three are affected.'],
-  ['Variable expressivity', 'Correct. Variable expressivity means people with the same genotype show different degrees or types of features. Neurofibromatosis type 1 is autosomal dominant with nearly complete penetrance but highly variable expressivity, even within one family. NF1 encodes neurofibromin, a GTPase-activating protein that turns off Ras; loss leads to increased Ras signaling and tumors.'],
-  ['Genomic imprinting', 'Imprinting depends on which parent passes the allele; it does not explain NF1 variability.'],
-  ['Anticipation', 'Anticipation (worse in each generation) occurs with trinucleotide repeat expansions, not NF1 point variants.'],
-  ['Germline mosaicism in the mother', 'The mother herself carries the variant constitutively.'],
-  ['Locus heterogeneity', 'Locus heterogeneity means variants in different genes cause the same phenotype; here all share one variant.']
- ], a:1,
- k:'NF1: autosomal dominant, chromosome 17, neurofibromin (Ras GAP); full penetrance but variable expressivity.'
+  ['A dominant negative effect: the abnormal chain is built into multimeric collagen molecules and spoils most of them, which is worse than simply making less normal collagen (haploinsufficiency)', 'Correct. In Family A, the null allele gives haploinsufficiency: half as much collagen, but all of it is normal, so disease is mild (type I OI). In Family B, the glycine substitution makes chains that still join triple helices; since each molecule contains two α1 chains, only about one quarter of molecules have two normal α1 chains, so most collagen is defective (lethal type II or severe type III OI). Dominant negative effects are typical of proteins that work as multimers.'],
+  ['Incomplete penetrance of the Family A variant', 'Family A members are affected; the difference is severity, which reflects the type of variant.'],
+  ['Genomic imprinting silences the normal allele in Family B', 'COL1A1 is not imprinted, and both alleles are expressed.'],
+  ['Anticipation from repeat expansion across generations', 'Anticipation applies to repeat disorders; these are point variants.'],
+  ['Germline mosaicism in a parent caused a double dose of the variant', 'A de novo or mosaic variant can explain unaffected parents, but not the greater severity of one heterozygous allele.'],
+  ['Loss of heterozygosity in bone cells after a second hit', 'Loss of heterozygosity explains tumor suppressor cancers, not this congenital phenotype.'],
+  ['Gain-of-function with a new collagen activity', 'The variant interferes with normal function; it does not add a new function.']
+ ], a:0,
+ k:'Dominant negative: a mutant subunit poisons multimeric proteins (collagen triple helix: glycine substitution → severe OI) vs haploinsufficiency (null allele, less but normal protein → mild OI).'
 },
 {
  id:'bc77', s:'Biochem & genetics', d:'Biochemistry',
@@ -79,28 +80,30 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Hemoglobin','11.8 g/dL'],['Vitamin B12','520 pg/mL'],['Methylmalonic acid','Normal'],['Prothrombin time','14.5 s'],['Fecal elastase','Low']],
  ask:'The deficient nutrient most directly protects neurons by which mechanism?',
  c:[
-  ['It carboxylates glutamate residues on clotting factors', 'That is vitamin K.'],
   ['It forms rhodopsin in retinal rods', 'That is vitamin A, which causes night blindness rather than ataxia.'],
-  ['It hydroxylates proline in collagen', 'That is vitamin C.'],
-  ['It is a cofactor for methylmalonyl-CoA mutase', 'That is B12; methylmalonic acid is normal here.'],
   ['It is a lipid-soluble antioxidant that stops free-radical peroxidation of membrane fatty acids', 'Correct. Vitamin E (α-tocopherol) protects polyunsaturated fatty acids in cell membranes from oxidation. Deficiency, seen with fat malabsorption (cystic fibrosis, cholestasis, abetalipoproteinemia), causes spinocerebellar degeneration and dorsal column loss resembling B12 deficiency but with normal methylmalonic acid, plus hemolytic anemia and acanthocytes. The mildly long PT reflects coexisting vitamin K malabsorption.'],
+  ['It carboxylates glutamate residues on clotting factors', 'That is vitamin K.'],
+  ['It is a cofactor for methylmalonyl-CoA mutase', 'That is B12; methylmalonic acid is normal here.'],
+  ['It hydroxylates proline in collagen', 'That is vitamin C.'],
   ['It is a cofactor for transketolase in the pentose pathway', 'That is thiamine.']
- ], a:4,
+ ], a:1,
  k:'Vitamin E deficiency (fat malabsorption): spinocerebellar ataxia, dorsal column loss, hemolysis/acanthocytes; normal MMA distinguishes it from B12.'
 },
 {
- id:'bc78', s:'Biochem & genetics', d:'Genetics',
- q:'A newborn boy weighing 4.9 kg is born at 39 weeks. Exam shows macroglossia, an umbilical hernia (omphalocele), ear creases and asymmetric overgrowth of the right leg. On day 1 he becomes jittery, and point-of-care glucose is 28 mg/dL. Insulin is detectable at the time of hypoglycemia. Methylation studies of chromosome 11p15 show loss of methylation at an imprinting control region on the maternal allele, causing overexpression of the growth factor IGF2.',
- ask:'Which surveillance does this child most need during early childhood?',
+ id:'bc78', s:'Biochem & genetics', d:'Microbiology',
+ q:'Researchers grow a wild-type Escherichia coli strain and several mutant strains in different media and measure β-galactosidase activity, which reflects expression of the lac operon. In wild-type cells, activity is very low in glucose alone, very low in glucose plus lactose, and high in lactose alone. Mutant strain 1 shows high activity in all three media. Mutant strain 2 shows very low activity in all three media, even in lactose alone, although its lacZ gene sequence is normal. Additional testing shows that strain 2 has normal lac repressor function and a normal operator sequence, and that intracellular cAMP rises normally when glucose is absent. A mutation is found in a regulatory protein that normally binds a site just upstream of the promoter.',
+ ex:[{t:'bar',title:'β-galactosidase activity (units)',cats:['Glucose','Glucose + lactose','Lactose'],series:[{name:'Wild type',vals:[2,8,100]},{name:'Strain 1',vals:[95,98,100]},{name:'Strain 2',vals:[2,3,4]}],y:{label:'Activity (units)',min:0,max:120,step:20},x:{label:'Medium'}}],
+ ask:'Which defect best explains the findings in strain 2?',
  c:[
-  ['Hearing tests for sensorineural deafness', 'That fits Alport or congenital CMV.'],
-  ['Annual echocardiography for aortic root dilation', 'That is Marfan or Loeys-Dietz surveillance.'],
-  ['Brain MRI for subependymal giant cell astrocytoma', 'That fits tuberous sclerosis.'],
-  ['Regular abdominal ultrasound and serum AFP to detect Wilms tumor and hepatoblastoma', 'Correct. Beckwith-Wiedemann syndrome is an imprinting disorder of 11p15 (IGF2 overexpression, CDKN1C loss, or paternal uniparental disomy). Features include macrosomia, macroglossia, omphalocele, hemihyperplasia and neonatal hypoglycemia from islet hyperplasia. Embryonal tumor risk is raised, especially Wilms tumor and hepatoblastoma, so screening uses abdominal ultrasound every 3 months until about age 7–8 and AFP in early childhood.'],
-  ['Annual ophthalmology exam for lens dislocation', 'That is Marfan or homocystinuria.'],
-  ['Serial thyroid ultrasounds for medullary carcinoma', 'That fits MEN2 with RET mutations.']
- ], a:3,
- k:'Beckwith-Wiedemann (11p15 imprinting, IGF2 excess): macrosomia, macroglossia, omphalocele, hemihyperplasia, hypoglycemia; screen for Wilms tumor and hepatoblastoma.'
+  ['Loss of the permease encoded by lacY', 'Permease loss lowers lactose uptake, but the defect was found in a DNA-binding regulator upstream of the promoter.'],
+  ['Loss of adenylyl cyclase, so cAMP cannot be made', 'This would also keep the operon off, but cAMP rose normally in strain 2.'],
+  ['An operator mutation that prevents repressor binding', 'Operator mutations cause constitutive expression, as in strain 1.'],
+  ['A nonsense mutation in lacZ', 'The lacZ sequence is normal.'],
+  ['A catabolite activator protein (CAP) that cannot bind cAMP or DNA, so RNA polymerase is not recruited to the lac promoter even when the repressor is removed', 'Correct. The lac operon needs two signals. Lactose (as allolactose) releases the lac repressor from the operator, and low glucose raises cAMP, which binds CAP; cAMP-CAP binds upstream of the promoter and strongly recruits RNA polymerase. With a defective CAP, the operon stays off even in lactose alone. Strain 1 has a constitutive pattern typical of a repressor (lacI) or operator mutation.'],
+  ['A lac repressor that cannot bind allolactose, so it stays on the operator', 'This would give a noninducible pattern, but repressor function was normal.'],
+  ['A lac repressor that cannot bind DNA', 'This also causes constitutive expression.']
+ ], a:4,
+ k:'Lac operon: needs lactose (allolactose releases repressor from operator) and low glucose (↑cAMP-CAP activates promoter). Repressor/operator mutations → constitutive; CAP/cAMP loss → off.'
 },
 {
  id:'bc79', s:'Biochem & genetics', d:'Biochemistry',
@@ -108,13 +111,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Total cholesterol','98 mg/dL'],['HDL cholesterol','3 mg/dL'],['LDL cholesterol','62 mg/dL'],['Triglycerides','190 mg/dL'],['Apolipoprotein A-I','Very low']],
  ask:'Which process is defective in this patient?',
  c:[
-  ['Efflux of free cholesterol from peripheral cells to lipid-poor ApoA-I to form nascent HDL', 'Correct. Tangier disease is caused by ABCA1 mutations. ABCA1 loads cholesterol and phospholipids onto ApoA-I to make nascent HDL; without it, ApoA-I is cleared quickly, HDL is nearly absent, and cholesteryl esters build up in macrophages (orange tonsils, splenomegaly, neuropathy).'],
   ['Hydrolysis of chylomicron triglyceride by lipoprotein lipase', 'That causes chylomicronemia and pancreatitis.'],
-  ['Assembly of chylomicrons with ApoB-48 in enterocytes', 'That is abetalipoproteinemia (MTP), with very low LDL and fat malabsorption.'],
-  ['Transfer of cholesteryl esters from HDL to LDL by CETP', 'CETP deficiency raises HDL.'],
   ['Hepatic uptake of LDL by the LDL receptor', 'That causes familial hypercholesterolemia with high LDL.'],
+  ['Transfer of cholesteryl esters from HDL to LDL by CETP', 'CETP deficiency raises HDL.'],
+  ['Assembly of chylomicrons with ApoB-48 in enterocytes', 'That is abetalipoproteinemia (MTP), with very low LDL and fat malabsorption.'],
+  ['Efflux of free cholesterol from peripheral cells to lipid-poor ApoA-I to form nascent HDL', 'Correct. Tangier disease is caused by ABCA1 mutations. ABCA1 loads cholesterol and phospholipids onto ApoA-I to make nascent HDL; without it, ApoA-I is cleared quickly, HDL is nearly absent, and cholesteryl esters build up in macrophages (orange tonsils, splenomegaly, neuropathy).'],
   ['Esterification of cholesterol on HDL by LCAT', 'LCAT deficiency causes corneal opacities and renal disease, and ApoA-I is the LCAT activator.']
- ], a:0,
+ ], a:4,
  k:'Tangier disease: ABCA1 defect, absent HDL, orange tonsils, splenomegaly, neuropathy.'
 },
 {
@@ -123,12 +126,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'This finding is best described as coming from which phase of drug development?',
  c:[
   ['Phase 0 microdosing study', 'Phase 0 uses tiny doses to study pharmacokinetics.'],
-  ['Phase I', 'Phase I tests safety and pharmacokinetics in a small number of healthy volunteers.'],
   ['Phase IV (postmarketing surveillance)', 'Correct. Phase IV studies follow a drug after approval in large, diverse populations over long periods. They detect rare adverse effects (here about 1 in 25,000, which a 14,000-person trial would likely miss) and effects in groups excluded from trials. Rule of three: to have a 95% chance of seeing at least one event with rate 1/n, about 3n people must be exposed.'],
   ['Preclinical study', 'Preclinical studies use cells and animals.'],
   ['Phase III', 'Phase III compares the drug with standard care in hundreds to thousands of patients before approval.'],
-  ['Phase II', 'Phase II tests efficacy and dosing in a few hundred patients with the disease.']
- ], a:2,
+  ['Phase II', 'Phase II tests efficacy and dosing in a few hundred patients with the disease.'],
+  ['Phase I', 'Phase I tests safety and pharmacokinetics in a small number of healthy volunteers.']
+ ], a:1,
  k:'Phase IV = postmarketing surveillance, detects rare/long-term adverse effects (rule of three: need ~3n subjects for 1/n events).'
 },
 {
@@ -136,13 +139,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 4-month-old infant is brought to a clinic 6 hours after routine vaccination because of a seizure lasting 2 minutes. She had a fever of 39.4°C. She is now alert, feeding well and has a normal exam. The pediatrician believes the seizure was probably febrile and coincidental but wants to report it. A resident asks how national systems use such reports.',
  ask:'Which statement best describes a passive vaccine adverse event reporting system?',
  c:[
-  ['Reports are only accepted from vaccine manufacturers', 'Anyone can report.'],
   ['It collects voluntary reports from anyone and is useful for detecting safety signals, but it cannot establish that a vaccine caused an event', 'Correct. Passive surveillance systems (such as the US Vaccine Adverse Event Reporting System) accept reports from clinicians, manufacturers and the public. They are good at generating hypotheses about rare or unexpected events, but they suffer from underreporting, reporting bias and lack of a denominator or comparison group, so causality must be tested with active surveillance or controlled studies.'],
-  ['It calculates the exact incidence of each adverse event', 'There is no reliable denominator, so incidence cannot be calculated.'],
-  ['It is a randomized trial with an unvaccinated control group', 'It is observational and has no control group.'],
   ['It has high sensitivity because every adverse event is reported', 'Underreporting is a major limitation.'],
-  ['Only events confirmed to be caused by vaccines should be reported', 'Clinicians should report clinically important events even if causation is uncertain.']
- ], a:1,
+  ['Reports are only accepted from vaccine manufacturers', 'Anyone can report.'],
+  ['Only events confirmed to be caused by vaccines should be reported', 'Clinicians should report clinically important events even if causation is uncertain.'],
+  ['It is a randomized trial with an unvaccinated control group', 'It is observational and has no control group.'],
+  ['It calculates the exact incidence of each adverse event', 'There is no reliable denominator, so incidence cannot be calculated.']
+ ], a:0,
  k:'Passive surveillance (e.g., vaccine adverse event reports): signal detection; underreporting, no denominator, cannot show causation.'
 },
 {
@@ -152,12 +155,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'What is the vaccine efficacy?',
  c:[
   ['4.0', 'That is the risk ratio of unvaccinated to vaccinated.'],
-  ['6%', 'That is the absolute risk reduction.'],
-  ['80%', 'This reflects a calculation error.'],
-  ['17', 'That is the number needed to vaccinate (1/0.06) to prevent one case.'],
+  ['25%', 'That is the relative risk, not the efficacy.'],
   ['75%', 'Correct. Risk in vaccinated = 40/2,000 = 2%; in unvaccinated = 160/2,000 = 8%. Relative risk = 0.25. Vaccine efficacy = (risk unvaccinated − risk vaccinated) / risk unvaccinated = (8 − 2)/8 = 75%, which equals 1 − RR (the relative risk reduction).'],
-  ['25%', 'That is the relative risk, not the efficacy.']
- ], a:4,
+  ['80%', 'This reflects a calculation error.'],
+  ['6%', 'That is the absolute risk reduction.'],
+  ['17', 'That is the number needed to vaccinate (1/0.06) to prevent one case.']
+ ], a:2,
  k:'Vaccine efficacy = (ARU − ARV)/ARU = 1 − RR (a relative risk reduction).'
 },
 {
@@ -165,13 +168,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 32-year-old man is diagnosed with acute hepatitis A after eating at a restaurant. Two other patients from the same week have similar illnesses. The infectious disease physician informs the patient that the case will be reported to the local health department, and the patient objects, saying he does not want the government to have his medical information.',
  ask:'What is the most appropriate response?',
  c:[
-  ['Ask the patient to report himself', 'Clinicians and laboratories carry the duty to report.'],
   ['Notify the patient\'s employer instead of the health department', 'Disclosing to employers is not permitted.'],
-  ['Report only if the patient signs a consent form', 'Consent is not required for mandatory reporting.'],
-  ['Report the restaurant but omit the patient\'s case', 'The case report is what the law requires.'],
   ['Honor the patient\'s request and not report', 'Reporting is required by law.'],
-  ['Explain that hepatitis A is a reportable disease and the report will be made as required by law to protect public health', 'Correct. Notifiable disease reporting is a legal exception to confidentiality. Reporting is mandatory regardless of the patient\'s wishes, and only the minimum necessary information is shared. Health departments use these reports for passive and active surveillance, outbreak detection and contact tracing (here, possibly an infected food handler).']
- ], a:5,
+  ['Report the restaurant but omit the patient\'s case', 'The case report is what the law requires.'],
+  ['Report only if the patient signs a consent form', 'Consent is not required for mandatory reporting.'],
+  ['Explain that hepatitis A is a reportable disease and the report will be made as required by law to protect public health', 'Correct. Notifiable disease reporting is a legal exception to confidentiality. Reporting is mandatory regardless of the patient\'s wishes, and only the minimum necessary information is shared. Health departments use these reports for passive and active surveillance, outbreak detection and contact tracing (here, possibly an infected food handler).'],
+  ['Ask the patient to report himself', 'Clinicians and laboratories carry the duty to report.']
+ ], a:4,
  k:'Notifiable diseases must be reported to public health without patient consent; share only the minimum necessary.'
 },
 {
@@ -180,12 +183,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'These factors are best described as which of the following?',
  c:[
   ['Effect modification by genetic polymorphisms', 'No genetic factors are described.'],
-  ['Confounding by indication', 'Confounding by indication occurs when the reason for a treatment is linked to the outcome.'],
+  ['Ecological fallacy', 'This would be the error of applying group-level findings to individuals, which is not what is described.'],
   ['Hawthorne effect', 'That is behavior change when people know they are observed.'],
+  ['Confounding by indication', 'Confounding by indication occurs when the reason for a treatment is linked to the outcome.'],
   ['Lead-time bias', 'Lead-time bias relates to earlier detection in screening.'],
-  ['Social determinants of health', 'Correct. Social determinants of health are the conditions where people are born, live, work and age: economic stability, neighborhood and built environment, education, social context, and health care access. Here, air pollution, poor housing, low income and limited access to care drive asthma morbidity.'],
-  ['Ecological fallacy', 'This would be the error of applying group-level findings to individuals, which is not what is described.']
- ], a:4,
+  ['Social determinants of health', 'Correct. Social determinants of health are the conditions where people are born, live, work and age: economic stability, neighborhood and built environment, education, social context, and health care access. Here, air pollution, poor housing, low income and limited access to care drive asthma morbidity.']
+ ], a:5,
  k:'Social determinants of health: economic stability, environment, housing, education, social context and access to care.'
 },
 {
@@ -193,13 +196,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A health system reviews outcomes from its hospitals. Among patients with similar insurance, income and stage of disease, Black patients with early-stage lung cancer receive surgical resection less often than White patients. Chart review shows that physicians documented "patient declined" more often for Black patients without documenting the content of the counseling given.',
  ask:'Which intervention addresses the most likely cause of this disparity?',
  c:[
+  ['Requiring Black patients to sign refusal forms', 'This places the burden on patients and does not address how care is offered.'],
+  ['Increasing lung cancer screening in White patients', 'This would widen the gap.'],
   ['Referring all patients to a single surgeon', 'This does not address the cause.'],
-  ['Adjusting for insurance status', 'Insurance was already similar.'],
   ['A system that tracks each patient\'s treatment plan with nurse navigators and feedback of results by race to clinicians', 'Correct. Disparities that persist after adjusting for access and disease suggest differences in how care is offered, including implicit bias and communication gaps. Interventions with evidence include real-time tracking of care milestones, patient navigators, and transparent reporting of outcomes by race to clinicians.'],
   ['Excluding race from all medical records', 'Without race data, disparities cannot be measured.'],
-  ['Increasing lung cancer screening in White patients', 'This would widen the gap.'],
-  ['Requiring Black patients to sign refusal forms', 'This places the burden on patients and does not address how care is offered.']
- ], a:2,
+  ['Adjusting for insurance status', 'Insurance was already similar.']
+ ], a:3,
  k:'Health disparities persisting after adjusting for access suggest bias in care delivery; tracking, navigation and race-stratified feedback reduce them.'
 },
 {
@@ -208,13 +211,13 @@ window.ORIGINAL_QUESTIONS.push(
  ex:[{t:'table',title:'Catheterization (mm Hg)',head:['Site','Pressure'],rows:[['Right atrium (mean)','8'],['Pulmonary artery','52/28'],['Pulmonary capillary wedge (mean)','26'],['Left ventricle','118/6'],['Aorta','118/72']]}],
  ask:'Which finding best explains the gap between wedge pressure and left ventricular diastolic pressure?',
  c:[
-  ['Constrictive pericarditis equalizes diastolic pressures', 'Equalization would make RA, wedge and LV diastolic pressures similar.'],
-  ['Left ventricular systolic failure raises LV end-diastolic pressure', 'LV diastolic pressure is normal (6 mm Hg).'],
-  ['Aortic regurgitation fills the LV during diastole', 'LV diastolic pressure would rise, not stay low.'],
+  ['Pulmonary veno-occlusive disease elevates capillary pressure', 'Veno-occlusive disease would not produce an opening snap or rumble.'],
   ['A narrowed mitral orifice creates a diastolic pressure gradient between left atrium and left ventricle', 'Correct. Wedge pressure estimates left atrial pressure. In mitral stenosis, LA pressure exceeds LV end-diastolic pressure because flow across the small valve needs a gradient. Pregnancy raises volume and heart rate, shortening diastole, which raises the gradient and causes pulmonary edema. Most cases are rheumatic.'],
+  ['Constrictive pericarditis equalizes diastolic pressures', 'Equalization would make RA, wedge and LV diastolic pressures similar.'],
   ['A left-to-right shunt raises pulmonary flow', 'A shunt does not create an LA–LV gradient.'],
-  ['Pulmonary veno-occlusive disease elevates capillary pressure', 'Veno-occlusive disease would not produce an opening snap or rumble.']
- ], a:3,
+  ['Left ventricular systolic failure raises LV end-diastolic pressure', 'LV diastolic pressure is normal (6 mm Hg).'],
+  ['Aortic regurgitation fills the LV during diastole', 'LV diastolic pressure would rise, not stay low.']
+ ], a:1,
  k:'Mitral stenosis: PCWP (LA) > LVEDP; tachycardia and pregnancy worsen the gradient.'
 },
 {
@@ -224,10 +227,10 @@ window.ORIGINAL_QUESTIONS.push(
  c:[
   ['Andexanet alfa, a recombinant inactive factor Xa decoy that binds the drug', 'Correct. Direct Xa inhibitors (apixaban, rivaroxaban, edoxaban) are reversed by andexanet alfa, a modified factor Xa that lacks catalytic activity and binds the drug. If unavailable, four-factor prothrombin complex concentrate is used. Dabigatran (direct thrombin inhibitor) is reversed by idarucizumab.'],
   ['Vitamin K', 'Vitamin K reverses warfarin slowly; Xa inhibitors are not vitamin K–dependent.'],
-  ['Fresh frozen plasma alone', 'Plasma does not effectively reverse direct Xa inhibitors.'],
+  ['Idarucizumab', 'This antibody fragment reverses dabigatran.'],
   ['Protamine sulfate', 'Protamine reverses unfractionated heparin and partly LMWH.'],
-  ['Aminocaproic acid', 'This antifibrinolytic does not neutralize Xa inhibitors.'],
-  ['Idarucizumab', 'This antibody fragment reverses dabigatran.']
+  ['Fresh frozen plasma alone', 'Plasma does not effectively reverse direct Xa inhibitors.'],
+  ['Aminocaproic acid', 'This antifibrinolytic does not neutralize Xa inhibitors.']
  ], a:0,
  k:'Direct Xa inhibitor reversal: andexanet alfa (or 4F-PCC); dabigatran: idarucizumab; heparin: protamine; warfarin: vitamin K + PCC.'
 },
@@ -236,13 +239,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A fetal ultrasound at 28 weeks shows several echogenic masses within the ventricular walls of the fetal heart. After birth, the infant has hypopigmented ash-leaf macules on the trunk. Brain MRI shows cortical tubers and subependymal nodules. Echocardiography confirms multiple well-circumscribed intramural masses with no outflow obstruction.',
  ask:'What is the most likely natural course of the cardiac masses?',
  c:[
-  ['They need urgent resection in every infant', 'Most regress; surgery is for hemodynamic compromise.'],
-  ['They cause embolic strokes from a pedunculated left atrial mass', 'That is a myxoma, the most common primary cardiac tumor in adults.'],
   ['They progress to angiosarcoma', 'Malignant change is not expected.'],
   ['They calcify and cause constrictive physiology', 'That is not their course.'],
+  ['They cause embolic strokes from a pedunculated left atrial mass', 'That is a myxoma, the most common primary cardiac tumor in adults.'],
   ['They metastasize to the lungs', 'They are benign hamartomas.'],
-  ['They usually regress spontaneously during early childhood', 'Correct. Cardiac rhabdomyomas are the most common primary cardiac tumor in children and are strongly associated with tuberous sclerosis (TSC1 hamartin, TSC2 tuberin; loss leads to mTOR activation). They are hamartomas of "spider cells" and often regress, so treatment is needed only for obstruction or arrhythmia (mTOR inhibitors such as everolimus can shrink them).']
- ], a:5,
+  ['They usually regress spontaneously during early childhood', 'Correct. Cardiac rhabdomyomas are the most common primary cardiac tumor in children and are strongly associated with tuberous sclerosis (TSC1 hamartin, TSC2 tuberin; loss leads to mTOR activation). They are hamartomas of "spider cells" and often regress, so treatment is needed only for obstruction or arrhythmia (mTOR inhibitors such as everolimus can shrink them).'],
+  ['They need urgent resection in every infant', 'Most regress; surgery is for hemodynamic compromise.']
+ ], a:4,
  k:'Cardiac rhabdomyoma: most common pediatric primary cardiac tumor, tuberous sclerosis (mTOR), usually regresses.'
 },
 {
@@ -250,13 +253,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 24-year-old man has had headaches and cold feet. BP in the right arm is 168/92 mm Hg and in the thigh 110/70 mm Hg. Femoral pulses are weak and delayed compared with radial pulses. A systolic murmur is heard over the back between the scapulae. Chest x-ray shows notching of the inferior borders of the posterior ribs and a "3" sign of the aortic contour.',
  ask:'Which structures are responsible for the rib notching?',
  c:[
-  ['Thoracic duct dilation', 'The thoracic duct does not cause rib notching.'],
-  ['Enlarged intercostal arteries carrying collateral flow from the subclavian arteries to the descending aorta', 'Correct. In postductal (adult-type) coarctation, flow bypasses the narrowing through internal thoracic → intercostal arteries, which dilate and erode the lower borders of ribs 3–8. Associations: bicuspid aortic valve, Turner syndrome, berry aneurysms. Complications include hypertension, aortic dissection, heart failure and intracranial hemorrhage.'],
-  ['Dilated azygos vein', 'Venous dilation does not erode ribs.'],
-  ['Enlarged bronchial arteries', 'Bronchial collaterals are seen in chronic lung disease and pulmonary atresia.'],
+  ['Hypertrophied intercostal muscles', 'Muscles do not erode bone.'],
   ['Dilated pulmonary arteries', 'Pulmonary arteries are not adjacent to ribs.'],
-  ['Hypertrophied intercostal muscles', 'Muscles do not erode bone.']
- ], a:1,
+  ['Enlarged bronchial arteries', 'Bronchial collaterals are seen in chronic lung disease and pulmonary atresia.'],
+  ['Enlarged intercostal arteries carrying collateral flow from the subclavian arteries to the descending aorta', 'Correct. In postductal (adult-type) coarctation, flow bypasses the narrowing through internal thoracic → intercostal arteries, which dilate and erode the lower borders of ribs 3–8. Associations: bicuspid aortic valve, Turner syndrome, berry aneurysms. Complications include hypertension, aortic dissection, heart failure and intracranial hemorrhage.'],
+  ['Thoracic duct dilation', 'The thoracic duct does not cause rib notching.'],
+  ['Dilated azygos vein', 'Venous dilation does not erode ribs.']
+ ], a:3,
  k:'Coarctation: arm > leg BP, radiofemoral delay, rib notching from intercostal collaterals; Turner, bicuspid valve.'
 },
 {
@@ -264,13 +267,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 68-year-old man with exertional chest pain cannot exercise because of knee arthritis. He has pharmacologic myocardial perfusion imaging. After IV injection of a coronary vasodilator, his chest pain is reproduced and he has 2 mm ST depression in V4–V6. Imaging shows reduced tracer uptake in the anterolateral wall during the stress images that normalizes at rest. Coronary angiography later shows a 90% stenosis of the left anterior descending artery. A nurse notes that he drank two cups of coffee on the morning of a previously canceled test, when the drug had failed to produce any response.',
  ask:'How does the vasodilator reveal ischemia in the territory of the stenosed artery?',
  c:[
-  ['Arterioles beyond the stenosis are already maximally dilated, so the drug dilates only normal vessels, diverting flow away from the stenotic territory (coronary steal)', 'Correct. Adenosine, regadenoson and dipyridamole (blocks adenosine reuptake) dilate coronary arterioles via A2A receptors. Downstream of a severe stenosis, autoregulation has already used up vasodilator reserve, so flow increases only in normal beds, producing relative hypoperfusion and sometimes true ischemia in the stenotic territory. Methylxanthines (caffeine, theophylline) block adenosine receptors, so they must be avoided before testing; aminophylline reverses side effects. Dobutamine stress increases demand instead.'],
-  ['Caffeine enhances the drug effect', 'Caffeine blocks adenosine receptors.'],
-  ['The drug causes thrombosis at the stenosis', 'Not the mechanism.'],
   ['The drug increases myocardial oxygen demand by raising heart rate and contractility', 'That describes dobutamine stress testing.'],
+  ['The drug causes coronary vasospasm in the stenotic artery', 'That is the ergonovine test for vasospastic angina.'],
+  ['The drug causes thrombosis at the stenosis', 'Not the mechanism.'],
   ['The drug constricts arteries beyond the stenosis', 'It dilates normal vessels.'],
-  ['The drug causes coronary vasospasm in the stenotic artery', 'That is the ergonovine test for vasospastic angina.']
- ], a:0,
+  ['Caffeine enhances the drug effect', 'Caffeine blocks adenosine receptors.'],
+  ['Arterioles beyond the stenosis are already maximally dilated, so the drug dilates only normal vessels, diverting flow away from the stenotic territory (coronary steal)', 'Correct. Adenosine, regadenoson and dipyridamole (blocks adenosine reuptake) dilate coronary arterioles via A2A receptors. Downstream of a severe stenosis, autoregulation has already used up vasodilator reserve, so flow increases only in normal beds, producing relative hypoperfusion and sometimes true ischemia in the stenotic territory. Methylxanthines (caffeine, theophylline) block adenosine receptors, so they must be avoided before testing; aminophylline reverses side effects. Dobutamine stress increases demand instead.']
+ ], a:5,
  k:'Coronary steal: adenosine/regadenoson/dipyridamole dilate normal arterioles; stenotic beds already maximally dilated → relative ischemia; avoid caffeine/theophylline.'
 },
 {
@@ -278,12 +281,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 69-year-old man with a history of smoking and hypertension has had a hoarse voice for 2 months. He has no throat pain. Laryngoscopy shows a paralyzed left vocal cord fixed in the paramedian position. CT angiography shows a 6.2-cm saccular aneurysm of the aortic arch distal to the left subclavian artery origin.',
  ask:'Which nerve is most likely compressed?',
  c:[
-  ['Left phrenic nerve', 'Phrenic injury paralyzes the hemidiaphragm.'],
+  ['Left vagus above the arch', 'High vagal injury would also affect pharyngeal muscles and the palate.'],
   ['External branch of the superior laryngeal nerve', 'This supplies cricothyroid; injury changes pitch and does not paralyze the cord.'],
   ['Left recurrent laryngeal nerve, which loops under the aortic arch near the ligamentum arteriosum', 'Correct. The left recurrent laryngeal nerve hooks around the aortic arch lateral to the ligamentum arteriosum, so arch aneurysms, left atrial enlargement (Ortner syndrome), and lung or mediastinal tumors can compress it. The right RLN loops under the right subclavian artery. RLN supplies all intrinsic laryngeal muscles except cricothyroid.'],
-  ['Hypoglossal nerve', 'This affects the tongue.'],
-  ['Left vagus above the arch', 'High vagal injury would also affect pharyngeal muscles and the palate.'],
-  ['Right recurrent laryngeal nerve', 'The right RLN hooks under the right subclavian artery.']
+  ['Left phrenic nerve', 'Phrenic injury paralyzes the hemidiaphragm.'],
+  ['Right recurrent laryngeal nerve', 'The right RLN hooks under the right subclavian artery.'],
+  ['Hypoglossal nerve', 'This affects the tongue.']
  ], a:2,
  k:'Left RLN loops under the aortic arch: hoarseness from arch aneurysm, LA enlargement, mediastinal tumor.'
 },
@@ -292,13 +295,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 58-year-old woman develops sudden dyspnea and pleuritic chest pain 9 days after a total knee replacement. She has metastatic breast cancer treated with tamoxifen. Heart rate is 118/min, BP 104/68 mm Hg, SpO2 89% on room air. Her left calf is swollen. CT angiography shows a filling defect in the right lower lobe pulmonary artery.',
  ask:'Which set of factors best explains this event?',
  c:[
+  ['Stasis from immobility, endothelial injury from surgery, and hypercoagulability from cancer and tamoxifen', 'Correct. Virchow triad: stasis, endothelial injury and hypercoagulability. Most pulmonary emboli come from deep veins of the leg above the knee. Tamoxifen (a SERM with estrogen-like effects on the liver) raises clotting factor production. Prevention after major orthopedic surgery uses LMWH or a direct oral anticoagulant.'],
+  ['Paradoxical embolism across a patent foramen ovale', 'That causes systemic emboli such as stroke.'],
   ['Septic embolism from tricuspid endocarditis', 'No fever or drug use; septic emboli are multiple peripheral nodules.'],
   ['Fat embolism from long-bone fracture', 'Fat embolism occurs in 1–3 days with petechiae and confusion.'],
-  ['Paradoxical embolism across a patent foramen ovale', 'That causes systemic emboli such as stroke.'],
-  ['Amniotic fluid embolism', 'Not applicable.'],
-  ['Stasis from immobility, endothelial injury from surgery, and hypercoagulability from cancer and tamoxifen', 'Correct. Virchow triad: stasis, endothelial injury and hypercoagulability. Most pulmonary emboli come from deep veins of the leg above the knee. Tamoxifen (a SERM with estrogen-like effects on the liver) raises clotting factor production. Prevention after major orthopedic surgery uses LMWH or a direct oral anticoagulant.'],
-  ['Atrial fibrillation with left atrial thrombus', 'Left-sided thrombi go to the systemic circulation, not the lungs.']
- ], a:4,
+  ['Atrial fibrillation with left atrial thrombus', 'Left-sided thrombi go to the systemic circulation, not the lungs.'],
+  ['Amniotic fluid embolism', 'Not applicable.']
+ ], a:0,
  k:'Virchow triad: stasis, endothelial injury, hypercoagulability; most PEs come from proximal leg DVTs.'
 },
 {
@@ -308,10 +311,10 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which process is blocked?',
  c:[
   ['SERCA uptake of calcium into the SR', 'Blocking SERCA would prolong, not abolish, the transient.'],
-  ['Phospholamban phosphorylation', 'This regulates SERCA, not release.'],
   ['Opening of L-type calcium channels', 'The L-type current is preserved.'],
-  ['Na+/Ca2+ exchanger extrusion', 'This removes calcium after the transient.'],
   ['Calcium binding to troponin C', 'The calcium transient itself is lost, which is upstream of troponin.'],
+  ['Na+/Ca2+ exchanger extrusion', 'This removes calcium after the transient.'],
+  ['Phospholamban phosphorylation', 'This regulates SERCA, not release.'],
   ['Calcium-induced calcium release through RyR2 channels', 'Correct. In cardiac muscle, Ca2+ entering through L-type (dihydropyridine) channels opens ryanodine receptor 2 on the SR (calcium-induced calcium release). Calcium then binds troponin C, moving tropomyosin off myosin-binding sites. Relaxation needs SERCA (regulated by phospholamban) and the Na+/Ca2+ exchanger. In skeletal muscle, the dihydropyridine receptor is mechanically coupled to RyR1.']
  ], a:5,
  k:'Cardiac E-C coupling: L-type Ca2+ entry triggers RyR2 Ca2+ release (CICR) → troponin C; relaxation via SERCA and NCX.'
@@ -322,13 +325,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Total cholesterol','340 mg/dL'],['Triglycerides','390 mg/dL'],['VLDL cholesterol/TG ratio','High'],['HDL','38 mg/dL'],['TSH','12 mU/L']],
  ask:'Which process is impaired in this patient?',
  c:[
-  ['ABCA1-mediated cholesterol efflux', 'That is Tangier disease with very low HDL.'],
-  ['Hepatic uptake of chylomicron remnants and IDL via ApoE binding to its receptors', 'Correct. Familial dysbetalipoproteinemia (type III) is caused by ApoE2 homozygosity, which binds poorly to LDL and remnant receptors. Remnants accumulate, raising cholesterol and triglycerides roughly equally. Palmar xanthomas are characteristic and tuberoeruptive xanthomas occur. A second hit such as hypothyroidism, obesity or diabetes is usually needed.'],
+  ['Lipoprotein lipase hydrolysis of chylomicrons', 'That is type I, with eruptive xanthomas and pancreatitis.'],
   ['LDL receptor function', 'That is familial hypercholesterolemia with tendon xanthomas and isolated LDL elevation.'],
   ['Hepatic VLDL overproduction', 'That is type IV.'],
   ['MTP-mediated ApoB assembly', 'That is abetalipoproteinemia.'],
-  ['Lipoprotein lipase hydrolysis of chylomicrons', 'That is type I, with eruptive xanthomas and pancreatitis.']
- ], a:1,
+  ['Hepatic uptake of chylomicron remnants and IDL via ApoE binding to its receptors', 'Correct. Familial dysbetalipoproteinemia (type III) is caused by ApoE2 homozygosity, which binds poorly to LDL and remnant receptors. Remnants accumulate, raising cholesterol and triglycerides roughly equally. Palmar xanthomas are characteristic and tuberoeruptive xanthomas occur. A second hit such as hypothyroidism, obesity or diabetes is usually needed.'],
+  ['ABCA1-mediated cholesterol efflux', 'That is Tangier disease with very low HDL.']
+ ], a:4,
  k:'Type III dysbetalipoproteinemia: ApoE2/E2, ↑ remnants (chol and TG), palmar and tuberoeruptive xanthomas.'
 },
 {
@@ -338,11 +341,11 @@ window.ORIGINAL_QUESTIONS.push(
  c:[
   ['Lymphatic obstruction', 'Lymphedema lacks varicosities and hemosiderin staining.'],
   ['Arteriovenous fistula', 'No thrill or bruit is described.'],
-  ['Atherosclerotic narrowing of the femoral artery', 'Arterial disease causes claudication, pallor and lateral/toe ulcers.'],
   ['Incompetent venous valves causing reflux and raised venous pressure in superficial veins', 'Correct. Varicose veins arise from valve incompetence, often at the saphenofemoral junction in the great saphenous vein, with risk factors of age, female sex, pregnancy, prolonged standing, obesity and family history. Chronic venous hypertension causes edema, hemosiderin staining, stasis dermatitis and medial-malleolus ulcers. They rarely embolize.'],
+  ['Atherosclerotic narrowing of the femoral artery', 'Arterial disease causes claudication, pallor and lateral/toe ulcers.'],
   ['Vasculitis of medium-sized arteries', 'There is no inflammation or nodules.'],
   ['Right heart failure', 'Heart failure causes bilateral pitting edema without saphenous reflux.']
- ], a:3,
+ ], a:2,
  k:'Varicose veins: valve incompetence (saphenofemoral); stasis changes and ulcers at medial malleolus; rarely embolize.'
 },
 {
@@ -350,13 +353,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 60-year-old man with lung cancer has worsening dyspnea. Heart rate is 122/min, BP 92/70 mm Hg. Jugular veins are distended, and heart sounds are faint. With the arterial line in place, systolic pressure falls by 18 mm Hg during each inspiration. ECG shows low voltage with electrical alternans.',
  ask:'What mechanism best explains the inspiratory fall in systolic pressure?',
  c:[
+  ['Mitral regurgitation worsening on inspiration', 'Not applicable.'],
+  ['Inspiratory increase in right ventricular filling pushes the septum into the left ventricle inside a fixed pericardial space', 'Correct. Pulsus paradoxus (>10 mm Hg drop on inspiration) is classic for cardiac tamponade. Pericardial fluid limits total heart volume, so increased RV filling during inspiration bows the septum left, reducing LV filling and stroke volume (ventricular interdependence). It also occurs in severe asthma, COPD and constrictive pericarditis (less common).'],
   ['Inspiratory vagal slowing of the heart', 'Sinus arrhythmia does not cause an 18 mm Hg fall.'],
   ['Reduced venous return during inspiration', 'Inspiration increases venous return to the right heart.'],
-  ['Increased afterload from aortic stiffening', 'This is not related.'],
   ['Kussmaul sign from right ventricular infarction', 'Kussmaul sign is a JVP rise, not a BP fall, and is more typical of constriction.'],
-  ['Mitral regurgitation worsening on inspiration', 'Not applicable.'],
-  ['Inspiratory increase in right ventricular filling pushes the septum into the left ventricle inside a fixed pericardial space', 'Correct. Pulsus paradoxus (>10 mm Hg drop on inspiration) is classic for cardiac tamponade. Pericardial fluid limits total heart volume, so increased RV filling during inspiration bows the septum left, reducing LV filling and stroke volume (ventricular interdependence). It also occurs in severe asthma, COPD and constrictive pericarditis (less common).']
- ], a:5,
+  ['Increased afterload from aortic stiffening', 'This is not related.']
+ ], a:1,
  k:'Pulsus paradoxus (>10 mm Hg inspiratory SBP drop): tamponade via ventricular interdependence; also severe asthma/COPD.'
 },
 {
@@ -364,12 +367,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 41-year-old woman has episodes in which her fingers turn white, then blue, then red when she is cold or upset. She also has tight, thickened skin on her fingers, heartburn and small telangiectasias on her face. Fingertip ulcers have appeared this winter. Nailfold capillaroscopy shows dilated and dropped-out capillaries. Antinuclear antibody is positive in a centromere pattern.',
  ask:'Which drug is first-line to reduce the frequency of her episodes?',
  c:[
-  ['High-dose prednisone', 'Steroids do not treat vasospasm and raise scleroderma renal crisis risk.'],
-  ['Sumatriptan', 'Triptans cause vasoconstriction.'],
   ['Propranolol', 'β-blockers can worsen vasospasm.'],
+  ['Sumatriptan', 'Triptans cause vasoconstriction.'],
+  ['Verapamil', 'Non-dihydropyridines act mainly on the heart and are less useful.'],
   ['A dihydropyridine calcium channel blocker such as nifedipine', 'Correct. Raynaud phenomenon is arterial vasospasm causing white (ischemia), blue (cyanosis), then red (reactive hyperemia). Secondary Raynaud with digital ulcers suggests systemic sclerosis (here limited cutaneous/CREST with anti-centromere). First-line therapy is a dihydropyridine CCB; PDE-5 inhibitors and prostacyclin analogs are added for ulcers.'],
   ['Ergotamine', 'Ergots cause vasoconstriction.'],
-  ['Verapamil', 'Non-dihydropyridines act mainly on the heart and are less useful.']
+  ['High-dose prednisone', 'Steroids do not treat vasospasm and raise scleroderma renal crisis risk.']
  ], a:3,
  k:'Raynaud: white–blue–red vasospasm; secondary with CREST/anti-centromere; treat with dihydropyridine CCB.'
 },
@@ -379,13 +382,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Calcium','15.1 mg/dL'],['Phosphate','1.9 mg/dL'],['PTH','1,210 pg/mL'],['Alkaline phosphatase','420 U/L'],['Creatinine','1.6 mg/dL']],
  ask:'Which feature most reliably distinguishes this tumor from a parathyroid adenoma?',
  c:[
-  ['Invasion of adjacent structures, vessels or capsule, or metastasis', 'Correct. Parathyroid carcinoma is rare (<1% of primary hyperparathyroidism) and presents with very high calcium (often >14 mg/dL), very high PTH, a palpable neck mass and combined bone and kidney disease (osteitis fibrosa cystica). The diagnosis rests on invasion or metastasis. It is linked to CDC73 (HRPT2, parafibromin) mutations, as in hyperparathyroidism–jaw tumor syndrome.'],
   ['Hypercalcemia with low phosphate', 'Present in all primary hyperparathyroidism.'],
-  ['High serum PTH', 'Adenomas also cause high PTH.'],
   ['Chief cell predominance', 'Both are usually chief cell tumors.'],
+  ['Single gland involvement', 'Adenomas are also single-gland lesions.'],
   ['Presence of kidney stones', 'Stones occur with adenomas.'],
-  ['Single gland involvement', 'Adenomas are also single-gland lesions.']
- ], a:0,
+  ['High serum PTH', 'Adenomas also cause high PTH.'],
+  ['Invasion of adjacent structures, vessels or capsule, or metastasis', 'Correct. Parathyroid carcinoma is rare (<1% of primary hyperparathyroidism) and presents with very high calcium (often >14 mg/dL), very high PTH, a palpable neck mass and combined bone and kidney disease (osteitis fibrosa cystica). The diagnosis rests on invasion or metastasis. It is linked to CDC73 (HRPT2, parafibromin) mutations, as in hyperparathyroidism–jaw tumor syndrome.']
+ ], a:5,
  k:'Parathyroid carcinoma: very high Ca/PTH, palpable mass, bone + kidney disease; diagnosed by invasion/metastasis; CDC73.'
 },
 {
@@ -394,13 +397,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Sodium','128 mEq/L'],['Potassium','5.9 mEq/L'],['Morning cortisol','2 µg/dL'],['ACTH','480 pg/mL'],['21-hydroxylase antibodies','Positive']],
  ask:'Which description best fits this condition?',
  c:[
-  ['MEN type 1', 'MEN1 involves tumors of parathyroid, pituitary and pancreas, not autoimmune failure.'],
   ['Autoimmune polyglandular syndrome type 2, a polygenic HLA-linked disorder of adults combining Addison disease with thyroid disease and/or type 1 diabetes', 'Correct. APS-2 (Schmidt syndrome) is the most common autoimmune polyendocrine syndrome, usually in women aged 20–40, associated with HLA-DR3/DR4. It combines primary adrenal insufficiency with autoimmune thyroid disease and/or type 1 diabetes, often with vitiligo. Falling insulin needs in a patient with T1DM can signal Addison disease. APS-1 is due to AIRE mutations in children with candidiasis, hypoparathyroidism and Addison disease.'],
-  ['IPEX syndrome due to FOXP3 mutation', 'IPEX affects infant boys with enteropathy, diabetes and eczema.'],
-  ['Secondary adrenal insufficiency', 'ACTH is high and potassium is high, which indicate primary failure.'],
+  ['MEN type 1', 'MEN1 involves tumors of parathyroid, pituitary and pancreas, not autoimmune failure.'],
   ['APS type 1 due to AIRE mutation', 'APS-1 starts in childhood with chronic mucocutaneous candidiasis and hypoparathyroidism.'],
-  ['Congenital adrenal hyperplasia', 'CAH presents in infancy or with virilization.']
- ], a:1,
+  ['Secondary adrenal insufficiency', 'ACTH is high and potassium is high, which indicate primary failure.'],
+  ['Congenital adrenal hyperplasia', 'CAH presents in infancy or with virilization.'],
+  ['IPEX syndrome due to FOXP3 mutation', 'IPEX affects infant boys with enteropathy, diabetes and eczema.']
+ ], a:0,
  k:'APS-2: adult, HLA-DR3/DR4, Addison + autoimmune thyroid ± T1DM, vitiligo; APS-1: AIRE, candidiasis, hypoparathyroidism, Addison.'
 },
 {
@@ -409,12 +412,12 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Fasting glucose','118 mg/dL'],['Triglycerides','240 mg/dL'],['HDL','34 mg/dL'],['ALT','62 U/L'],['Fasting insulin','High']],
  ask:'Which mechanism best links his visceral fat to the lipid pattern?',
  c:[
-  ['Increased adiponectin secretion from visceral fat', 'Adiponectin is reduced in obesity.'],
+  ['Increased lipoprotein lipase activity in muscle lowers HDL', 'LPL activity is reduced, not increased.'],
   ['Increased LDL receptor expression raises TG', 'LDL receptor activity does not raise TG.'],
   ['Insulin resistance in adipose tissue increases free fatty acid flow to the liver, which makes more VLDL', 'Correct. Metabolic syndrome (central obesity, high TG, low HDL, high BP, high fasting glucose) is driven by insulin resistance. Insulin normally suppresses hormone-sensitive lipase; resistance increases lipolysis, sending FFAs to the liver, which raises VLDL production and causes fatty liver. CETP exchange with TG-rich VLDL lowers HDL. Lifestyle change (weight loss and exercise) is the main treatment.'],
-  ['Primary ApoC-II deficiency', 'That causes severe chylomicronemia in childhood.'],
   ['Excess insulin directly blocks hepatic VLDL secretion', 'Insulin resistance increases VLDL output.'],
-  ['Increased lipoprotein lipase activity in muscle lowers HDL', 'LPL activity is reduced, not increased.']
+  ['Increased adiponectin secretion from visceral fat', 'Adiponectin is reduced in obesity.'],
+  ['Primary ApoC-II deficiency', 'That causes severe chylomicronemia in childhood.']
  ], a:2,
  k:'Metabolic syndrome: insulin resistance → ↑ lipolysis → FFAs to liver → ↑ VLDL (high TG), low HDL, NAFLD; ↓ adiponectin.'
 },
@@ -423,12 +426,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 29-year-old woman has palpitations, tremor, heat intolerance and an 8-kg weight loss. Heart rate is 124/min. She has proptosis and a diffuse goiter with a bruit. TSH is undetectable, and free T4 is high. Thyroid-stimulating immunoglobulin is positive. She is started on methimazole, and her physician also prescribes propranolol for symptom control while waiting for methimazole to work.',
  ask:'Which statement best explains why her heart rate is so high?',
  c:[
-  ['Thyroid hormone blocks vagal tone at the sinus node', 'This is not the main mechanism.'],
   ['Thyroid hormone raises circulating epinephrine levels', 'Catecholamine levels are usually normal or low.'],
-  ['TSI antibodies stimulate cardiac TSH receptors', 'TSI acts on thyroid TSH receptors.'],
+  ['Thyroid hormone binds β1 receptors directly', 'It acts through nuclear receptors.'],
   ['Thyroid hormone lowers cardiac Na+/K+-ATPase', 'Thyroid hormone increases it.'],
+  ['Thyroid hormone blocks vagal tone at the sinus node', 'This is not the main mechanism.'],
   ['Thyroid hormone increases β1-adrenergic receptor expression in the heart, increasing sensitivity to catecholamines', 'Correct. T3 acts on nuclear receptors to upregulate β1 receptors and myosin heavy chain α, and increases Na+/K+-ATPase. This raises heart rate, contractility and cardiac output even with normal catecholamine levels. Propranolol blocks these effects and also inhibits peripheral 5′-deiodinase, reducing T4 → T3 conversion.'],
-  ['Thyroid hormone binds β1 receptors directly', 'It acts through nuclear receptors.']
+  ['TSI antibodies stimulate cardiac TSH receptors', 'TSI acts on thyroid TSH receptors.']
  ], a:4,
  k:'T3 upregulates cardiac β1 receptors → tachycardia; propranolol controls symptoms and ↓ T4→T3 conversion.'
 },
@@ -437,13 +440,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 66-year-old man with small cell lung cancer has confusion and nausea. He is euvolemic. Serum sodium is 119 mEq/L, serum osmolality 252 mOsm/kg, urine osmolality 540 mOsm/kg and urine sodium 62 mEq/L. Fluid restriction has not raised his sodium, and he declines a vasopressin receptor antagonist because of cost. His oncologist prescribes an older antibiotic.',
  ask:'How does this antibiotic help his hyponatremia?',
  c:[
-  ['It blocks V2 receptors directly', 'That is the action of vaptans.'],
-  ['It inhibits ADH secretion from the posterior pituitary', 'The tumor makes ADH ectopically, and demeclocycline acts on the kidney.'],
   ['It inhibits the Na-K-2Cl cotransporter', 'That is a loop diuretic.'],
   ['It interferes with ADH action in the collecting duct, causing nephrogenic diabetes insipidus', 'Correct. Demeclocycline, a tetracycline, impairs ADH signaling in principal cells (reduced cAMP and aquaporin-2 insertion), causing free water loss. It is used for chronic SIADH (here from small cell carcinoma, which makes ectopic ADH). Side effects: nephrotoxicity, photosensitivity. Vaptans (tolvaptan, conivaptan) block V2 receptors directly.'],
+  ['It inhibits ADH secretion from the posterior pituitary', 'The tumor makes ADH ectopically, and demeclocycline acts on the kidney.'],
+  ['It blocks V2 receptors directly', 'That is the action of vaptans.'],
   ['It kills bacteria that produce ADH-like peptides', 'This is not the mechanism.'],
   ['It increases aldosterone secretion', 'It does not act through aldosterone.']
- ], a:3,
+ ], a:1,
  k:'Demeclocycline treats chronic SIADH by causing nephrogenic DI (↓ ADH action); vaptans block V2 directly.'
 },
 {
@@ -451,14 +454,14 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A researcher treats cultured cells with different hormones and measures signaling. Cells exposed to glucagon show a rise in intracellular cAMP within seconds. Cells exposed to insulin show no change in cAMP but show autophosphorylation of a membrane receptor on tyrosine residues and activation of PI3K and MAP kinase pathways.',
  ask:'Which other hormone signals mainly through the same pathway as glucagon?',
  c:[
-  ['Parathyroid hormone', 'Correct. Hormones using Gs → adenylyl cyclase → cAMP include FSH, LH, ACTH, TSH, CRH, hCG, ADH (V2), MSH, PTH, calcitonin, histamine (H2) and glucagon (mnemonic FLAT ChAMPs CHuG). Insulin, IGF-1 and growth factors use intrinsic receptor tyrosine kinases; GH, prolactin and cytokines use JAK-STAT; steroids and thyroid hormone use nuclear receptors.'],
+  ['Oxytocin', 'Oxytocin uses Gq (IP3/calcium).'],
   ['Growth hormone', 'GH uses JAK-STAT.'],
-  ['Atrial natriuretic peptide', 'ANP uses receptor guanylyl cyclase (cGMP).'],
+  ['Parathyroid hormone', 'Correct. Hormones using Gs → adenylyl cyclase → cAMP include FSH, LH, ACTH, TSH, CRH, hCG, ADH (V2), MSH, PTH, calcitonin, histamine (H2) and glucagon (mnemonic FLAT ChAMPs CHuG). Insulin, IGF-1 and growth factors use intrinsic receptor tyrosine kinases; GH, prolactin and cytokines use JAK-STAT; steroids and thyroid hormone use nuclear receptors.'],
   ['Prolactin', 'Prolactin uses JAK-STAT.'],
-  ['Cortisol', 'Cortisol acts through nuclear receptors.'],
   ['IGF-1', 'IGF-1 uses a receptor tyrosine kinase like insulin.'],
-  ['Oxytocin', 'Oxytocin uses Gq (IP3/calcium).']
- ], a:0,
+  ['Cortisol', 'Cortisol acts through nuclear receptors.'],
+  ['Atrial natriuretic peptide', 'ANP uses receptor guanylyl cyclase (cGMP).']
+ ], a:2,
  k:'cAMP (Gs) hormones: FSH, LH, ACTH, TSH, CRH, hCG, ADH-V2, MSH, PTH, calcitonin, glucagon; insulin/IGF-1: RTK; GH/prolactin: JAK-STAT.'
 },
 {
@@ -467,12 +470,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which mechanism best explains the risk of fetal macrosomia?',
  c:[
   ['Fetal hypoglycemia increases growth hormone', 'The fetus is hyperglycemic.'],
-  ['Maternal insulin crosses the placenta', 'Insulin does not cross the placenta.'],
-  ['Placental lactogen acts as a fetal growth hormone', 'hPL causes maternal insulin resistance.'],
   ['Maternal ketones increase fetal lipogenesis', 'Ketones are not the main driver.'],
+  ['Placental lactogen acts as a fetal growth hormone', 'hPL causes maternal insulin resistance.'],
+  ['Maternal glucose crosses the placenta, stimulating fetal insulin secretion, which acts as a growth factor', 'Correct. Glucose crosses the placenta by facilitated diffusion, but insulin does not. Fetal hyperglycemia causes fetal β-cell hyperplasia and hyperinsulinemia, which promotes growth and fat storage (Pedersen hypothesis). After birth, the infant is at risk of hypoglycemia as maternal glucose is lost, and also of shoulder dystocia, polycythemia and respiratory distress. Human placental lactogen drives maternal insulin resistance.'],
   ['Maternal thyroid hormone excess', 'Not related to this case.'],
-  ['Maternal glucose crosses the placenta, stimulating fetal insulin secretion, which acts as a growth factor', 'Correct. Glucose crosses the placenta by facilitated diffusion, but insulin does not. Fetal hyperglycemia causes fetal β-cell hyperplasia and hyperinsulinemia, which promotes growth and fat storage (Pedersen hypothesis). After birth, the infant is at risk of hypoglycemia as maternal glucose is lost, and also of shoulder dystocia, polycythemia and respiratory distress. Human placental lactogen drives maternal insulin resistance.']
- ], a:5,
+  ['Maternal insulin crosses the placenta', 'Insulin does not cross the placenta.']
+ ], a:3,
  k:'Gestational diabetes: glucose (not insulin) crosses placenta → fetal hyperinsulinemia → macrosomia, neonatal hypoglycemia.'
 },
 {
@@ -480,12 +483,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 72-year-old man with type 2 diabetes and chronic kidney disease (eGFR 28 mL/min) is found confused and sweaty at home. Fingerstick glucose is 38 mg/dL. He takes an oral agent that closes ATP-sensitive potassium channels on pancreatic β cells. He recovers with IV dextrose but becomes hypoglycemic again 6 hours later despite eating.',
  ask:'Which drug is he most likely taking?',
  c:[
-  ['Pioglitazone', 'PPAR-γ agonists improve insulin sensitivity without causing hypoglycemia alone.'],
+  ['Empagliflozin', 'SGLT2 inhibitors cause glucosuria with little hypoglycemia.'],
   ['Sitagliptin', 'DPP-4 inhibitors raise insulin glucose-dependently with little hypoglycemia.'],
   ['Metformin', 'Metformin rarely causes hypoglycemia; it lowers hepatic gluconeogenesis.'],
   ['Acarbose', 'α-Glucosidase inhibitors delay carbohydrate absorption.'],
   ['Glyburide', 'Correct. Sulfonylureas close K-ATP channels, depolarizing β cells, which opens calcium channels and triggers insulin release, regardless of glucose. Long-acting drugs (glyburide) with renally cleared active metabolites cause prolonged hypoglycemia in elderly and CKD patients; recurrent hypoglycemia can be treated with octreotide, which blocks insulin secretion. Other effects: weight gain, disulfiram-like reaction with first-generation agents.'],
-  ['Empagliflozin', 'SGLT2 inhibitors cause glucosuria with little hypoglycemia.']
+  ['Pioglitazone', 'PPAR-γ agonists improve insulin sensitivity without causing hypoglycemia alone.']
  ], a:4,
  k:'Sulfonylureas close β-cell K-ATP channels → insulin release; prolonged hypoglycemia in CKD/elderly (glyburide); octreotide for recurrence.'
 },
@@ -495,12 +498,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Where does the left adrenal vein drain?',
  c:[
   ['Into the left gonadal vein', 'The gonadal vein also drains into the renal vein.'],
-  ['Into the hemiazygos vein', 'Not correct.'],
   ['Into the left renal vein', 'Correct. The left adrenal (suprarenal) vein drains into the left renal vein, along with the left gonadal vein. The short right adrenal vein enters the IVC directly, making it harder to cannulate during adrenal vein sampling. Arterial supply comes from superior (inferior phrenic), middle (aorta) and inferior (renal) suprarenal arteries.'],
   ['Into the portal vein', 'Adrenal blood bypasses the liver.'],
   ['Into the splenic vein', 'Not correct.'],
+  ['Into the hemiazygos vein', 'Not correct.'],
   ['Directly into the inferior vena cava', 'That is the right adrenal vein.']
- ], a:2,
+ ], a:1,
  k:'Left adrenal and gonadal veins → left renal vein; right adrenal and gonadal veins → IVC.'
 },
 {
@@ -509,12 +512,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'What is the most appropriate next step?',
  c:[
   ['Call the police to arrest the mother', 'Reporting goes to child protective services.'],
-  ['Report suspected neglect to child protective services and arrange medical evaluation and support for the family', 'Correct. Neglect (failure to provide food, medical care, hygiene, supervision) is the most common form of child maltreatment. Physicians are mandated reporters when they have reasonable suspicion; proof and parental agreement are not required. Reporting is not punitive and can connect the family with services, while the child gets nutritional and medical care.'],
-  ['Wait for evidence of physical abuse before reporting', 'Neglect is reportable without physical abuse.'],
   ['Remove the child from the mother\'s care yourself', 'Physicians report; protective services decide on placement.'],
+  ['Report suspected neglect to child protective services and arrange medical evaluation and support for the family', 'Correct. Neglect (failure to provide food, medical care, hygiene, supervision) is the most common form of child maltreatment. Physicians are mandated reporters when they have reasonable suspicion; proof and parental agreement are not required. Reporting is not punitive and can connect the family with services, while the child gets nutritional and medical care.'],
   ['Report only if the mother gives permission', 'Permission is not needed for mandated reporting.'],
+  ['Wait for evidence of physical abuse before reporting', 'Neglect is reportable without physical abuse.'],
   ['Counsel the mother and schedule a follow-up in 6 months', 'Failure to thrive with medical neglect needs prompt action.']
- ], a:1,
+ ], a:2,
  k:'Child neglect is the most common maltreatment; physicians must report reasonable suspicion to CPS without parental permission.'
 },
 {
@@ -523,11 +526,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'What is the most appropriate way for the resident to handle this situation now?',
  c:[
   ['Thank the nurse privately, apologize for his tone, correct the dose and discuss how to raise concerns in future', 'Correct. Team members who raise safety concerns should be supported, which encourages a culture of safety. Disagreements should be handled privately and respectfully, and the patient\'s safety comes first. Tools such as "CUS" (concerned, uncomfortable, safety issue) help staff speak up.'],
-  ['Report the nurse for questioning a physician\'s order', 'She acted appropriately.'],
-  ['Request that the nurse not be assigned to his patients', 'This avoids the real issue.'],
-  ['Ignore the matter because no harm occurred', 'A near miss should be addressed.'],
   ['Ask the attending to reprimand the nurse', 'This discourages safety concerns.'],
-  ['Keep the dose because the order is already written', 'Patient safety takes priority.']
+  ['Report the nurse for questioning a physician\'s order', 'She acted appropriately.'],
+  ['Ignore the matter because no harm occurred', 'A near miss should be addressed.'],
+  ['Keep the dose because the order is already written', 'Patient safety takes priority.'],
+  ['Request that the nurse not be assigned to his patients', 'This avoids the real issue.']
  ], a:0,
  k:'Respond to safety concerns from team members with respect and in private; correct the error and support speaking up.'
 },
@@ -537,12 +540,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'What is the most appropriate next step?',
  c:[
   ['Respect her wishes and keep it confidential', 'Most jurisdictions require reporting; confidentiality has legal exceptions.'],
-  ['Have the nephew declared her legal guardian', 'That would worsen exploitation.'],
-  ['Report suspected elder financial abuse to adult protective services according to state law, while explaining this to her', 'Correct. Financial exploitation is a common type of elder abuse, often by family. Most states require physicians to report suspected elder abuse (rules vary on capacity and consent), and the physician should support her, plan for safety, and explain the steps. Interviewing the patient alone is a key step.'],
   ['Contact her bank to freeze the account', 'This is not the physician\'s role.'],
   ['Confront the nephew in the waiting room', 'Confrontation can increase risk to the patient.'],
+  ['Report suspected elder financial abuse to adult protective services according to state law, while explaining this to her', 'Correct. Financial exploitation is a common type of elder abuse, often by family. Most states require physicians to report suspected elder abuse (rules vary on capacity and consent), and the physician should support her, plan for safety, and explain the steps. Interviewing the patient alone is a key step.'],
+  ['Have the nephew declared her legal guardian', 'That would worsen exploitation.'],
   ['Admit her to the hospital for safety', 'There is no medical need for admission.']
- ], a:2,
+ ], a:3,
  k:'Elder abuse includes financial exploitation; interview alone and report to adult protective services per state law.'
 },
 {
@@ -550,13 +553,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 45-year-old veteran has a routine visit. He mentions that he has been drinking more since a divorce 3 months ago and that he keeps a loaded handgun in his nightstand. He denies thoughts of suicide or harming others. He has two teenage children who visit on weekends.',
  ask:'What is the most appropriate counseling about the firearm?',
  c:[
-  ['Contact his ex-wife about the firearm', 'This breaches confidentiality.'],
-  ['Report him to the police', 'There is no threat to report.'],
-  ['Avoid the topic because firearm ownership is a legal right', 'Physicians can counsel on safe storage.'],
-  ['Discuss safe storage: unloaded, locked, with ammunition stored separately, or temporary storage outside the home', 'Correct. Firearm access is a major risk factor for suicide, which is often impulsive, and for unintentional injury of children. Lethal means counseling (safe storage or temporary removal) is evidence-based and fits within medical care, particularly with risk factors such as divorce and alcohol use. Screening for depression and alcohol use disorder is also indicated.'],
+  ['Hospitalize him involuntarily', 'He has no suicidal or homicidal ideation.'],
   ['Tell him he must give up the gun to continue care', 'This is coercive.'],
-  ['Hospitalize him involuntarily', 'He has no suicidal or homicidal ideation.']
- ], a:3,
+  ['Contact his ex-wife about the firearm', 'This breaches confidentiality.'],
+  ['Avoid the topic because firearm ownership is a legal right', 'Physicians can counsel on safe storage.'],
+  ['Report him to the police', 'There is no threat to report.'],
+  ['Discuss safe storage: unloaded, locked, with ammunition stored separately, or temporary storage outside the home', 'Correct. Firearm access is a major risk factor for suicide, which is often impulsive, and for unintentional injury of children. Lethal means counseling (safe storage or temporary removal) is evidence-based and fits within medical care, particularly with risk factors such as divorce and alcohol use. Screening for depression and alcohol use disorder is also indicated.']
+ ], a:5,
  k:'Lethal means counseling: safe storage or temporary removal of firearms reduces suicide and unintentional injury.'
 },
 {
@@ -564,13 +567,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 27-year-old woman with three children requests tubal sterilization after the birth of her fourth child. She is married, and her husband disagrees with her decision. She has decision-making capacity, understands that the procedure is meant to be permanent, and has heard about long-acting reversible contraception options. She has public insurance, which requires a signed consent form at least 30 days before the procedure.',
  ask:'What is the most appropriate response?',
  c:[
+  ['Refuse because she is younger than 30', 'Age alone is not a reason to refuse a competent adult.'],
   ['Proceed with her informed consent according to the required waiting period; spousal consent is not required', 'Correct. A competent adult can consent to sterilization alone. Counseling should cover permanence, alternatives (LARC, vasectomy for her partner), failure rates and regret risk, which is higher in younger patients. Federal rules for publicly funded sterilization require age ≥21 and a 30-day waiting period between consent and surgery.'],
-  ['Require the husband\'s written consent', 'Spousal consent is not required.'],
   ['Offer the procedure only if she has two more children', 'There is no such requirement.'],
   ['Require a psychiatric evaluation first', 'There are no concerns about capacity.'],
-  ['Perform it immediately without the waiting period', 'The waiting period is legally required for publicly funded procedures.'],
-  ['Refuse because she is younger than 30', 'Age alone is not a reason to refuse a competent adult.']
- ], a:0,
+  ['Require the husband\'s written consent', 'Spousal consent is not required.'],
+  ['Perform it immediately without the waiting period', 'The waiting period is legally required for publicly funded procedures.']
+ ], a:1,
  k:'Competent adults consent to sterilization alone; no spousal consent; publicly funded: age ≥21, 30-day wait.'
 },
 {
@@ -578,12 +581,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 61-year-old man waits 75 minutes past his appointment time because an earlier patient had a medical emergency. When the physician enters the room, the patient says angrily, "This is ridiculous. My time is valuable too."',
  ask:'What is the most appropriate initial response?',
  c:[
+  ['"I was here on time; the delay wasn\'t my fault."', 'This is defensive.'],
   ['Ignore the comment and start the history', 'This ignores his feelings.'],
   ['"If you\'re unhappy, you can see another doctor."', 'This is dismissive.'],
-  ['"I was here on time; the delay wasn\'t my fault."', 'This is defensive.'],
-  ['"The front desk overbooks the schedule."', 'Blaming staff is unprofessional.'],
+  ['"Another patient had a heart attack, so you will have to understand."', 'This shares another patient\'s information and dismisses the complaint.'],
   ['"I\'m sorry you had to wait so long. I know your time is important. Let\'s make sure we cover what you came in for today."', 'Correct. An apology and acknowledgment of the patient\'s feelings (without excessive detail or blame) defuses anger and preserves the relationship. The physician should not reveal details of other patients. Then focus on the patient\'s concerns.'],
-  ['"Another patient had a heart attack, so you will have to understand."', 'This shares another patient\'s information and dismisses the complaint.']
+  ['"The front desk overbooks the schedule."', 'Blaming staff is unprofessional.']
  ], a:4,
  k:'For an angry, waiting patient: apologize, acknowledge feelings, keep other patients confidential, refocus on their needs.'
 },
@@ -592,13 +595,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 16-year-old girl with mild persistent asthma comes alone to a clinic in a state that recognizes the mature minor doctrine. She lives with her parents. She asks for a change in her inhaler because her current one causes hoarseness and says she does not want her parents involved this time. She is articulate, understands the risks and benefits, and the change is low risk.',
  ask:'What is the most appropriate action?',
  c:[
-  ['Require a court order', 'Not needed for low-risk care.'],
-  ['Declare her emancipated', 'Emancipation is a legal status, not a clinical decision.'],
-  ['Call her parents immediately', 'This breaches her confidentiality unnecessarily.'],
-  ['Refuse care until a parent consents', 'In a state with the mature minor doctrine, she may consent to low-risk care.'],
   ['Treat her only if her asthma is severe', 'Severity is not the criterion.'],
-  ['Assess her maturity and, if she understands the treatment, provide care with her consent', 'Correct. Under the mature minor doctrine, a minor who shows understanding can consent to low-risk treatment. Laws vary by state. Separately, minors can consent without parents for contraception, STI care, prenatal care and substance use treatment in most states. Encouraging parental involvement is still good practice.']
- ], a:5,
+  ['Call her parents immediately', 'This breaches her confidentiality unnecessarily.'],
+  ['Assess her maturity and, if she understands the treatment, provide care with her consent', 'Correct. Under the mature minor doctrine, a minor who shows understanding can consent to low-risk treatment. Laws vary by state. Separately, minors can consent without parents for contraception, STI care, prenatal care and substance use treatment in most states. Encouraging parental involvement is still good practice.'],
+  ['Declare her emancipated', 'Emancipation is a legal status, not a clinical decision.'],
+  ['Refuse care until a parent consents', 'In a state with the mature minor doctrine, she may consent to low-risk care.'],
+  ['Require a court order', 'Not needed for low-risk care.']
+ ], a:2,
  k:'Mature minor doctrine: a mature adolescent may consent to low-risk care (varies by state); encourage but do not require parental involvement.'
 },
 {
@@ -606,13 +609,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 34-year-old man with schizophrenia is under a court order for assisted outpatient treatment after repeated hospitalizations during relapses when he stopped medication. At a visit, he says he wants to stop his long-acting injectable antipsychotic because of weight gain. He is calm, not currently dangerous, and is able to explain the risks and benefits of stopping.',
  ask:'What is the most appropriate approach?',
  c:[
-  ['Stop the medication because he has capacity', 'The court order still applies.'],
   ['Discuss his concerns and side-effect options within the terms of the court order, and seek a review through legal channels if needed', 'Correct. Court-ordered treatment is a legal limit on autonomy, used when a patient meets criteria (e.g., history of nonadherence with serious harm). Physicians should still respect the patient, address side effects (e.g., switch agents, add metformin, lifestyle), and involve him in decisions within the order. The order can be revisited through the courts.'],
   ['Force the injection without discussion', 'His concerns should be addressed.'],
+  ['Hospitalize him involuntarily for refusing', 'He is not currently dangerous.'],
+  ['Stop the medication because he has capacity', 'The court order still applies.'],
   ['Discharge him from the clinic', 'This is abandonment.'],
-  ['Ignore his concerns because of the court order', 'Side effects should be managed.'],
-  ['Hospitalize him involuntarily for refusing', 'He is not currently dangerous.']
- ], a:1,
+  ['Ignore his concerns because of the court order', 'Side effects should be managed.']
+ ], a:0,
  k:'Court-ordered treatment limits autonomy, but clinicians still address concerns and side effects within its terms.'
 },
 {
@@ -620,13 +623,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 40-year-old incarcerated man is brought to the emergency department in handcuffs with chest pain. Correctional officers stay in the room. The physician considers whether to provide the same workup as for other patients and how to protect his privacy during the history.',
  ask:'What is the most appropriate approach?',
  c:[
-  ['Let the officers decide on treatment', 'Medical decisions belong to the patient and physician.'],
-  ['Treat without consent because he is incarcerated', 'Incarceration does not remove the right to refuse.'],
-  ['Provide the same standard of care as any patient and ask officers to step out of earshot when safety allows', 'Correct. Prisoners have a constitutional right to adequate medical care. Physicians should give the same quality of care, protect privacy and confidentiality as much as safety allows, and obtain informed consent. Prisoners can refuse treatment if they have capacity. Research on prisoners requires extra protections.'],
-  ['Defer evaluation until he returns to the prison clinic', 'Chest pain needs prompt evaluation.'],
   ['Limit the workup to save costs', 'Prisoners are entitled to adequate care.'],
+  ['Treat without consent because he is incarcerated', 'Incarceration does not remove the right to refuse.'],
+  ['Defer evaluation until he returns to the prison clinic', 'Chest pain needs prompt evaluation.'],
+  ['Provide the same standard of care as any patient and ask officers to step out of earshot when safety allows', 'Correct. Prisoners have a constitutional right to adequate medical care. Physicians should give the same quality of care, protect privacy and confidentiality as much as safety allows, and obtain informed consent. Prisoners can refuse treatment if they have capacity. Research on prisoners requires extra protections.'],
+  ['Let the officers decide on treatment', 'Medical decisions belong to the patient and physician.'],
   ['Discuss his history in front of the officers', 'Privacy should be protected when possible.']
- ], a:2,
+ ], a:3,
  k:'Prisoners: same standard of care, right to consent/refuse, privacy as safety allows.'
 },
 {
@@ -634,13 +637,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A pathology student reviews a biopsy taken during upper endoscopy from a 45-year-old man with dyspepsia. The section shows villi lined by columnar cells with goblet cells. Beneath the muscularis mucosae, in the submucosa, there are coiled tubular glands with pale-staining mucous cells whose ducts open into the crypts. The pathologist says the location of these glands tells the student exactly which segment of bowel was sampled.',
  ask:'What is the main function of these submucosal glands?',
  c:[
-  ['Absorbing bile acids', 'Bile acids are absorbed in the terminal ileum.'],
   ['Producing secretin', 'S cells in the duodenal mucosa make secretin.'],
-  ['Secreting intrinsic factor', 'Gastric parietal cells make intrinsic factor.'],
+  ['Absorbing bile acids', 'Bile acids are absorbed in the terminal ileum.'],
   ['Presenting antigens to lymphocytes', 'That is the role of M cells over Peyer patches.'],
-  ['Secreting alkaline mucus rich in bicarbonate to neutralize gastric acid', 'Correct. Brunner glands are found only in the duodenal submucosa. They secrete alkaline mucus that protects the duodenum from acid chyme. Hypertrophy of Brunner glands can occur with chronic acid exposure, as in peptic ulcer disease. The jejunum has plicae circulares and tall villi; the ileum has Peyer patches.'],
-  ['Producing pepsinogen', 'Chief cells in gastric glands make pepsinogen.']
- ], a:4,
+  ['Producing pepsinogen', 'Chief cells in gastric glands make pepsinogen.'],
+  ['Secreting intrinsic factor', 'Gastric parietal cells make intrinsic factor.'],
+  ['Secreting alkaline mucus rich in bicarbonate to neutralize gastric acid', 'Correct. Brunner glands are found only in the duodenal submucosa. They secrete alkaline mucus that protects the duodenum from acid chyme. Hypertrophy of Brunner glands can occur with chronic acid exposure, as in peptic ulcer disease. The jejunum has plicae circulares and tall villi; the ileum has Peyer patches.']
+ ], a:5,
  k:'Brunner glands: duodenal submucosa, alkaline bicarbonate mucus; hypertrophy with peptic ulcer disease.'
 },
 {
@@ -648,13 +651,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 58-year-old woman receiving cisplatin for ovarian cancer is given an antiemetic before each infusion. The drug blocks a ligand-gated ion channel receptor on vagal afferents in the gut and in the chemoreceptor trigger zone. After the third cycle, she develops constipation and headache, and an ECG shows a QTc of 492 ms.',
  ask:'Which drug is she most likely receiving?',
  c:[
-  ['Dronabinol', 'This is a cannabinoid receptor agonist.'],
-  ['Ondansetron', 'Correct. Ondansetron and other "-setrons" block 5-HT3 receptors (the only serotonin receptor that is an ion channel). Chemotherapy releases serotonin from enterochromaffin cells, which stimulates vagal afferents. Side effects: headache, constipation and QT prolongation. Aprepitant (NK1 antagonist) and dexamethasone are added for highly emetogenic regimens.'],
-  ['Metoclopramide', 'Metoclopramide is a D2 antagonist (also prokinetic), with risk of extrapyramidal effects.'],
   ['Scopolamine', 'This muscarinic antagonist is used for motion sickness.'],
+  ['Metoclopramide', 'Metoclopramide is a D2 antagonist (also prokinetic), with risk of extrapyramidal effects.'],
+  ['Dronabinol', 'This is a cannabinoid receptor agonist.'],
   ['Prochlorperazine', 'This is a D2 antagonist phenothiazine.'],
+  ['Ondansetron', 'Correct. Ondansetron and other "-setrons" block 5-HT3 receptors (the only serotonin receptor that is an ion channel). Chemotherapy releases serotonin from enterochromaffin cells, which stimulates vagal afferents. Side effects: headache, constipation and QT prolongation. Aprepitant (NK1 antagonist) and dexamethasone are added for highly emetogenic regimens.'],
   ['Aprepitant', 'Aprepitant blocks NK1 (G protein–coupled) receptors.']
- ], a:1,
+ ], a:4,
  k:'Ondansetron: 5-HT3 (ligand-gated channel) antagonist; headache, constipation, QT prolongation.'
 },
 {
@@ -662,13 +665,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 32-year-old woman who has taken combined oral contraceptives for 12 years has sudden right upper quadrant pain and lightheadedness. BP is 92/58 mm Hg. Hemoglobin falls from 12.8 to 9.6 g/dL over 6 hours. CT shows a 7-cm well-defined liver mass with fresh hemorrhage and blood in the peritoneum. She has no cirrhosis or viral hepatitis. Biopsy of the resected lesion shows sheets of benign hepatocytes without portal tracts or bile ducts.',
  ask:'What is the most likely diagnosis?',
  c:[
-  ['Hepatocellular adenoma', 'Correct. Hepatic adenomas are linked to oral contraceptives and anabolic steroids. They lack portal tracts and can rupture with hemorrhage (especially in pregnancy) or rarely turn malignant. Treatment: stop estrogen; resect if >5 cm or in men. Hemangiomas are the most common benign liver tumor but rarely bleed, and biopsy is avoided because of bleeding risk. Focal nodular hyperplasia has a central stellate scar.'],
-  ['Angiosarcoma', 'Angiosarcoma is malignant vascular (vinyl chloride, arsenic).'],
   ['Cavernous hemangioma', 'Hemangiomas are vascular spaces, not hepatocytes, and rarely rupture.'],
   ['Hepatic metastasis', 'Metastases are usually multiple.'],
-  ['Hepatocellular carcinoma', 'HCC usually arises in cirrhosis and shows atypia.'],
-  ['Focal nodular hyperplasia', 'FNH has a central scar with bile ducts and rarely bleeds.']
- ], a:0,
+  ['Hepatocellular adenoma', 'Correct. Hepatic adenomas are linked to oral contraceptives and anabolic steroids. They lack portal tracts and can rupture with hemorrhage (especially in pregnancy) or rarely turn malignant. Treatment: stop estrogen; resect if >5 cm or in men. Hemangiomas are the most common benign liver tumor but rarely bleed, and biopsy is avoided because of bleeding risk. Focal nodular hyperplasia has a central stellate scar.'],
+  ['Angiosarcoma', 'Angiosarcoma is malignant vascular (vinyl chloride, arsenic).'],
+  ['Focal nodular hyperplasia', 'FNH has a central scar with bile ducts and rarely bleeds.'],
+  ['Hepatocellular carcinoma', 'HCC usually arises in cirrhosis and shows atypia.']
+ ], a:2,
  k:'Hepatic adenoma: OCP/anabolic steroids, no portal tracts, rupture risk; hemangioma: most common, avoid biopsy; FNH: central scar.'
 },
 {
@@ -677,13 +680,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Stool sodium','130 mEq/L'],['Stool potassium','20 mEq/L'],['Stool osmotic gap','<50 mOsm/kg'],['Serum bicarbonate','14 mEq/L']],
  ask:'Why does the oral solution work even though the toxin is still active?',
  c:[
+  ['The toxin activates Gs and raises cAMP, opening CFTR chloride channels in crypt cells, but sodium-glucose cotransport by SGLT1 in villus cells is unaffected, so glucose drives sodium and water absorption', 'Correct. Cholera toxin ADP-ribosylates Gs-α, locking adenylyl cyclase on; high cAMP activates CFTR (Cl⁻ secretion) and inhibits NaCl absorption, causing secretory diarrhea (low osmotic gap, continues during fasting). SGLT1 (apical Na⁺-glucose cotransporter) remains intact, so oral rehydration solution with glucose and sodium pulls water into the body. Also replace potassium and bicarbonate losses.'],
+  ['The toxin increases cGMP, which oral glucose reverses', 'Cholera toxin raises cAMP; heat-stable E. coli toxin raises cGMP.'],
   ['Glucose enters by GLUT5 and pulls sodium with it', 'GLUT5 transports fructose by facilitated diffusion without sodium.'],
   ['The toxin blocks SGLT1, so glucose must be given in very high amounts', 'SGLT1 is spared.'],
   ['Oral solution works by neutralizing the toxin in the gut lumen', 'It does not neutralize the toxin.'],
-  ['The toxin increases cGMP, which oral glucose reverses', 'Cholera toxin raises cAMP; heat-stable E. coli toxin raises cGMP.'],
-  ['Water is absorbed by active transport independent of solutes', 'Water follows solutes osmotically.'],
-  ['The toxin activates Gs and raises cAMP, opening CFTR chloride channels in crypt cells, but sodium-glucose cotransport by SGLT1 in villus cells is unaffected, so glucose drives sodium and water absorption', 'Correct. Cholera toxin ADP-ribosylates Gs-α, locking adenylyl cyclase on; high cAMP activates CFTR (Cl⁻ secretion) and inhibits NaCl absorption, causing secretory diarrhea (low osmotic gap, continues during fasting). SGLT1 (apical Na⁺-glucose cotransporter) remains intact, so oral rehydration solution with glucose and sodium pulls water into the body. Also replace potassium and bicarbonate losses.']
- ], a:5,
+  ['Water is absorbed by active transport independent of solutes', 'Water follows solutes osmotically.']
+ ], a:0,
  k:'Cholera toxin: ADP-ribosylates Gs → ↑cAMP → CFTR Cl⁻ secretion (secretory diarrhea, low osmotic gap); SGLT1 intact → oral rehydration with glucose + Na.'
 },
 {
@@ -691,12 +694,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 34-year-old man returns from a year in rural Mexico with 2 weeks of fever and right upper quadrant pain. He had bloody diarrhea 3 months ago that resolved. Temperature is 38.9°C, and the liver is tender. Ultrasound shows a single 6-cm hypoechoic lesion in the right lobe. Aspiration produces brown, odorless "anchovy paste" fluid without neutrophils or bacteria on Gram stain. Serology is positive.',
  ask:'Which finding in his earlier stool would most likely have been seen?',
  c:[
-  ['Acid-fast oocysts', 'That is Cryptosporidium.'],
-  ['Gram-negative curved rods', 'That fits Campylobacter.'],
-  ['Eggs with a lateral spine', 'That is Schistosoma mansoni.'],
-  ['Trophozoites containing ingested red blood cells', 'Correct. Entamoeba histolytica causes flask-shaped colonic ulcers and dysentery, then can reach the liver through the portal vein, forming an abscess with anchovy-paste fluid. Cysts have up to 4 nuclei, and trophozoites with ingested RBCs are diagnostic. Treatment: metronidazole, then a luminal agent (paromomycin or iodoquinol) to clear cysts.'],
   ['Larvae in stool', 'That fits Strongyloides.'],
-  ['Cysts with 2 nuclei and flagellated trophozoites shaped like a pear', 'That describes Giardia, which does not invade.']
+  ['Eggs with a lateral spine', 'That is Schistosoma mansoni.'],
+  ['Cysts with 2 nuclei and flagellated trophozoites shaped like a pear', 'That describes Giardia, which does not invade.'],
+  ['Trophozoites containing ingested red blood cells', 'Correct. Entamoeba histolytica causes flask-shaped colonic ulcers and dysentery, then can reach the liver through the portal vein, forming an abscess with anchovy-paste fluid. Cysts have up to 4 nuclei, and trophozoites with ingested RBCs are diagnostic. Treatment: metronidazole, then a luminal agent (paromomycin or iodoquinol) to clear cysts.'],
+  ['Acid-fast oocysts', 'That is Cryptosporidium.'],
+  ['Gram-negative curved rods', 'That fits Campylobacter.']
  ], a:3,
  k:'Amebic liver abscess: E. histolytica, anchovy-paste fluid, trophozoites with RBCs; metronidazole + luminal agent.'
 },
@@ -705,13 +708,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 29-year-old woman has abdominal pain and swelling for 3 weeks. She has polycythemia vera with a JAK2 V617F mutation and takes oral contraceptives. Exam shows tender hepatomegaly and ascites. Doppler ultrasound shows absent flow in the hepatic veins. Liver biopsy shows centrilobular congestion and necrosis.',
  ask:'Which statement best describes this condition?',
  c:[
-  ['Autoimmune hepatitis', 'There is no interface hepatitis.'],
   ['Sinusoidal obstruction from bone marrow transplant conditioning', 'Veno-occlusive disease affects small hepatic venules after conditioning.'],
-  ['Right heart failure with JVD', 'Heart failure raises JVP; here hepatic veins are thrombosed.'],
   ['Hepatic venous outflow obstruction causing congestive liver injury, ascites with high serum-ascites albumin gradient and high ascitic protein', 'Correct. Budd-Chiari syndrome results from hepatic vein or IVC thrombosis, often from myeloproliferative neoplasms (JAK2), OCP use, pregnancy or hypercoagulable states. Findings: painful hepatomegaly, ascites (SAAG ≥1.1, protein ≥2.5 g/dL), and centrilobular congestion ("nutmeg liver"). The caudate lobe often enlarges because it drains directly into the IVC. JVD is absent, unlike right heart failure.'],
-  ['Primary biliary cholangitis', 'PBC causes cholestasis, not venous obstruction.'],
-  ['Portal vein thrombosis with normal liver size', 'Portal vein thrombosis does not cause centrilobular congestion.']
- ], a:3,
+  ['Portal vein thrombosis with normal liver size', 'Portal vein thrombosis does not cause centrilobular congestion.'],
+  ['Right heart failure with JVD', 'Heart failure raises JVP; here hepatic veins are thrombosed.'],
+  ['Autoimmune hepatitis', 'There is no interface hepatitis.'],
+  ['Primary biliary cholangitis', 'PBC causes cholestasis, not venous obstruction.']
+ ], a:1,
  k:'Budd-Chiari: hepatic vein thrombosis (JAK2 MPN, OCPs), painful hepatomegaly, ascites, nutmeg liver, caudate enlargement, no JVD.'
 },
 {
@@ -719,13 +722,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A healthy 10-year-old boy has a routine urinalysis that shows a positive copper reduction test for reducing sugars, while the glucose oxidase dipstick is negative. He has no symptoms, eats a normal diet including fruit, and growth is normal. Further testing shows fructose in the urine.',
  ask:'Which enzyme is most likely deficient?',
  c:[
-  ['Aldose reductase', 'This converts glucose to sorbitol.'],
-  ['Galactose-1-phosphate uridyltransferase', 'This causes classic galactosemia.'],
-  ['Fructokinase', 'Correct. Essential fructosuria is a benign autosomal recessive deficiency of fructokinase. Fructose is not phosphorylated in the liver, so it appears in blood and urine; some is handled by hexokinase. Hereditary fructose intolerance (aldolase B deficiency) causes hypoglycemia, vomiting and liver damage after fructose because fructose-1-phosphate traps phosphate.'],
   ['Galactokinase', 'This causes galactosuria and cataracts.'],
   ['Glucose-6-phosphatase', 'This is von Gierke disease.'],
-  ['Aldolase B', 'That causes hereditary fructose intolerance with symptoms.']
- ], a:2,
+  ['Aldolase B', 'That causes hereditary fructose intolerance with symptoms.'],
+  ['Aldose reductase', 'This converts glucose to sorbitol.'],
+  ['Galactose-1-phosphate uridyltransferase', 'This causes classic galactosemia.'],
+  ['Fructokinase', 'Correct. Essential fructosuria is a benign autosomal recessive deficiency of fructokinase. Fructose is not phosphorylated in the liver, so it appears in blood and urine; some is handled by hexokinase. Hereditary fructose intolerance (aldolase B deficiency) causes hypoglycemia, vomiting and liver damage after fructose because fructose-1-phosphate traps phosphate.']
+ ], a:5,
  k:'Essential fructosuria: fructokinase deficiency, benign, fructose in urine; HFI: aldolase B, hypoglycemia and liver failure.'
 },
 {
@@ -733,12 +736,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 41-year-old man is in the operating room after a motorcycle crash with a deep liver laceration. Bleeding continues despite packing. The surgeon places a finger through an opening behind the free edge of the lesser omentum and compresses the hepatoduodenal ligament between thumb and finger, and the bleeding slows dramatically.',
  ask:'Which structures are being compressed?',
  c:[
-  ['Gastroduodenal artery', 'This runs behind the duodenum.'],
+  ['Splenic artery and vein', 'These run along the pancreas.'],
   ['Proper hepatic artery, portal vein and common bile duct', 'Correct. The Pringle maneuver compresses the hepatoduodenal ligament, which contains the portal triad, by placing a finger through the epiploic foramen (of Winslow), connecting the greater sac to the lesser sac. Persistent bleeding during a Pringle maneuver suggests injury to the hepatic veins or IVC, which are not in the ligament.'],
   ['Hepatic veins and inferior vena cava', 'These are not in the hepatoduodenal ligament; bleeding from them continues.'],
   ['Left gastric artery and vein', 'These are in the hepatogastric ligament.'],
-  ['Superior mesenteric artery and vein', 'These lie behind the pancreas.'],
-  ['Splenic artery and vein', 'These run along the pancreas.']
+  ['Gastroduodenal artery', 'This runs behind the duodenum.'],
+  ['Superior mesenteric artery and vein', 'These lie behind the pancreas.']
  ], a:1,
  k:'Pringle maneuver: compress hepatoduodenal ligament (portal triad) through the epiploic foramen; ongoing bleed = hepatic veins/IVC.'
 },
@@ -748,13 +751,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['ALT','620 U/L'],['AST','540 U/L'],['Total bilirubin','4.2 mg/dL'],['IgG','2,800 mg/dL'],['Anti–smooth muscle antibody','Positive'],['Antimitochondrial antibody','Negative']],
  ask:'What is the most appropriate initial treatment?',
  c:[
-  ['Penicillamine', 'This treats Wilson disease.'],
   ['Tenofovir', 'This treats hepatitis B.'],
-  ['Observation only', 'Untreated disease progresses to cirrhosis.'],
   ['Phlebotomy', 'This treats hemochromatosis.'],
   ['Prednisone with or without azathioprine', 'Correct. Autoimmune hepatitis type 1 (most common, young women) has ANA and anti–smooth muscle antibodies, high IgG and interface hepatitis with plasma cells. Type 2 (children) has anti-LKM1. Treatment is corticosteroids, often with azathioprine as a steroid-sparing agent. Untreated, it progresses to cirrhosis.'],
+  ['Observation only', 'Untreated disease progresses to cirrhosis.'],
+  ['Penicillamine', 'This treats Wilson disease.'],
   ['Ursodeoxycholic acid', 'This treats primary biliary cholangitis (AMA-positive).']
- ], a:4,
+ ], a:2,
  k:'Autoimmune hepatitis: young woman, anti–smooth muscle/ANA, ↑ IgG, interface hepatitis with plasma cells; steroids ± azathioprine.'
 },
 {
@@ -762,13 +765,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 36-year-old man had a total colectomy at age 22 for hundreds of adenomatous colon polyps. He also has multiple osteomas of the jaw, epidermoid cysts and a desmoid tumor of the abdominal wall. Testing confirmed a pathogenic APC variant. His sister, age 15, and brother, age 10, have not been tested.',
  ask:'Which screening plan is most appropriate for his siblings?',
  c:[
-  ['Offer APC genetic testing; if positive, begin colonoscopy (or sigmoidoscopy) around age 10–12, repeated yearly', 'Correct. Gardner syndrome is a variant of familial adenomatous polyposis (APC on chromosome 5q, autosomal dominant) with osteomas, soft-tissue tumors and desmoids. At-risk relatives should have targeted genetic testing. Carriers need endoscopic surveillance starting at 10–12 years and eventual prophylactic colectomy; noncarriers follow average-risk screening.'],
   ['Annual fecal occult blood tests from age 30', 'Inadequate for FAP carriers.'],
+  ['No testing until symptoms appear', 'Cancer can develop before symptoms.'],
+  ['Begin colonoscopy at 40 or 10 years before the youngest case', 'That fits a first-degree relative with sporadic colorectal cancer.'],
   ['Begin colonoscopy at age 45', 'That is average-risk screening.'],
   ['Screen only the sister, because males are less often affected', 'Autosomal dominant conditions affect both sexes equally.'],
-  ['No testing until symptoms appear', 'Cancer can develop before symptoms.'],
-  ['Begin colonoscopy at 40 or 10 years before the youngest case', 'That fits a first-degree relative with sporadic colorectal cancer.']
- ], a:0,
+  ['Offer APC genetic testing; if positive, begin colonoscopy (or sigmoidoscopy) around age 10–12, repeated yearly', 'Correct. Gardner syndrome is a variant of familial adenomatous polyposis (APC on chromosome 5q, autosomal dominant) with osteomas, soft-tissue tumors and desmoids. At-risk relatives should have targeted genetic testing. Carriers need endoscopic surveillance starting at 10–12 years and eventual prophylactic colectomy; noncarriers follow average-risk screening.']
+ ], a:5,
  k:'FAP/Gardner (APC, AD): test at-risk relatives; carriers start colonoscopy at ~10–12 yr; osteomas, desmoids, epidermoid cysts.'
 },
 {
@@ -776,13 +779,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 60-year-old man had a truncal vagotomy decades ago for refractory peptic ulcer disease. A researcher studies his gastric acid secretion during sham feeding (chewing and spitting food). Normally, vagal stimulation increases acid both directly through acetylcholine on parietal cells and indirectly through gastrin. The researcher notes that the vagus releases a different neurotransmitter, not acetylcholine, onto G cells.',
  ask:'Which neurotransmitter do vagal fibers release onto G cells?',
  c:[
+  ['Gastrin-releasing peptide', 'Correct. Vagal fibers release GRP onto G cells, stimulating gastrin release, which is why atropine does not block vagally mediated gastrin release. Vagal ACh acts directly on parietal cells (M3) and on enterochromaffin-like cells to release histamine. Vagotomy abolishes the cephalic phase of acid secretion.'],
   ['Acetylcholine', 'ACh acts on parietal and ECL cells, not on G cells.'],
   ['Histamine', 'Histamine comes from ECL cells.'],
-  ['Nitric oxide', 'NO relaxes smooth muscle.'],
-  ['Somatostatin', 'Somatostatin inhibits gastrin release.'],
   ['Vasoactive intestinal peptide', 'VIP relaxes smooth muscle and stimulates secretion.'],
-  ['Gastrin-releasing peptide', 'Correct. Vagal fibers release GRP onto G cells, stimulating gastrin release, which is why atropine does not block vagally mediated gastrin release. Vagal ACh acts directly on parietal cells (M3) and on enterochromaffin-like cells to release histamine. Vagotomy abolishes the cephalic phase of acid secretion.']
- ], a:5,
+  ['Nitric oxide', 'NO relaxes smooth muscle.'],
+  ['Somatostatin', 'Somatostatin inhibits gastrin release.']
+ ], a:0,
  k:'Vagus → GRP → G cells (gastrin); vagal ACh acts on parietal (M3) and ECL cells; atropine does not block vagal gastrin release.'
 },
 {
@@ -790,12 +793,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'An outbreak of postoperative wound infections at a hospital is traced to surgical instruments that were cleaned with an alcohol-based disinfectant between cases instead of being autoclaved. Cultures from the instruments grow a gram-positive rod that forms spores. An infection control team reviews which methods kill spores.',
  ask:'Which method reliably kills bacterial spores?',
  c:[
-  ['Ultraviolet light for 1 minute', 'Short UV exposure does not reliably kill spores.'],
-  ['Chlorhexidine', 'Chlorhexidine is not sporicidal.'],
-  ['70% isopropyl alcohol', 'Alcohol denatures proteins but does not kill spores.'],
-  ['Autoclaving with pressurized steam at 121°C', 'Correct. Spores (Bacillus, Clostridium) resist heat, drying and most chemicals because of a dipicolinic acid–calcium core and keratin-like coat. Sterilization kills spores: autoclaving, ethylene oxide, hydrogen peroxide plasma and high-level agents (glutaraldehyde with long contact). Alcohols, chlorhexidine and quaternary ammonium compounds are not sporicidal. Spore-forming C. difficile requires soap-and-water handwashing.'],
+  ['Boiling for 1 minute', 'Many spores survive boiling.'],
   ['Quaternary ammonium compounds', 'These are not sporicidal.'],
-  ['Boiling for 1 minute', 'Many spores survive boiling.']
+  ['Chlorhexidine', 'Chlorhexidine is not sporicidal.'],
+  ['Autoclaving with pressurized steam at 121°C', 'Correct. Spores (Bacillus, Clostridium) resist heat, drying and most chemicals because of a dipicolinic acid–calcium core and keratin-like coat. Sterilization kills spores: autoclaving, ethylene oxide, hydrogen peroxide plasma and high-level agents (glutaraldehyde with long contact). Alcohols, chlorhexidine and quaternary ammonium compounds are not sporicidal. Spore-forming C. difficile requires soap-and-water handwashing.'],
+  ['Ultraviolet light for 1 minute', 'Short UV exposure does not reliably kill spores.'],
+  ['70% isopropyl alcohol', 'Alcohol denatures proteins but does not kill spores.']
  ], a:3,
  k:'Spores need sterilization: autoclave, ethylene oxide, H2O2 plasma, glutaraldehyde; alcohol/chlorhexidine/quats are not sporicidal.'
 },
@@ -804,13 +807,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'An 81-year-old woman tells her physician she worries she has dementia. She falls asleep at 9 PM, wakes at 4 AM, and wakes 2–3 times each night. She now takes slightly longer to recall names but remembers them later, manages her finances and drives without problems. Montreal Cognitive Assessment score is 27/30. Her daughter notes no change in daily function.',
  ask:'Which finding is most consistent with normal aging?',
  c:[
-  ['Increased slow-wave sleep', 'N3 sleep decreases with age.'],
+  ['Inability to manage finances', 'Loss of function suggests dementia.'],
   ['Later sleep timing (phase delay)', 'Phase delay is typical of adolescents.'],
-  ['Decreased slow-wave (N3) and REM sleep with earlier sleep timing and more awakenings', 'Correct. Normal aging brings less N3 and REM sleep, more nighttime awakenings, earlier bedtimes (phase advance) and longer sleep latency. Cognition shows slower processing and mild word-finding delays with preserved function. Dementia involves decline in function or more than one cognitive domain. Depression, alcohol use and medications should be considered for sleep problems.'],
+  ['Increased slow-wave sleep', 'N3 sleep decreases with age.'],
   ['Progressive memory loss with getting lost driving', 'This suggests dementia.'],
-  ['Increased REM sleep', 'REM decreases with age.'],
-  ['Inability to manage finances', 'Loss of function suggests dementia.']
- ], a:2,
+  ['Decreased slow-wave (N3) and REM sleep with earlier sleep timing and more awakenings', 'Correct. Normal aging brings less N3 and REM sleep, more nighttime awakenings, earlier bedtimes (phase advance) and longer sleep latency. Cognition shows slower processing and mild word-finding delays with preserved function. Dementia involves decline in function or more than one cognitive domain. Depression, alcohol use and medications should be considered for sleep problems.'],
+  ['Increased REM sleep', 'REM decreases with age.']
+ ], a:4,
  k:'Normal aging: ↓ N3 and REM, phase advance, more awakenings, slower processing with intact function.'
 },
 {
@@ -818,13 +821,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 28-year-old man is newly diagnosed with HIV. He starts a single-tablet regimen of bictegravir, tenofovir alafenamide and emtricitabine. Two months later, his viral load is undetectable. He mentions that he takes an antacid containing magnesium and aluminum at the same time as his pills for heartburn.',
  ask:'Which step does bictegravir block, and how does the antacid interact with it?',
  c:[
-  ['Viral fusion via gp41; antacids increase metabolism', 'That is enfuvirtide.'],
-  ['Insertion of viral DNA into host chromosomes; polyvalent cations chelate the drug and reduce absorption', 'Correct. Integrase strand-transfer inhibitors ("-tegravirs": raltegravir, dolutegravir, bictegravir) block integration of proviral DNA. They bind magnesium in the integrase active site, so antacids, iron and calcium supplements chelate them and must be separated in time. Side effects include weight gain and raised CK; dolutegravir slightly raises creatinine by blocking tubular secretion.'],
-  ['Cleavage of Gag-Pol polyproteins; antacids have no effect', 'That is protease inhibitors.'],
   ['Reverse transcription of RNA into DNA; antacids increase absorption', 'That is the NRTI/NNRTI target, and antacids reduce absorption of INSTIs.'],
+  ['Cleavage of Gag-Pol polyproteins; antacids have no effect', 'That is protease inhibitors.'],
   ['CCR5 binding; antacids block CYP3A4', 'That is maraviroc.'],
-  ['Capsid assembly; antacids raise gastric pH and prevent dissolution', 'Capsid inhibitors (lenacapavir) are a different class.']
- ], a:1,
+  ['Capsid assembly; antacids raise gastric pH and prevent dissolution', 'Capsid inhibitors (lenacapavir) are a different class.'],
+  ['Viral fusion via gp41; antacids increase metabolism', 'That is enfuvirtide.'],
+  ['Insertion of viral DNA into host chromosomes; polyvalent cations chelate the drug and reduce absorption', 'Correct. Integrase strand-transfer inhibitors ("-tegravirs": raltegravir, dolutegravir, bictegravir) block integration of proviral DNA. They bind magnesium in the integrase active site, so antacids, iron and calcium supplements chelate them and must be separated in time. Side effects include weight gain and raised CK; dolutegravir slightly raises creatinine by blocking tubular secretion.']
+ ], a:5,
  k:'Integrase inhibitors (-tegravir) block proviral integration; chelated by Mg/Al/Ca/Fe; weight gain, ↑ CK.'
 },
 {
@@ -832,13 +835,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A pathologist compares tissues from two patients. The first, a 70-year-old man with long-standing hypertension, has a heart weighing 620 g with thick left ventricular walls; myocytes are enlarged with "boxcar" nuclei but are not increased in number. The second, a 35-year-old woman in the third trimester of pregnancy, has an enlarged uterus.',
  ask:'Which statement best explains the difference between the cardiac and the uterine changes?',
  c:[
-  ['The uterus enlarges only by hypertrophy', 'Both occur in pregnancy.'],
-  ['Cardiac myocytes undergo hyperplasia in response to pressure overload', 'Adult myocytes do not divide significantly.'],
-  ['Cardiac changes are atrophy from ischemia', 'Atrophy reduces size.'],
-  ['Both are irreversible', 'Pregnancy-related changes reverse after birth.'],
   ['Cardiac myocytes are permanent cells that enlarge without dividing, whereas uterine smooth muscle shows both hypertrophy and hyperplasia', 'Correct. Hypertrophy is an increase in cell size from more structural proteins and organelles; hyperplasia is an increase in cell number and needs cells that can divide. Cardiac and skeletal muscle are permanent cells and respond by hypertrophy only. The pregnant uterus enlarges through both, driven by estrogen. Benign prostatic hyperplasia and endometrial hyperplasia are hyperplasias.'],
-  ['Both changes are forms of metaplasia', 'Metaplasia is replacement of one cell type with another.']
- ], a:4,
+  ['Both are irreversible', 'Pregnancy-related changes reverse after birth.'],
+  ['The uterus enlarges only by hypertrophy', 'Both occur in pregnancy.'],
+  ['Both changes are forms of metaplasia', 'Metaplasia is replacement of one cell type with another.'],
+  ['Cardiac myocytes undergo hyperplasia in response to pressure overload', 'Adult myocytes do not divide significantly.'],
+  ['Cardiac changes are atrophy from ischemia', 'Atrophy reduces size.']
+ ], a:0,
  k:'Hypertrophy = ↑ cell size (permanent cells such as myocytes); hyperplasia = ↑ cell number (dividing cells); pregnant uterus = both.'
 },
 {
@@ -846,13 +849,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A researcher studies collagen in several tissues of a mouse. In one tissue, collagen forms a sheet-like network rather than fibrils and is a target of autoantibodies in a human disease causing hematuria and hemoptysis. In another tissue, collagen forms a fine meshwork supporting lymph node and bone marrow cells.',
  ask:'Which pair of collagen types correctly matches these tissues?',
  c:[
-  ['Type IV in basement membranes; type III in reticular fibers', 'Correct. Type IV collagen forms basement membranes (glomerulus, lung, lens) and is targeted in Goodpasture syndrome (α3 chain) and mutated in Alport syndrome. Type III collagen forms reticulin in lymphoid organs, marrow, blood vessels and granulation tissue; it is defective in vascular Ehlers-Danlos. Type I is bone, skin and tendon (osteogenesis imperfecta); type II is cartilage and vitreous.'],
-  ['Type V in basement membranes; type II in reticular fibers', 'Type V is associated with classic Ehlers-Danlos.'],
   ['Type I in basement membranes; type II in reticular fibers', 'Type I is in bone and skin; type II is in cartilage.'],
+  ['Type IV in both tissues', 'Reticular fibers are type III.'],
+  ['Type V in basement membranes; type II in reticular fibers', 'Type V is associated with classic Ehlers-Danlos.'],
+  ['Type IV in basement membranes; type III in reticular fibers', 'Correct. Type IV collagen forms basement membranes (glomerulus, lung, lens) and is targeted in Goodpasture syndrome (α3 chain) and mutated in Alport syndrome. Type III collagen forms reticulin in lymphoid organs, marrow, blood vessels and granulation tissue; it is defective in vascular Ehlers-Danlos. Type I is bone, skin and tendon (osteogenesis imperfecta); type II is cartilage and vitreous.'],
   ['Type II in basement membranes; type IV in reticular fibers', 'These are reversed and incorrect.'],
-  ['Type III in basement membranes; type I in reticular fibers', 'These are reversed.'],
-  ['Type IV in both tissues', 'Reticular fibers are type III.']
- ], a:0,
+  ['Type III in basement membranes; type I in reticular fibers', 'These are reversed.']
+ ], a:3,
  k:'Collagen: I bone/skin/tendon; II cartilage/vitreous; III reticulin/vessels/granulation tissue; IV basement membrane (Goodpasture, Alport).'
 },
 {
@@ -861,13 +864,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['C-reactive protein','186 mg/L'],['Ferritin','1,050 ng/mL'],['Fibrinogen','620 mg/dL'],['Albumin','2.9 g/dL'],['Transferrin','Low'],['Serum iron','Low']],
  ask:'Which cytokine is the main driver of these changes?',
  c:[
-  ['IL-4', 'IL-4 drives Th2 and IgE responses.'],
-  ['IFN-α', 'IFN-α has antiviral effects.'],
-  ['IL-2', 'IL-2 stimulates T-cell growth.'],
-  ['IL-5', 'IL-5 stimulates eosinophils.'],
   ['IL-10', 'IL-10 is anti-inflammatory.'],
-  ['IL-6', 'Correct. IL-6 (with IL-1 and TNF-α) drives hepatic synthesis of positive acute phase reactants (CRP, ferritin, fibrinogen, hepcidin, serum amyloid A, haptoglobin) and reduces negative ones (albumin, transferrin, transthyretin). Hepcidin lowers serum iron by trapping iron in macrophages, which underlies anemia of chronic disease. Fibrinogen raises the ESR.']
- ], a:5,
+  ['IL-6', 'Correct. IL-6 (with IL-1 and TNF-α) drives hepatic synthesis of positive acute phase reactants (CRP, ferritin, fibrinogen, hepcidin, serum amyloid A, haptoglobin) and reduces negative ones (albumin, transferrin, transthyretin). Hepcidin lowers serum iron by trapping iron in macrophages, which underlies anemia of chronic disease. Fibrinogen raises the ESR.'],
+  ['IFN-α', 'IFN-α has antiviral effects.'],
+  ['IL-5', 'IL-5 stimulates eosinophils.'],
+  ['IL-4', 'IL-4 drives Th2 and IgE responses.'],
+  ['IL-2', 'IL-2 stimulates T-cell growth.']
+ ], a:1,
  k:'IL-6 drives acute phase: ↑ CRP, ferritin, fibrinogen, hepcidin, SAA; ↓ albumin, transferrin.'
 },
 {
@@ -876,11 +879,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Why is a small dose of ritonavir included in her regimen?',
  c:[
   ['It induces CYP3A4, lowering toxicity', 'It inhibits CYP3A4.'],
-  ['It inhibits integrase', 'That is the "-tegravir" class.'],
-  ['It strongly inhibits CYP3A4, raising levels of the other protease inhibitor', 'Correct. Protease inhibitors ("-navirs") block HIV protease, preventing cleavage of Gag-Pol polyproteins into mature proteins. Low-dose ritonavir (or cobicistat) is a booster that inhibits CYP3A4. This also raises levels of other drugs metabolized by CYP3A4, such as simvastatin and inhaled fluticasone (risk of Cushing syndrome). PIs cause lipodystrophy and hyperglycemia; indinavir causes kidney stones.'],
-  ['It prevents lipodystrophy', 'PIs cause lipodystrophy.'],
   ['It prevents viral entry via CCR5', 'That is maraviroc.'],
-  ['It blocks reverse transcriptase', 'It is a protease inhibitor.']
+  ['It strongly inhibits CYP3A4, raising levels of the other protease inhibitor', 'Correct. Protease inhibitors ("-navirs") block HIV protease, preventing cleavage of Gag-Pol polyproteins into mature proteins. Low-dose ritonavir (or cobicistat) is a booster that inhibits CYP3A4. This also raises levels of other drugs metabolized by CYP3A4, such as simvastatin and inhaled fluticasone (risk of Cushing syndrome). PIs cause lipodystrophy and hyperglycemia; indinavir causes kidney stones.'],
+  ['It blocks reverse transcriptase', 'It is a protease inhibitor.'],
+  ['It prevents lipodystrophy', 'PIs cause lipodystrophy.'],
+  ['It inhibits integrase', 'That is the "-tegravir" class.']
  ], a:2,
  k:'Ritonavir/cobicistat boost PIs by inhibiting CYP3A4 (interactions: statins, fluticasone); PIs cause lipodystrophy, hyperglycemia.'
 },
@@ -889,13 +892,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A microbiology lab receives a stool sample from a 30-year-old man with bloody diarrhea after a picnic. The sample is plated on several media. One plate grows colorless (non–lactose-fermenting) colonies with black centers. Another plate is a medium used to isolate a different pathogen from throat swabs and contains tellurite.',
  ask:'Which statement about these culture media is most accurate?',
  c:[
-  ['Löwenstein-Jensen agar selects for Corynebacterium', 'It is used for M. tuberculosis.'],
   ['Tellurite agar is used for Bordetella', 'Bordetella grows on Bordet-Gengou or Regan-Lowe.'],
+  ['Thayer-Martin agar is used for stool pathogens', 'Thayer-Martin is for Neisseria.'],
+  ['BCYE agar grows Shigella', 'BCYE is for Legionella.'],
   ['MacConkey agar turns Salmonella pink', 'Salmonella does not ferment lactose and stays colorless.'],
   ['Hektoen or xylose-lysine-deoxycholate agar distinguishes Salmonella (H2S, black centers) from Shigella; tellurite agar selects for Corynebacterium diphtheriae', 'Correct. Selective media favor certain organisms; differential media show distinguishing traits. Salmonella makes H2S (black colonies) and is non-lactose fermenting; Shigella makes no H2S. Other examples: Thayer-Martin (Neisseria gonorrhoeae), Bordet-Gengou or Regan-Lowe (Bordetella), BCYE (Legionella), Löwenstein-Jensen (Mycobacterium tuberculosis), MacConkey (lactose fermenters pink), EMB (E. coli green sheen), Sabouraud (fungi).'],
-  ['Thayer-Martin agar is used for stool pathogens', 'Thayer-Martin is for Neisseria.'],
-  ['BCYE agar grows Shigella', 'BCYE is for Legionella.']
- ], a:3,
+  ['Löwenstein-Jensen agar selects for Corynebacterium', 'It is used for M. tuberculosis.']
+ ], a:4,
  k:'Media: XLD/Hektoen (Salmonella H2S+), tellurite (diphtheria), Thayer-Martin (gonorrhea), BCYE (Legionella), L-J (TB), Bordet-Gengou (pertussis).'
 },
 {
@@ -903,13 +906,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 19-year-old army recruit collapses during a midday march in hot, humid weather. He is confused and combative. Rectal temperature is 41.8°C. His skin is hot and dry. Heart rate is 140/min, BP 88/50 mm Hg. Labs show high creatine kinase, elevated creatinine and prolonged PT. He had no medications or drugs.',
  ask:'What is the most appropriate immediate treatment?',
  c:[
+  ['Oral fluids and rest in shade only', 'Inadequate for heat stroke.'],
   ['Bromocriptine', 'Used in neuroleptic malignant syndrome.'],
-  ['Rapid cooling by cold-water immersion', 'Correct. Exertional heat stroke (core temperature >40°C with CNS dysfunction) is an emergency. The goal is rapid cooling to ~39°C within 30 minutes, best achieved by cold-water immersion or evaporative cooling. Complications: rhabdomyolysis, acute kidney injury, DIC, liver injury. Antipyretics do not work because the hypothalamic set point is normal. Dantrolene is for malignant hyperthermia.'],
-  ['Acetaminophen', 'Antipyretics do not lower temperature in heat stroke.'],
   ['Dantrolene', 'Used for malignant hyperthermia; not shown to help heat stroke.'],
-  ['Wrap him in warm blankets to slow cooling', 'Cooling should be rapid.'],
-  ['Oral fluids and rest in shade only', 'Inadequate for heat stroke.']
- ], a:1,
+  ['Acetaminophen', 'Antipyretics do not lower temperature in heat stroke.'],
+  ['Rapid cooling by cold-water immersion', 'Correct. Exertional heat stroke (core temperature >40°C with CNS dysfunction) is an emergency. The goal is rapid cooling to ~39°C within 30 minutes, best achieved by cold-water immersion or evaporative cooling. Complications: rhabdomyolysis, acute kidney injury, DIC, liver injury. Antipyretics do not work because the hypothalamic set point is normal. Dantrolene is for malignant hyperthermia.'],
+  ['Wrap him in warm blankets to slow cooling', 'Cooling should be rapid.']
+ ], a:4,
  k:'Heat stroke: >40°C + CNS dysfunction; rapid cold-water immersion; antipyretics ineffective (normal set point); rhabdo, AKI, DIC.'
 },
 {
@@ -917,13 +920,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 50-year-old man with chronic hepatitis C genotype 1a and compensated cirrhosis is started on a 12-week regimen of sofosbuvir and velpatasvir. He also takes amiodarone for atrial fibrillation. His pharmacist calls the physician with a safety concern.',
  ask:'Which statement about this regimen is most accurate?',
  c:[
-  ['Sofosbuvir is a nucleotide inhibitor of the NS5B RNA polymerase, and combining it with amiodarone can cause severe bradycardia', 'Correct. HCV direct-acting antivirals: NS5B polymerase inhibitors (sofosbuvir, "-buvir"), NS5A inhibitors (velpatasvir, ledipasvir, "-asvir"), and NS3/4A protease inhibitors (glecaprevir, "-previr"). They cure >95% of cases. Sofosbuvir with amiodarone can cause symptomatic bradycardia. Check hepatitis B status first because DAAs can reactivate HBV.'],
   ['Sofosbuvir inhibits the NS3/4A protease', 'That is "-previr" drugs.'],
   ['The regimen needs ribavirin and interferon for all patients', 'Modern DAAs are interferon-free.'],
+  ['Sofosbuvir is a nucleotide inhibitor of the NS5B RNA polymerase, and combining it with amiodarone can cause severe bradycardia', 'Correct. HCV direct-acting antivirals: NS5B polymerase inhibitors (sofosbuvir, "-buvir"), NS5A inhibitors (velpatasvir, ledipasvir, "-asvir"), and NS3/4A protease inhibitors (glecaprevir, "-previr"). They cure >95% of cases. Sofosbuvir with amiodarone can cause symptomatic bradycardia. Check hepatitis B status first because DAAs can reactivate HBV.'],
   ['Hepatitis B reactivation is not a concern', 'HBV can reactivate; screen first.'],
   ['The regimen has no notable drug interactions', 'Amiodarone interaction is serious.'],
   ['Velpatasvir inhibits reverse transcriptase', 'HCV has no reverse transcriptase.']
- ], a:0,
+ ], a:2,
  k:'HCV DAAs: -buvir (NS5B), -asvir (NS5A), -previr (NS3/4A); sofosbuvir + amiodarone → bradycardia; screen for HBV.'
 },
 {
@@ -931,13 +934,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 62-year-old man has a resected colon adenocarcinoma. The pathology report states that the tumor cells form few glands and show marked nuclear pleomorphism and frequent mitoses. The tumor invades through the muscularis propria into pericolic fat, 3 of 18 lymph nodes contain tumor, and CT shows no distant metastases.',
  ask:'Which statement about this report is most accurate?',
  c:[
-  ['Grade is based on lymph node spread', 'Grade is based on histology.'],
-  ['Grade predicts prognosis better than stage', 'Stage is the stronger predictor for most cancers.'],
-  ['Poorly differentiated tumors are low grade', 'Poor differentiation means high grade.'],
-  ['Stage cannot be determined without metastases', 'Stage is assigned with or without metastases.'],
   ['Stage is based on nuclear pleomorphism', 'Stage is anatomic extent.'],
-  ['The lymph node and invasion findings define stage, which predicts prognosis better than the grade', 'Correct. Grade describes how much tumor cells resemble normal tissue (differentiation, mitoses). Stage (TNM) describes size/depth (T), node spread (N) and metastasis (M), and has more prognostic value. Here, T3 N1 M0 is stage III, which usually gets adjuvant chemotherapy.']
- ], a:5,
+  ['The lymph node and invasion findings define stage, which predicts prognosis better than the grade', 'Correct. Grade describes how much tumor cells resemble normal tissue (differentiation, mitoses). Stage (TNM) describes size/depth (T), node spread (N) and metastasis (M), and has more prognostic value. Here, T3 N1 M0 is stage III, which usually gets adjuvant chemotherapy.'],
+  ['Grade is based on lymph node spread', 'Grade is based on histology.'],
+  ['Poorly differentiated tumors are low grade', 'Poor differentiation means high grade.'],
+  ['Grade predicts prognosis better than stage', 'Stage is the stronger predictor for most cancers.'],
+  ['Stage cannot be determined without metastases', 'Stage is assigned with or without metastases.']
+ ], a:1,
  k:'Grade = differentiation (histology); stage = TNM extent, stronger prognostic factor.'
 },
 {
@@ -946,13 +949,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Hematocrit','54%'],['WBC','14,800/µL'],['Platelets','780,000/µL'],['Serum EPO','Low']],
  ask:'Which effect of this drug should be monitored?',
  c:[
+  ['Myelosuppression with macrocytosis', 'Correct. Hydroxyurea inhibits ribonucleotide reductase, lowering deoxyribonucleotide synthesis (S-phase specific). It is used in high-risk polycythemia vera and essential thrombocythemia, in sickle cell disease (raises HbF) and in CML crises. Side effects: bone marrow suppression, macrocytosis, skin ulcers and teratogenicity. Ruxolitinib (JAK1/2 inhibitor) is an alternative.'],
+  ['Hemorrhagic cystitis', 'That is cyclophosphamide/ifosfamide.'],
   ['Cardiotoxicity', 'That is anthracyclines.'],
   ['Hyperuricemia only', 'Myelosuppression is the main concern.'],
-  ['Hemorrhagic cystitis', 'That is cyclophosphamide/ifosfamide.'],
   ['Peripheral neuropathy', 'That is vincristine, platinum and taxanes.'],
-  ['Myelosuppression with macrocytosis', 'Correct. Hydroxyurea inhibits ribonucleotide reductase, lowering deoxyribonucleotide synthesis (S-phase specific). It is used in high-risk polycythemia vera and essential thrombocythemia, in sickle cell disease (raises HbF) and in CML crises. Side effects: bone marrow suppression, macrocytosis, skin ulcers and teratogenicity. Ruxolitinib (JAK1/2 inhibitor) is an alternative.'],
   ['Pulmonary fibrosis', 'That is bleomycin, busulfan.']
- ], a:4,
+ ], a:0,
  k:'Hydroxyurea: ribonucleotide reductase inhibitor; PV/ET, sickle cell (↑ HbF); myelosuppression, macrocytosis.'
 },
 {
@@ -962,11 +965,11 @@ window.ORIGINAL_QUESTIONS.push(
  c:[
   ['Trabecular veins', 'These drain blood.'],
   ['Splenic capsule', 'The capsule does not filter cells.'],
-  ['White pulp periarteriolar lymphoid sheath', 'This houses T cells.'],
   ['Marginal zone only', 'This handles antigen capture, mainly from encapsulated bacteria.'],
   ['Red pulp, where red cells must squeeze through slits between sinusoid endothelial cells, and macrophages in the cords of Billroth remove stiff cells', 'Correct. Red pulp filters blood: cells pass from cords into sinusoids through narrow slits, and rigid or antibody-coated cells are phagocytosed. White pulp contains the periarteriolar lymphoid sheath (T cells) and follicles (B cells), with the marginal zone between them containing APCs and specialized B cells that respond to encapsulated bacteria. Howell-Jolly bodies appear after splenectomy.'],
+  ['White pulp periarteriolar lymphoid sheath', 'This houses T cells.'],
   ['White pulp germinal centers', 'These house B cells.']
- ], a:4,
+ ], a:3,
  k:'Spleen: red pulp (cords of Billroth + sinusoids) filters RBCs; white pulp: PALS T cells, follicles B cells; marginal zone APCs.'
 },
 {
@@ -976,12 +979,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which mechanism explains this reaction?',
  c:[
   ['IgE against donor plasma proteins', 'That is an allergic or anaphylactic reaction (IgA deficiency).'],
-  ['Preformed IgM anti-A antibodies fix complement and cause intravascular hemolysis', 'Correct. Acute hemolytic transfusion reaction from ABO mismatch is a type II hypersensitivity: recipient IgM isohemagglutinins bind donor cells, activating complement (MAC), with intravascular hemolysis, hemoglobinuria, DIC and kidney injury. Delayed hemolytic reactions (days later) are from anamnestic IgG to minor antigens (Kidd, Rh) and cause extravascular hemolysis. Febrile nonhemolytic reactions are from cytokines in stored blood.'],
   ['Donor antibodies against recipient leukocytes in the lung', 'That is TRALI.'],
-  ['IgG to minor antigens causing delayed extravascular hemolysis', 'That occurs days later.'],
   ['Cytokines accumulated in stored blood', 'That is febrile nonhemolytic reaction.'],
-  ['Volume overload', 'That is TACO.']
- ], a:1,
+  ['Volume overload', 'That is TACO.'],
+  ['IgG to minor antigens causing delayed extravascular hemolysis', 'That occurs days later.'],
+  ['Preformed IgM anti-A antibodies fix complement and cause intravascular hemolysis', 'Correct. Acute hemolytic transfusion reaction from ABO mismatch is a type II hypersensitivity: recipient IgM isohemagglutinins bind donor cells, activating complement (MAC), with intravascular hemolysis, hemoglobinuria, DIC and kidney injury. Delayed hemolytic reactions (days later) are from anamnestic IgG to minor antigens (Kidd, Rh) and cause extravascular hemolysis. Febrile nonhemolytic reactions are from cytokines in stored blood.']
+ ], a:5,
  k:'Acute hemolytic transfusion reaction: ABO mismatch, IgM + complement → intravascular hemolysis, hemoglobinuria, DIC.'
 },
 {
@@ -989,9 +992,9 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 19-year-old woman has a history of heavy menstrual periods and prolonged bleeding after a tooth extraction. Her mother has frequent nosebleeds. She is scheduled for wisdom tooth removal. Labs show normal platelet count, prolonged PTT that corrects with mixing, low von Willebrand factor antigen and activity, and low factor VIII. She has type 1 disease.',
  ask:'Which drug is most appropriate before her procedure, and how does it work?',
  c:[
-  ['Protamine, which reverses heparin', 'Not related.'],
-  ['Platelet transfusion, which replaces defective platelets', 'Platelets are normal.'],
   ['Aspirin, which improves platelet adhesion', 'Aspirin worsens bleeding.'],
+  ['Platelet transfusion, which replaces defective platelets', 'Platelets are normal.'],
+  ['Protamine, which reverses heparin', 'Not related.'],
   ['Desmopressin, which releases stored vWF and factor VIII from endothelial Weibel-Palade bodies', 'Correct. Von Willebrand disease is the most common inherited bleeding disorder (usually autosomal dominant). vWF mediates platelet adhesion to collagen (GpIb) and carries factor VIII, so PTT can be prolonged. Desmopressin (V2 agonist) raises vWF and FVIII in type 1. Tranexamic acid helps mucosal bleeding. Side effect: hyponatremia.'],
   ['Recombinant factor IX', 'That treats hemophilia B.'],
   ['Vitamin K, which activates clotting factors', 'Not useful.']
@@ -1003,13 +1006,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 60-year-old man receives 1 unit of fresh frozen plasma before a liver biopsy. Within 2 hours he develops dyspnea and hypoxemia (SpO2 82%). Temperature is 38.4°C, BP 92/58 mm Hg. JVP is normal. Chest x-ray shows new bilateral infiltrates. BNP is normal, and echocardiography shows normal LV function. He improves over 72 hours with supportive care.',
  ask:'What is the most likely mechanism?',
  c:[
-  ['Bacterial contamination of the product', 'This causes sepsis, usually from platelets.'],
-  ['ABO mismatch', 'That causes hemolysis.'],
-  ['Donor anti-HLA or anti-neutrophil antibodies activate recipient neutrophils in the lung', 'Correct. Transfusion-related acute lung injury (TRALI) occurs within 6 hours, with noncardiogenic pulmonary edema, fever and hypotension. Plasma-rich products from multiparous female donors are more likely to contain such antibodies. TACO (circulatory overload) causes hypertension, JVD, high BNP and responds to diuretics.'],
-  ['Volume overload from rapid infusion', 'That is TACO: hypertension, high BNP.'],
   ['Recipient IgE against donor IgA', 'That causes anaphylaxis.'],
-  ['Donor lymphocytes attacking host tissue', 'That is transfusion-associated GVHD.']
- ], a:2,
+  ['ABO mismatch', 'That causes hemolysis.'],
+  ['Bacterial contamination of the product', 'This causes sepsis, usually from platelets.'],
+  ['Donor lymphocytes attacking host tissue', 'That is transfusion-associated GVHD.'],
+  ['Volume overload from rapid infusion', 'That is TACO: hypertension, high BNP.'],
+  ['Donor anti-HLA or anti-neutrophil antibodies activate recipient neutrophils in the lung', 'Correct. Transfusion-related acute lung injury (TRALI) occurs within 6 hours, with noncardiogenic pulmonary edema, fever and hypotension. Plasma-rich products from multiparous female donors are more likely to contain such antibodies. TACO (circulatory overload) causes hypertension, JVD, high BNP and responds to diuretics.']
+ ], a:5,
  k:'TRALI: within 6 h, noncardiogenic pulmonary edema, fever, hypotension, donor anti-HLA/neutrophil Abs; TACO: hypertension, ↑ BNP.'
 },
 {
@@ -1018,11 +1021,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which additional drug would have prevented this relapse?',
  c:[
   ['Primaquine, which kills dormant liver hypnozoites', 'Correct. Plasmodium vivax and P. ovale form hypnozoites in hepatocytes that cause relapses months later. Primaquine (or tafenoquine) eradicates them. Check G6PD before use because it causes hemolysis in deficient patients. Fever every 48 hours fits vivax, ovale and falciparum (irregular); 72 hours fits P. malariae.'],
-  ['Quinidine', 'This is for severe falciparum.'],
-  ['Mefloquine', 'This acts on blood stages.'],
-  ['Atovaquone-proguanil', 'This does not kill hypnozoites.'],
   ['Doxycycline', 'This is for prophylaxis and does not kill hypnozoites.'],
-  ['Artemether-lumefantrine', 'This treats blood stages, not hypnozoites.']
+  ['Artemether-lumefantrine', 'This treats blood stages, not hypnozoites.'],
+  ['Atovaquone-proguanil', 'This does not kill hypnozoites.'],
+  ['Quinidine', 'This is for severe falciparum.'],
+  ['Mefloquine', 'This acts on blood stages.']
  ], a:0,
  k:'P. vivax/ovale hypnozoites → relapse; primaquine/tafenoquine (check G6PD).'
 },
@@ -1031,13 +1034,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 28-year-old man had a splenectomy after a car crash 6 years ago. He now has fever, chills and confusion for 12 hours. BP is 78/40 mm Hg. Petechiae and purpura spread over his legs. Blood smear shows Howell-Jolly bodies, and blood cultures grow gram-positive lancet-shaped diplococci.',
  ask:'Which immune function was most affected by his splenectomy?',
  c:[
-  ['Thymic T-cell selection', 'The thymus does this.'],
   ['Neutrophil oxidative burst', 'That is NADPH oxidase, not splenic.'],
   ['IgE-mediated parasite defense', 'Not related.'],
+  ['Clearance of opsonized encapsulated bacteria and production of IgM against polysaccharides', 'Correct. The spleen removes blood-borne encapsulated bacteria (S. pneumoniae, H. influenzae type b, N. meningitidis, Salmonella, Klebsiella, group B strep) and its marginal zone B cells make IgM to polysaccharide antigens. Asplenic patients risk overwhelming postsplenectomy infection; they need vaccines (pneumococcal, Hib, meningococcal) and a plan for prompt antibiotics.'],
   ['T-cell killing of virally infected cells', 'Not the main splenic role.'],
   ['Complement production', 'Complement is made by the liver.'],
-  ['Clearance of opsonized encapsulated bacteria and production of IgM against polysaccharides', 'Correct. The spleen removes blood-borne encapsulated bacteria (S. pneumoniae, H. influenzae type b, N. meningitidis, Salmonella, Klebsiella, group B strep) and its marginal zone B cells make IgM to polysaccharide antigens. Asplenic patients risk overwhelming postsplenectomy infection; they need vaccines (pneumococcal, Hib, meningococcal) and a plan for prompt antibiotics.']
- ], a:5,
+  ['Thymic T-cell selection', 'The thymus does this.']
+ ], a:2,
  k:'Asplenia: loss of encapsulated organism clearance and IgM to polysaccharides; Howell-Jolly bodies; vaccinate (pneumococcus, Hib, meningococcus).'
 },
 {
@@ -1045,13 +1048,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 2-year-old boy has a swollen, painful right knee after a minor fall. He had prolonged bleeding after circumcision. His maternal uncle has a bleeding disorder. Platelet count and PT are normal; PTT is prolonged and corrects with mixing. Factor VIII activity is normal.',
  ask:'Which factor is most likely deficient?',
  c:[
-  ['Factor IX', 'Correct. Hemophilia B (Christmas disease) is X-linked recessive factor IX deficiency, clinically like hemophilia A (factor VIII). Both cause hemarthroses, deep muscle bleeding and prolonged PTT that corrects with mixing (unlike inhibitors). Treatment: recombinant factor IX; gene therapy is now available.'],
-  ['Factor XIII', 'Normal PT/PTT; umbilical stump bleeding.'],
-  ['Factor XII', 'Factor XII deficiency prolongs PTT without bleeding.'],
-  ['von Willebrand factor', 'vWD causes mucosal bleeding and is autosomal.'],
   ['Factor VII', 'Factor VII deficiency prolongs PT.'],
-  ['Factor XI', 'Factor XI deficiency is autosomal and causes milder bleeding.']
- ], a:0,
+  ['Factor XIII', 'Normal PT/PTT; umbilical stump bleeding.'],
+  ['Factor XI', 'Factor XI deficiency is autosomal and causes milder bleeding.'],
+  ['von Willebrand factor', 'vWD causes mucosal bleeding and is autosomal.'],
+  ['Factor IX', 'Correct. Hemophilia B (Christmas disease) is X-linked recessive factor IX deficiency, clinically like hemophilia A (factor VIII). Both cause hemarthroses, deep muscle bleeding and prolonged PTT that corrects with mixing (unlike inhibitors). Treatment: recombinant factor IX; gene therapy is now available.'],
+  ['Factor XII', 'Factor XII deficiency prolongs PTT without bleeding.']
+ ], a:4,
  k:'Hemophilia B: X-linked factor IX deficiency, hemarthroses, prolonged PTT that corrects with mixing.'
 },
 {
@@ -1060,11 +1063,11 @@ window.ORIGINAL_QUESTIONS.push(
  ex:[{t:'table',title:'Iron studies',head:['Patient','Serum iron','TIBC','Ferritin','Transferrin sat.'],rows:[['1','↓','↑','↓','↓'],['2','↓','↓','↑','↓/normal'],['3','Normal','Normal','Normal','Normal'],['4','↑','Normal/↓','↑','↑']]}],
  ask:'Which patient most likely has anemia of chronic disease?',
  c:[
-  ['Patients 1 and 2 equally', 'Only patient 2 has high ferritin with low TIBC.'],
-  ['Patient 2', 'Correct. Anemia of chronic disease: hepcidin (driven by IL-6) traps iron in macrophages, so serum iron is low, TIBC (transferrin) is low and ferritin is high. Iron deficiency (patient 1) has low ferritin and high TIBC. Thalassemia trait (patient 3) has normal iron studies. Lead poisoning and sideroblastic anemia (patient 4) show iron overload.'],
   ['Patient 4', 'High iron and ferritin fit sideroblastic anemia or lead poisoning.'],
-  ['Patient 3', 'Normal iron studies fit thalassemia trait.'],
-  ['Patient 1', 'Low ferritin and high TIBC indicate iron deficiency.']
+  ['Patient 2', 'Correct. Anemia of chronic disease: hepcidin (driven by IL-6) traps iron in macrophages, so serum iron is low, TIBC (transferrin) is low and ferritin is high. Iron deficiency (patient 1) has low ferritin and high TIBC. Thalassemia trait (patient 3) has normal iron studies. Lead poisoning and sideroblastic anemia (patient 4) show iron overload.'],
+  ['Patients 1 and 2 equally', 'Only patient 2 has high ferritin with low TIBC.'],
+  ['Patient 1', 'Low ferritin and high TIBC indicate iron deficiency.'],
+  ['Patient 3', 'Normal iron studies fit thalassemia trait.']
  ], a:1,
  k:'Iron studies: IDA ↓ferritin ↑TIBC; ACD ↑ferritin ↓TIBC ↓iron; thal trait normal; sideroblastic/lead ↑iron ↑ferritin.'
 },
@@ -1074,12 +1077,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'How does the responsible toxin activate the immune system?',
  c:[
   ['It binds the Fc region of IgG', 'That is protein A, which blocks opsonization.'],
-  ['It activates complement via the alternative pathway', 'That is endotoxin (LPS) of gram-negatives.'],
+  ['It cross-links MHC class II on antigen-presenting cells with the Vβ region of T-cell receptors outside the antigen groove, activating many T cells', 'Correct. Superantigens (TSST-1, staphylococcal enterotoxins, streptococcal pyrogenic exotoxins) bind MHC II and TCR Vβ regions without processing, activating up to 20% of T cells and releasing massive IL-2, IFN-γ and TNF-α. This causes toxic shock syndrome: fever, rash, hypotension, multiorgan involvement and later desquamation.'],
   ['It ADP-ribosylates elongation factor 2', 'That is diphtheria and Pseudomonas exotoxin A.'],
-  ['It cleaves IgA at mucosal surfaces', 'That is IgA protease.'],
   ['It is processed and presented in the MHC II groove to specific T cells', 'Superantigens bypass processing and specificity.'],
-  ['It cross-links MHC class II on antigen-presenting cells with the Vβ region of T-cell receptors outside the antigen groove, activating many T cells', 'Correct. Superantigens (TSST-1, staphylococcal enterotoxins, streptococcal pyrogenic exotoxins) bind MHC II and TCR Vβ regions without processing, activating up to 20% of T cells and releasing massive IL-2, IFN-γ and TNF-α. This causes toxic shock syndrome: fever, rash, hypotension, multiorgan involvement and later desquamation.']
- ], a:5,
+  ['It activates complement via the alternative pathway', 'That is endotoxin (LPS) of gram-negatives.'],
+  ['It cleaves IgA at mucosal surfaces', 'That is IgA protease.']
+ ], a:1,
  k:'Superantigens (TSST-1, SPE) bridge MHC II and TCR Vβ → polyclonal T-cell activation → cytokine storm, toxic shock.'
 },
 {
@@ -1087,13 +1090,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A researcher studies T-cell responses in culture. After antigen stimulation, naive T cells secrete a cytokine and increase expression of the high-affinity receptor chain CD25 for it, which drives their own proliferation. Blocking this cytokine stops clonal expansion. The same cytokine, given at high doses, has been used to treat metastatic melanoma and renal cell carcinoma but causes capillary leak syndrome.',
  ask:'Which drug class blocks production of this cytokine?',
  c:[
-  ['IL-1 receptor antagonists', 'Anakinra blocks IL-1.'],
   ['Calcineurin inhibitors such as cyclosporine and tacrolimus', 'Correct. IL-2 is a T-cell growth factor made by activated T cells (autocrine signaling via CD25). It also maintains regulatory T cells. Calcineurin inhibitors block NFAT-driven IL-2 transcription; sirolimus (mTOR inhibitor) blocks the IL-2 receptor signal; basiliximab blocks CD25. Aldesleukin (recombinant IL-2) treats melanoma and renal cell carcinoma but causes capillary leak.'],
-  ['Anti-CD20 antibodies', 'These deplete B cells.'],
-  ['IL-6 receptor antagonists', 'Tocilizumab blocks IL-6 signaling.'],
   ['TNF-α inhibitors', 'These block TNF-α.'],
-  ['Purine synthesis inhibitors such as mycophenolate', 'These block lymphocyte proliferation by limiting guanine nucleotides, not IL-2 transcription.']
- ], a:1,
+  ['Anti-CD20 antibodies', 'These deplete B cells.'],
+  ['Purine synthesis inhibitors such as mycophenolate', 'These block lymphocyte proliferation by limiting guanine nucleotides, not IL-2 transcription.'],
+  ['IL-6 receptor antagonists', 'Tocilizumab blocks IL-6 signaling.'],
+  ['IL-1 receptor antagonists', 'Anakinra blocks IL-1.']
+ ], a:0,
  k:'IL-2: autocrine T-cell growth factor via CD25; blocked by calcineurin inhibitors (transcription), sirolimus (signaling), basiliximab (CD25); aldesleukin = capillary leak.'
 },
 {
@@ -1102,12 +1105,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which cytokine is most closely linked to these changes?',
  c:[
   ['TGF-β only', 'TGF-β is involved in fibrosis and immune regulation.'],
-  ['IL-12', 'IL-12 drives Th1 differentiation.'],
-  ['IL-10', 'IL-10 is anti-inflammatory.'],
-  ['IL-5', 'IL-5 stimulates eosinophils.'],
+  ['IL-4', 'IL-4 drives Th2 responses.'],
   ['TNF-α', 'Correct. Cancer cachexia results from cytokines (TNF-α, also called cachectin; IL-1; IL-6) that suppress appetite, activate lipolysis and break down muscle through the ubiquitin-proteasome pathway. TNF-α also causes fever, endothelial activation and septic shock. Cachexia differs from starvation in that nutrition alone does not reverse it.'],
-  ['IL-4', 'IL-4 drives Th2 responses.']
- ], a:4,
+  ['IL-5', 'IL-5 stimulates eosinophils.'],
+  ['IL-12', 'IL-12 drives Th1 differentiation.'],
+  ['IL-10', 'IL-10 is anti-inflammatory.']
+ ], a:2,
  k:'Cachexia: TNF-α (cachectin), IL-1, IL-6 → anorexia, lipolysis, muscle proteolysis; not reversed by feeding alone.'
 },
 {
@@ -1115,12 +1118,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 52-year-old woman with rheumatoid arthritis has received rituximab every 6 months for 3 years. Over the past year, she has had three bouts of pneumonia and recurrent sinusitis. Serum IgG is 310 mg/dL (normal 700–1,600), IgA and IgM are low, and flow cytometry shows absent CD19+ B cells with normal T-cell counts.',
  ask:'Which best explains her infections?',
  c:[
+  ['Neutropenia from rituximab', 'Late neutropenia can occur, but low immunoglobulins explain this pattern.'],
   ['IgA deficiency alone', 'IgG and IgM are also low.'],
-  ['Complement deficiency', 'Complement is not affected.'],
   ['Primary X-linked agammaglobulinemia', 'She had normal immunity before.'],
   ['Depletion of CD20+ B cells, with fewer new plasma cells made, causing secondary hypogammaglobulinemia', 'Correct. Rituximab binds CD20 on pre-B through mature B cells (not on long-lived plasma cells), so antibody levels fall slowly with repeated courses. Hypogammaglobulinemia causes sinopulmonary infections with encapsulated bacteria. Management may include IVIG. Rituximab also risks hepatitis B reactivation and PML (JC virus).'],
-  ['Neutropenia from rituximab', 'Late neutropenia can occur, but low immunoglobulins explain this pattern.'],
-  ['Loss of T-cell function', 'T-cell counts are normal.']
+  ['Loss of T-cell function', 'T-cell counts are normal.'],
+  ['Complement deficiency', 'Complement is not affected.']
  ], a:3,
  k:'Rituximab (anti-CD20) → B-cell depletion → secondary hypogammaglobulinemia, recurrent sinopulmonary infections; HBV reactivation, PML.'
 },
@@ -1129,13 +1132,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 7-year-old girl has had disseminated infection with Mycobacterium avium complex after a BCG vaccine reaction and later recurrent Salmonella bacteremia. Her parents are first cousins. Lymphocyte counts and immunoglobulins are normal. Functional testing shows that her macrophages fail to respond to a cytokine made by Th1 and NK cells.',
  ask:'Which cytokine pathway is defective?',
  c:[
-  ['IL-17, which recruits neutrophils', 'IL-17 defects cause mucocutaneous candidiasis.'],
-  ['IL-4, which drives IgE production', 'Not related.'],
-  ['IFN-γ, which activates macrophages to kill intracellular organisms', 'Correct. Mendelian susceptibility to mycobacterial disease involves defects in the IL-12 / IFN-γ axis (IL-12 receptor, IFN-γ receptor, STAT1). Macrophages present to Th1 cells and make IL-12, which drives IFN-γ production; IFN-γ activates macrophages to kill phagocytosed mycobacteria and Salmonella. Treatment may include IFN-γ for partial defects.'],
   ['IL-10, which suppresses inflammation', 'IL-10 defects cause early-onset colitis.'],
   ['IL-5, which activates eosinophils', 'Not related.'],
-  ['TGF-β', 'Not related.']
- ], a:2,
+  ['IL-17, which recruits neutrophils', 'IL-17 defects cause mucocutaneous candidiasis.'],
+  ['IL-4, which drives IgE production', 'Not related.'],
+  ['TGF-β', 'Not related.'],
+  ['IFN-γ, which activates macrophages to kill intracellular organisms', 'Correct. Mendelian susceptibility to mycobacterial disease involves defects in the IL-12 / IFN-γ axis (IL-12 receptor, IFN-γ receptor, STAT1). Macrophages present to Th1 cells and make IL-12, which drives IFN-γ production; IFN-γ activates macrophages to kill phagocytosed mycobacteria and Salmonella. Treatment may include IFN-γ for partial defects.']
+ ], a:5,
  k:'IL-12/IFN-γ axis defects: disseminated mycobacteria (BCG, MAC) and Salmonella; IFN-γ activates macrophages.'
 },
 {
@@ -1143,13 +1146,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 63-year-old man who emigrated from rural Ecuador 30 years ago is started on high-dose prednisone for a COPD exacerbation. Ten days later he has abdominal pain, diarrhea, wheezing, hemoptysis and a serpiginous rash on the trunk. He then develops E. coli bacteremia and meningitis. Sputum shows filariform larvae.',
  ask:'What is the most likely explanation?',
  c:[
-  ['Pinworm', 'Enterobius causes perianal itching.'],
   ['Visceral larva migrans from Toxocara', 'Toxocara causes eosinophilia, liver and eye lesions; it does not complete its cycle in humans.'],
+  ['Strongyloides autoinfection accelerated by corticosteroids, with larvae carrying gut bacteria into the blood', 'Correct. Strongyloides stercoralis penetrates the skin, migrates through the lungs and lives in the small intestine. Autoinfection lets it persist for decades. Steroids (and HTLV-1) trigger hyperinfection: massive larval migration through gut, lungs and skin (larva currens), with gram-negative sepsis and meningitis. Screen and treat with ivermectin before immunosuppression in at-risk people.'],
   ['Ascaris lumbricoides migration', 'Ascaris does not autoinfect.'],
+  ['Pinworm', 'Enterobius causes perianal itching.'],
   ['Disseminated tuberculosis', 'Larvae in sputum point to Strongyloides.'],
-  ['Hookworm infection', 'Hookworm causes iron deficiency and does not autoinfect.'],
-  ['Strongyloides autoinfection accelerated by corticosteroids, with larvae carrying gut bacteria into the blood', 'Correct. Strongyloides stercoralis penetrates the skin, migrates through the lungs and lives in the small intestine. Autoinfection lets it persist for decades. Steroids (and HTLV-1) trigger hyperinfection: massive larval migration through gut, lungs and skin (larva currens), with gram-negative sepsis and meningitis. Screen and treat with ivermectin before immunosuppression in at-risk people.']
- ], a:5,
+  ['Hookworm infection', 'Hookworm causes iron deficiency and does not autoinfect.']
+ ], a:1,
  k:'Strongyloides hyperinfection: autoinfection triggered by steroids/HTLV-1, gram-negative sepsis; screen and give ivermectin before immunosuppression.'
 },
 {
@@ -1157,13 +1160,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 61-year-old man who smoked for 40 years has a central hilar mass on chest CT. Over the past month he has developed confusion, weakness of the proximal legs that improves with repeated effort, and a round face with new hypertension and hypokalemia. Labs show serum sodium 124 mEq/L, very high ACTH and cortisol that does not suppress with high-dose dexamethasone. Repetitive nerve stimulation shows an incremental response.',
  ask:'Which tumor is most likely, and which cell origin explains these syndromes?',
  c:[
-  ['Mesothelioma', 'Mesothelioma is pleural and related to asbestos.'],
-  ['Small cell carcinoma, a neuroendocrine tumor from Kulchitsky-type cells that secretes hormones and triggers autoimmunity', 'Correct. Small cell lung cancer is central, strongly linked to smoking and neuroendocrine (chromogranin, synaptophysin, neuron-specific enolase). Its paraneoplastic syndromes include ectopic ACTH (Cushing syndrome), SIADH, Lambert-Eaton (antibodies to presynaptic P/Q-type calcium channels) and anti-Hu encephalomyelitis. Squamous cell carcinoma makes PTHrP (hypercalcemia).'],
-  ['Adenocarcinoma producing mucin', 'Adenocarcinoma is peripheral and causes hypertrophic osteoarthropathy and Trousseau syndrome.'],
-  ['Carcinoid tumor producing serotonin', 'Bronchial carcinoids rarely cause these findings.'],
   ['Squamous cell carcinoma producing PTHrP', 'This causes hypercalcemia, not this set of syndromes.'],
+  ['Carcinoid tumor producing serotonin', 'Bronchial carcinoids rarely cause these findings.'],
+  ['Mesothelioma', 'Mesothelioma is pleural and related to asbestos.'],
+  ['Adenocarcinoma producing mucin', 'Adenocarcinoma is peripheral and causes hypertrophic osteoarthropathy and Trousseau syndrome.'],
+  ['Small cell carcinoma, a neuroendocrine tumor from Kulchitsky-type cells that secretes hormones and triggers autoimmunity', 'Correct. Small cell lung cancer is central, strongly linked to smoking and neuroendocrine (chromogranin, synaptophysin, neuron-specific enolase). Its paraneoplastic syndromes include ectopic ACTH (Cushing syndrome), SIADH, Lambert-Eaton (antibodies to presynaptic P/Q-type calcium channels) and anti-Hu encephalomyelitis. Squamous cell carcinoma makes PTHrP (hypercalcemia).'],
   ['Large cell carcinoma producing hCG', 'This can cause gynecomastia.']
- ], a:1,
+ ], a:4,
  k:'SCLC paraneoplastic: ectopic ACTH, SIADH, Lambert-Eaton (VGCC Abs), anti-Hu; squamous: PTHrP.'
 },
 {
@@ -1174,9 +1177,9 @@ window.ORIGINAL_QUESTIONS.push(
   ['Toxocara canis, which migrates to the eye', 'Visceral larva migrans comes from dog feces.'],
   ['Echinococcus granulosus, which forms cysts in the liver', 'Not linked to bear meat myositis.'],
   ['Trichinella spiralis, which encysts in striated muscle', 'Correct. Trichinosis follows eating undercooked meat (pork, bear, wild game) with encysted larvae. Adults in the gut release larvae that travel to striated muscle and encyst, causing myositis, periorbital edema, fever, eosinophilia and raised CK. Treatment is albendazole with steroids for severe symptoms.'],
-  ['Taenia solium, which forms cysts in the brain', 'Cysticercosis follows eating eggs, causing seizures.'],
   ['Toxoplasma gondii, which forms cysts in the brain and retina', 'No eosinophilia or myositis.'],
-  ['Diphyllobothrium latum, which lives in the gut', 'Fish tapeworm causes B12 deficiency.']
+  ['Diphyllobothrium latum, which lives in the gut', 'Fish tapeworm causes B12 deficiency.'],
+  ['Taenia solium, which forms cysts in the brain', 'Cysticercosis follows eating eggs, causing seizures.']
  ], a:2,
  k:'Trichinella: undercooked pork/game → larvae encyst in striated muscle; myositis, periorbital edema, eosinophilia; albendazole.'
 },
@@ -1185,13 +1188,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 36-year-old woman with latent tuberculosis is taking daily isoniazid. After 3 months she has burning and numbness in both feet. Her diet is poor and she drinks alcohol daily. Exam shows reduced pinprick sensation in a stocking distribution. Liver enzymes are mildly elevated.',
  ask:'Which supplement would most likely have prevented her neuropathy, and why?',
  c:[
-  ['Niacin, because isoniazid blocks tryptophan uptake', 'Niacin deficiency can occur but is not the cause of neuropathy here.'],
   ['Vitamin B12, because isoniazid blocks intrinsic factor', 'Not correct.'],
-  ['Thiamine, because isoniazid blocks transketolase', 'Not the mechanism.'],
-  ['Folate, because isoniazid inhibits dihydrofolate reductase', 'That is trimethoprim and methotrexate.'],
   ['Pyridoxine, because isoniazid binds pyridoxal phosphate and increases its excretion', 'Correct. Isoniazid forms a complex with pyridoxine (vitamin B6) and also inhibits pyridoxine kinase, causing B6 deficiency: peripheral neuropathy and, in overdose, seizures that respond to IV pyridoxine. B6 is given to people at risk (alcohol use, pregnancy, malnutrition, HIV, diabetes). Other INH effects: hepatitis (slow acetylators at higher risk), drug-induced lupus, CYP inhibition.'],
-  ['Vitamin E, because isoniazid is an oxidant', 'Not the mechanism.']
- ], a:4,
+  ['Vitamin E, because isoniazid is an oxidant', 'Not the mechanism.'],
+  ['Niacin, because isoniazid blocks tryptophan uptake', 'Niacin deficiency can occur but is not the cause of neuropathy here.'],
+  ['Folate, because isoniazid inhibits dihydrofolate reductase', 'That is trimethoprim and methotrexate.'],
+  ['Thiamine, because isoniazid blocks transketolase', 'Not the mechanism.']
+ ], a:1,
  k:'Isoniazid depletes B6 → neuropathy (and seizures in overdose, treated with IV pyridoxine); give B6 to at-risk patients.'
 },
 {
@@ -1200,13 +1203,13 @@ window.ORIGINAL_QUESTIONS.push(
  ex:[{t:'table',title:'Arterial blood gas and electrolytes',head:['Value','Patient 1','Patient 2'],rows:[['pH','7.53','7.24'],['PaCO2 (mm Hg)','47','27'],['HCO3− (mEq/L)','38','11'],['Cl− (mEq/L)','86','114'],['K+ (mEq/L)','2.9','3.0'],['Anion gap','12','11'],['Urine Cl− (mEq/L)','<10','—']]}],
  ask:'Which statement best explains the acid-base patterns?',
  c:[
-  ['Patient 2 has ketoacidosis', 'The anion gap is normal.'],
-  ['Diarrhea causes metabolic alkalosis', 'Diarrhea usually causes acidosis.'],
   ['Patient 1 has chloride-resistant alkalosis from aldosteronism', 'Low urine chloride indicates chloride-responsive alkalosis.'],
+  ['Diarrhea causes metabolic alkalosis', 'Diarrhea usually causes acidosis.'],
+  ['Patient 1 has respiratory alkalosis', 'PaCO2 is high (compensatory).'],
+  ['Patient 2 has ketoacidosis', 'The anion gap is normal.'],
   ['Vomiting loses HCl, causing chloride-responsive metabolic alkalosis; diarrhea loses bicarbonate, causing normal anion gap metabolic acidosis', 'Correct. Vomiting removes gastric HCl; volume depletion and low chloride keep the kidney from excreting bicarbonate (contraction alkalosis with aldosterone-driven K+ and H+ loss). Urine chloride is low, and saline corrects it. Diarrhea loses bicarbonate-rich fluid, causing hyperchloremic normal anion gap acidosis with compensatory hyperventilation. Both cause hypokalemia.'],
-  ['Both have anion gap acidosis', 'Patient 1 has alkalosis; both anion gaps are normal.'],
-  ['Patient 1 has respiratory alkalosis', 'PaCO2 is high (compensatory).']
- ], a:3,
+  ['Both have anion gap acidosis', 'Patient 1 has alkalosis; both anion gaps are normal.']
+ ], a:4,
  k:'Vomiting: hypochloremic, hypokalemic metabolic alkalosis (urine Cl low, saline-responsive); diarrhea: NAGMA with hypokalemia.'
 },
 {
@@ -1214,13 +1217,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 25-year-old man who grew up near Lake Malawi has had blood in his urine for several months. He remembers swimming in the lake as a child and having an itchy rash afterward. Urine microscopy shows eggs with a terminal spine. Cystoscopy shows sandy patches in the bladder wall.',
  ask:'Which long-term complication is this infection most associated with?',
  c:[
-  ['Squamous cell carcinoma of the bladder', 'Correct. Schistosoma haematobium lives in the venous plexus around the bladder; eggs (terminal spine) cause granulomas, fibrosis, hematuria and squamous metaplasia leading to squamous cell bladder cancer. S. mansoni (lateral spine) and S. japonicum cause periportal "pipe-stem" fibrosis and portal hypertension. Snails are the intermediate host; cercariae penetrate skin. Treat with praziquantel.'],
-  ['Renal cell carcinoma', 'Linked to smoking and VHL.'],
   ['Transitional cell carcinoma of the kidney pelvis', 'Urothelial carcinoma links to smoking, aniline dyes and phenacetin.'],
+  ['Renal cell carcinoma', 'Linked to smoking and VHL.'],
   ['Burkitt lymphoma', 'That is EBV and malaria.'],
   ['Cholangiocarcinoma', 'That is Clonorchis or Opisthorchis.'],
-  ['Hepatocellular carcinoma', 'That is HBV/HCV/aflatoxin.']
- ], a:0,
+  ['Hepatocellular carcinoma', 'That is HBV/HCV/aflatoxin.'],
+  ['Squamous cell carcinoma of the bladder', 'Correct. Schistosoma haematobium lives in the venous plexus around the bladder; eggs (terminal spine) cause granulomas, fibrosis, hematuria and squamous metaplasia leading to squamous cell bladder cancer. S. mansoni (lateral spine) and S. japonicum cause periportal "pipe-stem" fibrosis and portal hypertension. Snails are the intermediate host; cercariae penetrate skin. Treat with praziquantel.']
+ ], a:5,
  k:'S. haematobium (terminal spine): hematuria, bladder squamous cell carcinoma; S. mansoni/japonicum: portal hypertension; praziquantel.'
 },
 {
@@ -1228,13 +1231,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 44-year-old carpenter has had pain on the outer side of his right elbow for 2 months. Pain gets worse when he grips a hammer or turns a screwdriver. Exam shows tenderness just distal to the lateral epicondyle, and pain increases with resisted wrist extension with the elbow straight. Range of motion is full, and there is no numbness.',
  ask:'Which tendon is most often involved?',
  c:[
+  ['Biceps tendon', 'Distal biceps pain is in the antecubital fossa.'],
   ['Flexor carpi radialis', 'That is medial epicondylitis.'],
   ['Brachioradialis', 'Brachioradialis originates from the lateral supracondylar ridge and is not usually involved.'],
-  ['Biceps tendon', 'Distal biceps pain is in the antecubital fossa.'],
-  ['Pronator teres', 'Part of the flexor origin.'],
   ['Extensor carpi radialis brevis at the common extensor origin', 'Correct. Lateral epicondylitis ("tennis elbow") is a tendinopathy (degeneration more than inflammation) of the common extensor origin, mainly ECRB, from repetitive wrist extension and gripping. Treatment: activity change, counterforce brace, physical therapy. Medial epicondylitis ("golfer elbow") affects the common flexor origin (flexor carpi radialis and pronator teres).'],
-  ['Triceps tendon', 'That causes posterior elbow pain.']
- ], a:4,
+  ['Triceps tendon', 'That causes posterior elbow pain.'],
+  ['Pronator teres', 'Part of the flexor origin.']
+ ], a:3,
  k:'Lateral epicondylitis: ECRB tendinopathy from repetitive wrist extension; medial epicondylitis: flexor-pronator origin.'
 },
 {
@@ -1242,13 +1245,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 5-year-old boy has a rapidly growing, painless mass in his left orbit causing eye bulging over 4 weeks. Biopsy shows small round blue cells, some with eccentric eosinophilic cytoplasm and cross-striations. Immunostaining is positive for desmin and myogenin.',
  ask:'What is the most likely diagnosis?',
  c:[
-  ['Ewing sarcoma', 'Ewing sarcoma is a small round blue cell tumor of bone (CD99, t(11;22)), without muscle markers.'],
-  ['Neuroblastoma', 'Neuroblastoma can cause raccoon eyes but stains for neural markers and has Homer Wright rosettes.'],
   ['Embryonal rhabdomyosarcoma', 'Correct. Rhabdomyosarcoma is the most common soft-tissue sarcoma of childhood, often in the head and neck (orbit), genitourinary tract (sarcoma botryoides, a grape-like vaginal mass in girls) and extremities. Rhabdomyoblasts show cross-striations and stain for desmin, myogenin and MyoD1. Alveolar subtype (older children) carries PAX3/7-FOXO1 translocations.'],
+  ['Ewing sarcoma', 'Ewing sarcoma is a small round blue cell tumor of bone (CD99, t(11;22)), without muscle markers.'],
   ['Burkitt lymphoma', 'Burkitt stains for B-cell markers.'],
   ['Retinoblastoma', 'Retinoblastoma arises in the retina and causes leukocoria.'],
+  ['Neuroblastoma', 'Neuroblastoma can cause raccoon eyes but stains for neural markers and has Homer Wright rosettes.'],
   ['Langerhans cell histiocytosis', 'LCH stains for CD1a and S100.']
- ], a:2,
+ ], a:0,
  k:'Rhabdomyosarcoma: most common childhood soft-tissue sarcoma, orbit/GU (botryoides), desmin/myogenin/MyoD1+.'
 },
 {
@@ -1257,11 +1260,11 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Calcium','10.0 mg/dL'],['Phosphate','5.6 mg/dL'],['Alkaline phosphatase','38 U/L (low)'],['PTH','Low-normal'],['25-OH vitamin D','Normal'],['Plasma pyridoxal 5′-phosphate','High']],
  ask:'Which mechanism best explains the defective mineralization?',
  c:[
-  ['PTH resistance in the kidney', 'PTH is not high.'],
-  ['Excess FGF23 causes renal phosphate wasting', 'Phosphate is high, not low.'],
   ['Dietary vitamin D deficiency lowers intestinal calcium absorption', '25-OH D is normal and alkaline phosphatase would be high.'],
+  ['Excess FGF23 causes renal phosphate wasting', 'Phosphate is high, not low.'],
   ['Defective osteoclast acidification from carbonic anhydrase II loss', 'That is osteopetrosis (dense bones).'],
   ['Defective type I collagen synthesis', 'That is osteogenesis imperfecta.'],
+  ['PTH resistance in the kidney', 'PTH is not high.'],
   ['Loss of tissue-nonspecific alkaline phosphatase lets inorganic pyrophosphate build up and block hydroxyapatite crystal growth', 'Correct. Hypophosphatasia (ALPL mutations) lowers alkaline phosphatase, the enzyme that cleaves pyrophosphate (a mineralization inhibitor) and releases phosphate at the bone matrix. Pyrophosphate and PLP (another substrate) accumulate. Features: rickets or osteomalacia, early tooth loss with roots, fractures. Calcium and phosphate are normal or high. Treatment: asfotase alfa (enzyme replacement). Nutritional rickets and FGF23-related rickets have high alkaline phosphatase.']
  ], a:5,
  k:'Hypophosphatasia: ALPL loss → ↑ pyrophosphate and PLP, low alk phos, rickets, early tooth loss; asfotase alfa.'
@@ -1272,11 +1275,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which combination of injuries best explains his recurrent instability?',
  c:[
   ['A Bankart lesion of the anteroinferior labrum and a Hill-Sachs defect from impaction of the humeral head on the glenoid rim', 'Correct. Anterior dislocation (more than 95% of shoulder dislocations) follows abduction plus external rotation. The humeral head is driven anteroinferiorly, tearing the labrum and inferior glenohumeral ligament (Bankart) and denting the posterolateral head (Hill-Sachs). Young athletes have high recurrence and may need surgical repair. The axillary nerve is the nerve most at risk.'],
-  ['A SLAP tear of the superior labrum at the biceps anchor', 'SLAP tears cause pain in throwers rather than recurrent dislocation.'],
-  ['Posterior dislocation from seizure', 'Posterior dislocations follow seizures or electrocution with arm internally rotated.'],
-  ['A rotator cuff tear of supraspinatus with a reverse Hill-Sachs lesion', 'Reverse Hill-Sachs (anteromedial) occurs with posterior dislocation.'],
   ['Adhesive capsulitis', 'This limits motion and does not cause dislocation.'],
-  ['Acromioclavicular separation', 'This causes a step-off at the AC joint.']
+  ['Acromioclavicular separation', 'This causes a step-off at the AC joint.'],
+  ['Posterior dislocation from seizure', 'Posterior dislocations follow seizures or electrocution with arm internally rotated.'],
+  ['A SLAP tear of the superior labrum at the biceps anchor', 'SLAP tears cause pain in throwers rather than recurrent dislocation.'],
+  ['A rotator cuff tear of supraspinatus with a reverse Hill-Sachs lesion', 'Reverse Hill-Sachs (anteromedial) occurs with posterior dislocation.']
  ], a:0,
  k:'Anterior shoulder dislocation (abduction + external rotation): Bankart (anteroinferior labrum) + Hill-Sachs (posterolateral head); axillary nerve risk; high recurrence in young.'
 },
@@ -1285,13 +1288,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 6-year-old girl has breast development and vaginal bleeding. She also has a large café-au-lait macule with a jagged border on her back that stops at the midline, and she has had two fractures of the right femur with minimal trauma. X-ray shows a "ground-glass" expansile lesion with a bent "shepherd crook" femur. Bone biopsy shows irregular curved trabeculae of woven bone without osteoblast rimming in a fibrous stroma.',
  ask:'What molecular change underlies her disease?',
  c:[
-  ['A FGFR3 activating mutation', 'That is achondroplasia.'],
+  ['A COL1A1 mutation', 'That is osteogenesis imperfecta.'],
+  ['A loss-of-function GNAS mutation inherited from the mother', 'That causes pseudohypoparathyroidism (Albright hereditary osteodystrophy).'],
   ['A postzygotic activating GNAS mutation that blocks GTP hydrolysis by Gsα, keeping adenylyl cyclase on', 'Correct. McCune-Albright syndrome: mosaic activating GNAS mutation → constitutive cAMP signaling in affected tissues. Triad: polyostotic fibrous dysplasia ("Chinese letter" woven bone trabeculae, ground glass, shepherd crook), café-au-lait macules with irregular "coast of Maine" borders, and endocrine overactivity (peripheral precocious puberty, hyperthyroidism, GH excess, Cushing). The mutation is lethal if present in all cells.'],
   ['A RANKL-activating mutation', 'This is not the cause.'],
-  ['A loss-of-function GNAS mutation inherited from the mother', 'That causes pseudohypoparathyroidism (Albright hereditary osteodystrophy).'],
-  ['A COL1A1 mutation', 'That is osteogenesis imperfecta.'],
-  ['A germline loss-of-function NF1 mutation', 'NF1 café-au-lait spots have smooth borders and NF1 causes neurofibromas.']
- ], a:1,
+  ['A germline loss-of-function NF1 mutation', 'NF1 café-au-lait spots have smooth borders and NF1 causes neurofibromas.'],
+  ['A FGFR3 activating mutation', 'That is achondroplasia.']
+ ], a:2,
  k:'McCune-Albright: mosaic activating GNAS (Gsα can\'t hydrolyze GTP) → fibrous dysplasia, coast-of-Maine café-au-lait, precocious puberty.'
 },
 {
@@ -1299,12 +1302,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 32-year-old woman whose brother died of Duchenne muscular dystrophy at 22 asks about her own health and her pregnancy risk. Genetic testing confirms she carries the same dystrophin deletion. She has mild calf enlargement and creatine kinase of 680 U/L. She has no weakness.',
  ask:'Which statement is most accurate?',
  c:[
-  ['Her daughters will be affected', 'Daughters are usually carriers, not affected.'],
+  ['Her high CK means she has Duchenne disease', 'Mildly high CK is common in carriers.'],
   ['All her sons will be affected', 'Each son has a 50% risk.'],
-  ['The risk is 25% for each child regardless of sex', 'That is autosomal recessive inheritance.'],
-  ['She has a 50% chance of passing the deletion to each son, and she should be screened for cardiomyopathy', 'Correct. Duchenne is X-linked recessive. A carrier mother passes the variant to half her sons (affected) and half her daughters (carriers). Female carriers may have high CK and, through skewed X-inactivation, can develop muscle weakness and dilated cardiomyopathy, so periodic cardiac evaluation is advised. About one-third of cases arise from new mutations, and germline mosaicism can cause recurrence.'],
   ['Carriers have no health risks', 'Carriers can develop cardiomyopathy.'],
-  ['Her high CK means she has Duchenne disease', 'Mildly high CK is common in carriers.']
+  ['She has a 50% chance of passing the deletion to each son, and she should be screened for cardiomyopathy', 'Correct. Duchenne is X-linked recessive. A carrier mother passes the variant to half her sons (affected) and half her daughters (carriers). Female carriers may have high CK and, through skewed X-inactivation, can develop muscle weakness and dilated cardiomyopathy, so periodic cardiac evaluation is advised. About one-third of cases arise from new mutations, and germline mosaicism can cause recurrence.'],
+  ['Her daughters will be affected', 'Daughters are usually carriers, not affected.'],
+  ['The risk is 25% for each child regardless of sex', 'That is autosomal recessive inheritance.']
  ], a:3,
  k:'DMD carriers: 50% of sons affected, 50% of daughters carriers; carriers may have ↑ CK and cardiomyopathy (skewed X-inactivation).'
 },
@@ -1314,12 +1317,12 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Anti-U1 RNP','Very high titer'],['Anti-dsDNA','Negative'],['Anti-Smith','Negative'],['Anti-Scl-70','Negative'],['Anti-Jo-1','Negative']],
  ask:'Which complication is the leading cause of death in this condition?',
  c:[
-  ['Hepatic failure', 'Not associated.'],
-  ['Pulmonary arterial hypertension', 'Correct. Mixed connective tissue disease has features of SLE, systemic sclerosis and polymyositis with high-titer anti-U1 RNP antibodies. Raynaud and puffy hands are early findings. Pulmonary arterial hypertension is the main cause of death, so screening echocardiography is recommended. Renal disease is less common than in SLE.'],
   ['Aortic dissection', 'Not associated.'],
+  ['Pulmonary arterial hypertension', 'Correct. Mixed connective tissue disease has features of SLE, systemic sclerosis and polymyositis with high-titer anti-U1 RNP antibodies. Raynaud and puffy hands are early findings. Pulmonary arterial hypertension is the main cause of death, so screening echocardiography is recommended. Renal disease is less common than in SLE.'],
   ['Scleroderma renal crisis', 'This is rare in MCTD.'],
   ['Lupus nephritis', 'Renal disease is uncommon in MCTD.'],
-  ['Lymphoma', 'Not the main cause of death.']
+  ['Lymphoma', 'Not the main cause of death.'],
+  ['Hepatic failure', 'Not associated.']
  ], a:1,
  k:'MCTD: overlap SLE/SSc/myositis, high-titer anti-U1 RNP, Raynaud, puffy hands; pulmonary hypertension is leading cause of death.'
 },
@@ -1329,11 +1332,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which adverse effect is most important to warn the man about?',
  c:[
   ['Agranulocytosis', 'Not associated.'],
-  ['QT prolongation', 'Not the main concern.'],
-  ['Pulmonary fibrosis', 'Not associated.'],
+  ['Hepatotoxicity requiring weekly enzymes', 'Dantrolene and tizanidine are associated with liver injury.'],
   ['Strong anticholinergic effects such as urinary retention', 'That fits cyclobenzaprine.'],
+  ['QT prolongation', 'Not the main concern.'],
   ['Abrupt discontinuation can cause withdrawal with seizures, hallucinations and rebound spasticity', 'Correct. Baclofen activates GABA-B receptors, reducing excitatory neurotransmitter release in the spinal cord; it treats spasticity (MS, spinal cord injury) and is given orally or intrathecally. Side effects include sedation and weakness; sudden withdrawal (especially intrathecal pump failure) can cause seizures, fever and rhabdomyolysis. Cyclobenzaprine, the second drug, has anticholinergic and sedative effects similar to TCAs.'],
-  ['Hepatotoxicity requiring weekly enzymes', 'Dantrolene and tizanidine are associated with liver injury.']
+  ['Pulmonary fibrosis', 'Not associated.']
  ], a:4,
  k:'Baclofen: GABA-B agonist for spasticity; withdrawal causes seizures and rebound; cyclobenzaprine: TCA-like, anticholinergic, sedating.'
 },
@@ -1342,13 +1345,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 20-month-old boy has a 2-minute generalized tonic-clonic seizure at home, 6 hours after the start of a fever of 39.6°C from an ear infection. He is now alert and playful, with a normal neurologic exam and no meningeal signs. He has had no seizures before, and development is normal. His father had similar seizures as a toddler.',
  ask:'Which statement about his condition is most accurate?',
  c:[
-  ['He needs an urgent MRI', 'Imaging is not needed after a simple febrile seizure with a normal exam.'],
-  ['He will likely develop epilepsy', 'Risk is low.'],
-  ['Antipyretics prevent future febrile seizures', 'They improve comfort but do not prevent recurrence.'],
+  ['This counts as a complex febrile seizure', 'It was generalized, brief and single.'],
   ['This is a simple febrile seizure; the risk of later epilepsy is only slightly above the general population, and routine EEG and imaging are not needed', 'Correct. Simple febrile seizures occur in children aged 6 months to 5 years, are generalized, last <15 minutes and do not recur within 24 hours. They often run in families. Recurrence risk is about 30%, but epilepsy risk is low (~1–2%). Workup focuses on the fever source; lumbar puncture is considered in infants with meningeal signs or incomplete vaccination. Antipyretics do not prevent recurrence. Complex febrile seizures (focal, prolonged, or repeated) carry higher risk.'],
+  ['He needs an urgent MRI', 'Imaging is not needed after a simple febrile seizure with a normal exam.'],
+  ['Antipyretics prevent future febrile seizures', 'They improve comfort but do not prevent recurrence.'],
   ['He needs daily antiseizure medication', 'Not indicated for simple febrile seizures.'],
-  ['This counts as a complex febrile seizure', 'It was generalized, brief and single.']
- ], a:3,
+  ['He will likely develop epilepsy', 'Risk is low.']
+ ], a:1,
  k:'Simple febrile seizure: 6 mo–5 yr, generalized, <15 min, once in 24 h; low epilepsy risk; no routine EEG/imaging; antipyretics don\'t prevent.'
 },
 {
@@ -1356,12 +1359,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A neurobiologist compares nerve repair in the central and peripheral nervous systems after crush injury in rats. In the sciatic nerve, axons regrow along tubes formed by myelinating cells. In the optic nerve, axons fail to regrow. Each myelinating cell in the sciatic nerve wraps a single internode of one axon, while in the optic nerve one cell myelinates internodes on many axons.',
  ask:'Which statement about these myelinating cells is most accurate?',
  c:[
-  ['Schwann cells form the blood-brain barrier', 'Astrocytes help maintain the BBB.'],
   ['Oligodendrocytes are the cells injured in Guillain-Barré syndrome', 'Guillain-Barré affects Schwann cells/peripheral myelin.'],
+  ['Oligodendrocytes promote axon regrowth after injury', 'CNS myelin contains inhibitors of regrowth.'],
   ['Schwann cells derive from neural crest, myelinate one internode each and support regeneration; oligodendrocytes derive from neuroectoderm and myelinate many axons', 'Correct. Schwann cells (PNS) come from neural crest, each myelinates a single internode, and they guide regeneration (bands of Büngner). Schwann cell tumors include schwannomas (S-100+; vestibular in NF2). Oligodendrocytes (CNS) come from neuroectoderm, myelinate up to ~50 axons, look like "fried eggs" on H&E, and are injured in MS, PML and leukodystrophies.'],
-  ['Both cell types derive from neural crest', 'Oligodendrocytes come from neuroectoderm.'],
+  ['Schwann cells form the blood-brain barrier', 'Astrocytes help maintain the BBB.'],
   ['Schwann cells are destroyed in multiple sclerosis', 'MS targets oligodendrocytes and CNS myelin.'],
-  ['Oligodendrocytes promote axon regrowth after injury', 'CNS myelin contains inhibitors of regrowth.']
+  ['Both cell types derive from neural crest', 'Oligodendrocytes come from neuroectoderm.']
  ], a:2,
  k:'Schwann cells: neural crest, 1 internode, PNS regeneration, GBS, schwannoma; oligodendrocytes: neuroectoderm, many axons, MS/PML.'
 },
@@ -1370,11 +1373,11 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 27-year-old woman with BMI 38 has daily headaches that are worse lying down, pulsatile ringing in her ears and brief episodes of vision dimming when standing. She recently gained 12 kg. Exam shows bilateral papilledema and enlarged blind spots. MRI and MR venography are normal except for an empty sella and flattened posterior globes. Lumbar puncture opening pressure is 34 cm H2O with normal CSF.',
  ask:'Which drug is first-line, and how does it work?',
  c:[
-  ['Topiramate alone, which blocks sodium channels', 'Topiramate is a second-line option with weak carbonic anhydrase inhibition.'],
-  ['Dexamethasone, which reduces vasogenic edema', 'Steroids are not used long term.'],
-  ['Mannitol, which draws water from the brain', 'Mannitol is used acutely for cerebral edema.'],
-  ['Sumatriptan, which constricts cranial vessels', 'This treats migraine, not raised ICP.'],
   ['Furosemide, which inhibits the thiazide-sensitive cotransporter', 'Furosemide acts on NKCC2 and is a weak adjunct.'],
+  ['Mannitol, which draws water from the brain', 'Mannitol is used acutely for cerebral edema.'],
+  ['Topiramate alone, which blocks sodium channels', 'Topiramate is a second-line option with weak carbonic anhydrase inhibition.'],
+  ['Sumatriptan, which constricts cranial vessels', 'This treats migraine, not raised ICP.'],
+  ['Dexamethasone, which reduces vasogenic edema', 'Steroids are not used long term.'],
   ['Acetazolamide, which inhibits carbonic anhydrase in the choroid plexus and reduces CSF production', 'Correct. Idiopathic intracranial hypertension mainly affects obese women of reproductive age; it is also linked to vitamin A, tetracyclines and growth hormone. The main risk is permanent vision loss from papilledema. Treatment: weight loss and acetazolamide; optic nerve sheath fenestration or CSF shunting if vision worsens. Side effects of acetazolamide: paresthesias, metabolic acidosis, kidney stones.']
  ], a:5,
  k:'IIH: obese young women, papilledema, ↑ opening pressure, normal imaging; vision loss risk; weight loss + acetazolamide.'
@@ -1384,13 +1387,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 42-year-old man with epilepsy who stopped his medications is brought in having a generalized tonic-clonic seizure that has lasted 8 minutes. He has not regained consciousness between two earlier seizures. Glucose is 96 mg/dL. IV access is established.',
  ask:'What is the most appropriate first drug and its mechanism?',
  c:[
-  ['IV lorazepam, which increases the frequency of GABA-A chloride channel opening', 'Correct. Status epilepticus is a seizure lasting ≥5 minutes or repeated seizures without recovery. First-line: benzodiazepines (IV lorazepam, IM midazolam or IV diazepam). If seizures continue, give a second-line drug: fosphenytoin (Na+ channel blocker), levetiracetam (SV2A) or valproate. Refractory status needs anesthesia (propofol, midazolam infusion). Benzodiazepines increase frequency of opening; barbiturates increase duration.'],
   ['IV propofol as first step', 'Propofol is for refractory status.'],
   ['IV ethosuximide, which blocks T-type calcium channels', 'Ethosuximide is oral for absence seizures.'],
-  ['IV fosphenytoin, which prolongs sodium channel inactivation', 'This is second-line after benzodiazepines.'],
   ['Oral carbamazepine, which blocks sodium channels', 'Oral drugs are not used for status.'],
+  ['IV lorazepam, which increases the frequency of GABA-A chloride channel opening', 'Correct. Status epilepticus is a seizure lasting ≥5 minutes or repeated seizures without recovery. First-line: benzodiazepines (IV lorazepam, IM midazolam or IV diazepam). If seizures continue, give a second-line drug: fosphenytoin (Na+ channel blocker), levetiracetam (SV2A) or valproate. Refractory status needs anesthesia (propofol, midazolam infusion). Benzodiazepines increase frequency of opening; barbiturates increase duration.'],
+  ['IV fosphenytoin, which prolongs sodium channel inactivation', 'This is second-line after benzodiazepines.'],
   ['IV phenobarbital, which increases frequency of chloride channel opening', 'Barbiturates increase duration of opening and are usually later options.']
- ], a:0,
+ ], a:3,
  k:'Status epilepticus (≥5 min): benzodiazepine first (↑ frequency of GABA-A opening), then fosphenytoin/levetiracetam/valproate, then anesthesia.'
 },
 {
@@ -1398,13 +1401,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 68-year-old man who had a kidney transplant 2 years ago and takes tacrolimus and prednisone has fever, headache and confusion for 2 days. He eats soft cheeses and deli meats. Neck stiffness is present. CSF shows 620 WBC/µL (65% neutrophils), protein 180 mg/dL and glucose 28 mg/dL. Gram stain shows short gram-positive rods; culture at refrigerator temperature also grows the organism, which shows tumbling motility.',
  ask:'Which virulence mechanism allows this organism to spread from cell to cell while avoiding antibodies?',
  c:[
-  ['Protein A binds the Fc portion of IgG', 'That is S. aureus.'],
-  ['M protein blocks complement deposition', 'That is S. pyogenes.'],
-  ['A polysaccharide capsule blocks phagocytosis', 'Listeria\'s main strategy is intracellular survival and spread, not a capsule.'],
   ['IgA protease cleaves mucosal antibodies', 'That is used by S. pneumoniae, N. meningitidis and H. influenzae.'],
   ['Lipooligosaccharide triggers endotoxic shock', 'That is Neisseria meningitidis.'],
-  ['Listeriolysin O lets it escape the phagosome, and host actin polymerization pushes it directly into neighboring cells', 'Correct. Listeria monocytogenes is a facultative intracellular gram-positive rod (β-hemolytic, cold-growing, tumbling motility). It enters via internalin, escapes the phagosome with listeriolysin O and uses ActA to make actin "rocket tails" that push it into adjacent cells. Risk groups: newborns, pregnancy, age >50, cell-mediated immune defects. Treatment: ampicillin (cephalosporins do not cover it).']
- ], a:5,
+  ['M protein blocks complement deposition', 'That is S. pyogenes.'],
+  ['Protein A binds the Fc portion of IgG', 'That is S. aureus.'],
+  ['Listeriolysin O lets it escape the phagosome, and host actin polymerization pushes it directly into neighboring cells', 'Correct. Listeria monocytogenes is a facultative intracellular gram-positive rod (β-hemolytic, cold-growing, tumbling motility). It enters via internalin, escapes the phagosome with listeriolysin O and uses ActA to make actin "rocket tails" that push it into adjacent cells. Risk groups: newborns, pregnancy, age >50, cell-mediated immune defects. Treatment: ampicillin (cephalosporins do not cover it).'],
+  ['A polysaccharide capsule blocks phagocytosis', 'Listeria\'s main strategy is intracellular survival and spread, not a capsule.']
+ ], a:4,
  k:'Listeria: intracellular, listeriolysin O (phagosome escape), ActA actin rockets (cell-to-cell); cold growth, tumbling; ampicillin.'
 },
 {
@@ -1413,11 +1416,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which structures are atrophied, and what is the condition?',
  c:[
   ['Mammillary bodies; Korsakoff syndrome', 'Correct. Thiamine deficiency causes Wernicke encephalopathy (confusion, ophthalmoplegia/nystagmus, ataxia). Untreated or repeated episodes lead to Korsakoff syndrome: permanent anterograde (and some retrograde) amnesia with confabulation from damage to the mammillary bodies and medial dorsal thalamus (Papez circuit). Give thiamine before glucose.'],
-  ['Cerebellar vermis; alcoholic cerebellar degeneration only', 'Vermis atrophy causes gait ataxia, not amnesia.'],
-  ['Substantia nigra; Parkinson disease', 'Parkinson causes tremor and rigidity.'],
+  ['Amygdala; Klüver-Bucy syndrome', 'That causes hyperorality and disinhibition.'],
   ['Caudate nuclei; Huntington disease', 'Huntington causes chorea.'],
-  ['Hippocampi; Alzheimer disease', 'Alzheimer is gradual and not linked to thiamine.'],
-  ['Amygdala; Klüver-Bucy syndrome', 'That causes hyperorality and disinhibition.']
+  ['Substantia nigra; Parkinson disease', 'Parkinson causes tremor and rigidity.'],
+  ['Cerebellar vermis; alcoholic cerebellar degeneration only', 'Vermis atrophy causes gait ataxia, not amnesia.'],
+  ['Hippocampi; Alzheimer disease', 'Alzheimer is gradual and not linked to thiamine.']
  ], a:0,
  k:'Korsakoff: thiamine deficiency → mammillary body/medial thalamus damage → anterograde amnesia + confabulation.'
 },
@@ -1426,13 +1429,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 22-year-old woman is in a high-speed car crash with rapid deceleration and rotation. She is unconscious at the scene and remains in a coma for days. CT of the head shows no mass lesion or midline shift. MRI shows multiple small hemorrhages in the corpus callosum, the gray-white matter junction and the dorsolateral brainstem.',
  ask:'What is the main mechanism of her brain injury?',
  c:[
+  ['Coup-contrecoup contusion of the frontal poles only', 'Contusions are focal surface injuries.'],
+  ['Ischemia from carotid dissection', 'This causes territorial infarcts.'],
+  ['Ruptured berry aneurysm', 'Not related to trauma.'],
   ['Tearing of bridging veins', 'That causes subdural hematoma, a crescent mass.'],
   ['Arterial bleeding between skull and dura', 'That is epidural hematoma, a lens-shaped mass.'],
-  ['Ruptured berry aneurysm', 'Not related to trauma.'],
-  ['Coup-contrecoup contusion of the frontal poles only', 'Contusions are focal surface injuries.'],
-  ['Shearing forces from rotational acceleration stretch and tear axons', 'Correct. Diffuse axonal injury results from acceleration-deceleration with rotation, which shears axons at the gray-white junction, corpus callosum and brainstem. It causes immediate coma and poor outcome despite little on CT; MRI and histology show axonal swellings (retraction balls, β-APP staining). Concussion is a milder functional injury without structural findings.'],
-  ['Ischemia from carotid dissection', 'This causes territorial infarcts.']
- ], a:4,
+  ['Shearing forces from rotational acceleration stretch and tear axons', 'Correct. Diffuse axonal injury results from acceleration-deceleration with rotation, which shears axons at the gray-white junction, corpus callosum and brainstem. It causes immediate coma and poor outcome despite little on CT; MRI and histology show axonal swellings (retraction balls, β-APP staining). Concussion is a milder functional injury without structural findings.']
+ ], a:5,
  k:'Diffuse axonal injury: rotational shearing → gray-white junction, corpus callosum, brainstem; coma with minimal CT findings.'
 },
 {
@@ -1441,12 +1444,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which drug would most directly open the drainage angle?',
  c:[
   ['Timolol, which reduces aqueous production', 'This lowers pressure but does not open the angle.'],
-  ['Epinephrine, which reduces aqueous production', 'It dilates the pupil and is contraindicated.'],
-  ['Pilocarpine, a muscarinic agonist that constricts the pupil and pulls the iris away from the trabecular meshwork', 'Correct. Acute angle-closure glaucoma: the iris blocks the trabecular meshwork; dim light and anticholinergics (mydriasis) trigger it, and hyperopia is a risk factor. Treatment: lower aqueous production (timolol, acetazolamide, apraclonidine), pilocarpine to constrict the pupil, and laser peripheral iridotomy. Epinephrine and atropine are contraindicated because they dilate the pupil.'],
   ['Phenylephrine, which constricts conjunctival vessels', 'It dilates the pupil.'],
   ['Latanoprost, which increases uveoscleral outflow', 'This is first-line for open-angle glaucoma but does not open the angle.'],
+  ['Pilocarpine, a muscarinic agonist that constricts the pupil and pulls the iris away from the trabecular meshwork', 'Correct. Acute angle-closure glaucoma: the iris blocks the trabecular meshwork; dim light and anticholinergics (mydriasis) trigger it, and hyperopia is a risk factor. Treatment: lower aqueous production (timolol, acetazolamide, apraclonidine), pilocarpine to constrict the pupil, and laser peripheral iridotomy. Epinephrine and atropine are contraindicated because they dilate the pupil.'],
+  ['Epinephrine, which reduces aqueous production', 'It dilates the pupil and is contraindicated.'],
   ['Atropine, which dilates the pupil', 'Mydriasis worsens closure.']
- ], a:2,
+ ], a:3,
  k:'Acute angle-closure glaucoma: mydriasis triggers (dark, anticholinergics); pilocarpine constricts pupil, plus timolol/acetazolamide; laser iridotomy.'
 },
 {
@@ -1454,13 +1457,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'An 84-year-old woman with mild Alzheimer disease is admitted with a urinary tract infection. On day 2, she is drowsy in the morning and agitated at night, pulls at her IV and cannot keep her attention on a conversation. Her daughter says her memory has been declining slowly over 3 years but she has never been like this. Her symptoms fluctuate across the day.',
  ask:'Which feature best distinguishes her current state from her baseline dementia?',
  c:[
-  ['Irreversibility', 'Delirium is usually reversible.'],
   ['Acute onset with fluctuating attention and level of consciousness', 'Correct. Delirium is an acute, fluctuating disturbance of attention and awareness, usually reversible, triggered by infection, drugs (anticholinergics, benzodiazepines, opioids), electrolyte problems or sleep loss. Dementia is a gradual decline in memory and other domains with normal attention and alertness until late. Dementia is a major risk factor for delirium. EEG in delirium shows diffuse slowing.'],
-  ['Memory impairment', 'Present in both.'],
   ['Normal EEG', 'Delirium shows diffuse slowing.'],
+  ['Memory impairment', 'Present in both.'],
+  ['Irreversibility', 'Delirium is usually reversible.'],
   ['Visual hallucinations alone', 'These occur in delirium and Lewy body dementia.'],
   ['Disorientation to date', 'Present in both.']
- ], a:1,
+ ], a:0,
  k:'Delirium: acute, fluctuating attention/consciousness, reversible cause, EEG slowing; dementia: gradual, attention preserved until late.'
 },
 {
@@ -1468,13 +1471,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 7-year-old boy has worsening school performance, hyperactivity, clumsiness and new vision problems over 6 months. His skin has become darker, and he had an episode of hypotension and hyponatremia during a viral illness. MRI shows symmetric white matter loss in the parieto-occipital lobes with an enhancing leading edge. Plasma very-long-chain fatty acids are high.',
  ask:'Which defect causes this disease?',
  c:[
-  ['Aspartoacylase deficiency', 'That is Canavan disease with macrocephaly.'],
+  ['Arylsulfatase A deficiency', 'That is metachromatic leukodystrophy (autosomal recessive).'],
+  ['PEX gene mutations causing absent peroxisomes', 'That is Zellweger syndrome in infants.'],
   ['Mitochondrial DNA mutation', 'Not the cause here.'],
   ['Galactocerebrosidase deficiency', 'That is Krabbe disease, with globoid cells.'],
   ['An X-linked ABCD1 defect in transporting very-long-chain fatty acids into peroxisomes for β-oxidation', 'Correct. X-linked adrenoleukodystrophy: VLCFA build up in the adrenal cortex, testes and CNS white matter. Childhood cerebral form presents at 4–10 years with behavior and vision changes and rapid demyelination; adrenal insufficiency is common. Hematopoietic stem cell transplant (or gene therapy) early in cerebral disease can halt progression. Newborn screening exists in many states.'],
-  ['Arylsulfatase A deficiency', 'That is metachromatic leukodystrophy (autosomal recessive).'],
-  ['PEX gene mutations causing absent peroxisomes', 'That is Zellweger syndrome in infants.']
- ], a:3,
+  ['Aspartoacylase deficiency', 'That is Canavan disease with macrocephaly.']
+ ], a:4,
  k:'X-linked ALD: ABCD1, VLCFA accumulation, boys 4–10 yr, posterior white matter loss + adrenal insufficiency; early HSCT.'
 },
 {
@@ -1483,12 +1486,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which treatment is FDA-approved for her diagnosis, and what is its class?',
  c:[
   ['Bupropion, a dopamine-norepinephrine reuptake inhibitor', 'Bupropion is contraindicated in bulimia and anorexia (seizure risk) and is not approved for binge eating.'],
-  ['Lithium, a mood stabilizer', 'Not indicated.'],
   ['Olanzapine, an atypical antipsychotic', 'This is used to help weight gain in anorexia.'],
-  ['Phentermine-topiramate only', 'Used for obesity, not approved for binge eating disorder.'],
   ['Lisdexamfetamine, a stimulant prodrug, along with cognitive behavioral therapy', 'Correct. Binge eating disorder (the most common eating disorder) has recurrent binges with loss of control and distress, at least weekly for 3 months, without compensatory behaviors (which distinguishes it from bulimia). First-line treatment is CBT. Lisdexamfetamine is the only FDA-approved drug; SSRIs and topiramate are alternatives.'],
-  ['Naltrexone, an opioid antagonist', 'Not approved for binge eating.']
- ], a:4,
+  ['Phentermine-topiramate only', 'Used for obesity, not approved for binge eating disorder.'],
+  ['Naltrexone, an opioid antagonist', 'Not approved for binge eating.'],
+  ['Lithium, a mood stabilizer', 'Not indicated.']
+ ], a:2,
  k:'Binge eating disorder: binges with loss of control, no compensation; CBT, lisdexamfetamine (FDA-approved).'
 },
 {
@@ -1496,13 +1499,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 63-year-old man\'s wife died suddenly 18 months ago. He still has intense longing for her every day, feels that part of himself died, avoids reminders of her and cannot imagine a meaningful future. He has stopped seeing friends and has missed work repeatedly. He has no psychotic symptoms and no suicidal intent. He says these feelings have not eased since the funeral.',
  ask:'What is the most likely diagnosis?',
  c:[
-  ['Normal bereavement', 'Normal grief eases with time and does not cause lasting impairment.'],
-  ['Adjustment disorder', 'Bereavement-related symptoms are classified separately.'],
-  ['Prolonged grief disorder', 'Correct. Prolonged grief disorder (DSM-5-TR) is intense yearning or preoccupation with the deceased, present most days for at least 12 months after the death in adults (6 months in children), with symptoms like identity disruption, avoidance, emotional numbness and impaired function. Normal grief comes in waves and gradually eases. Grief-focused psychotherapy is the treatment.'],
   ['Schizoaffective disorder', 'No psychosis is present.'],
-  ['Persistent depressive disorder', 'This needs ≥2 years of depressed mood not tied to loss.'],
-  ['Post-traumatic stress disorder', 'PTSD requires reexperiencing a traumatic event; here the focus is longing for the deceased.']
- ], a:2,
+  ['Prolonged grief disorder', 'Correct. Prolonged grief disorder (DSM-5-TR) is intense yearning or preoccupation with the deceased, present most days for at least 12 months after the death in adults (6 months in children), with symptoms like identity disruption, avoidance, emotional numbness and impaired function. Normal grief comes in waves and gradually eases. Grief-focused psychotherapy is the treatment.'],
+  ['Adjustment disorder', 'Bereavement-related symptoms are classified separately.'],
+  ['Post-traumatic stress disorder', 'PTSD requires reexperiencing a traumatic event; here the focus is longing for the deceased.'],
+  ['Normal bereavement', 'Normal grief eases with time and does not cause lasting impairment.'],
+  ['Persistent depressive disorder', 'This needs ≥2 years of depressed mood not tied to loss.']
+ ], a:1,
  k:'Prolonged grief disorder: intense yearning/preoccupation ≥12 months after death (≥6 mo in children) with impairment.'
 },
 {
@@ -1510,13 +1513,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 29-year-old woman delivered her first child 10 days ago. Since day 3 she has felt tearful and overwhelmed but sleeps when the baby sleeps and enjoys caring for him. Her sister, who delivered 3 weeks ago, has stopped sleeping, believes the baby is "possessed," hears voices telling her the baby is evil and has a history of bipolar disorder.',
  ask:'Which statement about these two women is most accurate?',
  c:[
-  ['Bipolar history is unrelated to postpartum psychosis', 'Bipolar disorder is the strongest risk factor.'],
-  ['The sister should be treated as an outpatient with reassurance', 'Psychosis with thoughts about the baby needs urgent admission.'],
-  ['The first needs hospitalization', 'Blues are self-limited.'],
   ['The sister\'s symptoms are normal adjustment to motherhood', 'Hallucinations and delusions are not normal.'],
   ['Both have postpartum depression and need SSRIs', 'The first has blues; the sister has psychosis.'],
-  ['The first has postpartum blues, which usually resolve within 2 weeks; the sister has postpartum psychosis, a psychiatric emergency requiring hospitalization', 'Correct. Postpartum blues (up to 80% of women) start within days of delivery and resolve by 2 weeks with support. Postpartum depression (peripartum onset) meets criteria for major depression within 4 weeks of delivery (clinically up to 12 months); treat with SSRIs, psychotherapy, or brexanolone/zuranolone. Postpartum psychosis (about 1–2 per 1,000) often reflects bipolar disorder and risks infanticide and suicide.']
- ], a:5,
+  ['The first has postpartum blues, which usually resolve within 2 weeks; the sister has postpartum psychosis, a psychiatric emergency requiring hospitalization', 'Correct. Postpartum blues (up to 80% of women) start within days of delivery and resolve by 2 weeks with support. Postpartum depression (peripartum onset) meets criteria for major depression within 4 weeks of delivery (clinically up to 12 months); treat with SSRIs, psychotherapy, or brexanolone/zuranolone. Postpartum psychosis (about 1–2 per 1,000) often reflects bipolar disorder and risks infanticide and suicide.'],
+  ['The first needs hospitalization', 'Blues are self-limited.'],
+  ['The sister should be treated as an outpatient with reassurance', 'Psychosis with thoughts about the baby needs urgent admission.'],
+  ['Bipolar history is unrelated to postpartum psychosis', 'Bipolar disorder is the strongest risk factor.']
+ ], a:2,
  k:'Postpartum blues (≤2 wk, self-limited), postpartum depression (SSRIs, zuranolone), postpartum psychosis (bipolar link, emergency).'
 },
 {
@@ -1524,13 +1527,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 46-year-old man with alcohol use disorder completed medical detoxification 1 week ago and wants help staying abstinent. He has chronic hepatitis C with elevated transaminases (ALT 3 times normal) and takes no opioids. Creatinine clearance is normal. He asks for a medication that reduces cravings.',
  ask:'Which medication is most appropriate, and how does it act?',
  c:[
-  ['Acamprosate, which modulates NMDA glutamate signaling and is cleared by the kidney', 'Correct. Acamprosate reduces cravings by restoring glutamate/GABA balance, is renally excreted and is preferred with liver disease (avoid in severe CKD). Naltrexone (μ-opioid antagonist) reduces the reward of drinking but can be hepatotoxic and cannot be used with opioids. Disulfiram (aldehyde dehydrogenase inhibitor) requires motivation and is risky with liver disease.'],
-  ['Varenicline, a nicotinic partial agonist', 'This is for smoking cessation.'],
   ['Naltrexone, an opioid antagonist', 'Use caution with significant liver disease.'],
+  ['Methadone, a μ-opioid agonist', 'This treats opioid use disorder.'],
+  ['Varenicline, a nicotinic partial agonist', 'This is for smoking cessation.'],
   ['Disulfiram, which blocks aldehyde dehydrogenase', 'Risky with liver disease.'],
-  ['Chlordiazepoxide, a long-acting benzodiazepine', 'This is for withdrawal, not relapse prevention.'],
-  ['Methadone, a μ-opioid agonist', 'This treats opioid use disorder.']
- ], a:0,
+  ['Acamprosate, which modulates NMDA glutamate signaling and is cleared by the kidney', 'Correct. Acamprosate reduces cravings by restoring glutamate/GABA balance, is renally excreted and is preferred with liver disease (avoid in severe CKD). Naltrexone (μ-opioid antagonist) reduces the reward of drinking but can be hepatotoxic and cannot be used with opioids. Disulfiram (aldehyde dehydrogenase inhibitor) requires motivation and is risky with liver disease.'],
+  ['Chlordiazepoxide, a long-acting benzodiazepine', 'This is for withdrawal, not relapse prevention.']
+ ], a:4,
  k:'Alcohol relapse prevention: acamprosate (NMDA modulator, renal; good with liver disease), naltrexone (μ antagonist; hepatic caution), disulfiram.'
 },
 {
@@ -1538,13 +1541,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 52-year-old woman has had difficulty falling and staying asleep for 8 months, at least 4 nights a week. She lies in bed for hours worrying about not sleeping, checks the clock and naps in the afternoon. She drinks 3 cups of coffee daily. She has no depression or sleep apnea symptoms. She asks for a sleeping pill.',
  ask:'What is the most appropriate first-line treatment?',
  c:[
+  ['Spending more time in bed to catch up', 'This worsens insomnia.'],
+  ['Adding an afternoon nap', 'Naps reduce sleep drive at night.'],
   ['Long-term zolpidem', 'Hypnotics are second-line and risk complex sleep behaviors.'],
-  ['Cognitive behavioral therapy for insomnia, including stimulus control and sleep restriction', 'Correct. Chronic insomnia disorder (≥3 nights/week for ≥3 months) is treated first with CBT-I: sleep hygiene, stimulus control (bed only for sleep; leave bed if awake), sleep restriction, relaxation and changing beliefs about sleep. It is more durable than hypnotics. Medications (non-benzodiazepine hypnotics, low-dose doxepin, orexin antagonists such as suvorexant) are adjuncts.'],
   ['Lorazepam at bedtime', 'Benzodiazepines risk dependence and falls.'],
   ['Daily diphenhydramine', 'Anticholinergic effects and tolerance limit use.'],
-  ['Adding an afternoon nap', 'Naps reduce sleep drive at night.'],
-  ['Spending more time in bed to catch up', 'This worsens insomnia.']
- ], a:1,
+  ['Cognitive behavioral therapy for insomnia, including stimulus control and sleep restriction', 'Correct. Chronic insomnia disorder (≥3 nights/week for ≥3 months) is treated first with CBT-I: sleep hygiene, stimulus control (bed only for sleep; leave bed if awake), sleep restriction, relaxation and changing beliefs about sleep. It is more durable than hypnotics. Medications (non-benzodiazepine hypnotics, low-dose doxepin, orexin antagonists such as suvorexant) are adjuncts.']
+ ], a:5,
  k:'Chronic insomnia: CBT-I first (stimulus control, sleep restriction); hypnotics are second-line.'
 },
 {
@@ -1552,12 +1555,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 16-year-old assigned male at birth comes with a parent to a primary care visit. Since early childhood, the teen has felt strongly that she is a girl, has used a female name with friends for 2 years and is distressed by facial hair and voice changes. She has no psychosis and is doing well in school but has had low mood related to bullying. The parent is supportive and asks how to help.',
  ask:'What is the most appropriate approach?',
  c:[
-  ['Refer for therapy aimed at changing her gender identity', 'Conversion efforts are harmful and rejected by major medical organizations.'],
-  ['Tell the family this is a phase that will pass', 'Dismissal harms trust and does not address distress.'],
   ['Diagnose a psychotic disorder', 'Gender identity is not a delusion.'],
-  ['Use her chosen name and pronouns, screen for depression and safety, and refer to a multidisciplinary gender care team', 'Correct. Gender dysphoria is a marked incongruence between experienced and assigned gender for ≥6 months with distress. Care is affirming and individualized: respectful language, mental health screening (high rates of depression and suicidality, often linked to stigma), family support and referral to specialists who assess options, which may include puberty suppression or hormones depending on age, local law and guidelines.'],
+  ['Start hormones at this visit', 'Hormone decisions need specialist evaluation.'],
   ['Avoid discussing gender to protect confidentiality', 'Discussion with the teen and family is appropriate.'],
-  ['Start hormones at this visit', 'Hormone decisions need specialist evaluation.']
+  ['Use her chosen name and pronouns, screen for depression and safety, and refer to a multidisciplinary gender care team', 'Correct. Gender dysphoria is a marked incongruence between experienced and assigned gender for ≥6 months with distress. Care is affirming and individualized: respectful language, mental health screening (high rates of depression and suicidality, often linked to stigma), family support and referral to specialists who assess options, which may include puberty suppression or hormones depending on age, local law and guidelines.'],
+  ['Tell the family this is a phase that will pass', 'Dismissal harms trust and does not address distress.'],
+  ['Refer for therapy aimed at changing her gender identity', 'Conversion efforts are harmful and rejected by major medical organizations.']
  ], a:3,
  k:'Gender dysphoria: incongruence ≥6 months with distress; affirming language, screen mood/safety, multidisciplinary referral.'
 },
@@ -1566,13 +1569,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A researcher studies renal handling of para-aminohippuric acid (PAH) and penicillin in dogs. At low plasma levels, nearly all PAH entering the kidney is removed in one pass, so its clearance approximates renal plasma flow. Adding probenecid reduces PAH and penicillin secretion. A patient taking methotrexate is later given high-dose penicillin and probenecid, and methotrexate levels rise.',
  ask:'Where and how are these organic anions secreted?',
  c:[
-  ['In the proximal tubule by SGLT2', 'SGLT2 reabsorbs glucose.'],
-  ['In the distal tubule by the thiazide-sensitive transporter', 'This reabsorbs NaCl.'],
   ['In the collecting duct by H+ ATPase', 'Intercalated cells secrete H+.'],
   ['In the proximal tubule by organic anion transporters on the basolateral membrane', 'Correct. The proximal tubule secretes organic anions (PAH, penicillins, methotrexate, NSAIDs, diuretics, uric acid) through OAT1/OAT3, and organic cations through OCTs. Probenecid competes for OATs, raising levels of penicillin and methotrexate. Because PAH is filtered and secreted almost completely, its clearance estimates effective renal plasma flow (slightly underestimating it).'],
-  ['By glomerular filtration alone', 'Filtration alone could not clear nearly all PAH in one pass.'],
-  ['In the loop of Henle by NKCC2', 'NKCC2 transports Na+, K+ and 2 Cl−.']
- ], a:3,
+  ['In the loop of Henle by NKCC2', 'NKCC2 transports Na+, K+ and 2 Cl−.'],
+  ['In the distal tubule by the thiazide-sensitive transporter', 'This reabsorbs NaCl.'],
+  ['In the proximal tubule by SGLT2', 'SGLT2 reabsorbs glucose.'],
+  ['By glomerular filtration alone', 'Filtration alone could not clear nearly all PAH in one pass.']
+ ], a:1,
  k:'Proximal tubule OATs secrete PAH, penicillin, methotrexate, diuretics; probenecid competes; PAH clearance ≈ RPF.'
 },
 {
@@ -1580,13 +1583,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 36-week newborn dies of respiratory failure shortly after birth despite resuscitation. Prenatal ultrasound at 20 weeks showed no amniotic fluid and no visible kidneys or bladder. The baby has flattened nose, low-set ears, recessed chin, clubbed feet and limb contractures. Autopsy confirms absent kidneys.',
  ask:'What is the main reason for the infant\'s respiratory failure?',
  c:[
-  ['Surfactant deficiency from prematurity', 'At 36 weeks surfactant is often sufficient; hypoplasia is the main issue.'],
   ['Pulmonary hypoplasia because the lack of fetal urine leaves too little amniotic fluid for normal lung growth', 'Correct. After about 16 weeks, fetal urine is the main source of amniotic fluid. Oligohydramnios (from bilateral renal agenesis, ARPKD, posterior urethral valves or chronic leak) compresses the fetus (Potter sequence: flat face, limb deformities) and prevents lung development, which is the usual cause of death.'],
+  ['Congenital diaphragmatic hernia', 'No hernia is described.'],
   ['Tracheoesophageal fistula', 'That causes feeding problems and polyhydramnios.'],
   ['Neonatal pneumonia', 'Not related to absent kidneys.'],
-  ['Congenital diaphragmatic hernia', 'No hernia is described.'],
+  ['Surfactant deficiency from prematurity', 'At 36 weeks surfactant is often sufficient; hypoplasia is the main issue.'],
   ['Meconium aspiration', 'No meconium is described.']
- ], a:1,
+ ], a:0,
  k:'Potter sequence: oligohydramnios (renal agenesis, ARPKD, PUV) → pulmonary hypoplasia (death), flat face, limb deformities.'
 },
 {
@@ -1595,13 +1598,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Calcium','10.2 mg/dL'],['Phosphate','6.4 mg/dL'],['PTH','980 pg/mL'],['Alkaline phosphatase','210 U/L']],
  ask:'Which adverse effect is most important to monitor with this drug?',
  c:[
-  ['Hypocalcemia', 'Correct. Cinacalcet is a calcimimetic that increases the sensitivity of the calcium-sensing receptor (a GPCR) on parathyroid cells, lowering PTH without raising calcium. It treats secondary hyperparathyroidism in dialysis patients and parathyroid carcinoma. The main risk is hypocalcemia (and QT prolongation, nausea).'],
-  ['Hyperphosphatemia', 'It tends to lower phosphate.'],
   ['Hypercalcemia', 'Cinacalcet lowers calcium.'],
+  ['Hyperphosphatemia', 'It tends to lower phosphate.'],
   ['Hypermagnesemia', 'Not typical.'],
+  ['Hypocalcemia', 'Correct. Cinacalcet is a calcimimetic that increases the sensitivity of the calcium-sensing receptor (a GPCR) on parathyroid cells, lowering PTH without raising calcium. It treats secondary hyperparathyroidism in dialysis patients and parathyroid carcinoma. The main risk is hypocalcemia (and QT prolongation, nausea).'],
   ['Hepatotoxicity', 'Not a main concern.'],
   ['Hyperkalemia', 'Not typical.']
- ], a:0,
+ ], a:3,
  k:'Cinacalcet: calcimimetic (↑ CaSR sensitivity) → ↓ PTH in secondary HPT/parathyroid cancer; watch for hypocalcemia.'
 },
 {
@@ -1610,11 +1613,11 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['BUN','64 mg/dL'],['Creatinine','2.1 mg/dL (baseline 0.9)'],['Urine sodium','9 mEq/L'],['Urine osmolality','680 mOsm/kg'],['FENa','0.4%'],['Urinalysis','Bland, hyaline casts']],
  ask:'Why is the BUN-to-creatinine ratio greater than 20:1?',
  c:[
-  ['GI bleeding raises BUN', 'No bleeding is described.'],
-  ['Creatinine is secreted more in dehydration', 'Not the mechanism.'],
-  ['Muscle breakdown raises creatinine', 'Creatinine rise would lower the ratio.'],
   ['Damaged tubules secrete urea', 'Tubules are intact in prerenal states.'],
   ['Urea production falls with vomiting', 'This would lower BUN.'],
+  ['Creatinine is secreted more in dehydration', 'Not the mechanism.'],
+  ['Muscle breakdown raises creatinine', 'Creatinine rise would lower the ratio.'],
+  ['GI bleeding raises BUN', 'No bleeding is described.'],
   ['Low tubular flow and high ADH increase urea reabsorption in the proximal tubule and medullary collecting duct, while creatinine is not reabsorbed', 'Correct. In prerenal azotemia (low renal perfusion), the kidney avidly reabsorbs sodium and water; urea follows passively and through ADH-regulated urea transporters, so BUN rises disproportionately (BUN:Cr >20). Tubules are intact, so FENa <1% and urine is concentrated. In acute tubular necrosis, BUN:Cr is <15, FENa >2%, with muddy brown casts.']
  ], a:5,
  k:'Prerenal azotemia: BUN:Cr >20, FENa <1%, concentrated urine, hyaline casts; ↑ urea reabsorption with low flow and ADH.'
@@ -1625,12 +1628,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which feature is expected in the affected renal tissue?',
  c:[
   ['Fat necrosis', 'Seen in pancreatitis and breast.'],
-  ['Liquefactive necrosis', 'Liquefactive necrosis is typical of brain infarcts and abscesses.'],
   ['Wedge-shaped pale infarct with coagulative necrosis', 'Correct. The renal artery branches are end arteries, so embolic occlusion (often from atrial fibrillation) causes a pale, wedge-shaped infarct with coagulative necrosis. Clues: flank pain, hematuria, very high LDH out of proportion to liver enzymes, and no stone on CT. Treatment includes anticoagulation and sometimes thrombolysis.'],
   ['Hemorrhagic red infarct', 'Red infarcts occur in organs with dual supply or loose tissue (lung, intestine).'],
   ['Fibrinoid necrosis of arterioles', 'Seen in malignant hypertension and vasculitis.'],
-  ['Caseous necrosis', 'Seen in tuberculosis.']
- ], a:2,
+  ['Caseous necrosis', 'Seen in tuberculosis.'],
+  ['Liquefactive necrosis', 'Liquefactive necrosis is typical of brain infarcts and abscesses.']
+ ], a:1,
  k:'Renal infarct: end-artery occlusion (AF embolus), flank pain, hematuria, very high LDH, wedge-shaped pale coagulative infarct.'
 },
 {
@@ -1638,12 +1641,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A histology student examines a kidney section. In the cortex, tubules have tall cuboidal cells with an eosinophilic cytoplasm, a prominent luminal brush border and many mitochondria between infoldings of the basolateral membrane. Another set of tubules nearby has cleaner lumens and no brush border.',
  ask:'Which function is most specific to the tubule with the brush border?',
  c:[
-  ['Renin secretion', 'That is juxtaglomerular cells.'],
   ['Calcium reabsorption regulated by PTH', 'That is mainly the distal convoluted tubule.'],
+  ['Renin secretion', 'That is juxtaglomerular cells.'],
+  ['Secretion of potassium by principal cells', 'That is the collecting duct.'],
   ['Generation of the medullary concentration gradient', 'That is the loop of Henle.'],
-  ['Concentrating urine with ADH-regulated aquaporin-2', 'That is the collecting duct.'],
   ['Reabsorption of most filtered sodium, water, glucose, amino acids, phosphate and bicarbonate', 'Correct. The proximal convoluted tubule reabsorbs about two-thirds of filtered sodium and water and nearly all glucose (SGLT2), amino acids and most bicarbonate and phosphate. Its microvilli increase surface area; basolateral mitochondria power Na+/K+-ATPase. It is very vulnerable to ischemic and toxic injury (ATN). Fanconi syndrome is generalized PCT dysfunction.'],
-  ['Secretion of potassium by principal cells', 'That is the collecting duct.']
+  ['Concentrating urine with ADH-regulated aquaporin-2', 'That is the collecting duct.']
  ], a:4,
  k:'PCT: brush border, many mitochondria; reabsorbs ~65% Na/water, all glucose/amino acids, most HCO3−/phosphate; vulnerable in ATN; Fanconi.'
 },
@@ -1653,13 +1656,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Creatinine','3.6 mg/dL (baseline 1.0)'],['BUN','58 mg/dL'],['Potassium','5.6 mEq/L'],['Urinalysis','Bland']],
  ask:'Which finding is expected after a urinary catheter relieves the obstruction?',
  c:[
-  ['Immediate oliguria', 'Urine output increases after relief.'],
-  ['Permanent dialysis dependence in most patients', 'Prompt relief usually restores function.'],
-  ['Hyperkalemia worsening over days', 'Potassium tends to fall with diuresis.'],
-  ['Hypertensive crisis', 'Not expected.'],
   ['Brisk diuresis with risk of sodium, potassium and volume loss', 'Correct. Bilateral obstruction (or obstruction of a solitary kidney) causes postrenal AKI. Back-pressure lowers GFR and damages tubules. After relief, postobstructive diuresis occurs from excretion of retained urea and salt and a temporary concentrating defect, which can cause dehydration and electrolyte loss. Early relief usually restores function.'],
-  ['Hypercalcemia', 'Not expected.']
- ], a:4,
+  ['Immediate oliguria', 'Urine output increases after relief.'],
+  ['Hypertensive crisis', 'Not expected.'],
+  ['Permanent dialysis dependence in most patients', 'Prompt relief usually restores function.'],
+  ['Hypercalcemia', 'Not expected.'],
+  ['Hyperkalemia worsening over days', 'Potassium tends to fall with diuresis.']
+ ], a:0,
  k:'Postrenal AKI: bilateral obstruction (BPH), hydronephrosis; relief → postobstructive diuresis with volume and electrolyte loss.'
 },
 {
@@ -1669,11 +1672,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Why is the urine dipstick negative despite heavy proteinuria?',
  c:[
   ['The protein is albumin, which the dipstick misses', 'Dipsticks detect albumin best.'],
-  ['The 24-hour collection was incorrect', 'Light chains explain the discrepancy.'],
-  ['The protein is mostly free light chains (Bence Jones protein), which the dipstick does not detect well', 'Correct. Cast nephropathy (myeloma kidney) occurs when filtered light chains bind Tamm-Horsfall protein (uromodulin) in the distal tubule, forming obstructive casts with giant-cell reaction. Dipsticks detect mainly albumin, so light chains are missed; sulfosalicylic acid or urine protein electrophoresis detects them. Hypercalcemia, dehydration and NSAIDs worsen it.'],
-  ['The protein is AL amyloid, which the dipstick misses', 'AL amyloid deposits in glomeruli and usually causes heavy albuminuria, which a dipstick detects.'],
   ['Hypercalcemia blocks the dipstick reaction', 'Not the explanation.'],
-  ['The dipstick detects only glucose', 'Dipsticks detect protein, mostly albumin.']
+  ['The protein is mostly free light chains (Bence Jones protein), which the dipstick does not detect well', 'Correct. Cast nephropathy (myeloma kidney) occurs when filtered light chains bind Tamm-Horsfall protein (uromodulin) in the distal tubule, forming obstructive casts with giant-cell reaction. Dipsticks detect mainly albumin, so light chains are missed; sulfosalicylic acid or urine protein electrophoresis detects them. Hypercalcemia, dehydration and NSAIDs worsen it.'],
+  ['The dipstick detects only glucose', 'Dipsticks detect protein, mostly albumin.'],
+  ['The protein is AL amyloid, which the dipstick misses', 'AL amyloid deposits in glomeruli and usually causes heavy albuminuria, which a dipstick detects.'],
+  ['The 24-hour collection was incorrect', 'Light chains explain the discrepancy.']
  ], a:2,
  k:'Myeloma cast nephropathy: light chains + Tamm-Horsfall → distal casts with giant cells; dipstick misses light chains (use SSA/UPEP).'
 },
@@ -1682,11 +1685,11 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 72-year-old man with diabetes and chronic kidney disease (baseline creatinine 1.8 mg/dL) undergoes coronary angiography with iodinated contrast. Forty-eight hours later his creatinine is 2.7 mg/dL. Urine output is mildly reduced. He took metformin and an NSAID before the procedure. Urinalysis shows a few granular casts.',
  ask:'Which measure most effectively lowers the risk of this complication in future procedures?',
  c:[
-  ['Using high-osmolar contrast', 'Low- or iso-osmolar contrast is preferred.'],
-  ['IV isotonic fluids before and after the procedure, using the lowest contrast volume possible', 'Correct. Contrast-associated AKI results from renal vasoconstriction (medullary hypoxia) and direct tubular toxicity, with creatinine rising 24–48 hours later and peaking at 3–5 days. Risk factors: CKD, diabetes, volume depletion, high contrast volume and nephrotoxins (NSAIDs). Prevention: isotonic IV fluids, low-osmolar or iso-osmolar contrast, minimal volume, and holding NSAIDs. N-acetylcysteine and bicarbonate have not shown clear benefit.'],
-  ['Loop diuretics before contrast', 'Diuretics can worsen volume depletion.'],
-  ['Hemodialysis immediately after contrast', 'Prophylactic dialysis is not effective.'],
   ['High-dose N-acetylcysteine alone', 'Not proven effective.'],
+  ['IV isotonic fluids before and after the procedure, using the lowest contrast volume possible', 'Correct. Contrast-associated AKI results from renal vasoconstriction (medullary hypoxia) and direct tubular toxicity, with creatinine rising 24–48 hours later and peaking at 3–5 days. Risk factors: CKD, diabetes, volume depletion, high contrast volume and nephrotoxins (NSAIDs). Prevention: isotonic IV fluids, low-osmolar or iso-osmolar contrast, minimal volume, and holding NSAIDs. N-acetylcysteine and bicarbonate have not shown clear benefit.'],
+  ['Hemodialysis immediately after contrast', 'Prophylactic dialysis is not effective.'],
+  ['Loop diuretics before contrast', 'Diuretics can worsen volume depletion.'],
+  ['Using high-osmolar contrast', 'Low- or iso-osmolar contrast is preferred.'],
   ['Continuing NSAIDs', 'NSAIDs increase risk.']
  ], a:1,
  k:'Contrast-associated AKI: Cr ↑ at 24–48 h; risk CKD, diabetes, volume depletion; prevent with IV isotonic fluids, minimal low/iso-osmolar contrast.'
@@ -1697,13 +1700,13 @@ window.ORIGINAL_QUESTIONS.push(
  ex:[{t:'table',title:'Serum β-hCG',head:['Day','β-hCG (mIU/mL)'],rows:[['Day 1','1,250'],['Day 3 (48 h later)','1,410']]}],
  ask:'Which conclusion is best supported by these values?',
  c:[
-  ['The values exclude ectopic pregnancy', 'A slow rise raises concern for ectopic pregnancy.'],
+  ['This pattern indicates a molar pregnancy', 'Molar pregnancies have very high hCG.'],
   ['A complete miscarriage is certain', 'hCG is still rising.'],
+  ['The pregnancy is normal because hCG is rising', 'The rise is too slow.'],
   ['hCG doubles every 7 days in a normal pregnancy', 'It doubles about every 48 hours early on.'],
   ['The pregnancy is abnormal, because a viable early intrauterine pregnancy usually raises hCG by at least about 35–50% in 48 hours', 'Correct. In early viable pregnancy hCG roughly doubles every 48 hours (minimum expected rise ~35% or more depending on starting level), peaking at 8–10 weeks. A slow rise (here 13%) suggests ectopic pregnancy or failing intrauterine pregnancy. Above the discriminatory zone (~1,500–3,500 mIU/mL), a normal intrauterine pregnancy should be visible on transvaginal ultrasound. Stable patients with suspected ectopic and low hCG may get methotrexate.'],
-  ['This pattern indicates a molar pregnancy', 'Molar pregnancies have very high hCG.'],
-  ['The pregnancy is normal because hCG is rising', 'The rise is too slow.']
- ], a:3,
+  ['The values exclude ectopic pregnancy', 'A slow rise raises concern for ectopic pregnancy.']
+ ], a:4,
  k:'Early viable pregnancy: hCG ~doubles in 48 h (min rise ~35–50%); slow rise → ectopic or failing pregnancy; discriminatory zone ~1,500–3,500.'
 },
 {
@@ -1712,12 +1715,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which statement best explains why surgery is recommended and what risk remains?',
  c:[
   ['The main risk is testicular torsion only', 'Torsion is possible, but infertility and cancer are the main concerns.'],
-  ['Undescended testes produce no testosterone', 'Leydig function is usually preserved.'],
   ['The condition is caused by low FSH', 'It is usually not hormonal.'],
-  ['Most testes descend after age 2', 'Descent after 6 months is uncommon.'],
+  ['Undescended testes produce no testosterone', 'Leydig function is usually preserved.'],
+  ['Higher temperature outside the scrotum damages germ cells and Sertoli function; orchiopexy improves fertility, but germ cell tumor risk stays raised', 'Correct. Cryptorchidism is the most common genital anomaly in newborn boys, more frequent in preterm infants. Testes that have not descended by 6 months rarely descend later; orchiopexy is done at 6–18 months. Heat impairs spermatogenesis (↓ inhibin, ↑ FSH), while Leydig cells and testosterone are usually normal. Risk of germ cell tumors (seminoma) remains higher even after repair, but repair allows self-exam.'],
   ['Orchiopexy returns cancer risk to the general-population level', 'Risk is reduced but stays above average.'],
-  ['Higher temperature outside the scrotum damages germ cells and Sertoli function; orchiopexy improves fertility, but germ cell tumor risk stays raised', 'Correct. Cryptorchidism is the most common genital anomaly in newborn boys, more frequent in preterm infants. Testes that have not descended by 6 months rarely descend later; orchiopexy is done at 6–18 months. Heat impairs spermatogenesis (↓ inhibin, ↑ FSH), while Leydig cells and testosterone are usually normal. Risk of germ cell tumors (seminoma) remains higher even after repair, but repair allows self-exam.']
- ], a:5,
+  ['Most testes descend after age 2', 'Descent after 6 months is uncommon.']
+ ], a:3,
  k:'Cryptorchidism: orchiopexy at 6–18 mo; heat impairs spermatogenesis (Sertoli/germ cells), testosterone normal; ↑ seminoma risk persists.'
 },
 {
@@ -1726,11 +1729,11 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which embryologic failure best explains these findings, and which other organ system should be checked?',
  c:[
   ['Failure of the paramesonephric (Müllerian) ducts to develop; evaluate the kidneys', 'Correct. Müllerian agenesis (Mayer-Rokitansky-Küster-Hauser syndrome) causes absent uterus and upper vagina with normal ovaries (which arise from gonadal ridge), so secondary sex characteristics are normal. Renal anomalies (agenesis, ectopic kidney) and skeletal anomalies are common because Müllerian and mesonephric development are linked. Androgen insensitivity syndrome looks similar but has 46,XY, male testosterone levels and scant pubic hair.'],
-  ['Gonadal dysgenesis; check the heart', 'Ovaries are normal; Turner syndrome has short stature and absent breast development.'],
   ['Imperforate hymen; check for hematocolpos', 'The uterus would be present.'],
+  ['Gonadal dysgenesis; check the heart', 'Ovaries are normal; Turner syndrome has short stature and absent breast development.'],
   ['Androgen insensitivity; check for inguinal testes', 'Karyotype is 46,XX and pubic hair is normal.'],
-  ['5α-reductase deficiency; check the prostate', 'This affects 46,XY individuals.'],
-  ['Failure of mesonephric (Wolffian) duct regression; check hearing', 'Wolffian regression is normal in females.']
+  ['Failure of mesonephric (Wolffian) duct regression; check hearing', 'Wolffian regression is normal in females.'],
+  ['5α-reductase deficiency; check the prostate', 'This affects 46,XY individuals.']
  ], a:0,
  k:'MRKH: Müllerian agenesis, 46,XX, normal ovaries/breasts/hair, absent uterus/upper vagina; check renal anomalies.'
 },
@@ -1739,28 +1742,30 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A newborn has a large head, seizures and is small for gestational age. Ophthalmologic exam shows posterior chorioretinitis. Head CT shows hydrocephalus and diffuse calcifications scattered throughout the brain parenchyma. During pregnancy, the mother had a mild flu-like illness after cleaning out a sandbox used by outdoor cats and eating rare lamb.',
  ask:'What is the most likely cause?',
  c:[
-  ['Treponema pallidum', 'Syphilis causes rhinitis, rash and bone changes.'],
-  ['Cytomegalovirus', 'CMV causes periventricular calcifications, microcephaly and hearing loss.'],
+  ['Herpes simplex virus', 'HSV causes skin, eye, mouth or CNS disease after delivery.'],
   ['Rubella', 'Rubella causes cataracts, deafness and PDA.'],
   ['Zika virus', 'Zika causes severe microcephaly, not hydrocephalus with a large head.'],
-  ['Toxoplasma gondii', 'Correct. Congenital toxoplasmosis: classic triad of chorioretinitis, hydrocephalus and diffuse intracranial calcifications. Transmission is from cat feces (oocysts) or undercooked meat (tissue cysts). Infection later in pregnancy is more often transmitted but less severe. Pregnant women may receive spiramycin (to reduce transmission) or pyrimethamine-sulfadiazine with leucovorin if the fetus is infected.'],
-  ['Herpes simplex virus', 'HSV causes skin, eye, mouth or CNS disease after delivery.']
- ], a:4,
+  ['Cytomegalovirus', 'CMV causes periventricular calcifications, microcephaly and hearing loss.'],
+  ['Treponema pallidum', 'Syphilis causes rhinitis, rash and bone changes.'],
+  ['Toxoplasma gondii', 'Correct. Congenital toxoplasmosis: classic triad of chorioretinitis, hydrocephalus and diffuse intracranial calcifications. Transmission is from cat feces (oocysts) or undercooked meat (tissue cysts). Infection later in pregnancy is more often transmitted but less severe. Pregnant women may receive spiramycin (to reduce transmission) or pyrimethamine-sulfadiazine with leucovorin if the fetus is infected.']
+ ], a:5,
  k:'Congenital toxoplasmosis: chorioretinitis, hydrocephalus, diffuse calcifications; cat feces/undercooked meat; spiramycin in pregnancy.'
 },
 {
- id:'rp99', s:'Reproductive', d:'Anatomy',
- q:'A 24-year-old man and his partner have been unable to conceive for 18 months. He notices a dull ache in the left scrotum after standing for long periods. Exam while standing shows a soft scrotal mass above the left testis that feels like a "bag of worms," increases with Valsalva and decreases when lying down. Semen analysis shows low sperm count and motility.',
- ask:'Why does this finding usually occur on the left side?',
+ id:'rp99', s:'Reproductive', d:'Physiology',
+ q:'A 34-year-old woman, gravida 1, at 40 weeks of gestation is in active labor after induction with oxytocin. She has preeclampsia without severe features. Her contractions occur every 2 minutes. Continuous fetal heart rate monitoring had a baseline of 140/min with moderate variability. Over the past 40 minutes, the tracing shows a gradual decrease in fetal heart rate that begins after the peak of each contraction and returns to baseline only after the contraction ends, with a nadir of 115/min. Variability has decreased to minimal. Maternal blood pressure is 152/96 mm Hg, pulse is 92/min and temperature is 37.1°C. The oxytocin infusion is stopped, she is turned onto her left side, and IV fluids are given.',
+ ex:[{t:'line',title:'Fetal heart rate and contractions (schematic)',x:{label:'Time (min)',min:0,max:6,step:1},y:{label:'Value',min:0,max:160,step:20},series:[{name:'Fetal heart rate (/min)',pts:[[0,140],[0.5,140],[1,140],[1.3,135],[1.6,122],[1.9,116],[2.2,124],[2.5,136],[2.8,140],[3,140],[3.5,140],[3.8,134],[4.1,121],[4.4,115],[4.7,123],[5,135],[5.3,140],[6,140]]},{name:'Contraction pressure (mm Hg)',dash:true,pts:[[0,10],[0.6,12],[1,40],[1.3,60],[1.6,35],[1.9,12],[3,10],[3.1,12],[3.5,40],[3.8,60],[4.1,35],[4.4,12],[6,10]]}]}],
+ ask:'Which mechanism best explains this pattern?',
  c:[
-  ['The left testicular artery is longer', 'Arterial length does not cause varicocele.'],
-  ['The left testis descends later', 'Not the explanation.'],
-  ['The left vas deferens is narrower', 'Not related.'],
-  ['The left spermatic cord has no valves in the artery', 'Valve problems are in the veins.'],
-  ['The left gonadal vein drains directly into the IVC', 'The right gonadal vein drains into the IVC.'],
-  ['The left gonadal vein drains at a right angle into the higher-pressure left renal vein', 'Correct. Varicocele is dilation of the pampiniform plexus. The left testicular vein enters the left renal vein at a right angle, and the renal vein can be compressed between the aorta and SMA (nutcracker), raising pressure; the right testicular vein enters the IVC obliquely. Varicoceles raise testicular temperature and are a common treatable cause of male infertility. A sudden right-sided or non-reducing varicocele suggests a mass compressing the IVC or renal vein (e.g., renal cell carcinoma).']
- ], a:5,
- k:'Varicocele: left (gonadal vein → left renal vein at right angle), bag of worms, ↓ with lying, infertility from heat; sudden right side → look for mass.'
+  ['Head compression during contractions increases vagal tone, producing decelerations that mirror each contraction', 'Early decelerations mirror the contraction and are benign.'],
+  ['Uteroplacental insufficiency: contractions reduce flow through the intervillous space, and fetal hypoxemia triggers a chemoreceptor-mediated vagal reflex (and later direct myocardial depression), delaying the heart rate fall until after the contraction peak', 'Correct. Late decelerations are gradual, begin after the contraction peak and recover after the contraction ends. They reflect reduced oxygen delivery across the placenta during contractions, as in preeclampsia, uterine tachysystole from oxytocin, maternal hypotension or abruption. Recurrent late decelerations with minimal variability suggest fetal acidemia. Management is intrauterine resuscitation (stop oxytocin, reposition, fluids, oxygen as needed, treat hypotension) and expedited delivery if the pattern persists.'],
+  ['Fetal movement activates the sympathetic system', 'Fetal movement causes accelerations, which are reassuring.'],
+  ['Umbilical cord compression causes abrupt decelerations unrelated in timing to contractions', 'Variable decelerations are abrupt and vary in timing and shape.'],
+  ['Normal fetal sleep cycles reduce variability', 'Sleep cycles reduce variability briefly but do not cause late decelerations.'],
+  ['Maternal fever raises fetal metabolic rate', 'She is afebrile; fever causes fetal tachycardia.'],
+  ['Fetal anemia causes a sinusoidal pattern', 'A sinusoidal pattern is a smooth wave, typical of severe fetal anemia.']
+ ], a:1,
+ k:'Fetal heart rate: early decels (head compression, mirror contraction, benign); variable (cord compression, abrupt); late (uteroplacental insufficiency, after peak; preeclampsia, tachysystole) → resuscitate, deliver.'
 },
 {
  id:'rp100', s:'Reproductive', d:'Histology',
@@ -1768,12 +1773,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which cell completes meiosis I to produce two haploid cells, each with duplicated chromatids?',
  c:[
   ['The spermatid', 'Spermatids undergo spermiogenesis, not meiosis.'],
-  ['The spermatogonium', 'Spermatogonia divide by mitosis.'],
-  ['The Leydig cell', 'Leydig cells make testosterone in the interstitium.'],
+  ['The secondary spermatocyte', 'This completes meiosis II.'],
   ['The primary spermatocyte', 'Correct. Spermatogonia (2N, near the basement membrane) divide by mitosis. Primary spermatocytes (2N, 4C; the largest germ cells, with long prophase I) complete meiosis I to form secondary spermatocytes (1N, 2C), which quickly complete meiosis II to form spermatids (1N, 1C). Spermatids mature into spermatozoa through spermiogenesis (acrosome from Golgi, flagellum from centriole). The whole process takes about 64–74 days.'],
+  ['The spermatogonium', 'Spermatogonia divide by mitosis.'],
   ['The Sertoli cell', 'Sertoli cells are supporting cells.'],
-  ['The secondary spermatocyte', 'This completes meiosis II.']
- ], a:3,
+  ['The Leydig cell', 'Leydig cells make testosterone in the interstitium.']
+ ], a:2,
  k:'Spermatogenesis: spermatogonium (mitosis) → primary spermatocyte (meiosis I) → secondary spermatocyte (meiosis II) → spermatid → spermiogenesis.'
 },
 {
@@ -1781,13 +1786,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 28-year-old woman has twins. Ultrasound at 12 weeks shows a single placenta with a thin dividing membrane (a "T sign"). At 20 weeks, one twin has a distended bladder and polyhydramnios, while the other has no visible bladder, oligohydramnios and is "stuck" against the uterine wall. Doppler studies of the smaller twin show abnormal umbilical artery flow.',
  ask:'What is the underlying mechanism?',
  c:[
-  ['Maternal diabetes causing polyhydramnios in one twin', 'This does not explain the donor twin.'],
   ['Placental abruption', 'Abruption causes bleeding and pain.'],
-  ['Unbalanced placental arteriovenous connections shift blood from the donor twin to the recipient twin', 'Correct. Twin-twin transfusion syndrome occurs in monochorionic twins (shared placenta, from splitting at days 4–8). Vascular anastomoses deliver blood from donor to recipient. The donor becomes hypovolemic with low urine output (oligohydramnios); the recipient becomes volume overloaded with polyuria, polyhydramnios and heart failure. Fetoscopic laser ablation of the connections is the treatment for severe cases.'],
   ['Fetal renal agenesis in the smaller twin', 'The pattern reflects blood shifts, not a renal defect.'],
+  ['Dizygotic twins with separate placentas exchanging blood', 'Dichorionic placentas rarely have connections.'],
+  ['Maternal diabetes causing polyhydramnios in one twin', 'This does not explain the donor twin.'],
   ['Rh alloimmunization of one twin', 'This would not cause opposite fluid states.'],
-  ['Dizygotic twins with separate placentas exchanging blood', 'Dichorionic placentas rarely have connections.']
- ], a:2,
+  ['Unbalanced placental arteriovenous connections shift blood from the donor twin to the recipient twin', 'Correct. Twin-twin transfusion syndrome occurs in monochorionic twins (shared placenta, from splitting at days 4–8). Vascular anastomoses deliver blood from donor to recipient. The donor becomes hypovolemic with low urine output (oligohydramnios); the recipient becomes volume overloaded with polyuria, polyhydramnios and heart failure. Fetoscopic laser ablation of the connections is the treatment for severe cases.']
+ ], a:5,
  k:'TTTS: monochorionic twins, placental anastomoses; donor (oligohydramnios, growth restriction), recipient (polyhydramnios, heart failure); laser ablation.'
 },
 {
@@ -1795,13 +1800,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 3-month-old boy has a painless swelling in the right scrotum that seems larger at the end of the day and smaller in the morning. The testis cannot be felt separately on palpation. A penlight held against the scrotum makes the swelling glow. The swelling does not extend into the inguinal canal and is not tender.',
  ask:'Which structure most likely failed to close?',
  c:[
-  ['The urachus', 'A patent urachus drains urine at the umbilicus.'],
   ['The processus vaginalis', 'Correct. A communicating hydrocele results from a patent processus vaginalis that lets peritoneal fluid enter the tunica vaginalis; size changes during the day. It transilluminates. Most close by 12 months; repair is needed if it persists or if a hernia develops. Indirect inguinal hernias also come from a patent processus vaginalis. In adults, hydroceles can be reactive (tumor, infection).'],
   ['The inguinal ligament', 'This is not an embryonic channel.'],
-  ['The tunica albuginea', 'This covers the testis.'],
   ['The gubernaculum', 'The gubernaculum guides testicular descent.'],
+  ['The tunica albuginea', 'This covers the testis.'],
+  ['The urachus', 'A patent urachus drains urine at the umbilicus.'],
   ['The vitelline duct', 'This causes Meckel diverticulum.']
- ], a:1,
+ ], a:0,
  k:'Hydrocele: fluid in tunica vaginalis; communicating type from patent processus vaginalis; transilluminates; most close by 1 year.'
 },
 {
@@ -1809,13 +1814,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 16-year-old girl comes alone to clinic and asks for birth control. She is sexually active with one partner and uses condoms inconsistently. She forgets to take daily medications and does not want her parents to know. She has no medical problems, no migraine and does not smoke. Pregnancy test is negative.',
  ask:'Which option is most appropriate, and how does it prevent pregnancy?',
  c:[
+  ['Spermicide alone', 'High failure rate.'],
   ['An etonogestrel subdermal implant, which mainly suppresses ovulation and thickens cervical mucus', 'Correct. Long-acting reversible contraception (implant, IUDs) is first-line for adolescents because it does not depend on daily use and has the lowest failure rates (<1%/year). The implant releases a progestin that blocks the LH surge and thickens cervical mucus. Irregular bleeding is the main side effect. Minors can consent to contraception in most states, and condoms are still advised to prevent STIs.'],
-  ['Combined oral contraceptive pills, which work best with missed doses', 'Pills need daily adherence and have higher typical-use failure.'],
-  ['Emergency contraception every month', 'Not for regular use.'],
-  ['Withdrawal method', 'High failure rate.'],
   ['Depot medroxyprogesterone, which has no effect on bone', 'DMPA reduces bone density, a concern in teens.'],
-  ['Spermicide alone', 'High failure rate.']
- ], a:0,
+  ['Withdrawal method', 'High failure rate.'],
+  ['Combined oral contraceptive pills, which work best with missed doses', 'Pills need daily adherence and have higher typical-use failure.'],
+  ['Emergency contraception every month', 'Not for regular use.']
+ ], a:1,
  k:'Adolescent contraception: LARC (implant, IUD) first-line; etonogestrel implant suppresses ovulation and thickens mucus; minors can consent.'
 },
 {
@@ -1823,13 +1828,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 66-year-old woman has had vulvar itching and painful intercourse for 2 years. Exam shows thin, white, wrinkled "cigarette paper" skin around the labia and perianal area in a figure-of-eight pattern, with loss of the labia minora. Biopsy shows thinned epidermis, loss of rete ridges, a band of homogenized collagen in the upper dermis and a band of lymphocytes below it.',
  ask:'Which statement about this condition is most accurate?',
  c:[
-  ['It is a fungal infection treated with fluconazole', 'Not infectious.'],
-  ['It has thickened epidermis with hyperkeratosis', 'That describes lichen simplex chronicus (no cancer risk).'],
-  ['It is treated with high-potency topical corticosteroids and slightly increases the risk of vulvar squamous cell carcinoma', 'Correct. Lichen sclerosus is a chronic inflammatory skin condition (possibly autoimmune) mostly of postmenopausal women and prepubertal girls. It causes white atrophic plaques, scarring and loss of architecture. First-line treatment is clobetasol. It raises the risk of HPV-negative (differentiated VIN) vulvar squamous cell carcinoma, so long-term follow-up is needed.'],
   ['It mainly affects women of reproductive age', 'It mostly affects postmenopausal women and girls.'],
+  ['It has thickened epidermis with hyperkeratosis', 'That describes lichen simplex chronicus (no cancer risk).'],
   ['It is a premalignant lesion requiring vulvectomy', 'Treatment is topical steroids.'],
+  ['It is a fungal infection treated with fluconazole', 'Not infectious.'],
+  ['It is treated with high-potency topical corticosteroids and slightly increases the risk of vulvar squamous cell carcinoma', 'Correct. Lichen sclerosus is a chronic inflammatory skin condition (possibly autoimmune) mostly of postmenopausal women and prepubertal girls. It causes white atrophic plaques, scarring and loss of architecture. First-line treatment is clobetasol. It raises the risk of HPV-negative (differentiated VIN) vulvar squamous cell carcinoma, so long-term follow-up is needed.'],
   ['It is caused by HPV 16 and 18', 'HPV-related vulvar cancer arises from usual-type VIN in younger women.']
- ], a:2,
+ ], a:4,
  k:'Lichen sclerosus: thin white "cigarette paper" vulvar skin, figure-of-eight; clobetasol; ↑ HPV-negative vulvar SCC risk.'
 },
 {
@@ -1837,13 +1842,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 7-year-old unvaccinated boy who recently arrived from a region with civil conflict has fever, sore throat and a "bull neck" from cervical lymph node swelling. A gray-white membrane covers his tonsils and pharynx and bleeds when scraped. Two days later he develops an irregular heart rhythm and weakness of the palate. A throat culture on tellurite agar grows black colonies.',
  ask:'Which mechanism explains his heart and nerve findings?',
  c:[
-  ['The toxin blocks glycine release', 'That is tetanus toxin.'],
+  ['Direct bacterial invasion of the myocardium', 'Bacteria stay local; the toxin causes distant effects.'],
   ['Immune cross-reactivity with cardiac myosin', 'That is rheumatic fever.'],
-  ['The toxin cleaves 60S ribosomal RNA', 'That is Shiga toxin.'],
   ['An exotoxin ADP-ribosylates elongation factor 2, stopping protein synthesis in heart and nerve cells', 'Correct. Corynebacterium diphtheriae carries the toxin gene on a β-prophage (lysogenic conversion). The A-B exotoxin inactivates EF-2, causing pseudomembranous pharyngitis, myocarditis (arrhythmia, heart failure) and neuropathy (palatal and cranial nerve palsies). Treatment: diphtheria antitoxin plus penicillin or erythromycin; the toxoid vaccine (DTaP) prevents it. Elek test detects toxin.'],
-  ['The toxin increases cAMP by ADP-ribosylating Gs', 'That is cholera and heat-labile E. coli toxin.'],
-  ['Direct bacterial invasion of the myocardium', 'Bacteria stay local; the toxin causes distant effects.']
- ], a:3,
+  ['The toxin cleaves 60S ribosomal RNA', 'That is Shiga toxin.'],
+  ['The toxin blocks glycine release', 'That is tetanus toxin.'],
+  ['The toxin increases cAMP by ADP-ribosylating Gs', 'That is cholera and heat-labile E. coli toxin.']
+ ], a:2,
  k:'Diphtheria: β-prophage toxin ADP-ribosylates EF-2 → pseudomembrane, myocarditis, neuropathy; antitoxin + antibiotics; tellurite agar, Elek test.'
 },
 {
@@ -1851,13 +1856,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 35-year-old recreational diver makes a rapid ascent from 30 meters after running low on air. Within 30 minutes she has joint pain in the shoulders and knees, itchy mottled skin, chest tightness and a burning cough, then tingling and weakness in both legs.',
  ask:'Which physical principle best explains her condition?',
  c:[
-  ['Carbon monoxide binds hemoglobin more tightly at depth', 'Not related.'],
-  ['Nitrogen narcosis', 'Narcosis causes confusion at depth and resolves on ascent.'],
-  ['Oxygen toxicity at high pressure', 'Oxygen toxicity causes seizures at depth, not after ascent.'],
-  ['Hypoventilation from cold', 'Not the mechanism.'],
   ['Reduced alveolar ventilation at altitude', 'This is diving, not altitude.'],
-  ['Nitrogen dissolved in tissues under high pressure forms bubbles when pressure falls quickly (Henry law)', 'Correct. At depth, high partial pressure drives more nitrogen into blood and tissues (Henry law: dissolved gas ∝ partial pressure). Rapid ascent drops the pressure, and nitrogen comes out of solution as bubbles in joints ("bends"), skin, lungs ("chokes") and spinal cord. Treatment is 100% oxygen and hyperbaric recompression. Arterial gas embolism from lung overexpansion (Boyle law) causes sudden stroke-like symptoms.']
- ], a:5,
+  ['Oxygen toxicity at high pressure', 'Oxygen toxicity causes seizures at depth, not after ascent.'],
+  ['Nitrogen narcosis', 'Narcosis causes confusion at depth and resolves on ascent.'],
+  ['Nitrogen dissolved in tissues under high pressure forms bubbles when pressure falls quickly (Henry law)', 'Correct. At depth, high partial pressure drives more nitrogen into blood and tissues (Henry law: dissolved gas ∝ partial pressure). Rapid ascent drops the pressure, and nitrogen comes out of solution as bubbles in joints ("bends"), skin, lungs ("chokes") and spinal cord. Treatment is 100% oxygen and hyperbaric recompression. Arterial gas embolism from lung overexpansion (Boyle law) causes sudden stroke-like symptoms.'],
+  ['Carbon monoxide binds hemoglobin more tightly at depth', 'Not related.'],
+  ['Hypoventilation from cold', 'Not the mechanism.']
+ ], a:3,
  k:'Decompression sickness: dissolved N2 bubbles on rapid ascent (Henry law) → bends, chokes, spinal cord; 100% O2 and hyperbaric recompression.'
 },
 {
@@ -1866,9 +1871,9 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which statement best explains the pattern on the chest x-ray?',
  c:[
   ['Hematogenous spread of a malignant tumor seeds multiple well-circumscribed nodules, most often in the lower lobes', 'Correct. "Cannonball" metastases are multiple, round, sharply defined lung nodules from blood-borne spread. Common primaries: choriocarcinoma (hematogenous spread with hemorrhage, very high hCG), renal cell carcinoma, sarcomas and colorectal cancer. Metastases are the most common lung tumors overall, outnumbering primary lung cancer.'],
+  ['Lymphatic spread causes cannonball nodules', 'Lymphangitic spread causes reticular thickening.'],
   ['These are primary lung cancers', 'Multiple well-defined nodules suggest metastases.'],
   ['They are hamartomas', 'Hamartomas are usually single with popcorn calcification.'],
-  ['Lymphatic spread causes cannonball nodules', 'Lymphangitic spread causes reticular thickening.'],
   ['They represent septic emboli', 'Septic emboli cavitate and occur with fever.'],
   ['They are granulomas from tuberculosis', 'Not with high hCG and a testicular mass.']
  ], a:0,
@@ -1879,13 +1884,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 24-year-old man who smokes has 2 weeks of coughing blood and dark urine. Chest x-ray shows bilateral alveolar infiltrates. Urinalysis shows RBC casts and protein. Creatinine is 4.6 mg/dL. Kidney biopsy shows crescents in most glomeruli and linear deposition of IgG along the glomerular basement membrane. ANCA is negative.',
  ask:'Which antigen is targeted?',
  c:[
-  ['Myeloperoxidase in neutrophils', 'That is p-ANCA (microscopic polyangiitis).'],
-  ['Phospholipase A2 receptor on podocytes', 'That is membranous nephropathy.'],
   ['IgA1 hinge region', 'That is IgA nephropathy.'],
+  ['Phospholipase A2 receptor on podocytes', 'That is membranous nephropathy.'],
+  ['Myeloperoxidase in neutrophils', 'That is p-ANCA (microscopic polyangiitis).'],
+  ['Double-stranded DNA', 'That is SLE with granular deposits.'],
   ['Proteinase 3 in neutrophils', 'That is c-ANCA (granulomatosis with polyangiitis).'],
-  ['The α3 chain of type IV collagen in glomerular and alveolar basement membranes', 'Correct. Anti-GBM disease (Goodpasture syndrome when lungs are involved) is a type II hypersensitivity to the NC1 domain of α3 type IV collagen. Lung involvement needs alveolar capillary exposure, so smoking and inhaled injury increase risk. Biopsy: linear IgG and crescentic glomerulonephritis. Treatment: plasmapheresis, steroids and cyclophosphamide.'],
-  ['Double-stranded DNA', 'That is SLE with granular deposits.']
- ], a:4,
+  ['The α3 chain of type IV collagen in glomerular and alveolar basement membranes', 'Correct. Anti-GBM disease (Goodpasture syndrome when lungs are involved) is a type II hypersensitivity to the NC1 domain of α3 type IV collagen. Lung involvement needs alveolar capillary exposure, so smoking and inhaled injury increase risk. Biopsy: linear IgG and crescentic glomerulonephritis. Treatment: plasmapheresis, steroids and cyclophosphamide.']
+ ], a:5,
  k:'Goodpasture: anti-α3 type IV collagen (type II HS), linear IgG, crescents, hemoptysis (smokers); plasmapheresis.'
 },
 {
@@ -1895,12 +1900,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which mechanism best explains her awake hypercapnia?',
  c:[
   ['Emphysema with air trapping', 'FEV1/FVC is normal.'],
-  ['Chest wall load from obesity reduces compliance and blunts the ventilatory response to CO2, causing hypoventilation', 'Correct. Obesity hypoventilation syndrome: BMI ≥30 with awake PaCO2 >45 mm Hg not explained by other causes. Fat loading lowers chest wall compliance, increases work of breathing and blunts central response; most patients also have obstructive sleep apnea. Chronic hypercapnia leads to metabolic compensation (high HCO3−), hypoxemia, polycythemia and cor pulmonale. Treatment: positive airway pressure and weight loss.'],
-  ['Right-to-left cardiac shunt', 'Shunt causes hypoxemia without hypercapnia.'],
-  ['High-altitude adaptation', 'This lowers PaCO2.'],
   ['Diffusion limitation from pulmonary fibrosis', 'Fibrosis does not cause hypercapnia early.'],
-  ['Primary metabolic alkalosis causing compensation', 'The pH is low-normal, meaning primary respiratory acidosis with renal compensation.']
- ], a:1,
+  ['Chest wall load from obesity reduces compliance and blunts the ventilatory response to CO2, causing hypoventilation', 'Correct. Obesity hypoventilation syndrome: BMI ≥30 with awake PaCO2 >45 mm Hg not explained by other causes. Fat loading lowers chest wall compliance, increases work of breathing and blunts central response; most patients also have obstructive sleep apnea. Chronic hypercapnia leads to metabolic compensation (high HCO3−), hypoxemia, polycythemia and cor pulmonale. Treatment: positive airway pressure and weight loss.'],
+  ['Primary metabolic alkalosis causing compensation', 'The pH is low-normal, meaning primary respiratory acidosis with renal compensation.'],
+  ['Right-to-left cardiac shunt', 'Shunt causes hypoxemia without hypercapnia.'],
+  ['High-altitude adaptation', 'This lowers PaCO2.']
+ ], a:2,
  k:'Obesity hypoventilation: BMI ≥30, awake PaCO2 >45, ↑ HCO3−, polycythemia, cor pulmonale; PAP therapy and weight loss.'
 },
 {
@@ -1908,12 +1913,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 21-year-old tall, thin man who smokes has sudden right-sided chest pain and dyspnea while sitting at his desk. Heart rate is 104/min, BP 124/76 mm Hg, SpO2 94%. Breath sounds are reduced on the right with hyperresonance. Trachea is midline. Chest x-ray shows a visceral pleural line with no lung markings beyond it.',
  ask:'What is the most likely cause?',
  c:[
-  ['Esophageal rupture', 'Boerhaave follows vomiting with mediastinal air.'],
+  ['Large pleural effusion', 'Effusion is dull to percussion.'],
   ['Rib fracture puncturing the pleura', 'No trauma.'],
-  ['Pulmonary embolism with infarction', 'PE does not produce a pleural line.'],
   ['Tension pneumothorax', 'The trachea is midline and BP is normal.'],
+  ['Esophageal rupture', 'Boerhaave follows vomiting with mediastinal air.'],
   ['Rupture of small apical subpleural blebs', 'Correct. Primary spontaneous pneumothorax affects tall, thin young men, especially smokers, from rupture of apical blebs. Secondary spontaneous pneumothorax occurs with lung disease (COPD, cystic fibrosis, Marfan, Pneumocystis). Tension pneumothorax shifts the trachea away and causes hypotension. Treatment: observation with oxygen for small ones, aspiration or chest tube for large ones.'],
-  ['Large pleural effusion', 'Effusion is dull to percussion.']
+  ['Pulmonary embolism with infarction', 'PE does not produce a pleural line.']
  ], a:4,
  k:'Primary spontaneous pneumothorax: tall thin young male smokers, apical bleb rupture; hyperresonance, ↓ breath sounds, trachea midline.'
 },
@@ -1923,12 +1928,12 @@ window.ORIGINAL_QUESTIONS.push(
  ask:'Which feature of the most likely organism explains its lack of staining?',
  c:[
   ['It has no cell wall at all', 'That is Mycoplasma.'],
+  ['It is a fungus', 'Not a fungus.'],
   ['It is acid-fast because of mycolic acid', 'That is Mycobacterium and Nocardia.'],
   ['It is an obligate intracellular bacterium with little peptidoglycan in its cell wall', 'Correct. Chlamydophila (Chlamydia) psittaci causes psittacosis, an atypical pneumonia from inhaling dried bird droppings (parrots, parakeets). Features: high fever, severe headache, relative bradycardia, splenomegaly. Chlamydiae have a reduced peptidoglycan layer, cannot make their own ATP and exist as elementary and reticulate bodies. Treatment: doxycycline.'],
   ['It is a virus', 'Psittacosis is bacterial.'],
-  ['It is a fungus', 'Not a fungus.'],
   ['It is a spirochete too thin to see', 'That describes Leptospira or Treponema.']
- ], a:2,
+ ], a:3,
  k:'Psittacosis: Chlamydia psittaci from birds; atypical pneumonia, headache, relative bradycardia, splenomegaly; intracellular, little peptidoglycan; doxycycline.'
 },
 {
@@ -1936,12 +1941,12 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 54-year-old man who smokes one pack a day comes for a check-up. When asked about smoking, he says he has thought about quitting since his brother had a heart attack but feels he is not ready yet.',
  ask:'Using the "5 A\'s" framework, what is the most appropriate next step after asking and advising?',
  c:[
-  ['Tell him nothing more until he is ready', 'Missed opportunity.'],
-  ['Assess his willingness to quit in the next 30 days and, because he is not ready, use motivational interviewing focusing on his own reasons', 'Correct. The 5 A\'s: Ask about tobacco use, Advise to quit clearly and personally, Assess willingness to quit, Assist (counseling, pharmacotherapy: varenicline, nicotine replacement, bupropion) and Arrange follow-up. He is in the contemplation stage, so motivational interviewing explores his ambivalence and personal reasons (his brother\'s heart attack).'],
-  ['Refer him to a psychiatrist', 'Not needed.'],
   ['Prescribe varenicline immediately whether or not he wants to quit', 'Medication is part of assisting someone ready to quit.'],
+  ['Assess his willingness to quit in the next 30 days and, because he is not ready, use motivational interviewing focusing on his own reasons', 'Correct. The 5 A\'s: Ask about tobacco use, Advise to quit clearly and personally, Assess willingness to quit, Assist (counseling, pharmacotherapy: varenicline, nicotine replacement, bupropion) and Arrange follow-up. He is in the contemplation stage, so motivational interviewing explores his ambivalence and personal reasons (his brother\'s heart attack).'],
+  ['Warn him he will have a heart attack', 'Scare tactics are not effective.'],
   ['Schedule a chest CT', 'Lung cancer screening needs 20 pack-years and age 50–80; this is not the next step in counseling.'],
-  ['Warn him he will have a heart attack', 'Scare tactics are not effective.']
+  ['Tell him nothing more until he is ready', 'Missed opportunity.'],
+  ['Refer him to a psychiatrist', 'Not needed.']
  ], a:1,
  k:'5 A\'s: Ask, Advise, Assess, Assist, Arrange; for not-ready patients use motivational interviewing.'
 },
@@ -1951,13 +1956,13 @@ window.ORIGINAL_QUESTIONS.push(
  labs:[['Pleural protein','4.2 g/dL'],['Serum protein','6.6 g/dL'],['Pleural LDH','390 U/L'],['Serum LDH','220 U/L (upper normal 250)'],['Pleural glucose','68 mg/dL'],['Pleural cytology','Pending']],
  ask:'Which statement about this effusion is most accurate?',
  c:[
-  ['It is an exudate, because the pleural/serum protein ratio exceeds 0.5 and pleural LDH exceeds two-thirds of the upper normal serum LDH', 'Correct. Light criteria: exudate if pleural/serum protein >0.5, pleural/serum LDH >0.6, or pleural LDH >2/3 the upper normal serum LDH. Here the protein ratio is 0.64 and the LDH ratio is 1.8. Exudates come from inflammation or increased permeability (pneumonia, cancer, TB, PE). Transudates come from altered pressures (heart failure, cirrhosis, nephrotic syndrome).'],
-  ['It is a transudate because glucose is normal', 'Glucose does not decide transudate vs exudate.'],
+  ['It is a chylothorax', 'That would show high triglycerides.'],
   ['It is an empyema because LDH is high', 'Empyema requires pus or organisms.'],
   ['It needs no further workup', 'Exudates need evaluation for cause.'],
-  ['It is a chylothorax', 'That would show high triglycerides.'],
-  ['It is a transudate from heart failure', 'It meets exudate criteria.']
- ], a:0,
+  ['It is a transudate from heart failure', 'It meets exudate criteria.'],
+  ['It is an exudate, because the pleural/serum protein ratio exceeds 0.5 and pleural LDH exceeds two-thirds of the upper normal serum LDH', 'Correct. Light criteria: exudate if pleural/serum protein >0.5, pleural/serum LDH >0.6, or pleural LDH >2/3 the upper normal serum LDH. Here the protein ratio is 0.64 and the LDH ratio is 1.8. Exudates come from inflammation or increased permeability (pneumonia, cancer, TB, PE). Transudates come from altered pressures (heart failure, cirrhosis, nephrotic syndrome).'],
+  ['It is a transudate because glucose is normal', 'Glucose does not decide transudate vs exudate.']
+ ], a:4,
  k:'Light criteria: exudate if protein ratio >0.5, LDH ratio >0.6, or pleural LDH >2/3 ULN serum LDH.'
 },
 {
@@ -1965,13 +1970,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 62-year-old man has had itchy, scaly red patches on his buttocks and trunk for 5 years that did not respond to eczema creams. Some have become thicker plaques. Biopsy shows atypical lymphocytes with cerebriform nuclei infiltrating the epidermis, forming small clusters (Pautrier microabscesses). Immunostaining shows CD4+ T cells.',
  ask:'Which finding indicates progression to the leukemic phase?',
  c:[
-  ['Auer rods in blasts', 'That is AML.'],
-  ['Reed-Sternberg cells in lymph nodes', 'That is Hodgkin lymphoma.'],
+  ['Circulating atypical CD4+ T cells (Sézary cells) with generalized erythroderma', 'Correct. Mycosis fungoides is a cutaneous CD4+ T-cell lymphoma that moves through patch, plaque and tumor stages. Sézary syndrome is the leukemic form with erythroderma, lymphadenopathy and Sézary cells (cerebriform nuclei) in blood. Early stages are treated with skin-directed therapy (topical steroids, phototherapy).'],
   ['Hairy cells positive for TRAP', 'That is hairy cell leukemia.'],
-  ['Philadelphia chromosome', 'That is CML.'],
+  ['Auer rods in blasts', 'That is AML.'],
   ['Circulating B cells with smudge cells', 'That is CLL.'],
-  ['Circulating atypical CD4+ T cells (Sézary cells) with generalized erythroderma', 'Correct. Mycosis fungoides is a cutaneous CD4+ T-cell lymphoma that moves through patch, plaque and tumor stages. Sézary syndrome is the leukemic form with erythroderma, lymphadenopathy and Sézary cells (cerebriform nuclei) in blood. Early stages are treated with skin-directed therapy (topical steroids, phototherapy).']
- ], a:5,
+  ['Reed-Sternberg cells in lymph nodes', 'That is Hodgkin lymphoma.'],
+  ['Philadelphia chromosome', 'That is CML.']
+ ], a:0,
  k:'Mycosis fungoides: CD4+ cutaneous T-cell lymphoma, Pautrier microabscesses; Sézary syndrome = leukemic phase with erythroderma.'
 },
 {
@@ -1979,13 +1984,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 19-year-old woman had her earlobes pierced 8 months ago. Since then, firm, shiny, raised scars have grown beyond the piercing sites and keep enlarging. They itch. She also has a raised scar on her chest from acne. Her father has similar scars.',
  ask:'Which feature best distinguishes these lesions from hypertrophic scars?',
  c:[
-  ['They contain mostly type IV collagen', 'Type IV is basement membrane collagen.'],
-  ['They are malignant', 'Keloids are benign.'],
+  ['They result from impaired collagen synthesis', 'Collagen synthesis is excessive.'],
   ['They are caused by vitamin C deficiency', 'Scurvy impairs wound healing.'],
-  ['They extend beyond the original wound and contain thick, disorganized type I and III collagen bundles', 'Correct. Keloids are overgrowths of scar tissue extending beyond the wound margin, with thick hyalinized collagen bundles (types I and III) in a disorganized pattern. They are more common in people with darker skin, on earlobes, chest and shoulders, and often recur after excision. Hypertrophic scars stay within the wound and often regress. Treatment: intralesional steroids.'],
   ['They stay within the wound and regress', 'That describes hypertrophic scars.'],
-  ['They result from impaired collagen synthesis', 'Collagen synthesis is excessive.']
- ], a:3,
+  ['They are malignant', 'Keloids are benign.'],
+  ['They contain mostly type IV collagen', 'Type IV is basement membrane collagen.'],
+  ['They extend beyond the original wound and contain thick, disorganized type I and III collagen bundles', 'Correct. Keloids are overgrowths of scar tissue extending beyond the wound margin, with thick hyalinized collagen bundles (types I and III) in a disorganized pattern. They are more common in people with darker skin, on earlobes, chest and shoulders, and often recur after excision. Hypertrophic scars stay within the wound and often regress. Treatment: intralesional steroids.']
+ ], a:5,
  k:'Keloid: extends beyond wound, disorganized thick type I/III collagen, recurs; hypertrophic scar stays within the wound and regresses.'
 },
 {
@@ -1993,13 +1998,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 9-year-old girl has had severe sunburn with minimal sun exposure since infancy, many freckles on sun-exposed skin, and dry, thin skin. She now has two basal cell carcinomas and a squamous cell carcinoma on her face. Fibroblasts from her skin show impaired repair after UV irradiation.',
  ask:'Which DNA repair pathway is defective?',
  c:[
-  ['Nucleotide excision repair, which removes UV-induced pyrimidine dimers', 'Correct. Xeroderma pigmentosum is autosomal recessive and impairs nucleotide excision repair (endonuclease removes bulky lesions such as thymine dimers, polymerase fills the gap, ligase seals). Features: extreme sun sensitivity, freckling, early skin cancers (BCC, SCC, melanoma), eye damage and sometimes neurologic decline. Strict sun protection is essential.'],
-  ['Mismatch repair', 'Mismatch repair defects cause Lynch syndrome.'],
-  ['Homologous recombination', 'BRCA1/2 defects affect this.'],
   ['Nonhomologous end joining', 'Defects cause immunodeficiency (Artemis, ataxia-telangiectasia-like).'],
+  ['Nucleotide excision repair, which removes UV-induced pyrimidine dimers', 'Correct. Xeroderma pigmentosum is autosomal recessive and impairs nucleotide excision repair (endonuclease removes bulky lesions such as thymine dimers, polymerase fills the gap, ligase seals). Features: extreme sun sensitivity, freckling, early skin cancers (BCC, SCC, melanoma), eye damage and sometimes neurologic decline. Strict sun protection is essential.'],
+  ['Telomerase activity', 'Not related.'],
   ['Base excision repair', 'BER handles small base changes (deamination, oxidation); defects are linked to MUTYH polyposis.'],
-  ['Telomerase activity', 'Not related.']
- ], a:0,
+  ['Mismatch repair', 'Mismatch repair defects cause Lynch syndrome.'],
+  ['Homologous recombination', 'BRCA1/2 defects affect this.']
+ ], a:1,
  k:'Xeroderma pigmentosum: AR nucleotide excision repair defect (thymine dimers) → sun sensitivity, early BCC/SCC/melanoma.'
 },
 {
@@ -2007,13 +2012,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'A 50-year-old gardener has a painless ulcerated nodule on her right index finger that appeared 3 weeks after she pricked herself while pruning roses. New nodules have appeared in a line up her forearm. She has no fever. Biopsy culture at room temperature grows a mold, and at 37°C it grows as cigar-shaped yeasts.',
  ask:'What is the most likely organism and treatment?',
  c:[
-  ['Coccidioides immitis; amphotericin B', 'This forms spherules in tissue.'],
-  ['Candida albicans; nystatin', 'Not linked to thorn injury.'],
-  ['Sporothrix schenckii; itraconazole', 'Correct. Sporotrichosis is caused by a dimorphic fungus inoculated by thorns or splinters (rose gardener disease). It causes a nodule that ulcerates and spreads along lymphatics (ascending lymphangitis), usually without systemic illness. Itraconazole is first-line; amphotericin B for disseminated disease.'],
-  ['Blastomyces dermatitidis; fluconazole', 'Blastomyces causes pneumonia and verrucous skin lesions; yeasts have broad-based buds.'],
   ['Nocardia; TMP-SMX', 'Nocardia is a bacterium.'],
+  ['Coccidioides immitis; amphotericin B', 'This forms spherules in tissue.'],
+  ['Blastomyces dermatitidis; fluconazole', 'Blastomyces causes pneumonia and verrucous skin lesions; yeasts have broad-based buds.'],
+  ['Sporothrix schenckii; itraconazole', 'Correct. Sporotrichosis is caused by a dimorphic fungus inoculated by thorns or splinters (rose gardener disease). It causes a nodule that ulcerates and spreads along lymphatics (ascending lymphangitis), usually without systemic illness. Itraconazole is first-line; amphotericin B for disseminated disease.'],
+  ['Candida albicans; nystatin', 'Not linked to thorn injury.'],
   ['Mycobacterium marinum; clarithromycin', 'This causes nodular lymphangitis after fish tank exposure, not dimorphic fungus.']
- ], a:2,
+ ], a:3,
  k:'Sporotrichosis: rose thorn, dimorphic (cigar yeast), lymphocutaneous spread; itraconazole.'
 },
 {
@@ -2021,13 +2026,13 @@ window.ORIGINAL_QUESTIONS.push(
  q:'An 84-year-old woman with advanced dementia has been bedridden for 3 months. Her nurse notes a wound over her sacrum with full-thickness skin loss exposing subcutaneous fat, but no exposed bone, tendon or muscle. The base has some slough. She is incontinent and has poor nutrition (albumin 2.4 g/dL).',
  ask:'Which statement about this wound is most accurate?',
  c:[
-  ['It is an arterial ulcer', 'Arterial ulcers are on toes and pressure points of the foot.'],
   ['It is stage 1 because the skin is intact', 'The skin is not intact.'],
-  ['It is stage 4 because slough is present', 'Stage 4 needs exposed bone, tendon or muscle.'],
+  ['It is a venous ulcer', 'Venous ulcers are at the medial malleolus.'],
   ['It is a stage 3 pressure injury, caused by sustained pressure causing ischemia over a bony prominence', 'Correct. Pressure injuries develop over bony prominences (sacrum, heels, hips) when pressure exceeds capillary pressure, causing ischemia; shear, moisture, immobility and poor nutrition add risk. Staging: 1 nonblanching erythema; 2 partial thickness; 3 full thickness to fat; 4 exposed bone, tendon or muscle. Prevention: repositioning every 2 hours, pressure-redistributing mattresses, moisture control and nutrition.'],
+  ['It is an arterial ulcer', 'Arterial ulcers are on toes and pressure points of the foot.'],
   ['Repositioning has no role in prevention', 'Repositioning is a key preventive step.'],
-  ['It is a venous ulcer', 'Venous ulcers are at the medial malleolus.']
- ], a:3,
+  ['It is stage 4 because slough is present', 'Stage 4 needs exposed bone, tendon or muscle.']
+ ], a:2,
  k:'Pressure injury stages: 1 nonblanching erythema; 2 partial thickness; 3 full thickness to fat; 4 bone/tendon/muscle; reposition, nutrition.'
 }
 );

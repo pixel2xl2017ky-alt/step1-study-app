@@ -404,20 +404,20 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Reperfusion injury: contraction band necrosis (Ca²⁺ influx → hypercontraction), free radicals, neutrophil influx; may cause hemorrhagic infarct, reperfusion arrhythmias (AIVR), myocardial stunning.'
 },
 {
- id:'en35', s:'Endocrine', d:'Pathology',
- q:'A 72-year-old woman comes to the clinic because of palpitations, weight loss of 4 kg (9 lb) and heat intolerance for 3 months. She had a goiter for many years. Two months ago she had a CT scan with iodinated contrast for abdominal pain. Her pulse is 112/min and irregularly irregular. She has a fine tremor. The thyroid is enlarged with multiple nodules of different sizes. There is no exophthalmos or pretibial myxedema.',
- labs:[['TSH','<0.01 µU/mL'],['Free T4','2.6 ng/dL'],['Total T3','240 ng/dL'],['TSH receptor antibodies','Negative'],['Radioactive iodine uptake','Patchy uptake in several hot nodules with suppressed surrounding tissue']],
- ask:'Which best explains the onset of her hyperthyroidism?',
+ id:'en35', s:'Endocrine', d:'Pharmacology',
+ q:'A 68-year-old man comes to the clinic because of 3 weeks of palpitations, heat intolerance, weight loss of 4 kg and tremor. He has had atrial fibrillation and ischemic cardiomyopathy for several years and has taken amiodarone for 2 years. Thyroid function tests were normal 6 months ago. He has no neck pain. Pulse is 112/min and irregularly irregular, and blood pressure is 132/78 mm Hg. The thyroid gland is normal in size, smooth and nontender, with no nodules. There is a fine tremor of the outstretched hands. He has no proptosis. Color-flow Doppler ultrasonography shows a normal-sized gland with absent vascular flow. A radioactive iodine uptake scan shows almost no uptake.',
+ labs:[['TSH','<0.01 µU/mL'],['Free T4','4.6 ng/dL (normal 0.9–1.7)'],['Total T3','210 ng/dL (normal 80–180)'],['TSH receptor antibodies','Negative'],['Thyroid peroxidase antibodies','Negative'],['Interleukin-6','Elevated'],['ESR','28 mm/h']],
+ ask:'Which mechanism best explains his thyrotoxicosis, and which treatment is most likely to help?',
  c:[
-  ['A TSH-secreting pituitary adenoma', 'TSH would be normal or high.'],
-  ['An iodine load given to autonomous nodules that make hormone independent of TSH (Jod-Basedow phenomenon)', 'Correct. Toxic multinodular goiter contains autonomous nodules, often with activating TSH receptor mutations. An iodine load (contrast, amiodarone) provides substrate for excess hormone production. Older patients often present with atrial fibrillation.'],
-  ['Struma ovarii', 'Ovarian thyroid tissue would show uptake in the pelvis, not the neck.'],
-  ['Antibodies stimulating TSH receptors', 'This is Graves disease; antibodies are negative and uptake is patchy.'],
-  ['Exogenous thyroid hormone use', 'This would cause low uptake and low thyroglobulin.'],
-  ['Wolff-Chaikoff effect', 'Wolff-Chaikoff is the normal inhibition of hormone synthesis by iodine, causing hypothyroidism.'],
-  ['Destruction of follicles releasing stored hormone', 'Thyroiditis causes low uptake.']
+  ['Amiodarone blocking peripheral conversion of T4 to T3, raising T4 without true thyrotoxicosis; no treatment is needed', 'Amiodarone does inhibit deiodinase and can raise T4 mildly, but a suppressed TSH, high T3 and symptoms show true thyrotoxicosis.'],
+  ['Direct toxic injury to thyroid follicular cells by amiodarone, releasing stored hormone (a destructive thyroiditis); treat with glucocorticoids', 'Correct. This is type 2 amiodarone-induced thyrotoxicosis: amiodarone and its metabolite injure follicles, releasing preformed hormone, in a gland that was normal. Uptake is very low and Doppler flow is absent. Thionamides do little because new hormone synthesis is not increased; glucocorticoids reduce the inflammation. Type 1 occurs in an abnormal gland (nodules or latent Graves) when amiodarone\'s large iodine load drives excess synthesis (Jod-Basedow); it shows increased flow and is treated with thionamides (sometimes perchlorate).'],
+  ['Wolff-Chaikoff inhibition of hormone synthesis; stop amiodarone and wait', 'Wolff-Chaikoff causes hypothyroidism, not thyrotoxicosis.'],
+  ['Excess hormone synthesis from the iodine load in autonomous nodules; treat with methimazole', 'That is type 1; his gland has no nodules, flow is absent and the uptake is very low.'],
+  ['Viral subacute granulomatous thyroiditis; treat with NSAIDs', 'De Quervain thyroiditis causes a painful, tender gland after a viral illness.'],
+  ['A TSH-secreting pituitary adenoma; treat with octreotide', 'TSH is suppressed, not inappropriately normal or high.'],
+  ['Stimulating antibodies against the TSH receptor triggered by amiodarone; treat with radioactive iodine', 'TSH receptor antibodies are negative, and radioiodine will not be taken up by this gland.']
  ], a:1,
- k:'Toxic multinodular goiter: older patients, autonomous hot nodules (TSH receptor activating mutations), no eye disease; Jod-Basedow (iodine-induced hyperthyroidism) after contrast or amiodarone.'
+ k:'Amiodarone thyrotoxicosis: type 1 = iodine load in abnormal gland (↑flow; thionamides); type 2 = destructive thyroiditis (no flow, low uptake; glucocorticoids). Amiodarone also → hypothyroidism.'
 },
 {
  id:'en36', s:'Endocrine', d:'Physiology',
@@ -772,20 +772,19 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Iron absorption: duodenum; Fe³⁺ → Fe²⁺ (duodenal cytochrome b, acid, vitamin C) → DMT1 → ferroportin (blocked by hepcidin) → transferrin. Bypass surgery and PPIs impair absorption.'
 },
 {
- id:'gi48', s:'Gastrointestinal', d:'Pathology',
- q:'A 61-year-old man comes to the clinic because of epigastric pain and early satiety for 4 months. He has no weight loss. Endoscopy shows thickened, nodular folds in the gastric body with shallow ulceration. Biopsies show a dense infiltrate of small atypical B lymphocytes that invade and destroy gastric glands (lymphoepithelial lesions), along with curved gram-negative rods on the surface epithelium. CT shows no lymphadenopathy beyond the stomach.',
- labs:[['Urea breath test','Positive'],['Immunohistochemistry','CD20+, CD5−, CD10−'],['Molecular testing','No t(11;18) translocation'],['LDH','Normal']],
- ask:'Which is the most appropriate initial treatment?',
+ id:'gi48', s:'Gastrointestinal', d:'Anatomy',
+ q:'A 31-year-old woman comes to the clinic because of severe pain during and for an hour after bowel movements for 5 weeks, with a streak of bright red blood on the toilet paper. The pain is sharp and tearing, and she now avoids having bowel movements, which has made her stools harder. Symptoms began after a week of constipation. She has no diarrhea, weight loss, fever or abdominal pain. On gentle separation of the buttocks, there is a 1-cm longitudinal tear in the anoderm in the posterior midline, extending from just below the dentate line to the anal verge, with a small skin tag at its outer end. Digital examination is not attempted because of pain. The anal sphincter is visibly contracted.',
+ ask:'Which feature of the anal canal best explains why this lesion is so painful and tends to occur in the posterior midline?',
  c:[
-  ['Observation without treatment', 'The infection drives the lymphoma and should be treated.'],
-  ['Eradication of Helicobacter pylori with antibiotics and a proton pump inhibitor', 'Correct. Gastric MALT lymphoma (extranodal marginal zone lymphoma) arises from chronic antigen stimulation by H pylori. Early-stage tumors without t(11;18) often regress after H pylori eradication alone.'],
-  ['Total gastrectomy', 'Surgery is rarely needed for localized MALT lymphoma.'],
-  ['Imatinib', 'Imatinib treats GIST and CML.'],
-  ['High-dose combination chemotherapy', 'Chemotherapy is reserved for advanced or refractory disease.'],
-  ['Proton pump inhibitor alone', 'Acid suppression alone does not eradicate H pylori.'],
-  ['Octreotide', 'Octreotide treats neuroendocrine tumors.']
+  ['The tear is lined by columnar epithelium, which is more sensitive to stool', 'Below the pectinate line, the lining is squamous.'],
+  ['The tear lies below the pectinate (dentate) line, which has somatic innervation from the inferior rectal (pudendal) nerve, and the posterior midline has the poorest blood supply, which raised internal sphincter tone reduces further', 'Correct. An anal fissure is a tear in the anoderm below the pectinate line. That region is supplied by somatic pudendal branches, so it is very painful, unlike lesions above the line (visceral innervation, such as internal hemorrhoids), which are painless. Most fissures occur in the posterior midline, where perfusion is lowest; internal sphincter spasm further reduces blood flow and prevents healing. Treatment includes fiber, sitz baths and topical nitrates or calcium channel blockers to relax the sphincter. Off-midline fissures suggest Crohn disease, cancer, infection or HIV.'],
+  ['The tear lies above the pectinate line, which is supplied by visceral fibers that sense stretch', 'Lesions above the line are painless.'],
+  ['Venous drainage below the pectinate line goes to the portal system, causing congestion', 'Below the line, veins drain to the systemic inferior rectal veins.'],
+  ['The external sphincter is supplied by autonomic fibers that cause spasm', 'The external sphincter is skeletal muscle supplied by the pudendal nerve; the internal sphincter is smooth muscle.'],
+  ['Thrombosis of an external hemorrhoid causes the tear', 'Thrombosed external hemorrhoids form a painful bluish lump, not a longitudinal tear.'],
+  ['The posterior midline contains the most lymphatic drainage to inguinal nodes, which become inflamed', 'Lymph drainage does not explain the pain or location.']
  ], a:1,
- k:'Gastric MALT lymphoma: marginal zone B-cell lymphoma driven by H pylori; lymphoepithelial lesions; early stage regresses with H pylori eradication; t(11;18) predicts resistance.'
+ k:'Anal fissure: posterior midline tear below pectinate line (somatic pudendal innervation → pain), poor posterior perfusion + internal sphincter spasm; off-midline → Crohn, HIV, cancer.'
 },
 {
  id:'gi49', s:'Gastrointestinal', d:'Immunology',

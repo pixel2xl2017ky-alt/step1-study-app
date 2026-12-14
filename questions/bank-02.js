@@ -1061,36 +1061,34 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Tachyphylaxis/tolerance to direct β-agonists: GRK phosphorylation → β-arrestin uncoupling → internalization → downregulation. Indirect sympathomimetics show tachyphylaxis from transmitter depletion.'
 },
 {
- id:'gp42', s:'General principles', d:'Microbiology',
- q:'A 67-year-old woman is brought to the emergency department because of fever, confusion and low blood pressure 2 days after a urinary catheter was placed. Her temperature is 39.4°C (102.9°F), pulse is 122/min and blood pressure is 76/40 mm Hg. Her extremities are warm. She has petechiae on her legs and oozing from the IV site. Blood and urine cultures grow lactose-fermenting gram-negative rods.',
- labs:[['Leukocyte count','2,800/mm³'],['Platelet count','42,000/mm³'],['Prothrombin time','21 s'],['Fibrinogen','90 mg/dL'],['D-dimer','High'],['Lactate','5.8 mmol/L'],['Creatinine','2.4 mg/dL']],
- ask:'The component of the organism most responsible for her shock is best described by which feature?',
+ id:'gp42', s:'General principles', d:'Pharmacology',
+ q:'A 38-year-old man with HIV has virologic failure on two previous antiretroviral regimens because of multiple resistance mutations in reverse transcriptase and protease. His CD4 count is 210/µL and viral load is 48,000 copies/mL. His infectious disease physician considers adding a drug that does not act on any viral enzyme. Before prescribing it, the physician orders a tropism assay, which shows that his virus uses only one host coreceptor to enter cells, and not CXCR4. He mentions that his brother was told he carries a gene variant that makes him "resistant to HIV" and asks whether this is related.',
+ ask:'Which statement best describes the drug and why the assay was needed?',
  c:[
-  ['A heat-labile secreted protein that ADP-ribosylates Gs', 'This describes cholera toxin or heat-labile E coli toxin, which cause watery diarrhea, not septic shock.'],
-  ['A heat-stable lipid A component of the outer membrane that activates macrophages through TLR4', 'Correct. Endotoxin (LPS) is released from gram-negative bacteria; lipid A binds CD14/TLR4 on macrophages, releasing TNF-α, IL-1 and IL-6, causing fever, vasodilation, shock and DIC. It is heat stable and poorly immunogenic, so there is no toxoid.'],
-  ['A protein that cleaves SNARE proteins', 'This is botulinum or tetanus toxin.'],
-  ['Peptidoglycan with teichoic acid', 'Lipoteichoic acid is a gram-positive component.'],
-  ['A protein that inactivates elongation factor 2', 'This describes diphtheria toxin and Pseudomonas exotoxin A.'],
-  ['A polysaccharide capsule that is the main cause of shock', 'The capsule resists phagocytosis but does not trigger cytokine storm like LPS.'],
-  ['A superantigen that binds MHC class II and T-cell receptors outside the peptide groove', 'Superantigens (TSST-1, streptococcal pyrogenic exotoxins) come from gram-positive cocci.']
+  ['Enfuvirtide binds gp41 and prevents fusion, so it works only against CXCR4-tropic virus', 'Enfuvirtide works regardless of tropism; the tropism test is needed for CCR5 antagonists.'],
+  ['Maraviroc binds the host chemokine receptor CCR5 and blocks gp120 from using it, so it works only against CCR5-tropic virus; people homozygous for the CCR5-Δ32 deletion are largely protected from CCR5-tropic HIV', 'Correct. HIV gp120 binds CD4 and then a coreceptor, CCR5 (common early) or CXCR4 (often later). Gp41 then mediates fusion. Maraviroc is a CCR5 antagonist that targets a host protein, so a tropism assay must show CCR5-only virus first. Enfuvirtide blocks gp41 fusion, and ibalizumab binds CD4. Homozygous CCR5-Δ32 confers strong resistance to CCR5-tropic infection.'],
+  ['Maraviroc binds CD4 and blocks attachment of gp120 to T cells', 'Ibalizumab, not maraviroc, binds CD4.'],
+  ['The drug blocks host CYP3A4 to boost levels of other antiretrovirals', 'That describes ritonavir or cobicistat boosting.'],
+  ['The drug blocks CXCR4, so it works only in late-stage disease', 'No approved antiretroviral targets CXCR4.'],
+  ['The drug inhibits viral neuraminidase, preventing release of new virions', 'Neuraminidase inhibitors treat influenza.'],
+  ['Raltegravir blocks integrase, so the assay checks for integrase mutations', 'Integrase inhibitors act on a viral enzyme; a tropism assay does not assess integrase.']
  ], a:1,
- k:'Endotoxin (LPS, lipid A): gram-negative outer membrane, heat stable, not secreted, poorly antigenic (no vaccine/toxoid), activates TLR4 → TNF, IL-1, IL-6 → fever, shock, DIC. Exotoxins: secreted proteins, heat labile (mostly), highly antigenic, toxoid vaccines possible.'
+ k:'HIV entry: gp120 binds CD4 + CCR5 or CXCR4; gp41 fusion. Maraviroc = CCR5 antagonist (needs tropism assay); enfuvirtide = gp41; CCR5-Δ32 homozygotes resistant.'
 },
 {
- id:'gp43', s:'General principles', d:'Histology',
- q:'A 44-year-old man is admitted with severe epigastric pain radiating to the back for 1 day, after a weekend of heavy drinking. His temperature is 38.0°C (100.4°F), pulse is 118/min and blood pressure is 96/58 mm Hg. He has epigastric tenderness and bluish discoloration around the umbilicus. His condition worsens, and he dies on hospital day 5 of multiorgan failure. At autopsy, the peripancreatic fat has chalky, white, opaque spots.',
- labs:[['Lipase','2,840 U/L'],['Calcium','6.9 mg/dL'],['Albumin','3.4 g/dL'],['Glucose','212 mg/dL'],['Triglycerides','180 mg/dL'],['Hematocrit','52%']],
- ask:'Which process explains both the chalky spots and his hypocalcemia?',
+ id:'gp43', s:'General principles', d:'Pathology',
+ q:'A 58-year-old man with diabetes had a large sacral pressure ulcer surgically debrided down to healthy tissue 3 weeks ago, leaving a 6 × 5-cm open wound that has been left to heal without closure. On examination, the base of the wound is filled with moist, beefy-red, granular tissue that bleeds easily, and the wound edges have moved inward so the wound now measures 4 × 3 cm. A biopsy of the wound base shows many new thin-walled capillaries, fibroblasts, a loose matrix and scattered macrophages. Some spindle cells contain bundles of α-smooth muscle actin. A separate surgical incision on his abdomen, closed with sutures at the same time, has healed with a thin linear scar.',
+ ask:'Which cells are mainly responsible for the shrinking size of the open wound?',
  c:[
-  ['Lipases release fatty acids from fat cells, and the fatty acids bind calcium to form soaps', 'Correct. Enzymatic fat necrosis: pancreatic lipases digest adipocyte triglycerides, and the released fatty acids combine with calcium (saponification), forming chalky deposits and lowering serum calcium.'],
-  ['Hypoalbuminemia lowering total calcium', 'Albumin is only mildly low; the calcium is too low to be explained by this alone.'],
-  ['Caseous necrosis of lymph nodes', 'This is seen in tuberculosis.'],
-  ['Dystrophic calcification of necrotic islet cells', 'Dystrophic calcification occurs in dead tissue but does not explain chalky white fat lesions so quickly.'],
-  ['Traumatic fat necrosis from injury', 'Trauma-related fat necrosis occurs in the breast and does not involve lipases.'],
-  ['Metastatic calcification from hyperparathyroidism', 'Metastatic calcification needs high calcium; he has hypocalcemia.'],
-  ['Coagulative necrosis of the pancreas from ischemia', 'Coagulative necrosis does not form calcium soaps.']
+  ['Myofibroblasts, fibroblasts with smooth muscle features that contract and pull the wound edges together during healing by secondary intention', 'Correct. Large open wounds heal by secondary intention: more inflammation, abundant granulation tissue (new capillaries from VEGF and FGF, fibroblasts, loose type III collagen) and wound contraction by myofibroblasts containing α-smooth muscle actin. Type III collagen is later replaced by type I, and tensile strength reaches about 70–80% of normal by 3 months. Sutured incisions heal by primary intention with little granulation tissue and a thin scar. Diabetes, infection, poor perfusion, glucocorticoids and vitamin C or zinc deficiency slow healing.'],
+  ['Endothelial cells forming new capillaries', 'Angiogenesis supplies the granulation tissue but does not produce contraction.'],
+  ['Mast cells releasing histamine', 'Mast cells add to early inflammation, not contraction.'],
+  ['Neutrophils, which release proteases that pull tissue together', 'Neutrophils clear debris in the first days; they do not contract wounds.'],
+  ['Platelets releasing PDGF in the clot', 'Platelets act early; PDGF recruits fibroblasts, but contraction comes from myofibroblasts.'],
+  ['Keratinocytes migrating across the surface', 'Re-epithelialization covers the wound but does not shrink it.'],
+  ['Osteoblasts laying down mineralized matrix', 'Osteoblasts form bone, not soft tissue scar.']
  ], a:0,
- k:'Enzymatic fat necrosis (acute pancreatitis): lipases release fatty acids → saponification with calcium → chalky white areas; hypocalcemia is a poor prognostic sign.'
+ k:'Wound healing: primary intention (sutured, thin scar) vs secondary (open wound: granulation tissue, myofibroblast contraction with α-SMA); type III → type I collagen; ~70–80% strength by 3 months.'
 },
 {
  id:'gp44', s:'General principles', d:'Pharmacology',
