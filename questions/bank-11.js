@@ -1209,18 +1209,18 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Methemoglobinemia (benzocaine, dapsone, nitrites): Fe3+, SpO2 ~85% with normal PaO2, chocolate blood; methylene blue (NADPH; not in G6PD deficiency).'
 },
 {
- id:'mu82', s:'Multisystem', d:'Genetics',
- q:'A 32-year-old man has had burning pain in his hands and feet since childhood, worse with fever and exercise. He sweats very little. Exam shows small dark red papules in the bathing-trunk area. He has proteinuria, left ventricular hypertrophy and a history of a TIA. Corneal exam shows whorl-like opacities. His maternal grandfather had kidney failure.',
- ask:'Which enzyme is deficient, and what accumulates?',
+ id:'mu82', s:'Multisystem', d:'Pathology',
+ q:'A 34-year-old electrician is brought in after contacting a 480-volt line with his right hand while standing in a puddle. Coworkers found him rigid and unable to let go, then unresponsive for about a minute. On arrival he is awake but confused, with pulse 118/min and blood pressure 104/66 mm Hg. There is a 2-cm charred wound on the right palm and a smaller one on the left heel; the right forearm is tense and exquisitely painful with passive finger extension. Urine is dark red-brown and dipstick is strongly positive for blood with no red cells on microscopy. Creatine kinase is 48,000 U/L, potassium 5.9 mEq/L and creatinine 1.6 mg/dL. The electrocardiogram shows sinus tachycardia with occasional ventricular ectopy.',
+ ask:'Which statement about his injury is most accurate?',
  c:[
-  ['α-Galactosidase A; globotriaosylceramide (Gb3)', 'Correct. Fabry disease is an X-linked lysosomal storage disorder. Gb3 accumulates in endothelium, kidneys, heart, nerves and skin: painful acroparesthesias, hypohidrosis, angiokeratomas, corneal verticillata, proteinuria progressing to kidney failure, LVH and arrhythmias, and early stroke. Female carriers may be affected. Treatment: enzyme replacement (agalsidase) or chaperone therapy (migalastat).'],
-  ['Hexosaminidase A; GM2 ganglioside', 'That is Tay-Sachs.'],
-  ['Iduronate sulfatase; heparan and dermatan sulfate', 'That is Hunter syndrome.'],
-  ['Arylsulfatase A; sulfatides', 'That is metachromatic leukodystrophy.'],
-  ['Sphingomyelinase; sphingomyelin', 'That is Niemann-Pick.'],
-  ['Glucocerebrosidase; glucocerebroside', 'That is Gaucher disease.']
+  ['Current traveling through deep tissue causes far more damage than the skin wounds suggest, so he needs cardiac monitoring, aggressive fluids for rhabdomyolysis and assessment for compartment syndrome', 'Electrical injury follows the path of current, and muscle and nerve damage is typically much greater than the entry and exit wounds suggest. Management is continuous cardiac monitoring, generous isotonic fluid to clear myoglobin, correction of hyperkalemia, and urgent fasciotomy if compartment pressures rise.'],
+  ['The dark urine indicates hemolysis, so haptoglobin should guide treatment', 'A dipstick positive for blood with no red cells, alongside a very high creatine kinase, points to myoglobin from muscle breakdown.'],
+  ['Fluid restriction should be used to protect the kidneys from volume overload', 'Restricting fluid worsens myoglobin-induced kidney injury.'],
+  ['Cardiac monitoring is unnecessary once the initial electrocardiogram shows sinus rhythm', 'Ectopy and conduction disturbance can appear after the initial tracing, so monitoring continues.'],
+  ['Compartment syndrome is excluded because distal pulses are present', 'Pulses are often preserved until late; pain on passive stretch is the earlier sign.'],
+  ['The surface burns define the extent of injury, so fluid needs can be calculated from the burned body surface area', 'Standard surface-area formulas underestimate the requirement because most of the damage is deep.']
  ], a:0,
- k:'Fabry: X-linked α-galactosidase A deficiency, Gb3; acroparesthesias, hypohidrosis, angiokeratomas, corneal whorls, CKD, LVH, stroke; agalsidase.'
+ k:'Electrical injury damages deep tissue along the current path far beyond the visible burns: expect rhabdomyolysis, hyperkalemia, arrhythmia and compartment syndrome, and give generous fluids with cardiac monitoring.'
 },
 {
  id:'mu83', s:'Multisystem', d:'Pathology',

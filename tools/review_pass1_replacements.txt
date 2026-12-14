@@ -39,3 +39,4 @@ gp42 maraviroc CCR5 | gp83 tetracyclines | rn41 thin basement membrane nephropat
 et57 PHI breach notification | et58 out-of-hospital DNR | et47 ghost surgery | et122 ghost authorship | et129 tuberculosis directly observed therapy | et100 upcoding compliance | et121 futility fair process | et103 prior physician's delayed diagnosis | et118 secondary genomic findings | et124 unreconciled surgical count | et110 fitness-for-duty confidentiality | et67 depression and capacity
 # pass 2 fixes
 im31 AIRE/APECED | im32 intestinal lymphangiectasia | gp4 partial agonist | mu9 black widow envenomation | ms15 Dupuytren contracture
+mu82 electrical injury | mu60 vitamin A deficiency | mu67 copper deficiency from zinc excess

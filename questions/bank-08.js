@@ -1264,18 +1264,17 @@ window.ORIGINAL_QUESTIONS.push(
 },
 {
  id:'mu67', s:'Multisystem', d:'Biochemistry',
- q:'A 32-year-old woman who has followed a strict vegan diet without supplements for 6 years has fatigue, numbness and tingling in her feet, and unsteadiness in the dark. She has also been more forgetful. Exam shows decreased vibration and position sense in her feet and a positive Romberg sign. Her mother asks whether folate pills would fix the problem.',
- labs:[['Hemoglobin','9.8 g/dL'],['MCV','116 fL'],['Smear','Hypersegmented neutrophils'],['Vitamin B12','Low'],['Folate','High-normal'],['Methylmalonic acid','High'],['Homocysteine','High']],
- ask:'Which statement best explains why folate alone would not be appropriate?',
+ q:'A 52-year-old woman is evaluated for 6 months of unsteady walking and numbness in both feet. She had a sleeve gastrectomy 4 years ago and takes a zinc-containing supplement in large doses for recurrent mouth ulcers. Examination shows reduced vibration and position sense to the knees, a positive Romberg sign and brisk knee reflexes with absent ankle jerks. Hemoglobin is 9.4 g/dL with a mean corpuscular volume of 101 fL and the smear shows occasional ring sideroblasts; the white cell count is 2,800/mm³ with neutropenia. Serum vitamin B12 and methylmalonic acid, folate and vitamin E levels are normal. Magnetic resonance imaging of the cervical cord shows increased signal in the dorsal columns.',
+ ask:'Which deficiency best explains these findings?',
  c:[
-  ['Folate can correct the anemia but not the nerve damage, which can worsen without B12', 'Correct. Vitamin B12 is found almost only in animal foods, so strict vegans need supplements. B12 is a cofactor for methionine synthase (homocysteine → methionine, also regenerating THF for DNA synthesis) and methylmalonyl-CoA mutase (MMA → succinyl-CoA). Folate can bypass the folate trap and fix the megaloblastic anemia, but it does not treat the neurologic damage (subacute combined degeneration of dorsal columns and corticospinal tracts), which can progress. Elevated MMA distinguishes B12 deficiency from folate deficiency.'],
-  ['Folate cannot be absorbed by vegans', 'Plant foods are rich in folate.'],
-  ['Folate deficiency is the main cause of her neuropathy', 'Her folate is normal.'],
-  ['Folate raises methylmalonic acid', 'MMA is raised by B12 deficiency; folate doesn\'t lower it.'],
-  ['Folate will fix both the anemia and the nerve damage', 'Folate does not treat B12-related neurologic disease.'],
-  ['Folate is toxic to nerves', 'Folate itself is not neurotoxic.']
+  ['Copper, whose absorption is blocked by excess zinc', 'Excess zinc induces enterocyte metallothionein, which binds copper and keeps it in cells that are shed, so copper absorption fails. Copper deficiency produces a myeloneuropathy that mimics subacute combined degeneration, with anemia, neutropenia and ring sideroblasts, and normal B12 studies.'],
+  ['Folate, from reduced dietary intake', 'Folate is normal, and folate deficiency does not cause dorsal column disease or neutropenia.'],
+  ['Thiamine, from poor intake after surgery', 'Thiamine deficiency causes a peripheral neuropathy with heart failure or Wernicke encephalopathy, not dorsal column signal change with cytopenias.'],
+  ['Vitamin E, from fat malabsorption', 'Vitamin E is normal, and its deficiency causes hemolysis with spinocerebellar signs.'],
+  ['Iron, from reduced gastric acid', 'Iron deficiency gives microcytosis, not macrocytosis with ring sideroblasts and neurologic signs.'],
+  ['Vitamin B12, from loss of intrinsic factor', 'B12 and methylmalonic acid levels are normal here.']
  ], a:0,
- k:'Vegan diet → B12 deficiency: megaloblastic anemia + subacute combined degeneration; ↑MMA and homocysteine; folate fixes anemia but not neuro damage — give B12.'
+ k:'High-dose zinc blocks copper absorption: copper deficiency causes a B12-like myeloneuropathy with dorsal column signs plus anemia, neutropenia and ring sideroblasts, with normal B12 and methylmalonic acid.'
 },
 {
  id:'ms72', s:'Musculoskeletal', d:'Histology',

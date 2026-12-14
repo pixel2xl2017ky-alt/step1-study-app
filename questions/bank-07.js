@@ -1288,19 +1288,18 @@ window.ORIGINAL_QUESTIONS.push(
  k:'Alcohol use: thiamine (Wernicke-Korsakoff), folate (macrocytosis), niacin (pellagra), vitamin C (scurvy), Mg, phosphate deficiencies. Give thiamine before glucose (thiamine-dependent PDH, α-KGDH).'
 },
 {
- id:'mu60', s:'Multisystem', d:'Pathology',
- q:'A 52-year-old man of Northern European descent has fatigue, joint pain in the second and third knuckles of both hands, low libido and new diabetes. His skin has a bronze-gray color. Exam shows an enlarged liver and small testes. Echocardiography shows a dilated cardiomyopathy with an ejection fraction of 40%.',
- labs:[['Ferritin','2,800 ng/mL'],['Transferrin saturation','82%'],['ALT','78 U/L'],['Glucose (fasting)','168 mg/dL'],['Testosterone','Low'],['LH','Low'],['HFE genotype','C282Y homozygous']],
- ask:'Which mechanism best explains his iron overload?',
+ id:'mu60', s:'Multisystem', d:'Biochemistry',
+ q:'A 4-year-old boy who arrived from a refugee camp 2 weeks ago is brought in because he bumps into furniture at dusk. His mother says he eats mostly rice and has had three bouts of pneumonia and prolonged diarrhea this year. He is at the 3rd percentile for weight. Examination shows dry, lusterless conjunctivae with small triangular foamy gray patches lateral to the cornea, a hazy cornea in the right eye, and rough, dry skin with follicular prominence over the arms. Daytime visual acuity is near normal. Complete blood count shows a mild normocytic anemia with a normal ferritin, and serum zinc is normal.',
+ ask:'Which deficiency best explains these findings?',
  c:[
-  ['Ineffective erythropoiesis from thalassemia', 'This causes secondary iron overload.'],
-  ['Low hepcidin from an HFE mutation, allowing excess intestinal iron absorption through ferroportin', 'Correct. Hereditary hemochromatosis (autosomal recessive, HFE C282Y) reduces hepcidin. Without hepcidin, ferroportin on enterocytes and macrophages releases iron freely, so absorption increases. Iron deposits in liver (cirrhosis, hepatocellular carcinoma), pancreas (diabetes), skin (bronze color), heart (cardiomyopathy), pituitary (hypogonadism) and joints (2nd/3rd MCP arthropathy). Treat with phlebotomy.'],
-  ['Increased hepcidin, trapping iron in macrophages', 'This happens in anemia of chronic disease.'],
-  ['Mutation in ATP7B, impairing copper excretion', 'This is Wilson disease.'],
-  ['Repeated blood transfusions', 'He has had no transfusions.'],
-  ['Mutation of the transferrin receptor gene', 'Most cases involve HFE.']
+  ['Niacin, needed for NAD and NADP', 'Pellagra causes photosensitive dermatitis, diarrhea and dementia without eye changes of this kind.'],
+  ['Vitamin A, needed to regenerate rhodopsin and to maintain epithelial differentiation and mucosal immunity', 'Vitamin A deficiency causes night blindness first, then conjunctival xerosis with Bitot spots and eventually corneal ulceration and keratomalacia. It also impairs epithelial barriers and immune function, which explains the repeated respiratory and diarrheal infections, and follicular hyperkeratosis of the skin.'],
+  ['Vitamin B12, needed for methylmalonyl-CoA mutase and methionine synthase', 'B12 deficiency causes macrocytic anemia and posterior column findings, not Bitot spots.'],
+  ['Vitamin E, a lipid-soluble antioxidant', 'Vitamin E deficiency causes hemolysis and spinocerebellar signs rather than conjunctival changes.'],
+  ['Riboflavin, needed for FAD and FMN', 'Riboflavin deficiency causes angular cheilitis, glossitis and corneal vascularization, not night blindness with Bitot spots.'],
+  ['Zinc, needed for many metalloenzymes', 'Serum zinc is normal, and zinc deficiency causes perioral and acral dermatitis with diarrhea.']
  ], a:1,
- k:'Hemochromatosis: HFE C282Y → ↓hepcidin → ↑ferroportin iron export → ↑absorption; liver, pancreas (bronze diabetes), heart, pituitary, joints (2nd/3rd MCP); phlebotomy.'
+ k:'Vitamin A deficiency: night blindness, conjunctival xerosis with Bitot spots, keratomalacia, follicular hyperkeratosis and impaired mucosal immunity with recurrent infection.'
 },
 {
  id:'mu61', s:'Multisystem', d:'Microbiology',
