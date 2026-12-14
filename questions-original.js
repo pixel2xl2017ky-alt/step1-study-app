@@ -4639,5 +4639,639 @@ window.ORIGINAL_QUESTIONS=[
  a:4,
  x:'Ovarian tumor groups: surface epithelial (most common; serous, mucinous, endometrioid, clear cell), germ cell (teratoma, dysgerminoma, yolk sac, choriocarcinoma) and sex cord-stromal (granulosa cell, thecoma, fibroma, Sertoli-Leydig). Estrogen from a granulosa cell tumor causes early puberty in girls and abnormal bleeding with endometrial hyperplasia or cancer in older women. Inhibin is used for monitoring after surgery.',
  k:'Adult granulosa cell tumors make estrogen (causing postmenopausal bleeding and endometrial hyperplasia) and inhibin; histology shows coffee-bean nuclei and Call-Exner bodies.'
-}
+},
+{
+ "id": "bs15",
+ "s": "Biostatistics & epidemiology",
+ "d": "Biostatistics",
+ "q": "A third-year medical student is preparing for a journal club and reads the abstract shown. Her preceptor, a family physician, has many patients over 65 with high blood pressure and asks whether the results should change her practice. The student notes that the trial was paid for by the company that makes the drug and that the authors report receiving consulting fees from the company. She also finds that 640 people were screened and 236 were excluded, most because they already had heart failure or kidney disease. The preceptor points out that her clinic patients are, on average, older and have more medical problems than the people enrolled. She asks the student to explain to the group what the numbers mean for an individual patient, and how many patients she would have to treat for one to benefit. The student recalls that the absolute risk reduction is the difference in event rates between groups, and that the number needed to treat is its reciprocal.",
+ "ex": [
+ {
+ "t": "record",
+ "title": "Abstract",
+ "sections": [
+ {
+ "h": "Title",
+ "text": "Drug Z versus placebo added to usual therapy in older adults with hypertension: a randomized, double-blind trial"
+ },
+ {
+ "h": "Methods",
+ "text": "Adults aged 65–80 with systolic blood pressure of 150 mm Hg or more despite two drugs were randomly assigned to drug Z or placebo and followed for 3 years. The primary outcome was stroke, heart attack or cardiovascular death. Analysis was by intention to treat."
+ },
+ {
+ "h": "Results",
+ "text": "404 participants were randomized (202 per group); 96% completed follow-up. The primary outcome occurred in 24 of 202 (11.9%) with placebo and 16 of 202 (7.9%) with drug Z (hazard ratio 0.66; 95% CI 0.35–1.24; p = 0.19). Systolic blood pressure fell 9 mm Hg more with drug Z. Dizziness was more common with drug Z (14% vs 6%)."
+ },
+ {
+ "h": "Conclusion",
+ "text": "Drug Z lowered blood pressure and reduced cardiovascular events by one third in older adults."
+ }
+ ]
+ }
+ ],
+ "ask": "Which statement about this study is most accurate?",
+ "c": [
+ [
+ "The reduction in the primary outcome is not statistically significant, so the abstract's conclusion about events overstates the findings",
+ "Correct. The confidence interval for the hazard ratio (0.35–1.24) includes 1, and p = 0.19. The trial may have been too small to detect a benefit, but it did not show one. Only the blood pressure effect is clearly shown."
+ ],
+ [
+ "The trial shows that about 25 patients must be treated for 3 years to prevent one event",
+ "The absolute difference is 4% (11.9% minus 7.9%), which gives 25, but because the difference is not significant, this estimate is not reliable and cannot be used to claim benefit."
+ ],
+ [
+ "Drug Z reduced events by one third, a clinically important benefit shown by the trial",
+ "A one-third relative reduction is the point estimate, but the interval includes no effect and even harm."
+ ],
+ [
+ "Because the analysis was by intention to treat, the result proves drug Z has no effect",
+ "Intention to treat keeps the benefit of randomization; a nonsignificant result in a small trial does not prove the drug has no effect (a possible type II error)."
+ ],
+ [
+ "Industry funding means the results must be false",
+ "Funding is a possible source of bias to keep in mind, but it does not make the results false."
+ ],
+ [
+ "The results apply directly to the preceptor's older, sicker patients",
+ "The excluded people (with heart failure or kidney disease) resemble her patients, which limits how far the results can be generalized (external validity)."
+ ]
+ ],
+ "a": 0,
+ "x": "Read the results, not just the conclusion. A confidence interval for a ratio that crosses 1 (or a p value above 0.05) means the difference could be due to chance. Small trials risk type II error. Relative risk reductions sound larger than absolute ones. Also judge external validity: whether the trial population looks like your patients.",
+ "k": "A hazard ratio whose 95% CI includes 1 is not statistically significant; an abstract's conclusion can overstate nonsignificant results."
+ },
+{
+ "id": "bs16",
+ "s": "Biostatistics & epidemiology",
+ "d": "Biostatistics",
+ "q": "A pulmonologist reviews the abstract shown before deciding whether to recommend the supplement to her patients with chronic obstructive pulmonary disease. She notices that the study began with 5,000 participants and that the follow-up rate differed between groups. In the methods section, the authors explain that participants who stopped responding to the yearly questionnaire were treated as having no hospitalization. Participants who took the supplement were more often college educated, more likely to exercise and less likely to smoke at the start. The authors adjusted for age, sex and smoking status at enrollment but not for later changes in smoking. The pulmonologist also notes that many people who left the study in the nonsupplement group did so after moving into nursing homes, and the authors did not report reasons for loss in the supplement group. A colleague says the large sample size makes the results trustworthy. The pulmonologist decides to look for the most serious threat to the study's internal validity before discussing it at a departmental meeting.",
+ "ex": [
+ {
+ "t": "record",
+ "title": "Abstract",
+ "sections": [
+ {
+ "h": "Title",
+ "text": "Vitamin D supplement use and hospitalization in adults with COPD: a prospective cohort study"
+ },
+ {
+ "h": "Methods",
+ "text": "Adults with COPD reported supplement use at enrollment and were followed for 6 years by yearly questionnaire and hospital records. Hazard ratios were adjusted for age, sex and smoking status at enrollment."
+ },
+ {
+ "h": "Results",
+ "text": "Of 5,000 participants, 2,100 used the supplement. Follow-up was complete for 92% of users and 61% of nonusers. Hospitalization for COPD occurred in 14% of users and 22% of nonusers (adjusted hazard ratio 0.62; 95% CI 0.54–0.71)."
+ },
+ {
+ "h": "Conclusion",
+ "text": "Vitamin D supplements may reduce hospitalization in COPD."
+ }
+ ]
+ }
+ ],
+ "ask": "Which problem is most likely to have biased the results?",
+ "c": [
+ [
+ "Recall bias in reporting supplement use",
+ "Supplement use was recorded at enrollment, before any outcome, so later outcomes could not change how people remembered their use."
+ ],
+ [
+ "Unequal loss to follow-up, with sicker nonusers more likely to drop out and be counted as not hospitalized",
+ "Correct. Attrition bias: 39% of nonusers were lost, often when they moved into nursing homes, and missing people were counted as having no hospitalization. Losses that differ between groups and relate to the outcome bias the comparison."
+ ],
+ [
+ "Lead-time bias",
+ "Lead-time bias applies to screening tests that find disease earlier; this study does not compare times of diagnosis."
+ ],
+ [
+ "Too few participants to detect a difference",
+ "The study is large, and the confidence interval is narrow; the problem is bias, not chance."
+ ],
+ [
+ "The Hawthorne effect from being observed",
+ "Both groups were observed the same way, so the Hawthorne effect would not create a difference between them."
+ ],
+ [
+ "Measurement bias from using hospital records",
+ "Hospital records are an objective source used for both groups; the main problem is the missing data, which was handled differently from the true outcome."
+ ]
+ ],
+ "a": 1,
+ "x": "Attrition bias is a form of selection bias in prospective studies: when people lost to follow-up differ between groups in ways related to the outcome, the remaining comparison is distorted. Also consider healthy-user bias here: supplement users were more educated, exercised more and smoked less, which can cause residual confounding even after adjustment.",
+ "k": "Unequal, outcome-related loss to follow-up in a cohort study (attrition bias) can create a false association."
+ },
+{
+ "id": "bs17",
+ "s": "Biostatistics & epidemiology",
+ "d": "Biostatistics",
+ "q": "An infectious disease physician is asked to decide whether her hospital should switch from a 14-day course of an intravenous antibiotic to a 7-day oral course for uncomplicated gram-negative bloodstream infections. She reads the abstract of a trial designed to answer this question. The trial was designed as a noninferiority study; before it began, the investigators and an expert panel agreed that a difference of up to 10 percentage points in treatment failure would be clinically acceptable given the advantages of oral therapy, such as no IV line, shorter hospital stays and fewer line infections. Patients were enrolled at 18 hospitals, and those with abscesses, neutropenia or infected devices were excluded. The physician also checks the per-protocol analysis, which gives similar results. Her pharmacy committee asks her to summarize the result in one sentence. A committee member who is not a physician asks whether 'noninferior' means the oral course is better.",
+ "ex": [
+ {
+ "t": "record",
+ "title": "Abstract",
+ "sections": [
+ {
+ "h": "Title",
+ "text": "Seven days of oral therapy versus 14 days of intravenous therapy for uncomplicated gram-negative bacteremia: a randomized noninferiority trial"
+ },
+ {
+ "h": "Methods",
+ "text": "Adults with uncomplicated gram-negative bacteremia who were stable on day 3 were randomly assigned to 7 days of an oral antibiotic or 14 days of an intravenous antibiotic. Primary outcome: treatment failure at 90 days (death, relapse or new complications). Prespecified noninferiority margin: 10 percentage points."
+ },
+ {
+ "h": "Results",
+ "text": "Treatment failure: 12.0% with oral therapy and 10.5% with intravenous therapy (difference 1.5 percentage points; 95% CI −3.8 to 6.8). Line infections occurred in 0% and 3% of patients, respectively."
+ }
+ ]
+ }
+ ],
+ "ask": "Which conclusion is best supported?",
+ "c": [
+ [
+ "The oral course is superior, because it caused fewer line infections",
+ "Fewer line infections is a secondary benefit; superiority on the primary outcome would need an interval entirely below 0."
+ ],
+ [
+ "The trial is inconclusive, because the confidence interval includes 0",
+ "In a noninferiority trial, crossing 0 is expected; the key comparison is with the margin."
+ ],
+ [
+ "The oral course is noninferior, because the upper end of the confidence interval for the difference is below the 10-point margin",
+ "Correct. In a noninferiority trial, the whole confidence interval for the excess failure rate must lie below the margin. The upper limit (6.8) is below 10, so the oral course is not unacceptably worse."
+ ],
+ [
+ "The oral course is inferior, because its failure rate is higher",
+ "A 1.5-point higher point estimate is within the agreed margin and the interval excludes a difference of 10 points."
+ ],
+ [
+ "The two treatments are equivalent within 1.5 percentage points",
+ "1.5 is the point estimate; the interval shows the true difference could be up to 6.8 points."
+ ],
+ [
+ "No conclusion is possible without a placebo group",
+ "A placebo group would be unethical in bacteremia; noninferiority trials compare a new treatment against an effective standard."
+ ]
+ ],
+ "a": 2,
+ "x": "Noninferiority trials ask whether a new treatment is not worse than the standard by more than a prespecified margin. Look at the confidence interval for the difference: if its worse limit stays inside the margin, noninferiority is shown. Per-protocol and intention-to-treat analyses should agree, because intention to treat can make treatments look more similar.",
+ "k": "Noninferiority is shown when the entire confidence interval for the difference lies on the acceptable side of the prespecified margin."
+ },
+{
+ "id": "bs18",
+ "s": "Biostatistics & epidemiology",
+ "d": "Biostatistics",
+ "q": "A 58-year-old man with type 2 diabetes brings a printed advertisement to his clinic visit and asks whether he should switch to the advertised drug. He has had diabetes for 8 years and takes metformin and a sulfonylurea. His most recent hemoglobin A1c was 7.4%. He has no history of heart attack, stroke or kidney disease. He walks 30 minutes a day, does not smoke and takes atorvastatin and lisinopril. His blood pressure today is 128/78 mm Hg, and his estimated glomerular filtration rate is 82 mL/min. He says the advertisement makes the drug sound like it will 'cut his heart risk in half.' The physician reads the small print, which describes the trial behind the claim. The trial enrolled adults with type 2 diabetes and established cardiovascular disease and followed them for 3 years. His 10-year cardiovascular risk calculated in the clinic is about 9%. He asks whether the drug is worth the higher cost. The physician wants to explain the claim in absolute terms and to consider whether the trial population matches this patient.",
+ "ex": [
+ {
+ "t": "record",
+ "title": "Advertisement",
+ "sections": [
+ {
+ "h": "Headline",
+ "text": "CUTS THE RISK OF HEART-RELATED DEATH BY 50%!*"
+ },
+ {
+ "h": "Body",
+ "text": "Ask your doctor about drug G, the once-daily tablet that helps you control blood sugar and protect your heart."
+ },
+ {
+ "h": "*Small print",
+ "text": "In a 3-year trial of 6,000 adults with type 2 diabetes and established cardiovascular disease, cardiovascular death occurred in 2.0% of patients taking drug G and 4.0% of patients taking placebo, both added to usual care. Common side effects: genital yeast infections (6% vs 1%), urinary tract infections."
+ }
+ ]
+ }
+ ],
+ "ask": "Which statement best describes the evidence behind the advertisement's claim?",
+ "c": [
+ [
+ "Half of all patients who take drug G avoid a heart-related death",
+ "The 50% applies to the risk of death, which was small to begin with; it does not mean half of patients are spared."
+ ],
+ [
+ "The number needed to treat is 2",
+ "This is the reciprocal of the relative risk reduction (0.5), not of the absolute risk reduction."
+ ],
+ [
+ "The number needed to harm for genital yeast infection is 50",
+ "The absolute increase is 5% (6% minus 1%), so the number needed to harm is 20, not 50."
+ ],
+ [
+ "The absolute risk reduction is 2 percentage points over 3 years, about 50 people treated to prevent one death, in a population at higher risk than this patient",
+ "Correct. 4.0% minus 2.0% is an absolute reduction of 2%, so NNT = 1/0.02 = 50. The 50% figure is a relative reduction, and the trial enrolled people with known cardiovascular disease, whose baseline risk is higher than his."
+ ],
+ [
+ "His benefit would be larger than in the trial, because his A1c is above target",
+ "Benefit depends mainly on baseline cardiovascular risk, which is lower for him than for trial participants."
+ ],
+ [
+ "The claim cannot be judged without a p value",
+ "The absolute and relative risks can be compared and judged clinically from the numbers given; the p value adds information about chance, but the main issue here is how the result is framed."
+ ]
+ ],
+ "a": 3,
+ "x": "Advertisements usually report relative risk reductions, which sound large. Convert to absolute terms: ARR = control rate − treatment rate; NNT = 1/ARR. Benefit depends on baseline risk, so results from high-risk trial groups overstate benefit for lower-risk patients. Do the same for harms: NNH = 1/absolute risk increase.",
+ "k": "A relative risk reduction overstates benefit when baseline risk is low; translate to ARR and NNT and check that the trial population matches the patient."
+ },
+{
+ "id": "cv23",
+ "s": "Cardiovascular",
+ "d": "Pharmacology",
+ "q": "A cardiologist is visited by a pharmaceutical representative who leaves a glossy leaflet for a new oral anticoagulant for atrial fibrillation. The cardiologist's practice has many older patients with atrial fibrillation, and several have kidney disease or a history of falls. She reads the leaflet, which is shown, and then reviews the trial publication. The trial enrolled 14,000 patients with atrial fibrillation and at least one stroke risk factor and compared the new drug with warfarin. Patients with creatinine clearance below 30 mL/min were excluded. Time in the therapeutic range for warfarin was 58%, lower than in most well-run anticoagulation clinics. The primary efficacy outcome was stroke or systemic embolism, and the primary safety outcome was major bleeding. Results are reported per 100 patient-years. The representative emphasizes that the drug is 'superior to warfarin.' The leaflet uses large type for the relative reductions and small type for the absolute event rates. The cardiologist wants to judge which claim in the leaflet is best supported by the data before discussing it with her partners.",
+ "ex": [
+ {
+ "t": "record",
+ "title": "Advertising leaflet",
+ "sections": [
+ {
+ "h": "Claims",
+ "text": "1. Superior stroke prevention compared with warfarin. 2. Less major bleeding than warfarin. 3. Safe in all patients with kidney disease. 4. No monitoring needed."
+ },
+ {
+ "h": "Trial results (per 100 patient-years)",
+ "text": "Stroke or systemic embolism: 1.3 vs 1.6 (hazard ratio 0.81; 95% CI 0.66–0.99). Major bleeding: 3.4 vs 3.6 (hazard ratio 0.94; 95% CI 0.82–1.08). Intracranial bleeding: 0.3 vs 0.7 (hazard ratio 0.43; 95% CI 0.30–0.62). Gastrointestinal bleeding: 1.5 vs 1.0 (hazard ratio 1.50; 95% CI 1.19–1.89)."
+ }
+ ]
+ }
+ ],
+ "ask": "Which claim in the leaflet is best supported by the trial results?",
+ "c": [
+ [
+ "Less major bleeding than warfarin",
+ "The confidence interval for major bleeding (0.82–1.08) includes 1, so no difference was shown; gastrointestinal bleeding was actually higher."
+ ],
+ [
+ "Safe in all patients with kidney disease",
+ "Patients with severe kidney disease were excluded, so the trial says nothing about them."
+ ],
+ [
+ "No monitoring needed",
+ "Routine INR checks are not needed, but kidney function and adherence still need monitoring, and the trial did not test a no-monitoring strategy."
+ ],
+ [
+ "Lower gastrointestinal bleeding than warfarin",
+ "Gastrointestinal bleeding was higher with the new drug (hazard ratio 1.50, interval above 1)."
+ ],
+ [
+ "Superior stroke prevention compared with warfarin, although the absolute difference is small and warfarin control in the trial was below average",
+ "Correct. The hazard ratio of 0.81 has a confidence interval that excludes 1 (0.66–0.99), so the difference is statistically significant. The absolute reduction is 0.3 events per 100 patient-years, and poor warfarin control may have made warfarin look worse."
+ ],
+ [
+ "Fewer intracranial bleeds, because the new drug is a direct factor Xa inhibitor with no interaction with any food or drug",
+ "Fewer intracranial bleeds is supported by the data, but the mechanism claim is wrong: direct oral anticoagulants interact with strong CYP3A4 and P-glycoprotein inhibitors and inducers."
+ ]
+ ],
+ "a": 4,
+ "x": "When reading promotional material, match each claim to the primary data: a hazard ratio is significant only if its confidence interval excludes 1. Check who was excluded, how the comparator performed (time in therapeutic range for warfarin) and absolute differences. Secondary outcomes can show harm hidden by composite outcomes.",
+ "k": "Judge drug claims against the trial's confidence intervals, exclusions and comparator quality; a significant hazard ratio has a CI that excludes 1."
+ },
+{
+ "id": "et16",
+ "s": "Ethics & communication",
+ "d": "Ethics",
+ "q": "A 72-year-old woman admitted for pneumonia receives a 10-fold overdose of intravenous insulin on the medical ward and develops a blood glucose of 31 mg/dL with confusion. She is treated with intravenous dextrose and recovers fully. A review of the event finds the following. The physician wrote the order in the electronic record as '10 units/hr', but a free-text comment field also showed '100 units in 100 mL', and the pharmacy prepared the bag correctly. The nurse programmed the infusion pump at 100 units/hr instead of 10, reading the wrong number from the order screen. The pump has a drug library with dose limits, but the hospital's pumps had not been updated, so no alert appeared. The nurse was caring for seven patients that night, two more than usual, because of staff illness. A second nurse check is required for insulin infusions, but the second nurse was busy and signed the check without looking at the pump. This was the third insulin pump error in the hospital this year. The nurse is upset and asks whether she will be fired. The patient's family has been told about the error. The hospital's patient safety committee meets the next week to review the root cause analysis. Committee members propose several possible actions, and the chief medical officer asks which one would be most effective at preventing a repeat.",
+ "ask": "Which action by the hospital is most likely to prevent similar errors in the future?",
+ "c": [
+ [
+ "Fire the nurse who programmed the pump",
+ "Punishing individuals for system errors discourages reporting and does not fix the conditions that led to the error; a just culture holds people accountable for reckless behavior, not honest mistakes."
+ ],
+ [
+ "Require all nurses to complete an online module on insulin safety",
+ "Education is a weak intervention on its own, because it relies on memory and attention under the same pressures that caused the error."
+ ],
+ [
+ "Add a third nurse check for insulin infusions",
+ "Adding more manual checks is weak when the existing double check already failed under workload pressure."
+ ],
+ [
+ "Remind staff to be more careful during busy shifts",
+ "Reminders and warnings are the weakest kind of fix and do not change the system."
+ ],
+ [
+ "Stop using insulin infusions on the medical ward",
+ "This would remove a needed treatment from patients and is not proportionate to the problem."
+ ],
+ [
+ "Update the pump drug library with hard dose limits for insulin and redesign the order screen so the infusion rate is shown in one clear place",
+ "Correct. The error came from several weak points in the system (the Swiss cheese model). Forcing functions and automated checks, such as hard dose limits, are the strongest fixes, and removing confusing information from the screen addresses the original cause."
+ ]
+ ],
+ "a": 5,
+ "x": "Patient safety favors system fixes over blame. Intervention strength: strongest are forcing functions, automation and standardization (pump hard limits, removing confusing order text); intermediate are checklists and staffing changes; weakest are education, reminders and new policies. A root cause analysis looks for latent conditions, such as understaffing and outdated pumps, as well as the active error.",
+ "k": "After a medical error, prefer strong system fixes (forcing functions, automation, standardization) over education, reminders or blaming individuals."
+ },
+{
+ "id": "et17",
+ "s": "Ethics & communication",
+ "d": "Behavioral science",
+ "q": "An internal medicine resident is reviewing a patient safety event from the previous week. A 64-year-old man was admitted with a gastrointestinal bleed. During the day, the team learned that his potassium was 2.9 mEq/L and planned to recheck it at 10 PM after giving oral potassium. At the evening sign-out, the day intern gave a quick verbal list of 18 patients to the night intern in a noisy hallway while being paged. The potassium recheck was not mentioned, and the written sign-out list had not been updated since the morning. The 10 PM potassium was 2.6 mEq/L, but no one saw the result until morning rounds. Overnight the patient had runs of ventricular ectopy on telemetry, which resolved after potassium replacement in the morning. He was not harmed. The night intern says she had no way of knowing about the pending test. The program director asks the residents to suggest a change. Several residents say they are too busy at sign-out to give more detail. The hospital has no standard sign-out format. Residents use a mix of handwritten notes, printed lists and memory. Interns rotate every 4 weeks, and night coverage is shared among several teams with about 60 patients in total. A similar missed result occurred on another team last month.",
+ "ask": "Which change is most likely to prevent this kind of event?",
+ "c": [
+ [
+ "A standardized, structured handoff with a written summary, an action list with pending results and a read-back by the receiver, done in a quiet place",
+ "Correct. Communication failures at handoffs are a leading cause of preventable harm. Structured handoff tools that include illness severity, an action list, situation awareness and contingency plans, plus synthesis by the receiver, reduce errors."
+ ],
+ [
+ "Require the day intern to stay until all pending results are back",
+ "This extends duty hours, increases fatigue and does not address how information is passed on."
+ ],
+ [
+ "Ask the night intern to review every chart in detail on arrival",
+ "Reviewing 18 charts at the start of the night is impractical and does not guarantee pending tasks are found."
+ ],
+ [
+ "Discipline the day intern for leaving out the potassium",
+ "Blaming one person does not fix the lack of a standard process, which would allow the same error with anyone."
+ ],
+ [
+ "Have the laboratory call every abnormal result to the attending physician",
+ "Calling every abnormal value would overload the attending; this was a handoff failure, although critical-value calls are useful for dangerous results."
+ ],
+ [
+ "Stop overnight laboratory testing",
+ "Testing overnight is sometimes needed; removing it would harm patients."
+ ]
+ ],
+ "a": 0,
+ "x": "Handoffs are high-risk moments. Standardized formats (such as I-PASS: illness severity, patient summary, action list, situation awareness and contingency planning, synthesis by receiver) with written and verbal parts, in a quiet setting, reduce preventable adverse events. This was a near miss with no harm, but it should still be reported and studied.",
+ "k": "Structured, standardized handoffs with an action list and receiver read-back reduce communication errors at sign-out."
+ },
+{
+ "id": "et18",
+ "s": "Ethics & communication",
+ "d": "Ethics",
+ "q": "A second-year resident is about to give a dose of intravenous vancomycin to a 46-year-old woman with cellulitis when she notices that the label on the bag shows another patient's name. The other patient, in the next room, has the same last name and a similar first name. The resident stops and does not give the drug. She checks the patient's wristband, confirms the mismatch and calls the pharmacy, which sends the correct bag within 30 minutes. The patient receives her own dose without harm. The patient did not notice anything. The resident's senior tells her that, since nothing happened, there is no need to report it and that reports 'only create paperwork and get people in trouble.' The hospital has an anonymous online safety reporting system, and staff are encouraged to report events without fear of punishment. Two weeks earlier, a nurse on the same unit had nearly given the wrong patient a blood thinner because of a similar name mix-up. The unit is busy, and the resident has four new admissions waiting. She is worried that reporting might reflect badly on the pharmacy technician, whom she likes. The resident wonders what she should do next.",
+ "ask": "Which is the most appropriate next step for the resident?",
+ "c": [
+ [
+ "Do nothing, because the patient was not harmed",
+ "Near misses show system weaknesses as clearly as harmful errors; ignoring them misses the chance to prevent future harm."
+ ],
+ [
+ "Report the near miss through the hospital's safety reporting system",
+ "Correct. A near miss is an error caught before it reaches the patient. Reporting it lets the hospital find patterns (two name mix-ups on one unit) and fix the system, such as name alerts or separating patients with similar names."
+ ],
+ [
+ "Tell the patient that a serious error was made and apologize",
+ "Disclosure is required for errors that reach the patient. This error was caught before reaching her; reporting, not disclosure, is the key step, although some hospitals encourage telling patients about near misses too."
+ ],
+ [
+ "Report the pharmacist to the state board of pharmacy",
+ "The cause appears to be a system problem with similar names; reporting to a licensing board is for misconduct or impairment."
+ ],
+ [
+ "Write an incident note in the patient's medical record describing the error",
+ "Incident reports are kept separate from the medical record; the chart should document only the clinical facts of care."
+ ],
+ [
+ "Wait to see whether it happens again before reporting",
+ "A similar event already occurred; waiting allows further risk."
+ ]
+ ],
+ "a": 1,
+ "x": "Adverse event: harm from medical care. Near miss: an error that is caught before it reaches the patient. Both should be reported in a just culture that focuses on system fixes. Patient identification errors are prevented by using two identifiers, name alerts and barcode scanning.",
+ "k": "Near misses should be reported through the safety reporting system so system weaknesses can be fixed before harm occurs."
+ },
+{
+ "id": "et19",
+ "s": "Ethics & communication",
+ "d": "Ethics",
+ "q": "A family physician in a small group practice is approached by a sales representative from a company that makes a new brand-name drug for overactive bladder. The representative invites the physician and her spouse to a dinner at an expensive restaurant, followed by a weekend at a resort, where a company-paid speaker will give a one-hour talk about the drug. The company will also pay the physician $2,000 to attend an 'advisory board' meeting, which consists of answering a few questions about her prescribing habits. The physician currently prescribes a generic drug for most patients with this condition, and it works well for them. She has also been asked by her practice to recommend which overactive bladder drug should be on the practice's preferred list. The representative mentions that physicians who attend often 'come away very enthusiastic' about the drug. The physician wants to keep learning about new treatments but is worried about how accepting might affect her judgment. Her practice has no written policy about industry gifts. The generic drug costs patients about $10 a month, while the new drug costs about $400 a month and has not been compared directly with the generic in a published trial. Some of her colleagues already attend these events.",
+ "ask": "Which is the most appropriate response by the physician?",
+ "c": [
+ [
+ "Accept, because she can still make independent decisions",
+ "Studies show that even small gifts influence prescribing, often without physicians realizing it."
+ ],
+ [
+ "Accept the dinner and talk but decline the resort weekend",
+ "An expensive dinner for her and her spouse is still a gift of substantial value meant to influence prescribing."
+ ],
+ [
+ "Decline the dinner, resort weekend and advisory board payment, and learn about the drug from independent sources",
+ "Correct. Gifts and payments that are not tied to genuine services create a conflict of interest that can bias prescribing, especially when she will influence the practice's drug list. Independent evidence, such as published trials and guidelines, is a better source."
+ ],
+ [
+ "Accept the payment but donate it to charity",
+ "Donating the money does not remove the influence of the relationship, and the 'advisory board' is not a genuine service."
+ ],
+ [
+ "Accept, as long as she tells her patients about it",
+ "Disclosure alone does not remove the conflict of interest, and the gifts are inappropriate in the first place."
+ ],
+ [
+ "Refuse to meet with any representative again and ban the drug from the practice's list",
+ "Refusing the gifts is appropriate, but the drug should be judged on its evidence, not banned because of how it is marketed."
+ ]
+ ],
+ "a": 2,
+ "x": "Conflicts of interest arise when a secondary interest (money, gifts) could improperly influence a primary duty (patient welfare). Acceptable: modest educational materials that benefit patients and fair payment for genuine services at market value. Unacceptable: lavish meals, travel and leisure, payments for little or no work, or gifts tied to prescribing.",
+ "k": "Decline industry gifts and payments not tied to genuine services; they create conflicts of interest that bias prescribing."
+ },
+{
+ "id": "gi20",
+ "s": "Gastrointestinal",
+ "d": "Biochemistry",
+ "q": "A 61-year-old man comes to the clinic because of 6 months of episodes of facial flushing and watery diarrhea. The flushing lasts a few minutes, spreads from his face to his upper chest and is sometimes set off by drinking wine or eating aged cheese. He has four to six loose stools a day, sometimes waking him at night, with crampy abdominal pain. He has also had wheezing and has lost 6 kg. Over the past 2 months he has developed a rough, dark red rash on the backs of his hands and his neck that worsens in the sun, and his wife says he has become forgetful. He takes no medications and drinks little alcohol. Temperature is 36.9°C, pulse is 96/min and blood pressure is 118/72 mm Hg. A holosystolic murmur is heard at the left lower sternal border that gets louder when he breathes in. The liver is enlarged and nodular. There is a scaly, hyperpigmented rash on the backs of his hands and a ring of rash around his neck. CT shows a small mass in the terminal ileum and many lesions in the liver. He eats a varied diet with meat and vegetables. His father died of a heart attack at 70. His laboratory results are shown.",
+ "labs": [
+ [
+ "Albumin",
+ "3.2 g/dL"
+ ],
+ [
+ "AST / ALT",
+ "64 / 58 U/L"
+ ],
+ [
+ "Alkaline phosphatase",
+ "240 U/L"
+ ],
+ [
+ "24-hour urine 5-hydroxyindoleacetic acid",
+ "Very high"
+ ],
+ [
+ "Chromogranin A",
+ "High"
+ ],
+ [
+ "Hemoglobin",
+ "12.8 g/dL"
+ ]
+ ],
+ "ask": "His rash and memory problems are most likely caused by reduced production of which substance?",
+ "c": [
+ [
+ "Melatonin, because the pineal gland lacks serotonin",
+ "Melatonin is made from serotonin, but its deficiency causes sleep problems, not a sun-sensitive rash."
+ ],
+ [
+ "Thiamine pyrophosphate, because of poor absorption from the diseased ileum",
+ "Thiamine is absorbed mainly in the jejunum, and deficiency causes neuropathy, heart failure or Wernicke encephalopathy, not a photosensitive rash."
+ ],
+ [
+ "Vitamin B12, because of terminal ileal disease",
+ "B12 deficiency can cause memory loss and is linked to ileal disease, but it does not cause a scaly rash on sun-exposed skin."
+ ],
+ [
+ "Nicotinamide adenine dinucleotide (NAD+), because tryptophan is diverted to serotonin",
+ "Correct. This is carcinoid syndrome from a small bowel neuroendocrine tumor with liver metastases. The tumor uses large amounts of tryptophan to make serotonin, leaving less to make niacin and NAD+, causing pellagra (dermatitis, diarrhea and dementia)."
+ ],
+ [
+ "Dopamine, because tyrosine is diverted to the tumor",
+ "Carcinoid tumors use tryptophan, not tyrosine; dopamine deficiency causes movement problems."
+ ],
+ [
+ "Zinc-dependent enzymes, because of zinc loss in diarrhea",
+ "Zinc deficiency causes a rash around the mouth and anus with hair loss, not a rash limited to sun-exposed skin."
+ ]
+ ],
+ "a": 3,
+ "x": "Carcinoid syndrome usually requires liver metastases (so serotonin bypasses liver breakdown). Features: flushing, diarrhea, wheezing and right-sided valve disease (tricuspid regurgitation, pulmonic stenosis). Tryptophan is normally used partly to make niacin; diverting it to serotonin causes pellagra. Diagnose with urine 5-HIAA; treat with somatostatin analogs such as octreotide.",
+ "k": "Carcinoid syndrome diverts tryptophan to serotonin, which can cause niacin deficiency (pellagra: dermatitis, diarrhea, dementia)."
+ },
+{
+ "id": "hm16",
+ "s": "Heme & onc",
+ "d": "Pharmacology",
+ "q": "A 34-year-old woman comes to the clinic because of 4 months of tiredness and episodes of dark, cola-colored urine, mostly in the morning. Two months ago she had a clot in a vein of her liver that was treated in the hospital, and she still takes an anticoagulant. She has had episodes of abdominal pain and trouble swallowing. She has no history of autoimmune disease, recent infections or new medications besides the anticoagulant. She does not drink alcohol and has no family history of anemia. Temperature is 36.8°C, pulse is 102/min and blood pressure is 118/74 mm Hg. Her conjunctivae are pale and her sclerae slightly yellow. The liver edge is palpable 2 cm below the costal margin. There is no lymph node enlargement or rash. Her laboratory results are shown. A peripheral smear shows no spherocytes or schistocytes. Flow cytometry of her red cells and neutrophils shows that a large share of cells lack CD55 and CD59. Bone marrow biopsy shows a mildly hypocellular marrow without cancer cells. Her hematologist recommends a monoclonal antibody given by infusion every 2 weeks and a vaccine to be given at least 2 weeks before the first dose.",
+ "labs": [
+ [
+ "Hemoglobin",
+ "8.6 g/dL"
+ ],
+ [
+ "Reticulocyte count",
+ "6%"
+ ],
+ [
+ "White cells",
+ "3,400/mm³"
+ ],
+ [
+ "Platelets",
+ "98,000/mm³"
+ ],
+ [
+ "LDH",
+ "1,480 U/L"
+ ],
+ [
+ "Haptoglobin",
+ "Undetectable"
+ ],
+ [
+ "Indirect bilirubin",
+ "2.6 mg/dL"
+ ],
+ [
+ "Direct antiglobulin (Coombs) test",
+ "Negative"
+ ],
+ [
+ "Urinalysis",
+ "Positive for blood; no red cells on microscopy"
+ ]
+ ],
+ "ask": "The recommended drug works by which mechanism, and which vaccine is required?",
+ "c": [
+ [
+ "Blocks CD20 on B cells, reducing autoantibodies; pneumococcal vaccine",
+ "Rituximab treats antibody-mediated hemolysis, but this hemolysis is Coombs negative and caused by complement acting on defective cells."
+ ],
+ [
+ "Inhibits C1 esterase, stopping the classical pathway; influenza vaccine",
+ "C1 esterase inhibitor treats hereditary angioedema; this disease is driven by the alternative complement pathway on cells lacking protective proteins."
+ ],
+ [
+ "Stimulates thrombopoietin receptors to raise platelet counts; hepatitis B vaccine",
+ "Thrombopoietin receptor agonists raise platelets in immune thrombocytopenia but do not stop complement-mediated hemolysis."
+ ],
+ [
+ "Restores the GPI anchor on red cells; varicella vaccine",
+ "No drug restores the GPI anchor; only stem cell transplant can replace the abnormal clone."
+ ],
+ [
+ "Blocks cleavage of complement C5, preventing the membrane attack complex; meningococcal vaccine",
+ "Correct. This is paroxysmal nocturnal hemoglobinuria: loss of GPI-anchored CD55 and CD59 leaves red cells exposed to complement. Eculizumab binds C5 and stops formation of the membrane attack complex. Blocking C5 raises the risk of Neisseria infection, so meningococcal vaccination is required."
+ ],
+ [
+ "Blocks interleukin-6 signaling to reduce inflammation; Haemophilus influenzae type b vaccine",
+ "IL-6 blockade treats rheumatoid arthritis and cytokine release syndrome, not complement-mediated hemolysis."
+ ]
+ ],
+ "a": 4,
+ "x": "PNH: acquired PIGA mutation in a stem cell causes loss of GPI-anchored proteins (CD55 and CD59, which normally block complement on cell surfaces). Features: Coombs-negative intravascular hemolysis, hemoglobinuria, cytopenias and venous clots in unusual sites (hepatic, cerebral, abdominal veins). Terminal complement deficiency (natural or from C5 blockers) predisposes to Neisseria infections.",
+ "k": "PNH is treated with C5 inhibitors (eculizumab), which require meningococcal vaccination because terminal complement protects against Neisseria."
+ },
+{
+ "id": "ps13",
+ "s": "Psychiatry",
+ "d": "Physiology",
+ "q": "A 19-year-old college student comes to the student health clinic because of 2 weeks of tiredness, muscle cramps and palpitations. She says she has been studying hard for exams. She is a competitive swimmer and says she is 'careful' about what she eats. On questioning, she admits that for the past year she has had episodes, several times a week, of eating large amounts of food in a short time while feeling unable to stop, after which she feels ashamed. She does not describe what she does afterward. She lives with two roommates and says she often eats alone late at night. She has felt more anxious and low in mood this semester and worries constantly about her weight and body shape, although her coach says her weight is normal for her sport. She takes no medications or supplements and denies using diuretics or laxatives. Her periods are regular. Temperature is 36.7°C, pulse is 104/min and blood pressure is 106/68 mm Hg. Body mass index is 22. Both cheeks are swollen just in front of the ears. There are small calluses on the backs of her right index and middle fingers. The inner surfaces of her upper front teeth show worn enamel. An ECG shows U waves. Her laboratory results are shown.",
+ "labs": [
+ [
+ "Sodium",
+ "136 mEq/L"
+ ],
+ [
+ "Potassium",
+ "2.8 mEq/L"
+ ],
+ [
+ "Chloride",
+ "88 mEq/L"
+ ],
+ [
+ "Bicarbonate",
+ "34 mEq/L"
+ ],
+ [
+ "Amylase",
+ "Mildly high (salivary)"
+ ],
+ [
+ "Magnesium",
+ "1.7 mg/dL"
+ ],
+ [
+ "Arterial pH",
+ "7.50"
+ ],
+ [
+ "PaCO2",
+ "46 mm Hg"
+ ]
+ ],
+ "ask": "Which urine finding would be most expected?",
+ "c": [
+ [
+ "High urine chloride",
+ "High urine chloride with metabolic alkalosis suggests diuretic use or a mineralocorticoid excess, which she denies and which does not fit her other findings."
+ ],
+ [
+ "Low urine potassium",
+ "With vomiting, aldosterone is high and bicarbonate is excreted, so urine potassium is usually high, not low, during active vomiting."
+ ],
+ [
+ "Very dilute urine with osmolality under 100 mOsm/kg",
+ "Dilute urine occurs with excess water intake or diabetes insipidus; volume depletion from vomiting causes concentrated urine."
+ ],
+ [
+ "Large amounts of glucose",
+ "Glucosuria suggests diabetes or a proximal tubule defect, not purging."
+ ],
+ [
+ "High urine pH with a positive anion gap from distal renal tubular acidosis",
+ "Distal renal tubular acidosis causes a metabolic acidosis with low bicarbonate, the opposite of her blood gas."
+ ],
+ [
+ "Low urine chloride",
+ "Correct. She has bulimia nervosa with self-induced vomiting (parotid swelling, knuckle calluses, enamel erosion). Loss of stomach acid causes metabolic alkalosis with volume and chloride depletion, so the kidneys conserve chloride and urine chloride is low (under 20 mEq/L). This is a saline-responsive alkalosis."
+ ]
+ ],
+ "a": 5,
+ "x": "Metabolic alkalosis is split by urine chloride: low urine chloride (under 20 mEq/L) with volume depletion means vomiting, gastric suction or remote diuretic use and responds to saline; high urine chloride means current diuretic use, Bartter or Gitelman syndrome, or mineralocorticoid excess. Bulimia signs: parotid enlargement, Russell sign (knuckle calluses), dental erosion, often normal weight.",
+ "k": "Vomiting causes a chloride-depleted metabolic alkalosis with low urine chloride that responds to saline."
+ }
 ];
