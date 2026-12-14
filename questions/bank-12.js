@@ -2062,9 +2062,9 @@ window.ORIGINAL_QUESTIONS.push(
  c:[
   ['Serum zinc', 'Used for acrodermatitis enteropathica.'],
   ['Thyroid peroxidase antibodies', 'Not associated.'],
-  ['Antinuclear antibodies', 'Lupus.'],
+  ['Antinuclear antibodies', 'Screens for lupus.'],
   ['Hepatitis C antibody testing', 'Correct. Lichen planus: the 6 Ps (pruritic, purple, polygonal, planar papules and plaques), Wickham striae, oral lacy white lesions, Koebner phenomenon. Histology: band-like CD8 T-cell infiltrate at the junction, sawtooth rete ridges, Civatte bodies, hypergranulosis. Associated with hepatitis C. Erosive oral lichen planus slightly increases squamous cell carcinoma risk. Treat with topical steroids.'],
-  ['Anti-desmoglein antibodies', 'Pemphigus.'],
+  ['Anti-desmoglein antibodies', 'Used for pemphigus.'],
   ['HIV viral load', 'Not the classic association.']
  ], a:3,
  k:'Lichen planus: 6 Ps, Wickham striae, oral lacy lesions, Koebner; band-like infiltrate, sawtooth rete, Civatte bodies; test for hepatitis C.'
