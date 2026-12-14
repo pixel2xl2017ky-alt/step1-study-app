@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Step 1 study app</title>
+<meta name="theme-color" content="#0b4f8a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c2440" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Step 1">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="description" content="A USMLE Step 1 study app for medical students. Work through clinical-vignette practice questions in tutor or timed blocks with explanations for every answer choice, review high-yield flashcards with spaced repetition, track accuracy by organ system, and build a weekly plan up to an exam date.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -582,6 +591,10 @@ renderAll();
   }catch(e){}
 })();
 }
+</script>
+<script>
+// Offline support when the app is served from a website (not when opened as a local file).
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
 </script>
 </body>
 </html>
