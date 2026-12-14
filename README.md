@@ -13,7 +13,17 @@ Progress is saved in your browser.
 
 ## Try it
 
-Download `index.html` and open it in your browser. There is nothing to install.
+Open the website: https://pixel2xl2017ky-alt.github.io/step1-study-app/
+
+Or download `index.html` and open it in your browser. There is nothing to install.
+
+### Put it on your iPhone home screen
+
+1. Open the website above in **Safari**.
+2. Tap the **Share** button (the square with an arrow pointing up).
+3. Scroll down and tap **Add to Home Screen**, then tap **Add**.
+
+It opens full screen like an app and works without internet after the first visit.
 
 ## Content warning
 
