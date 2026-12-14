@@ -451,7 +451,7 @@ cv40	2	Cardiovascular	Pathology	Peripartum cardiomyopathy
 cv41	2	Cardiovascular	Biochemistry	Digoxin mechanism in heart failure
 cv42	2	Cardiovascular	Anatomy	Left anterior descending occlusion territory
 cv43	2	Cardiovascular	Physiology	Baroreceptor reflex after standing (orthostasis)
-cv44	2	Cardiovascular	Pathology	Myocardial infarction timeline: day 1-3 neutrophils
+cv44	2	Cardiovascular	Pathology	MI histology timeline: granulation tissue at 1-2 weeks
 cv45	2	Cardiovascular	Immunology	Vasculitis ANCA patterns
 cv46	2	Cardiovascular	Physiology	Carotid sinus massage response
 cv47	2	Cardiovascular	Pathology	Ventricular free wall rupture after MI
@@ -513,9 +513,9 @@ im21	2	Immunology	Immunology	Hyper-IgM syndrome
 im22	2	Immunology	Immunology	Common variable immunodeficiency
 im23	2	Immunology	Pharmacology	Tacrolimus
 mu28	2	Multisystem	Pathology	Systemic inflammatory response after burns
-mu29	2	Multisystem	Microbiology	Disseminated gonococcal infection
+mu29	2	Multisystem	Microbiology	Lemierre syndrome (Fusobacterium necrophorum)
 mu30	2	Multisystem	Genetics	Neurofibromatosis multisystem
-mu31	2	Multisystem	Pharmacology	Anticholinergic toxidrome
+mu31	2	Multisystem	Pharmacology	Sympathomimetic toxidrome from cocaine
 mu32	2	Multisystem	Biochemistry	Thiamine deficiency wet beriberi
 mu33	2	Multisystem	Microbiology	Disseminated tuberculosis
 ms24	2	Musculoskeletal	Pathology	Psoriatic arthritis
@@ -1087,7 +1087,7 @@ mu51	6	Multisystem	Microbiology	Ebola
 mu52	6	Multisystem	Pathology	IgG4-related disease
 mu53	6	Multisystem	Biochemistry	Total parenteral nutrition complications
 mu54	6	Multisystem	Microbiology	Typhus
-mu55	6	Multisystem	Pharmacology	Sympathomimetic toxidrome
+mu55	6	Multisystem	Pharmacology	Calcium channel blocker overdose (hyperglycemia, high-dose insulin)
 mu56	6	Multisystem	Pathology	Amyloidosis multisystem
 ms56	6	Musculoskeletal	Biochemistry	Collagen synthesis steps
 ms57	6	Musculoskeletal	Pathology	Vertebral osteomyelitis (Pott)
