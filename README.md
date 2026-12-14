@@ -4,7 +4,7 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
 
 ## What it does
 
-- **Questions:** clinical-vignette practice questions in tutor or timed blocks, with an explanation for every answer choice.
+- **Questions:** practice questions in tutor or timed blocks. Pick from the app's own clinical-vignette questions (with an explanation for every answer choice), about 470 MedMCQA questions, or both.
 - **Flashcards:** high-yield cards with spaced repetition (cards you know come back after 1, 3, 7, 16, then 35 days).
 - **Progress:** accuracy by organ system and how many cards you know well.
 - **Study plan:** a week-by-week plan up to your exam date.
@@ -15,7 +15,7 @@ Progress is saved in your browser.
 
 Open the website: https://pixel2xl2017ky-alt.github.io/step1-study-app/
 
-Or download `index.html` and open it in your browser. There is nothing to install.
+Or download `index.html` and `questions-medmcqa.js` into the same folder and open `index.html` in your browser. There is nothing to install. (Without `questions-medmcqa.js` the app still works, with only its own 24 questions.)
 
 ### Put it on your iPhone home screen
 
@@ -27,7 +27,7 @@ It opens full screen like an app and works without internet after the first visi
 
 ## Content warning
 
-This is a prototype. The 24 questions and 36 flashcards were written for this app and have not been reviewed by a physician or medical educator. Don't rely on them yet. For real practice, use the free official sample questions at usmle.org and NBME self-assessments.
+This is a prototype. The 24 questions and 36 flashcards were written for this app and have not been reviewed by a physician or medical educator, and neither have the MedMCQA questions. Don't rely on them yet. For real practice, use the free official sample questions at usmle.org and NBME self-assessments.
 
 ## License
 
@@ -36,4 +36,6 @@ The app's code and the questions and flashcards written for it are released unde
 ## Question sources
 
 - **Written for this app:** the 24 original sample questions and 36 flashcards (MIT License).
-- **MedMCQA** (coming soon): a selection of basic-science questions from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data.
+- **MedMCQA:** 466 basic-science questions (anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, behavioral science and biostatistics) in `questions-medmcqa.js`, selected from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data, sorts each question into an organ system by keyword, and repairs words where the public MedMCQA text lost the letters "rt" (for example "ahritis" for "arthritis"). Some sorting and spelling slips remain.
+
+MedQA is not included because it has no clear license.

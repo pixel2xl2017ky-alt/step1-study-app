@@ -10,6 +10,10 @@ Usage:
 The input is MedMCQA's JSON Lines file (one question per line), with fields
 question, opa, opb, opc, opd, cop, exp, subject_name, topic_name, choice_type, id.
 cop is 1-4 in the original release and 0-3 in the Hugging Face copy; both work.
+
+The Hugging Face copy (openlifescienceai/medmcqa) is a Parquet file. Convert it to JSON Lines
+first, or page through it with the datasets-server.huggingface.co /filter endpoint. The committed
+questions-medmcqa.js was built from about 6,100 single-answer train rows fetched that way.
 """
 import argparse
 import html
@@ -55,8 +59,42 @@ DEFAULT_SYSTEM = {
 # Question styles that don't fit a single-best-answer quiz.
 SKIP = re.compile(r'all of the above|none of the above|both a and b|all except|except\b|not true|false statement|\ba\s*&\s*b\b|\(\s*[a-d]\s*\)\s*&', re.I)
 
+# The public MedMCQA text lost every "rt" (arthritis -> ahritis, artery -> aery).
+# Put it back for the common damaged words. Each entry: damaged text -> repaired text.
+RT_FIXES = [
+    (r'aer(?=y|ies|ial|iol|io|itis)', 'arter'), (r'impoan', 'importan'), (r'moali', 'mortali'),
+    (r'\bcoex', 'cortex'), (r'coic', 'cortic'), (r'coiso', 'cortiso'), (r'hypee', 'hyperte'),
+    (r'hyperoph', 'hypertroph'), (r'paicul', 'particul'), (r'paicle', 'particle'), (r'paial', 'partial'),
+    (r'paicip', 'particip'), (r'\bpaner', 'partner'), (r'\baoa\b', 'aorta'), (r'\baoic', 'aortic'),
+    (r'cailag', 'cartilag'), (r'veebr', 'vertebr'), (r'ceain', 'certain'), (r'ceifica', 'certifica'),
+    (r'\bahri', 'arthri'), (r'poion', 'portion'), (r'\bpoal\b', 'portal'), (r'fuher', 'further'),
+    (r'\bconve(?=ed|s\b|ing)', 'convert'), (r'teiary', 'tertiary'),
+    (r'transpo(?=\b|er|ed|ing|ation)', 'transport'), (r'transpos\b', 'transports'), (r'\bfouh\b', 'fourth'),
+    (r'propey', 'property'), (r'propei', 'properti'), (r'propoion', 'proportion'), (r'compame', 'compartme'),
+    (r'\bsta(?=ed\b|ing\b)', 'start'), (r'feili', 'fertili'), (r'veical', 'vertical'),
+    (r'\bshoe(?=r\b|st\b|n)', 'short'), (r'\bshone', 'shortne'), (r'\bsholy', 'shortly'), (r'repoed', 'reported'),
+    (r'inseion', 'insertion'), (r'\bpubey', 'puberty'), (r'aboion', 'abortion'), (r'\bpovey', 'poverty'),
+    (r'depame', 'departme'), (r'\bsuppo(?=ive|ed|ing|s?\b)', 'support'), (r'\b(child|still)?bih(s?)\b', r'\1birth\2'),
+    (r'heabeat', 'heartbeat'), (r'postpaum', 'postpartum'), (r'postmoem', 'postmortem'), (r'oppouni', 'opportuni'),
+    (r'aifici', 'artifici'), (r'\baicul', 'articul'), (r'nohern', 'northern'), (r'exeion', 'exertion'),
+    (r'distoion', 'distortion'), (r'comfoable', 'comfortable'), (r'neveheless', 'nevertheless'),
+    (r'\bviual', 'virtual'), (r'\binveed', 'inverted'), (r'\bveigo', 'vertigo'), (r'\bunfounate', 'unfortunate'),
+    (r'\bfounate', 'fortunate'), (r'hypeh', 'hyperth'), (r'uicaria', 'urticaria'),
+    (r'diveicul', 'diverticul'), (r'\bohop', 'orthop'), (r'\baoae\b', 'aortae'), (r'\bexeed\b', 'exerted'),
+    (r'\bexpoed\b', 'exported'), (r'\bthiy\b', 'thirty'), (r'\b(?-i:pa)(?= of\b)', 'part'), (r'\bquaan\b', 'quartan'), (r'\bteian\b', 'tertian'), (r'\bexpeise', 'expertise'), (r'\bundeake', 'undertake'),
+]
+RT_FIXES = [(re.compile(a, re.I), b) for a, b in RT_FIXES]
+
+def fix_rt(s):
+    def sub(m, rep):
+        out = m.expand(rep)
+        return out[:1].upper() + out[1:] if m.group(0)[:1].isupper() else out
+    for pat, rep in RT_FIXES:
+        s = pat.sub(lambda m, rep=rep: sub(m, rep), s)
+    return s
+
 def clean(s):
-    s = re.sub(r'\s+', ' ', (s or '').replace(' ', ' ')).strip()
+    s = fix_rt(re.sub(r'\s+', ' ', (s or '').replace(' ', ' ')).strip())
     return html.escape(s, quote=False)
 
 def short_exp(s, limit=700):
@@ -68,10 +106,12 @@ def short_exp(s, limit=700):
         s = cut[:cut.rfind('. ') + 1] if '. ' in cut else cut + '...'
     return s
 
+SYSTEMS = [(name, re.compile(r'\b(?:' + pat + ')')) for name, pat in SYSTEMS]
+
 def system_for(row):
     text = ((row.get('topic_name') or '') + ' ' + row['question']).lower()
     for name, pat in SYSTEMS:
-        if re.search(pat, text):
+        if pat.search(text):
             return name
     return DEFAULT_SYSTEM[row['subject_name']]
 
@@ -99,6 +139,9 @@ def main():
         if SKIP.search(r['question']) or any(SKIP.search(o) for o in opts):
             continue
         if len(r['question']) < 25 or '?' in r['question'][:3]:
+            continue
+        # Preventive medicine is mostly public-health trivia; keep only the biostatistics and ethics questions.
+        if r['subject_name'] == 'Social & Preventive Medicine' and not SYSTEMS[0][1].search((r['question'] + ' ' + (r.get('topic_name') or '')).lower()):
             continue
         pools[r['subject_name']].append(r)
 
