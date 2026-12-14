@@ -28,3 +28,7 @@ It opens full screen like an app and works without internet after the first visi
 ## Content warning
 
 This is a prototype. The 24 questions and 36 flashcards were written for this app and have not been reviewed by a physician or medical educator. Don't rely on them yet. For real practice, use the free official sample questions at usmle.org and NBME self-assessments.
+
+## License
+
+The app's code and the questions and flashcards written for it are released under the [MIT License](LICENSE). Content from other sources keeps its own license, listed below.
