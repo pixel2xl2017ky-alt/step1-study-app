@@ -1253,6 +1253,7 @@ window.ORIGINAL_QUESTIONS.push(
 {
  id:'mu85', s:'Multisystem', d:'Pharmacology',
  q:'A 2-year-old boy living in a house built in 1940 that is being renovated is irritable, constipated and has lost words he previously used. Blood lead level is 58 µg/dL. Hemoglobin is 9.6 g/dL with basophilic stippling. X-rays of the knees show dense metaphyseal lines.',
+ ex:[{t:'img',title:'Peripheral blood smear',src:'images/basophilic-stippling.jpg',alt:'Blood smear with several red cells containing fine blue dots throughout the cytoplasm.',credit:'Prof. Erhabor Osaro, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Basophilic_stippling_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (resized)'}],
  ask:'Which treatment is most appropriate?',
  c:[
   ['Methylene blue', 'Used for methemoglobinemia.'],
