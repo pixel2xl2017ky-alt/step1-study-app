@@ -22,7 +22,7 @@
 --line:light-dark(#dfe3ea,#2a303b);--soft:light-dark(#f2f5f9,#171b22);
 --blue:light-dark(#0b4f8a,#6aaef0);--band:light-dark(#0b4f8a,#0c2440);
 --red:light-dark(#c1121f,#ff7a7a);--redbg:light-dark(#fdecee,#3a1519);
---ok:light-dark(#0a7a4a,#5ad69a);--okbg:light-dark(#e7f6ee,#10301f)}
+--ok:light-dark(#0a7a4a,#5ad69a);--amber:light-dark(#9a5b00,#f5b445);--okbg:light-dark(#e7f6ee,#10301f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}html{scroll-padding-top:64px}
@@ -98,6 +98,31 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
 .wk b{color:var(--blue)}.wk.fin b{color:var(--red)}
 .note{margin-top:28px;font-size:14px;color:var(--mut);max-width:70ch}
 .dlg{margin-top:12px;padding:12px;border:1.5px solid var(--red);border-radius:10px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-4px 0 14px}
+.tb{min-height:36px;padding:4px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);font-size:14px;font-weight:600}
+.tb.on{border-color:var(--amber);color:var(--amber)}
+.qid{margin-left:auto}
+.ch li{display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:6px;align-items:stretch}
+.ch li:has(button:disabled){grid-template-columns:minmax(0,1fr)}
+.ch .x{display:grid;place-items:center;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--mut);font-size:15px;padding:0}
+.ch li.off .t,.ch li.off .l{text-decoration:line-through;opacity:.45}
+.ch li.off .x{color:var(--ink);background:var(--soft)}
+.hint{margin:8px 0 0}
+.ask{font-weight:600}
+table.labs{border-collapse:collapse;margin:0 0 18px;font-size:15px;font-variant-numeric:tabular-nums}
+table.labs th,table.labs td{padding:5px 14px 5px 0;border-bottom:1px solid var(--line);text-align:left}
+table.labs th{font-weight:500;color:var(--mut)}
+.exp{margin-top:18px;max-width:70ch}.exp h3{font-size:18px;margin-bottom:6px}.exp p{margin:0}
+.key.obj{border-left-color:var(--blue)}
+.notes{margin-top:18px;max-width:70ch}.notes summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--mut);min-height:32px}
+.notes textarea{width:100%;margin-top:6px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 10px;font:inherit;font-size:16px;color:inherit;resize:vertical}
+.nav .m{box-shadow:inset 0 -4px 0 var(--amber)}
+dialog.labdlg{max-width:min(560px,94vw);max-height:86vh;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);padding:0}
+dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
+.labdlg .hd{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.labdlg .hd h2{font-size:22px}.labdlg .hd button{margin-left:auto}
+.labdlg .bd{padding:4px 18px 18px}.labdlg h3{font-size:17px;margin:16px 0 6px}
+.labdlg table.labs{width:100%;margin:0}
 @media(prefers-reduced-motion:no-preference){.ch button,.btn{transition:border-color .15s,background .15s}}
 </style>
 </head>
@@ -124,11 +149,11 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
     <label>Systems</label>
     <div class="chips" id="bSys"></div>
     <label for="bCount">Questions</label>
-    <select id="bCount"><option>5</option><option selected>10</option><option>20</option><option value="999">All available</option></select>
+    <select id="bCount"><option>5</option><option selected>10</option><option>20</option><option>40</option><option value="999">All available</option></select>
     <label for="bBank">Question bank</label>
-    <select id="bBank"><option value="all">Both banks</option><option value="own">Written for this app (vignettes)</option><option value="mm">MedMCQA (short recall)</option></select>
+    <select id="bBank"><option value="all">Both banks</option><option value="own">Written for this app (patient cases)</option><option value="mm">MedMCQA (short recall)</option></select>
     <label for="bSrc">Pick from</label>
-    <select id="bSrc"><option value="new">Not yet answered</option><option value="wrong">Answered wrong</option><option value="all">All questions</option></select>
+    <select id="bSrc"><option value="new">Not yet answered</option><option value="wrong">Answered wrong</option><option value="marked">Marked for review</option><option value="all">All questions</option></select>
     <label for="bMode">Mode</label>
     <select id="bMode"><option value="tutor">Tutor: see answers as you go</option><option value="timed">Timed: 90 seconds a question, answers at the end</option></select>
     <div class="row"><button class="btn p" id="bStart">Start block</button></div>
@@ -161,158 +186,88 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
   <p style="max-width:70ch;margin:8px 0 0">Clear your due flashcards first. Then do one question block in the week's systems, in timed mode once you're past the first two weeks. Read the explanation for every answer choice, including the ones you got right, and turn anything you missed into a flashcard.</p>
   <div class="weeks" id="weeks"></div>
 </div></section>
-<div class="band" style="padding-top:0"><p class="wrap note">Prototype content: 24 sample questions and 36 flashcards written for this app, plus practice questions from the open MedMCQA dataset (Apache License 2.0; Pal, Umapathi and Sankarasubbu, 2022), which come from Indian medical entrance exams and have not been reviewed for this app. Have a physician or medical educator check content before relying on it. For real practice, use the free official sample questions at usmle.org and NBME self-assessments. <span id="saveMsg">Progress is saved in this browser.</span></p></div>
+<div class="band" style="padding-top:0"><p class="wrap note">Prototype content: patient-case questions and 36 flashcards written for this app, plus practice questions from the open MedMCQA dataset (Apache License 2.0; Pal, Umapathi and Sankarasubbu, 2022), which come from Indian medical entrance exams and have not been reviewed for this app. Have a physician or medical educator check content before relying on it. For real practice, use the free official sample questions at usmle.org and NBME self-assessments. <span id="saveMsg">Progress is saved in this browser.</span></p></div>
 </main>
+<dialog class="labdlg" id="labs" aria-labelledby="labT">
+  <div class="hd"><h2 id="labT">Lab values</h2><button class="btn" id="labClose">Close</button></div>
+  <div class="bd">
+    <p class="small">Typical adult reference ranges. Labs differ, and a question may give its own range.</p>
+    <h3>Blood chemistry</h3>
+    <table class="labs"><tbody>
+      <tr><th scope="row">Sodium</th><td>136–146 mEq/L</td></tr>
+      <tr><th scope="row">Potassium</th><td>3.5–5.0 mEq/L</td></tr>
+      <tr><th scope="row">Chloride</th><td>95–105 mEq/L</td></tr>
+      <tr><th scope="row">Bicarbonate</th><td>22–28 mEq/L</td></tr>
+      <tr><th scope="row">Anion gap (Na − [Cl + HCO3])</th><td>8–12 mEq/L</td></tr>
+      <tr><th scope="row">Urea nitrogen (BUN)</th><td>7–18 mg/dL</td></tr>
+      <tr><th scope="row">Creatinine</th><td>0.6–1.2 mg/dL</td></tr>
+      <tr><th scope="row">Glucose, fasting</th><td>70–100 mg/dL</td></tr>
+      <tr><th scope="row">Calcium</th><td>8.4–10.2 mg/dL</td></tr>
+      <tr><th scope="row">Phosphorus</th><td>3.0–4.5 mg/dL</td></tr>
+      <tr><th scope="row">Magnesium</th><td>1.5–2.0 mEq/L</td></tr>
+      <tr><th scope="row">Osmolality</th><td>275–295 mOsm/kg H2O</td></tr>
+      <tr><th scope="row">Uric acid</th><td>3.0–8.2 mg/dL</td></tr>
+      <tr><th scope="row">Albumin</th><td>3.5–5.5 g/dL</td></tr>
+      <tr><th scope="row">Total protein</th><td>6.0–7.8 g/dL</td></tr>
+      <tr><th scope="row">Bilirubin, total / direct</th><td>0.1–1.0 / 0.0–0.3 mg/dL</td></tr>
+      <tr><th scope="row">AST</th><td>12–38 U/L</td></tr>
+      <tr><th scope="row">ALT</th><td>10–40 U/L</td></tr>
+      <tr><th scope="row">Alkaline phosphatase</th><td>25–100 U/L</td></tr>
+      <tr><th scope="row">Amylase</th><td>25–125 U/L</td></tr>
+      <tr><th scope="row">Cholesterol, total</th><td>Under 200 mg/dL</td></tr>
+      <tr><th scope="row">Triglycerides</th><td>Under 150 mg/dL</td></tr>
+      <tr><th scope="row">Hemoglobin A1c</th><td>Under 5.7%</td></tr>
+      <tr><th scope="row">Iron</th><td>50–170 µg/dL</td></tr>
+      <tr><th scope="row">Total iron-binding capacity</th><td>250–400 µg/dL</td></tr>
+      <tr><th scope="row">Ferritin</th><td>Men 20–250, women 10–120 ng/mL</td></tr>
+    </tbody></table>
+    <h3>Hormones</h3>
+    <table class="labs"><tbody>
+      <tr><th scope="row">TSH</th><td>0.4–4.0 µU/mL</td></tr>
+      <tr><th scope="row">Free T4</th><td>0.9–1.7 ng/dL</td></tr>
+      <tr><th scope="row">Cortisol, 8 AM</th><td>5–23 µg/dL</td></tr>
+      <tr><th scope="row">Parathyroid hormone (PTH)</th><td>10–65 pg/mL</td></tr>
+    </tbody></table>
+    <h3>Arterial blood gas, room air</h3>
+    <table class="labs"><tbody>
+      <tr><th scope="row">pH</th><td>7.35–7.45</td></tr>
+      <tr><th scope="row">PaCO2</th><td>35–45 mm Hg</td></tr>
+      <tr><th scope="row">PaO2</th><td>75–105 mm Hg</td></tr>
+    </tbody></table>
+    <h3>Blood counts and clotting</h3>
+    <table class="labs"><tbody>
+      <tr><th scope="row">Hemoglobin</th><td>Men 13.5–17.5, women 12.0–16.0 g/dL</td></tr>
+      <tr><th scope="row">Hematocrit</th><td>Men 41–53%, women 36–46%</td></tr>
+      <tr><th scope="row">Mean corpuscular volume (MCV)</th><td>80–100 fL</td></tr>
+      <tr><th scope="row">Reticulocytes</th><td>0.5–1.5%</td></tr>
+      <tr><th scope="row">White cells</th><td>4,500–11,000/mm³</td></tr>
+      <tr><th scope="row">Neutrophils / lymphocytes / eosinophils</th><td>54–62% / 25–33% / 1–3%</td></tr>
+      <tr><th scope="row">Platelets</th><td>150,000–400,000/mm³</td></tr>
+      <tr><th scope="row">Prothrombin time (PT)</th><td>11–15 seconds</td></tr>
+      <tr><th scope="row">INR</th><td>About 1.0</td></tr>
+      <tr><th scope="row">Partial thromboplastin time (PTT)</th><td>25–40 seconds</td></tr>
+      <tr><th scope="row">ESR</th><td>Men 0–15, women 0–20 mm/h</td></tr>
+    </tbody></table>
+    <h3>Cerebrospinal fluid</h3>
+    <table class="labs"><tbody>
+      <tr><th scope="row">Opening pressure</th><td>70–180 mm H2O</td></tr>
+      <tr><th scope="row">Glucose</th><td>40–70 mg/dL</td></tr>
+      <tr><th scope="row">Protein</th><td>Under 40 mg/dL</td></tr>
+      <tr><th scope="row">Cells</th><td>0–5/mm³</td></tr>
+    </tbody></table>
+    <h3>Urine</h3>
+    <table class="labs"><tbody>
+      <tr><th scope="row">Osmolality</th><td>50–1,200 mOsm/kg H2O</td></tr>
+      <tr><th scope="row">Specific gravity</th><td>1.003–1.030</td></tr>
+    </tbody></table>
+  </div>
+</dialog>
 
+<script src="questions-original.js"></script>
 <script src="questions-medmcqa.js"></script>
 <script>
 {
-const Q=[
-{id:'cv1',s:'Cardiovascular',d:'Pharmacology',q:'A 64-year-old man with heart failure with reduced ejection fraction takes lisinopril, carvedilol and furosemide. Spironolactone is added. Two weeks later his serum potassium is 6.0 mEq/L. Where does the newly added drug act to cause this finding?',c:[
-['Thick ascending limb, Na-K-2Cl cotransporter','Furosemide\'s site. Loop diuretics cause hypokalemia, not hyperkalemia.'],
-['Early distal tubule, Na-Cl cotransporter','The thiazide site. Thiazides also lower potassium.'],
-['Collecting duct principal cells, mineralocorticoid receptor','Spironolactone blocks aldosterone at principal cells, reducing ENaC and ROMK activity, so less K+ is secreted. Added to an ACE inhibitor, hyperkalemia is a real risk.'],
-['Proximal tubule, carbonic anhydrase','Acetazolamide\'s site. It causes hypokalemia and a metabolic acidosis.'],
-['Collecting duct, V2 receptor','The ADH receptor. Vaptans block it and cause free-water loss, not hyperkalemia.']],a:2,k:'Potassium-sparing diuretics (spironolactone, eplerenone, amiloride, triamterene) plus an ACE inhibitor or ARB: monitor potassium.'},
-{id:'rn1',s:'Renal',d:'Pharmacology',q:'A 31-year-old woman with bipolar disorder treated with lithium for 6 years has polyuria and thirst. Serum sodium is 146 mEq/L and urine osmolality is 120 mOsm/kg. After water deprivation and desmopressin, urine osmolality rises only to 135 mOsm/kg. What is the most likely diagnosis?',c:[
-['Central diabetes insipidus','Urine osmolality would rise by more than 50% after desmopressin.'],
-['Nephrogenic diabetes insipidus','Little response to desmopressin means the collecting duct can\'t respond to ADH. Lithium enters principal cells through ENaC and downregulates aquaporin-2. Amiloride, which blocks lithium entry, and thiazides are used.'],
-['Primary polydipsia','Serum sodium would be low-normal and urine would concentrate with water deprivation.'],
-['SIADH','Causes concentrated urine and hyponatremia, the opposite picture.'],
-['Osmotic diuresis from hyperglycemia','Urine osmolality would be high, not dilute.']],a:1,k:'After desmopressin, central DI concentrates urine and nephrogenic DI does not. Causes of nephrogenic DI: lithium, demeclocycline, hypercalcemia, hypokalemia.'},
-{id:'bc1',s:'Biochem & genetics',d:'Biochemistry',q:'A 4-month-old girl has a protruding abdomen and episodes of irritability and sweating 2–3 hours after feeds. The liver is enlarged. Glucose is 38 mg/dL, and lactate, uric acid and triglycerides are all elevated. Glucagon does not raise her blood glucose. Which enzyme is deficient?',c:[
-['Glucose-6-phosphatase','Von Gierke disease (glycogen storage disease type I). Glucose-6-phosphate can\'t be released as free glucose from glycogenolysis or gluconeogenesis, causing fasting hypoglycemia, lactic acidosis, hyperuricemia and hypertriglyceridemia. Treat with frequent feeds and cornstarch; avoid fructose and galactose.'],
-['Lysosomal acid α-glucosidase','Pompe disease (type II): cardiomegaly and hypotonia, with normal glucose.'],
-['Debranching enzyme','Cori disease (type III): milder, with normal lactate.'],
-['Muscle glycogen phosphorylase','McArdle disease (type V): exercise cramps and myoglobinuria, no liver involvement.'],
-['Aldolase B','Hereditary fructose intolerance: symptoms start when fructose or sucrose enters the diet.']],a:0,k:'Fasting hypoglycemia + high lactate + hepatomegaly → glucose-6-phosphatase deficiency.'},
-{id:'ne1',s:'Neurology',d:'Microbiology',q:'An 18-year-old college student living in a dormitory has fever, headache, neck stiffness and a petechial rash on the legs. CSF Gram stain shows gram-negative diplococci. What is the most appropriate prophylaxis for the student\'s roommate?',c:[
-['Amoxicillin','Doesn\'t clear nasopharyngeal carriage of N. meningitidis.'],
-['Rifampin','Close contacts of meningococcal disease get rifampin, ciprofloxacin or one dose of ceftriaxone to clear carriage.'],
-['Vancomycin','Part of empiric treatment for meningitis (for resistant pneumococcus), not prophylaxis.'],
-['Doxycycline','Not used for meningococcal prophylaxis.'],
-['Vaccination alone','A vaccine doesn\'t protect quickly enough. Close contacts need antibiotics.']],a:1,k:'Neisseria meningitidis: gram-negative diplococcus that ferments maltose and glucose; petechial rash; can cause Waterhouse-Friderichsen syndrome.'},
-{id:'ne2',s:'Neurology',d:'Pathology',q:'A 70-year-old right-handed man with atrial fibrillation suddenly develops weakness of the right face and arm, with the leg less affected. He understands speech, but his own speech is slow, effortful and halting. Occlusion of which artery is most likely?',c:[
-['Left anterior cerebral artery','Would cause leg weakness more than arm.'],
-['Left middle cerebral artery, superior division','Supplies the lateral motor cortex for the face and arm, and Broca area in the dominant hemisphere, causing expressive aphasia.'],
-['Right middle cerebral artery','Would affect the left side of the body.'],
-['Left posterior cerebral artery','Causes contralateral homonymous hemianopia with macular sparing.'],
-['Basilar artery','Causes locked-in syndrome or bilateral brainstem signs.']],a:1,k:'MCA: face and arm. ACA: leg. Dominant MCA: aphasia. Non-dominant MCA: hemineglect.'},
-{id:'en1',s:'Endocrine',d:'Immunology',q:'A 32-year-old woman has weight loss, palpitations, heat intolerance and a diffusely enlarged, non-tender thyroid. She also has proptosis and thickened, raised skin on her shins. TSH is suppressed and free T4 is high. What is the mechanism of her disease?',c:[
-['Antibodies that stimulate the TSH receptor','Graves disease, a type II hypersensitivity. The same immune process activates fibroblasts behind the eyes and in the shins, causing ophthalmopathy and pretibial myxedema.'],
-['Antibodies against thyroid peroxidase destroying follicles','Hashimoto thyroiditis, which usually causes hypothyroidism.'],
-['An autonomous hyperfunctioning nodule','Toxic adenoma: a single nodule and no eye or skin changes.'],
-['Granulomatous inflammation after a viral infection','Subacute (de Quervain) thyroiditis: a painful, tender gland.'],
-['A TSH-secreting pituitary adenoma','TSH would be high, not suppressed.']],a:0,k:'Only Graves disease causes ophthalmopathy and pretibial myxedema.'},
-{id:'hm1',s:'Heme & onc',d:'Biochemistry',q:'A 25-year-old man is treated with trimethoprim-sulfamethoxazole for a urinary tract infection. Three days later he has dark urine and jaundice. A peripheral smear shows bite cells, and supravital staining shows Heinz bodies. Reduced activity of which enzyme is most likely?',c:[
-['Pyruvate kinase','Causes hemolysis without Heinz bodies, and isn\'t triggered by oxidant drugs.'],
-['Glucose-6-phosphate dehydrogenase','G6PD makes NADPH in the pentose phosphate pathway. NADPH keeps glutathione reduced; without it, oxidant stress (sulfa drugs, primaquine, dapsone, fava beans, infection) denatures hemoglobin into Heinz bodies, which splenic macrophages bite out. X-linked recessive.'],
-['Spectrin','Hereditary spherocytosis causes spherocytes, and spectrin is a structural protein, not an enzyme.'],
-['Ferrochelatase','Inhibited in lead poisoning; linked to sideroblastic anemia.'],
-['Uroporphyrinogen decarboxylase','Porphyria cutanea tarda: blistering photosensitivity.']],a:1,k:'Oxidant drug → episodic hemolysis with bite cells and Heinz bodies → G6PD deficiency.'},
-{id:'rs1',s:'Respiratory',d:'Pathology',q:'A 66-year-old man with a 50 pack-year smoking history has progressive shortness of breath. Pulmonary function tests show FEV1/FVC of 0.55, increased total lung capacity and decreased diffusing capacity (DLCO). Which pattern of lung damage is most likely?',c:[
-['Centriacinar emphysema','Smoking destroys respiratory bronchioles, mostly in the upper lobes. Lost alveolar walls lower DLCO, and lost elastic recoil traps air, raising TLC.'],
-['Panacinar emphysema','Seen with alpha-1 antitrypsin deficiency: lower lobes, younger patients.'],
-['Chronic bronchitis','Obstructive, but DLCO is usually normal.'],
-['Idiopathic pulmonary fibrosis','Restrictive: FEV1/FVC normal or high and TLC decreased.'],
-['Asthma','DLCO is normal or high, and the obstruction reverses with a bronchodilator.']],a:0,k:'Obstructive pattern + low DLCO → emphysema.'},
-{id:'gi1',s:'Gastrointestinal',d:'Immunology',q:'A 27-year-old woman has bloating, diarrhea and iron deficiency anemia. She also has an itchy, blistering rash on her elbows and knees. Duodenal biopsy shows villous atrophy, crypt hyperplasia and intraepithelial lymphocytes. Which HLA type is most strongly associated with her condition?',c:[
-['HLA-B27','Seronegative spondyloarthropathies.'],
-['HLA-DR4','Rheumatoid arthritis.'],
-['HLA-DQ2 or DQ8','Celiac disease. Tissue transglutaminase modifies gliadin so it binds DQ2/DQ8 and activates T cells. The rash is dermatitis herpetiformis. Screen with IgA anti-tTG while the patient is eating gluten.'],
-['HLA-B51','Behçet disease.'],
-['HLA-DR2 (DR15)','Multiple sclerosis and Goodpasture syndrome.']],a:2,k:'Celiac disease affects the distal duodenum and proximal jejunum, so iron and folate are malabsorbed. Long-term risk: enteropathy-associated T-cell lymphoma.'},
-{id:'hm2',s:'Heme & onc',d:'Pharmacology',q:'A 58-year-old woman on stable warfarin for a mechanical heart valve is started on rifampin for latent tuberculosis. Her INR was 2.8. What will most likely happen to her INR, and why?',c:[
-['It rises, because rifampin inhibits CYP2C9','Rifampin induces these enzymes; it doesn\'t inhibit them.'],
-['It falls, because rifampin induces CYP enzymes','Rifampin strongly induces CYP2C9 and CYP3A4, speeding warfarin metabolism. The INR falls and the warfarin dose must go up, then back down when rifampin stops.'],
-['It rises, because rifampin displaces warfarin from albumin','Not the main mechanism; rifampin works through enzyme induction.'],
-['It falls, because rifampin increases vitamin K absorption','Not a known effect.'],
-['It stays the same','This is a major, well-known interaction.']],a:1,k:'CYP inducers: rifampin, carbamazepine, phenytoin, St John\'s wort, chronic alcohol. Inhibitors: azole antifungals, macrolides (not azithromycin), amiodarone, grapefruit juice.'},
-{id:'im1',s:'Immunology',d:'Immunology',q:'A 9-month-old boy has had pneumonia twice and repeated ear infections from encapsulated bacteria since age 6 months. His tonsils are very small and no lymph nodes are palpable. IgG, IgA and IgM are all markedly low. Flow cytometry shows almost no CD19+ cells. Which defect is most likely?',c:[
-['Bruton tyrosine kinase','X-linked agammaglobulinemia: B cells can\'t mature past the pre-B stage. Infections start once maternal IgG wanes at about 6 months. Treat with IVIG.'],
-['CD40 ligand','Hyper-IgM syndrome: IgM is normal or high and B cells are present.'],
-['Adenosine deaminase','SCID: both T and B cells are affected, with earlier onset and opportunistic infections.'],
-['Deletion at 22q11','DiGeorge syndrome: a T-cell problem with hypocalcemia and heart defects.'],
-['NADPH oxidase','Chronic granulomatous disease: catalase-positive infections with normal immunoglobulins.']],a:0,k:'Boy, infections after 6 months, absent B cells, all antibody classes low → BTK defect.'},
-{id:'rp1',s:'Reproductive',d:'Genetics',q:'A 16-year-old girl has not started menstruating. She is short, with a broad chest, widely spaced nipples and a webbed neck. Breast development is minimal. FSH and LH are high. Which karyotype is most likely?',c:[
-['47,XXY','Klinefelter syndrome, in a phenotypic male.'],
-['45,X','Turner syndrome. Ovarian failure (streak ovaries) causes primary amenorrhea with high FSH and LH. Also linked to bicuspid aortic valve, coarctation of the aorta and horseshoe kidney.'],
-['46,XY with an androgen receptor defect','Androgen insensitivity: normal breast development, often tall, absent uterus, no webbed neck.'],
-['47,XXX','Usually tall with normal puberty and fertility.'],
-['46,XX with 21-hydroxylase deficiency','Presents with ambiguous genitalia at birth and salt wasting.']],a:1,k:'Turner syndrome is the most common cause of primary amenorrhea from gonadal failure.'},
-{id:'ms1',s:'Musculoskeletal',d:'Pathology',q:'A 52-year-old man wakes with a red, hot, very painful right big toe after a weekend of heavy drinking. He takes hydrochlorothiazide. Joint aspiration is most likely to show which crystals?',c:[
-['Rhomboid, weakly positively birefringent','Calcium pyrophosphate (pseudogout), usually in the knee.'],
-['Needle-shaped, negatively birefringent','Monosodium urate (gout): yellow when parallel to the compensator. Alcohol and thiazides raise uric acid. Acute attacks: NSAIDs, colchicine or steroids. Long-term: allopurinol or febuxostat.'],
-['Envelope-shaped calcium oxalate','Found in urine with ethylene glycol poisoning.'],
-['Cholesterol crystals','Seen in chronic effusions, not this acute picture.'],
-['No crystals, gram-positive cocci in clusters','Septic arthritis must be excluded, but this history points to gout.']],a:1,k:'Podagra (first MTP joint) is the classic first gout attack.'},
-{id:'bs1',s:'Biostats & ethics',d:'Biostatistics',q:'A new screening test is given to 1,000 people. Of the 200 who have the disease, 180 test positive. Of the 800 who don\'t, 760 test negative. What is the positive predictive value?',c:[
-['90%','That\'s sensitivity: 180 / 200.'],
-['95%','That\'s specificity: 760 / 800.'],
-['About 82%','PPV = true positives / all positives = 180 / (180 + 40) = 81.8%.'],
-['About 97%','That\'s the negative predictive value: 760 / (760 + 20) = 97.4%.'],
-['18%','Not a standard measure for these numbers.']],a:2,k:'PPV and NPV change with prevalence; sensitivity and specificity don\'t.'},
-{id:'bs2',s:'Biostats & ethics',d:'Ethics',q:'A 16-year-old girl asks her doctor for oral contraceptives. She is sexually active with one partner of the same age and asks that her parents not be told. What is the most appropriate response?',c:[
-['Refuse until a parent gives consent','In the US, minors can consent to contraception without a parent.'],
-['Prescribe contraception and keep it confidential','Minors can consent to contraception, STI care and prenatal care. Encourage talking with a parent without requiring it, and counsel on condoms for STI prevention.'],
-['Call her parents to discuss it','Breaks confidentiality without a reason such as danger to her.'],
-['Report to child protective services','Consensual activity with a peer isn\'t reportable on its own; check state law on age gaps.'],
-['Require a pregnancy test and parental notice first','Neither is required.']],a:1,k:'Minors can usually consent on their own for emergencies, contraception, STIs, pregnancy care and some substance use treatment (varies by state), and emancipated minors for everything.'},
-{id:'cv2',s:'Cardiovascular',d:'Pathology',q:'A 74-year-old man has fainted twice while climbing stairs. He has a harsh crescendo-decrescendo systolic murmur at the right upper sternal border radiating to the carotids, a soft single S2, and weak, delayed carotid pulses. What is the most likely diagnosis?',c:[
-['Aortic stenosis','Usually age-related calcification, or a bicuspid valve in younger people. Syncope, angina and dyspnea; once symptoms begin, survival is short without valve replacement.'],
-['Hypertrophic cardiomyopathy','Murmur at the left sternal border that gets louder with Valsalva; carotid upstroke is brisk.'],
-['Mitral regurgitation','Holosystolic, at the apex, radiating to the axilla.'],
-['Aortic regurgitation','A diastolic decrescendo murmur with wide pulse pressure.'],
-['Ventricular septal defect','Holosystolic at the left lower sternal border.']],a:0,k:'Pulsus parvus et tardus (weak, late carotid pulse) is the pulse of aortic stenosis.'},
-{id:'rn2',s:'Renal',d:'Pathology',q:'A 5-year-old boy has puffy eyes and leg swelling. Urinalysis shows 4+ protein and no blood. Serum albumin is low and cholesterol is high. A kidney biopsy is normal on light microscopy; electron microscopy shows effacement of podocyte foot processes. What is the most appropriate treatment?',c:[
-['Corticosteroids','Minimal change disease, the most common nephrotic syndrome in children. It responds well to steroids, so children are usually treated without a biopsy.'],
-['Plasma exchange','Used for anti-GBM disease.'],
-['Cyclophosphamide as first-line','Reserved for frequent relapses or steroid resistance.'],
-['Antibiotics for post-streptococcal disease','That\'s a nephritic picture, with blood in the urine and low complement.'],
-['Dialysis','Kidney function is usually preserved.']],a:0,k:'Child with nephrotic syndrome and normal light microscopy → minimal change disease → steroids.'},
-{id:'gi2',s:'Gastrointestinal',d:'Microbiology',q:'Four people develop nausea and vomiting 2 hours after sharing reheated fried rice at a restaurant. None has fever, and all recover within a day. Which organism is most likely responsible?',c:[
-['Bacillus cereus','Spores survive cooking, then make a heat-stable emetic toxin while the rice sits warm. Preformed toxin means a short incubation.'],
-['Clostridium perfringens','Reheated meats; watery diarrhea after 8–16 hours.'],
-['Salmonella enteritidis','Eggs and poultry; fever and diarrhea after 12–72 hours.'],
-['Campylobacter jejuni','Undercooked poultry; bloody diarrhea after 2–5 days.'],
-['Vibrio parahaemolyticus','Raw or undercooked shellfish.']],a:0,k:'Vomiting 1–6 hours after eating (preformed toxin): Staphylococcus aureus (mayonnaise, custard) or Bacillus cereus (rice).'},
-{id:'ps1',s:'Psychiatry',d:'Pharmacology',q:'A 45-year-old woman taking phenelzine for depression goes to a wine tasting with aged cheeses. An hour later she has a severe occipital headache, sweating and blood pressure of 220/120 mm Hg. What is the mechanism?',c:[
-['Tyramine is not broken down and releases stored norepinephrine','MAO-A in the gut normally breaks down dietary tyramine. With MAO inhibited, tyramine reaches nerve terminals and displaces norepinephrine, causing a hypertensive crisis.'],
-['Excess serotonin from blocked reuptake','Serotonin syndrome needs another serotonergic drug, and causes clonus and hyperthermia.'],
-['Dopamine receptor blockade','The mechanism of antipsychotics.'],
-['Alcohol inhibits phenelzine metabolism','Not the cause of this reaction.'],
-['Histamine release from mast cells','Scombroid poisoning causes flushing and is linked to fish.']],a:0,k:'MAOI + tyramine (aged cheese, cured meats, tap beer, some wines) → hypertensive crisis. Treat with phentolamine.'},
-{id:'ne3',s:'Neurology',d:'Pathology',q:'A 67-year-old man has a resting tremor of the right hand that disappears when he reaches for objects, slow movements, a shuffling gait and cogwheel rigidity. Which finding is expected at autopsy?',c:[
-['Loss of pigmented neurons in the substantia nigra pars compacta, with Lewy bodies','Parkinson disease: dopaminergic neurons are lost, and Lewy bodies contain α-synuclein.'],
-['Atrophy of the caudate nucleus','Huntington disease: chorea, autosomal dominant CAG repeat.'],
-['Neurofibrillary tangles and amyloid plaques in the hippocampus','Alzheimer disease.'],
-['Pick bodies in the frontal and temporal lobes','Frontotemporal dementia.'],
-['Spongiform change in the cortex','Prion disease: rapidly progressive dementia with myoclonus.']],a:0,k:'Parkinson disease, TRAP: tremor at rest, rigidity, akinesia or bradykinesia, postural instability.'},
-{id:'rs2',s:'Respiratory',d:'Microbiology',q:'A 38-year-old man with untreated HIV has 3 weeks of dry cough and worsening shortness of breath, and his oxygen saturation drops with exertion. CD4 count is 90/µL. Chest CT shows bilateral diffuse ground-glass opacities. Silver stain of bronchoalveolar lavage fluid shows disc-shaped cysts. Which organism is responsible?',c:[
-['Pneumocystis jirovecii','A fungus. Treat with TMP-SMX, adding steroids if the patient is hypoxic. Prophylaxis starts when CD4 is below 200.'],
-['Mycobacterium avium complex','Usually CD4 below 50, with disseminated disease rather than this picture.'],
-['Histoplasma capsulatum','Small yeasts inside macrophages; Ohio and Mississippi River valleys.'],
-['Cryptococcus neoformans','Usually meningitis; India ink shows a thick capsule.'],
-['Streptococcus pneumoniae','Lobar consolidation and a faster course.']],a:0,k:'In HIV: CD4 below 200 → TMP-SMX to prevent Pneumocystis. CD4 below 100 with positive Toxoplasma IgG → TMP-SMX also covers Toxoplasma.'},
-{id:'en2',s:'Endocrine',d:'Physiology',q:'A 19-year-old woman with type 1 diabetes has vomiting, abdominal pain and deep, rapid breathing. Glucose is 540 mg/dL, pH 7.12, bicarbonate 9 mEq/L, serum ketones positive and potassium 5.4 mEq/L. Which statement about her potassium is correct?',c:[
-['Total body potassium is depleted despite the high serum level','Without insulin, and with hyperosmolality, potassium shifts out of cells and is lost in the urine. Insulin drives it back in, so serum potassium falls fast. Add potassium to fluids once it is 3.3–5.2, and hold insulin if it is below 3.3.'],
-['Total body potassium is increased','The serum level is high, but body stores are low.'],
-['She needs a potassium binder','Potassium will fall once insulin starts.'],
-['The high potassium comes from kidney failure','It comes from potassium shifting out of cells.'],
-['Insulin will raise her potassium further','Insulin lowers serum potassium.']],a:0,k:'DKA: high serum potassium, low total body potassium. Replace it before it drops.'},
-{id:'hm3',s:'Heme & onc',d:'Pathology',q:'A 68-year-old man has back pain, fatigue and constipation. Calcium is 12.4 mg/dL, creatinine 2.1 mg/dL and hemoglobin 9.5 g/dL. The smear shows red cells stacked like coins. Skull x-ray shows punched-out lytic lesions. Which test result best supports the diagnosis?',c:[
-['An M spike on serum protein electrophoresis','Multiple myeloma, a cancer of monoclonal plasma cells. CRAB: hypercalcemia, renal injury, anemia, bone lesions. Confirm with a bone marrow biopsy showing clonal plasma cells.'],
-['High alkaline phosphatase with osteoblastic lesions','Fits prostate cancer metastases. Myeloma lesions are lytic, and alkaline phosphatase is often normal.'],
-['High PTH','The hypercalcemia of myeloma suppresses PTH.'],
-['A positive direct Coombs test','Autoimmune hemolytic anemia.'],
-['A BCR-ABL fusion','Chronic myeloid leukemia.']],a:0,k:'Rouleaux + CRAB features → multiple myeloma. Bence Jones protein = free light chains in urine.'},
-{id:'ms2',s:'Musculoskeletal',d:'Genetics',q:'A 20-year-old basketball player is tall, with long fingers, a sunken chest and hypermobile joints. Eye exam shows both lenses displaced upward and outward. Echocardiography shows aortic root dilation. A mutation in which gene is most likely?',c:[
-['FBN1 (fibrillin-1)','Marfan syndrome, autosomal dominant. The biggest risk is aortic dissection; beta-blockers or ARBs slow root dilation.'],
-['COL3A1','Vascular Ehlers-Danlos syndrome: fragile vessels and hollow organs.'],
-['Cystathionine β-synthase','Homocystinuria: lenses displaced down and in, intellectual disability, blood clots.'],
-['FGFR3','Achondroplasia: short limbs.'],
-['COL1A1','Osteogenesis imperfecta: fractures and blue sclerae.']],a:0,k:'Lens dislocation: Marfan goes up and out; homocystinuria goes down and in.'}
-];
+const Q=[...(window.ORIGINAL_QUESTIONS||[])];
 // Extra practice questions from MedMCQA (Apache-2.0), loaded from questions-medmcqa.js.
 if(Array.isArray(window.MEDMCQA))Q.push(...window.MEDMCQA);
 const C=[
@@ -358,15 +313,15 @@ const SYS=[...new Set(Q.map(q=>q.s))];
 const CSYS=[...new Set(C.map(c=>c.s))];
 const INT=[0,1,3,7,16,35];
 const $=id=>document.getElementById(id);
-const L='ABCDE';
+const L='ABCDEFGH';
 const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const today=()=>ymd(new Date());
 const addDays=(s,n)=>{const [y,m,d]=s.split('-').map(Number);return ymd(new Date(y,m-1,d+n))};
 const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const daysTo=s=>Math.round((parse(s)-parse(today()))/864e5);
 
-let S={ans:{},cards:{},set:{}};
-try{const v=JSON.parse(localStorage.getItem('step1')||'null');if(v)S={ans:v.ans||{},cards:v.cards||{},set:v.set||{}}}catch(e){}
+let S={ans:{},cards:{},set:{},marks:{},notes:{}};
+try{const v=JSON.parse(localStorage.getItem('step1')||'null');if(v)S={ans:v.ans||{},cards:v.cards||{},set:v.set||{},marks:v.marks||{},notes:v.notes||{}}}catch(e){}
 let db=null,base=null;
 function local(){try{localStorage.setItem('step1',JSON.stringify(S))}catch(e){}}
 function persist(kind,id,val){
@@ -374,13 +329,18 @@ function persist(kind,id,val){
   if(db)db.doc(base+'/'+kind+'_'+id).set({k:kind,id,v:val}).catch(()=>{});
 }
 function persistDel(kind,id){if(db)db.doc(base+'/'+kind+'_'+id).delete().catch(()=>{})}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const REPO='https://github.com/pixel2xl2017ky-alt/step1-study-app';
 
-let blk=null,qi=0,tick=null,picked=null;
+let blk=null,qi=0,tick=null,picked=null,noteT=null;
 const pick=new Set(SYS);
 
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function startBlock(ids,mode){
   clearInterval(tick);
-  blk={ids,mode,picks:{},done:mode==='tutor'?{}:false,end:mode==='timed'?Date.now()+ids.length*90e3:0};
+  // Each question gets its own random choice order for this block, so the right answer isn't always in the same spot.
+  const order={};for(const id of ids){const q=Q.find(x=>x.id===id);order[id]=shuffle(q.c.map((_,i)=>i))}
+  blk={ids,mode,order,strike:{},picks:{},done:mode==='tutor'?{}:false,end:mode==='timed'?Date.now()+ids.length*90e3:0};
   qi=0;picked=null;
   if(mode==='timed')tick=setInterval(()=>{if(Date.now()>=blk.end)finish();else timer()},1000);
   renderQ();
@@ -402,25 +362,46 @@ function timer(){
   el.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+' left';
 }
 const revealed=id=>blk.mode==='timed'?blk.done:id in blk.done;
+const struck=id=>blk.strike[id]||(blk.strike[id]=new Set());
 
 function renderQ(){
-  const id=blk.ids[qi],q=Q.find(x=>x.id===id),r=revealed(id);
+  const id=blk.ids[qi],q=Q.find(x=>x.id===id),r=revealed(id),ord=blk.order[id];
   const mine=blk.picks[id];
   const sel=r?mine:(picked??mine);
-  const ch=q.c.map(([t,n],i)=>{
-    let cls='';
+  const letter=i=>L[ord.indexOf(i)];
+  const xs=struck(id);
+  const ch=ord.map((i,pos)=>{
+    const [t,n]=q.c[i];let cls='';
     if(r){if(i===q.a)cls='right';else if(i===mine)cls='wrong'}
     else if(i===sel)cls='sel';
-    return `<li><button data-i="${i}" class="${cls}" ${r?'disabled':''} aria-pressed="${i===sel}"><span class="l">${L[i]}</span><span>${t}</span>${r&&n?`<span class="n">${n}</span>`:''}</button></li>`}).join('');
+    const off=!r&&xs.has(i);
+    return `<li class="${off?'off':''}"><button data-i="${i}" class="${cls}" ${r?'disabled':''} aria-pressed="${i===sel}"><span class="l">${L[pos]}</span><span class="t">${t}</span>${r&&n?`<span class="n">${n}</span>`:''}</button>${r?'':`<button class="x" data-x="${i}" aria-pressed="${off}" aria-label="${off?'Bring back':'Cross out'} choice ${L[pos]}" title="${off?'Bring back':'Cross out'} this choice">✕</button>`}</li>`}).join('');
   let verdict='';
-  if(r)verdict=mine==null?`<p style="color:var(--red);font-weight:600">Not answered. The answer is ${L[q.a]}.</p>`:mine===q.a?`<p style="color:var(--ok);font-weight:600">Correct.</p>`:`<p style="color:var(--red);font-weight:600">You chose ${L[mine]}. The answer is ${L[q.a]}.</p>`;
+  if(r)verdict=mine==null?`<p style="color:var(--red);font-weight:600">Not answered. The answer is ${letter(q.a)}.</p>`:mine===q.a?`<p style="color:var(--ok);font-weight:600">Correct. The answer is ${letter(q.a)}.</p>`:`<p style="color:var(--red);font-weight:600">You chose ${letter(mine)}. The answer is ${letter(q.a)}.</p>`;
   const timed=blk.mode==='timed'&&!blk.done;
+  const mm=q.src==='MedMCQA';
+  const labs=q.labs?`<table class="labs"><tbody>${q.labs.map(([a,b])=>`<tr><th scope="row">${a}</th><td>${b}</td></tr>`).join('')}</tbody></table>`:'';
+  const marked=!!S.marks[id];
+  const note=S.notes[id]||'';
+  const report=`${REPO}/issues/new?title=${encodeURIComponent('Problem with question '+id)}&body=${encodeURIComponent('Question ID: '+id+'\n\nWhat is wrong (and a source, if you have one):\n')}`;
   $('qMain').innerHTML=`
    <div class="meta"><b style="color:var(--ink)">Question ${qi+1} of ${blk.ids.length}</b><span class="tag">${q.s}</span><span class="tag">${q.d}</span>${q.src?`<span class="tag">${q.src}</span>`:''}${timed?'<span class="timer" id="tm"></span>':blk.mode==='timed'?'<span class="timer">Block review</span>':''}</div>
+   <div class="tools">
+     <button class="tb ${marked?'on':''}" id="qMark" aria-pressed="${marked}">${marked?'⚑ Marked':'⚐ Mark for review'}</button>
+     <button class="tb" id="qLab">Lab values</button>
+     <span class="small qid">ID ${esc(id)}</span>
+   </div>
    <p class="stem">${q.q}</p>
+   ${labs}
+   ${q.ask?`<p class="stem ask">${q.ask}</p>`:''}
    <ol class="ch" id="ch">${ch}</ol>
+   ${!r?'<p class="small hint">To cross out a choice you have ruled out, tap ✕ or right-click it.</p>':''}
    ${verdict}
-   ${r?`<div class="key"><b>${q.src?'Explanation':'Key point'}.</b> ${q.k}${q.src==='MedMCQA'?'<br><span class="small">From the MedMCQA dataset (Apache License 2.0), written for Indian medical entrance exams. Not reviewed for this app.</span>':''}</div>`:''}
+   ${r&&q.x?`<div class="exp"><h3>Explanation</h3><p>${q.x}</p></div>`:''}
+   ${r?(mm?`<div class="key"><b>Explanation.</b> ${q.k}<br><span class="small">From the MedMCQA dataset (Apache License 2.0), written for Indian medical entrance exams. Not reviewed for this app.</span></div>`
+          :`<div class="key obj"><b>Educational objective.</b> ${q.k}<br><span class="small">Written for this app. Not yet reviewed by a physician.</span></div>`):''}
+   ${r?`<p class="small"><a href="${report}" target="_blank" rel="noopener">Report a problem with this question</a></p>`:''}
+   <details class="notes" ${note?'open':''}><summary>My notes${note?'':' (only you see these)'}</summary><textarea id="qNote" rows="3" aria-label="My notes on this question" placeholder="Anything you want to remember about this question">${esc(note)}</textarea></details>
    <div class="row">
      <button class="btn" id="qPrev" ${qi?'':'disabled'}>Previous</button>
      ${!r&&!timed?`<button class="btn p" id="qSub" ${sel==null?'disabled':''}>Submit answer</button>`:''}
@@ -430,14 +411,22 @@ function renderQ(){
   $('qNav').innerHTML=blk.ids.map((x,i)=>{
     const qq=Q.find(y=>y.id===x);let c='';
     if(revealed(x)){c=blk.picks[x]===qq.a?'y':'x'}else if(blk.picks[x]!=null)c='a';
-    return `<button data-j="${i}" class="${c} ${i===qi?'cur':''}" aria-label="Question ${i+1}">${i+1}</button>`}).join('');
+    if(S.marks[x])c+=' m';
+    return `<button data-j="${i}" class="${c} ${i===qi?'cur':''}" aria-label="Question ${i+1}${S.marks[x]?', marked':''}">${i+1}</button>`}).join('');
   timer();
+}
+function toggleStrike(i){
+  const id=blk.ids[qi],xs=struck(id);
+  if(xs.has(i))xs.delete(i);else{xs.add(i);if(picked===i)picked=null;if(blk.mode==='timed'&&blk.picks[id]===i)delete blk.picks[id]}
+  renderQ();
 }
 $('qMain').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   const id=blk.ids[qi];
-  if(b.dataset.i!=null){
+  if(b.dataset.x!=null)toggleStrike(+b.dataset.x);
+  else if(b.dataset.i!=null){
     const i=+b.dataset.i;
+    struck(id).delete(i);
     if(blk.mode==='timed')blk.picks[id]=i;else picked=i;
     renderQ();
   }else if(b.id==='qSub'){
@@ -445,8 +434,24 @@ $('qMain').addEventListener('click',e=>{
   }else if(b.id==='qNext'){qi++;picked=null;renderQ()}
   else if(b.id==='qPrev'){qi--;picked=null;renderQ()}
   else if(b.id==='qEnd')finish();
+  else if(b.id==='qMark'){
+    if(S.marks[id]){delete S.marks[id];local();persistDel('mark',id)}else{S.marks[id]=1;persist('mark',id,1)}
+    renderQ();
+  }else if(b.id==='qLab')$('labs').showModal();
+});
+$('qMain').addEventListener('contextmenu',e=>{
+  const b=e.target.closest('button[data-i]');if(!b||b.disabled)return;
+  e.preventDefault();toggleStrike(+b.dataset.i);
+});
+$('qMain').addEventListener('input',e=>{
+  if(e.target.id!=='qNote')return;
+  const id=blk.ids[qi],v=e.target.value.trim()?e.target.value:'';
+  if(v)S.notes[id]=v;else delete S.notes[id];
+  local();clearTimeout(noteT);
+  noteT=setTimeout(()=>{if(v)persist('note',id,v);else persistDel('note',id)},800);
 });
 $('qNav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.j;picked=null;renderQ()}});
+$('labs').addEventListener('click',e=>{if(e.target===$('labs')||e.target.id==='labClose')$('labs').close()});
 
 function renderChips(){
   $('bSys').innerHTML=`<button data-s="*" class="${pick.size===SYS.length?'on':''}">All</button>`+SYS.map(s=>`<button data-s="${s}" class="${pick.has(s)&&pick.size!==SYS.length?'on':''}">${s}</button>`).join('');
@@ -460,13 +465,12 @@ $('bSys').addEventListener('click',e=>{
 });
 function pool(src){
   const bank=$('bBank').value;
-  return Q.filter(q=>pick.has(q.s)&&(bank==='all'||(bank==='mm')===(q.src==='MedMCQA'))&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)));
+  return Q.filter(q=>pick.has(q.s)&&(bank==='all'||(bank==='mm')===(q.src==='MedMCQA'))&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)||(src==='marked'&&S.marks[q.id])));
 }
-function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 $('bStart').addEventListener('click',()=>{
   const src=$('bSrc').value,n=+$('bCount').value;
   const p=shuffle(pool(src)).slice(0,n);
-  if(!p.length){$('bMsg').textContent=src==='new'?'You have answered every question in these systems. Pick from all questions or wrong answers.':'No questions match. Try other systems or pick from all questions.';return}
+  if(!p.length){$('bMsg').textContent=src==='new'?'You have answered every question in these systems. Pick from all questions or wrong answers.':src==='marked'?'No marked questions in these systems. Tap "Mark for review" on a question to save it for later.':'No questions match. Try other systems or pick from all questions.';return}
   $('bMsg').textContent=p.length<n&&n!==999?`Only ${p.length} matched, so the block has ${p.length}.`:'';
   startBlock(p.map(q=>q.id),$('bMode').value);
   $('qMain').scrollIntoView({block:'start'});
@@ -523,11 +527,11 @@ function renderProg(){
   $('pCards').innerHTML=boxes.map(([n,f])=>{const k=C.filter(f).length;return `<div class="bar"><span class="t">${n}</span><div class="track"><i style="width:${k/C.length*100}%;background:var(--blue)"></i></div><span class="v">${k} cards</span></div>`}).join('');
 }
 $('pReset').addEventListener('click',()=>{
-  $('pDlg').innerHTML=`<div class="dlg"><p style="margin-top:0">Erase every answer and flashcard review? This can't be undone.</p><div class="row" style="margin-top:0"><button class="btn p" id="rYes" style="background:var(--red);border-color:var(--red)">Erase progress</button><button class="btn" id="rNo">Keep it</button></div></div>`;
+  $('pDlg').innerHTML=`<div class="dlg"><p style="margin-top:0">Erase every answer, flashcard review, mark and note? This can't be undone.</p><div class="row" style="margin-top:0"><button class="btn p" id="rYes" style="background:var(--red);border-color:var(--red)">Erase progress</button><button class="btn" id="rNo">Keep it</button></div></div>`;
 });
 $('pDlg').addEventListener('click',e=>{
   const id=e.target.closest('button')?.id;
-  if(id==='rYes'){for(const k in S.ans)persistDel('ans',k);for(const k in S.cards)persistDel('card',k);S.ans={};S.cards={};cardHist=[];local();top();renderProg()}
+  if(id==='rYes'){for(const k in S.ans)persistDel('ans',k);for(const k in S.cards)persistDel('card',k);for(const k in S.marks)persistDel('mark',k);for(const k in S.notes)persistDel('note',k);S.ans={};S.cards={};S.marks={};S.notes={};cardHist=[];local();top();renderProg()}
   if(id==='rYes'||id==='rNo')$('pDlg').innerHTML='';
 });
 
@@ -585,12 +589,12 @@ renderAll();
     base='data/users/'+uid;
     const snap=await d.collection(base).get();
     if(snap.docs.length){
-      const n={ans:{},cards:{},set:{}};
-      for(const s of snap.docs){const x=s.data();if(x.k==='ans')n.ans[x.id]=x.v;else if(x.k==='card')n.cards[x.id]=x.v;else if(x.k==='set')n.set=x.v||{}}
+      const n={ans:{},cards:{},set:{},marks:{},notes:{}};
+      for(const s of snap.docs){const x=s.data();if(x.k==='ans')n.ans[x.id]=x.v;else if(x.k==='card')n.cards[x.id]=x.v;else if(x.k==='mark')n.marks[x.id]=x.v;else if(x.k==='note')n.notes[x.id]=x.v;else if(x.k==='set')n.set=x.v||{}}
       S=n;db=d;try{localStorage.setItem('step1',JSON.stringify(S))}catch(e){}
     }else{
       db=d;
-      if(!snap.metadata?.fromCache){for(const k in S.ans)persist('ans',k,S.ans[k]);for(const k in S.cards)persist('card',k,S.cards[k]);if(S.set.exam)persist('set','main',S.set)}
+      if(!snap.metadata?.fromCache){for(const k in S.ans)persist('ans',k,S.ans[k]);for(const k in S.cards)persist('card',k,S.cards[k]);for(const k in S.marks)persist('mark',k,1);for(const k in S.notes)persist('note',k,S.notes[k]);if(S.set.exam)persist('set','main',S.set)}
     }
     $('saveMsg').textContent='Progress is saved to your account, so it follows you to other devices.';
     renderAll();

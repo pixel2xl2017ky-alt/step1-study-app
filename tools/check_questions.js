@@ -1,0 +1,61 @@
+// Checks the question files for mistakes. Run from the repository folder:
+//   node tools/check_questions.js
+// Prints every problem it finds and exits with an error if there are any.
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+
+const root = path.join(__dirname, '..');
+const box = { window: {} };
+vm.createContext(box);
+for (const f of ['questions-original.js', 'questions-medmcqa.js']) {
+  vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), box, { filename: f });
+}
+const own = box.window.ORIGINAL_QUESTIONS || [];
+const mm = box.window.MEDMCQA || [];
+
+const SYSTEMS = ['Cardiovascular', 'Renal', 'Respiratory', 'Gastrointestinal', 'Endocrine', 'Reproductive',
+  'Neurology', 'Psychiatry', 'Musculoskeletal', 'Heme & onc', 'Immunology', 'Biochem & genetics', 'Biostats & ethics',
+  'Infectious disease', 'General principles'];
+const DISCIPLINES = ['Anatomy', 'Behavioral science', 'Biochemistry', 'Biostatistics', 'Ethics', 'Genetics',
+  'Histology', 'Immunology', 'Microbiology', 'Pathology', 'Pharmacology', 'Physiology'];
+
+const problems = [];
+const bad = (id, msg) => problems.push(`${id}: ${msg}`);
+const seenId = new Set();
+const seenStem = new Map();
+const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+for (const q of [...own, ...mm]) {
+  const id = q.id || '(no id)';
+  const mine = !q.src;
+  if (!q.id) bad(id, 'missing id');
+  if (seenId.has(q.id)) bad(id, 'duplicate id');
+  seenId.add(q.id);
+  if (!SYSTEMS.includes(q.s)) bad(id, `unknown system "${q.s}"`);
+  if (!DISCIPLINES.includes(q.d)) bad(id, `unknown discipline "${q.d}"`);
+  if (!q.q || q.q.length < 20) bad(id, 'case text missing or too short');
+  const stem = norm(q.q);
+  if (seenStem.has(stem)) bad(id, `same case text as ${seenStem.get(stem)}`);
+  seenStem.set(stem, id);
+  if (!Array.isArray(q.c) || q.c.length < (mine ? 5 : 4)) bad(id, `needs at least ${mine ? 5 : 4} answer choices`);
+  else {
+    const texts = q.c.map(c => norm(c[0]));
+    if (new Set(texts).size !== texts.length) bad(id, 'two answer choices are the same');
+    if (mine) q.c.forEach((c, i) => { if (!c[1] || c[1].length < 8) bad(id, `choice ${i + 1} has no explanation`) });
+    if (!Number.isInteger(q.a) || q.a < 0 || q.a >= q.c.length) bad(id, 'answer position "a" is out of range');
+  }
+  if (!q.k || q.k.length < 20) bad(id, 'educational objective "k" missing or too short');
+  if (q.labs && !(Array.isArray(q.labs) && q.labs.every(r => Array.isArray(r) && r.length === 2 && r[0] && r[1])))
+    bad(id, 'labs must be a list of [test, result] pairs');
+  if (mine && /\b(choice|option|answer) [A-F]\b|\([A-F]\)/.test((q.x || '') + q.k + q.c.map(c => c[1]).join(' ')))
+    bad(id, 'refers to a choice by letter, but letters change when choices are shuffled');
+}
+
+console.log(`${own.length} questions written for this app, ${mm.length} from MedMCQA.`);
+if (problems.length) {
+  console.log(`\n${problems.length} problem(s):`);
+  problems.forEach(p => console.log('  ' + p));
+  process.exit(1);
+}
+console.log('No problems found.');
