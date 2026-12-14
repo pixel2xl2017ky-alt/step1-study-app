@@ -4,7 +4,7 @@ An open source study app for the USMLE Step 1 exam. It runs in any web browser, 
 
 ## What it does
 
-- **Questions:** practice questions in tutor or timed blocks. Pick from the app's own clinical-vignette questions (with an explanation for every answer choice), about 470 MedMCQA questions, or both.
+- **Questions:** practice questions in tutor or timed blocks. Pick from the app's own clinical-vignette questions (with an explanation for every answer choice), 365 checked MedMCQA questions, or both.
 - **Flashcards:** high-yield cards with spaced repetition (cards you know come back after 1, 3, 7, 16, then 35 days).
 - **Progress:** accuracy by organ system and how many cards you know well.
 - **Study plan:** a week-by-week plan up to your exam date.
@@ -36,6 +36,6 @@ The app's code and the questions and flashcards written for it are released unde
 ## Question sources
 
 - **Written for this app:** the 24 original sample questions and 36 flashcards (MIT License).
-- **MedMCQA:** 466 basic-science questions (anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, behavioral science and biostatistics) in `questions-medmcqa.js`, selected from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data, sorts each question into an organ system by keyword, and repairs words where the public MedMCQA text lost the letters "rt" (for example "ahritis" for "arthritis"). Some sorting and spelling slips remain.
+- **MedMCQA:** 365 basic-science questions (anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, behavioral science and biostatistics) in `questions-medmcqa.js`, selected from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data, sorts each question into an organ system by keyword, and repairs words where the public MedMCQA text lost the letters "rt" (for example "ahritis" for "arthritis"). Every MedMCQA question was then checked by hand (December 2026): unclear, out-of-scope, duplicate or doubtful questions were dropped, wrong answer keys and organ-system labels were fixed, and wording and explanations were rewritten where needed. Those edits live in `tools/medmcqa_review.json`, so rebuilding keeps them. This was an AI-assisted review, not a review by a physician.
 
 MedQA is not included because it has no clear license.
