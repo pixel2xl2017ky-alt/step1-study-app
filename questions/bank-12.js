@@ -453,5 +453,614 @@ window.ORIGINAL_QUESTIONS.push(
   ['Supraventricular tachycardia from reentry', 'Abrupt onset and offset, not posture-related.']
  ], a:1,
  k:'POTS: HR ↑ ≥30 within 10 min standing, no orthostatic hypotension; young women, post-viral; fluids, salt, compression, exercise.'
+},
+{
+ id:'en122', s:'Endocrine', d:'Physiology',
+ q:'A 19-year-old woman with anorexia nervosa (BMI 14.8) has had no periods for 10 months. She feels cold and tired. Pulse is 46/min and temperature 35.9°C. She has fine downy hair on her back and arms and dry skin.',
+ labs:[['LH','0.8 mIU/mL (low)'],['FSH','2.1 mIU/mL'],['Estradiol','<20 pg/mL'],['TSH','1.6 mU/L'],['Free T4','0.9 ng/dL (low-normal)'],['Total T3','52 ng/dL (low)'],['Reverse T3','high'],['Cortisol (8 AM)','28 µg/dL (high)'],['GH','high'],['IGF-1','low'],['Leptin','very low']],
+ ask:'Which mechanism explains her amenorrhea and the thyroid pattern?',
+ c:[
+  ['Low leptin and energy deficit suppress hypothalamic GnRH pulses, and peripheral deiodination shifts T4 to reverse T3 rather than T3 to save energy', 'Correct. Starvation endocrine adaptations: low leptin → ↓kisspeptin/GnRH → ↓LH/FSH, functional hypothalamic amenorrhea (with bone loss); ↓5′-deiodinase activity → low T3, high reverse T3, normal TSH (low-T3 syndrome); ↑cortisol (stress); GH resistance (↑GH, ↓IGF-1). Bradycardia, hypothermia, lanugo. Treatment is nutritional rehabilitation, watching for refeeding syndrome.'],
+  ['Primary ovarian failure', 'FSH would be high.'],
+  ['Primary hypothyroidism from autoimmune thyroiditis', 'TSH would be high.'],
+  ['A prolactinoma suppressing GnRH', 'Not suggested.'],
+  ['Central hypothyroidism from a pituitary tumor', 'Reverse T3 would not be high; the pattern fits starvation.'],
+  ['Adrenal insufficiency', 'Cortisol is high.']
+ ], a:0,
+ k:'Starvation/anorexia: ↓leptin → ↓GnRH (amenorrhea), low T3/high rT3 with normal TSH, ↑cortisol, ↑GH/↓IGF-1; bradycardia, lanugo.'
+},
+{
+ id:'en123', s:'Endocrine', d:'Pathology',
+ q:'A 68-year-old woman with Hashimoto thyroiditis for 20 years notices her neck swelling rapidly over 6 weeks. She has hoarseness and trouble swallowing. Exam shows a large, firm, nontender goiter, more prominent on the right. Ultrasound shows a markedly hypoechoic mass. Core biopsy shows sheets of large atypical lymphoid cells that are CD20 positive and destroy thyroid follicles, with background lymphocytic thyroiditis.',
+ ask:'What is the most likely diagnosis and its link to her history?',
+ c:[
+  ['Medullary carcinoma', 'C cells, calcitonin, amyloid.'],
+  ['Anaplastic thyroid carcinoma', 'Also rapid, but pleomorphic spindle/giant cells, cytokeratin positive, not CD20.'],
+  ['Riedel thyroiditis', 'Fibrosis without atypical lymphoid sheets.'],
+  ['Subacute granulomatous thyroiditis', 'Painful, after viral infection.'],
+  ['Primary thyroid lymphoma (usually diffuse large B-cell or MALT type), which arises from chronic lymphocytic infiltration in Hashimoto thyroiditis', 'Correct. Primary thyroid lymphoma is rare but strongly associated with Hashimoto thyroiditis (chronic antigen stimulation). It presents as a rapidly enlarging goiter in older women with compressive symptoms. Diagnose by core biopsy with flow cytometry. Treat with chemotherapy (R-CHOP) ± radiation, not thyroidectomy.'],
+  ['Papillary thyroid carcinoma', 'Slow; Orphan Annie nuclei, psammoma bodies.']
+ ], a:4,
+ k:'Primary thyroid lymphoma (DLBCL/MALT): rapidly enlarging goiter in older women with Hashimoto; CD20+; chemotherapy ± radiation.'
+},
+{
+ id:'en124', s:'Endocrine', d:'Histology',
+ q:'A parathyroid gland removed from a 55-year-old woman with primary hyperparathyroidism is compared with a normal gland. The normal gland contains fat cells and two epithelial cell types. The more numerous cells are small, with a pale cytoplasm and many secretory granules. The second type, increasing with age, is larger with an eosinophilic granular cytoplasm packed with mitochondria. The adenoma has lost most of its fat and consists of sheets of the first cell type.',
+ ask:'Which cells secrete parathyroid hormone?',
+ c:[
+  ['The parafollicular C cells', 'C cells are in the thyroid and secrete calcitonin.'],
+  ['The follicular cells', 'Thyroid cells make T4/T3.'],
+  ['The chief cells, which sense serum calcium through the calcium-sensing receptor and secrete PTH', 'Correct. Parathyroid chief cells contain PTH granules and the CaSR (a Gq-coupled receptor); high calcium suppresses PTH. Oxyphil cells (mitochondria-rich, eosinophilic) increase with age and have unclear function. Parathyroids arise from the 3rd (inferior) and 4th (superior) pharyngeal pouches. Adenomas show reduced stromal fat. Cinacalcet sensitizes the CaSR to calcium.'],
+  ['The zona glomerulosa cells', 'Adrenal cortex.'],
+  ['The oxyphil cells', 'Their function is unclear; not the main PTH source.'],
+  ['The adipocytes', 'Stromal fat.']
+ ], a:2,
+ k:'Parathyroid: chief cells secrete PTH (CaSR); oxyphil cells mitochondria-rich, ↑ with age; adenoma loses fat.'
+},
+{
+ id:'en125', s:'Endocrine', d:'Biochemistry',
+ q:'In an experiment, mice fast for 12 hours. Liver glycogen falls and blood glucose is maintained. In a separate run, muscle glycogen is depleted by exercise, but muscle releases no free glucose into the blood. Enzyme analysis shows the liver has an enzyme in the ER membrane that muscle lacks.',
+ ask:'Which enzyme explains the difference?',
+ c:[
+  ['Hexokinase', 'Muscle has hexokinase.'],
+  ['Glucokinase', 'In liver and β cells; traps glucose, does not release it.'],
+  ['Glucose-6-phosphatase, which lets liver release free glucose from glucose-6-phosphate; muscle uses its glycogen only for itself', 'Correct. Liver (and kidney) express glucose-6-phosphatase, so liver glycogen supports blood glucose. Muscle lacks it, so muscle glycogen fuels muscle contraction (glycolysis). Glucagon receptors are in liver, not muscle; muscle glycogenolysis responds to epinephrine and Ca²⁺/AMP. Von Gierke disease (G6Pase deficiency) causes fasting hypoglycemia, lactic acidosis, hepatomegaly; McArdle disease (muscle phosphorylase) causes exercise intolerance.'],
+  ['Phosphoglucomutase', 'Both have it.'],
+  ['Debranching enzyme', 'Both have it.'],
+  ['Glycogen phosphorylase', 'Both tissues have it (different isoforms).']
+ ], a:2,
+ k:'Liver has glucose-6-phosphatase → releases glucose; muscle lacks it (glycogen for own use); glucagon acts on liver, epinephrine/Ca²⁺/AMP on muscle.'
+},
+{
+ id:'en126', s:'Endocrine', d:'Pharmacology',
+ q:'A 44-year-old woman had a total thyroidectomy for cancer 3 weeks ago and has permanent hypoparathyroidism. On calcium carbonate alone, she still has perioral tingling and cramps. Her physician adds a vitamin D preparation that does not need activation by the kidney.',
+ labs:[['Calcium','7.4 mg/dL'],['Phosphate','5.4 mg/dL'],['PTH','<5 pg/mL'],['25-OH vitamin D','34 ng/mL (normal)'],['1,25-(OH)₂ vitamin D','low']],
+ ask:'Why is this form of vitamin D chosen?',
+ c:[
+  ['Calcitriol lowers phosphate absorption', 'It increases phosphate absorption.'],
+  ['Without PTH, the kidney cannot adequately activate 1α-hydroxylase, so active calcitriol is needed to raise intestinal calcium absorption', 'Correct. PTH stimulates renal 1α-hydroxylase. In hypoparathyroidism, 25-OH D is normal but 1,25-(OH)₂D is low. Calcitriol (or alfacalcidol) bypasses this step. Without PTH, renal calcium reabsorption is low, so hypercalciuria and stones can occur; thiazides help. Recombinant PTH is an option. Monitor calcium and urine calcium.'],
+  ['Calcitriol directly stimulates PTH secretion', 'It suppresses PTH.'],
+  ['Cholecalciferol is stored in fat for months', 'That is the reason not to rely on it here.'],
+  ['Calcitriol increases calcitonin release', 'Not the mechanism.'],
+  ['Her liver cannot make 25-OH D', '25-OH D is normal.']
+ ], a:1,
+ k:'Hypoparathyroidism: no PTH → ↓1α-hydroxylase → low calcitriol; give calcitriol + calcium; watch hypercalciuria (thiazide), recombinant PTH option.'
+},
+{
+ id:'en127', s:'Endocrine', d:'Pathology',
+ q:'A 29-year-old man had a severe traumatic brain injury with a skull base fracture 8 months ago. He now has fatigue, low libido, loss of morning erections, weight gain and cold intolerance. He has had no polyuria since the first weeks after injury.',
+ labs:[['Morning cortisol','4.2 µg/dL (low)'],['ACTH','low-normal'],['Free T4','0.6 ng/dL (low)'],['TSH','1.1 mU/L (inappropriately normal)'],['Testosterone','140 ng/dL (low)'],['LH, FSH','low-normal'],['IGF-1','low'],['Sodium','134 mEq/L']],
+ ask:'What is the mechanism of his hormone deficiencies?',
+ c:[
+  ['Injury to the hypothalamus, pituitary stalk or the vessels of the portal system causes secondary (central) hypopituitarism', 'Correct. Traumatic brain injury and subarachnoid hemorrhage commonly cause hypopituitarism (GH and gonadotropins most often, then ACTH and TSH), from shear injury to the stalk or portal vessels. Labs show low target hormones with inappropriately low or normal trophic hormones. Replace cortisol before thyroid hormone to avoid adrenal crisis. Transient diabetes insipidus is common early.'],
+  ['Prolactinoma', 'Not suggested.'],
+  ['Primary testicular failure', 'LH and FSH would be high.'],
+  ['Primary adrenal insufficiency', 'ACTH would be high.'],
+  ['Primary hypothyroidism', 'TSH would be high.'],
+  ['Sheehan syndrome', 'Postpartum.']
+ ], a:0,
+ k:'Post-TBI hypopituitarism: low target hormones with inappropriately normal/low trophic hormones; replace cortisol before thyroxine.'
+},
+{
+ id:'en128', s:'Endocrine', d:'Pharmacology',
+ q:'A 34-year-old woman with type 1 diabetes has large glucose spikes after meals despite careful insulin dosing. Her endocrinologist adds an injected drug taken before meals that is an analog of a hormone co-secreted with insulin by β cells. It slows gastric emptying, suppresses glucagon after meals and increases satiety. Her mealtime insulin dose is reduced by 50% when it is started.',
+ ask:'Why is the mealtime insulin dose reduced?',
+ c:[
+  ['The drug is a long-acting insulin', 'It is an amylin analog.'],
+  ['The drug inhibits DPP-4', 'Gliptins are oral.'],
+  ['The drug stimulates insulin secretion from β cells', 'Type 1 diabetes has no β-cell function.'],
+  ['The drug blocks renal glucose reabsorption', 'That is an SGLT2 inhibitor.'],
+  ['The drug (an amylin analog) slows glucose absorption and suppresses glucagon, so full insulin doses risk severe hypoglycemia', 'Correct. Pramlintide is an amylin analog used in type 1 and insulin-treated type 2 diabetes. Amylin (co-secreted with insulin; absent in type 1) slows gastric emptying, suppresses postprandial glucagon and promotes satiety. Adverse effects: severe hypoglycemia (reduce prandial insulin), nausea. Amylin forms islet amyloid in type 2 diabetes.'],
+  ['The drug increases insulin sensitivity through PPAR-γ', 'That is a TZD.']
+ ], a:4,
+ k:'Pramlintide: amylin analog; ↓gastric emptying, ↓glucagon, satiety; T1 and T2 DM; cut mealtime insulin to avoid hypoglycemia.'
+},
+{
+ id:'en129', s:'Endocrine', d:'Physiology',
+ q:'A 7-year-old girl has had body odor and a small amount of pubic hair for 6 months. She has no breast development and her growth rate is normal. Bone age is mildly advanced (8 years). LH and FSH are prepubertal and estradiol is undetectable. Serum DHEA-S is mildly elevated for age but in the normal range for early puberty; 17-hydroxyprogesterone is normal.',
+ ask:'What explains her findings?',
+ c:[
+  ['Premature adrenarche: early maturation of the adrenal zona reticularis increases DHEA and DHEA-S, causing pubic hair and body odor without activating the gonadal axis', 'Correct. Adrenarche is maturation of the zona reticularis (around 6–8 years), independent of GnRH. Adrenal androgens (DHEA, DHEA-S, androstenedione) are converted peripherally to testosterone/DHT. Premature adrenarche is usually benign but is linked to obesity, insulin resistance and later PCOS. Exclude nonclassic CAH (high 17-OHP) and androgen-secreting tumors (rapid virilization, very high DHEA-S).'],
+  ['Central precocious puberty', 'LH/FSH would be pubertal with breast development.'],
+  ['An estrogen-secreting ovarian tumor', 'Breast development and high estradiol.'],
+  ['McCune-Albright syndrome', 'Café-au-lait spots, bone lesions, gonadotropin-independent puberty.'],
+  ['An adrenal carcinoma', 'Rapid virilization and very high DHEA-S.'],
+  ['Classic congenital adrenal hyperplasia', '17-OHP would be high.']
+ ], a:0,
+ k:'Premature adrenarche: zona reticularis DHEA/DHEA-S → pubic hair, odor, no gonadal activation; rule out NCCAH and tumors; link to PCOS.'
+},
+{
+ id:'en130', s:'Endocrine', d:'Physiology',
+ q:'A 27-year-old woman at 9 weeks of pregnancy has severe nausea and vomiting, losing 6% of her body weight. She has mild tremor and palpitations. She has no goiter or eye findings and no prior thyroid disease. Ultrasound shows a twin pregnancy.',
+ labs:[['TSH','0.04 mU/L'],['Free T4','2.3 ng/dL (mildly high)'],['TSH receptor antibodies','negative'],['β-hCG','very high'],['Urine ketones','3+']],
+ ask:'What is causing her thyroid findings?',
+ c:[
+  ['Graves disease with stimulating antibodies', 'Antibodies are negative.'],
+  ['hCG, which shares a common α subunit and structural similarity with TSH, stimulates the TSH receptor when levels are very high', 'Correct. Gestational transient thyrotoxicosis: hCG peaks at 10–12 weeks and weakly activates TSH receptors, lowering TSH and raising free T4. More pronounced with hyperemesis gravidarum, multiple gestations and molar pregnancy. It resolves by mid-pregnancy; supportive care, no antithyroid drugs usually. Graves disease is distinguished by TSH receptor antibodies, goiter and eye signs.'],
+  ['Exogenous thyroid hormone use', 'Not suggested.'],
+  ['Pituitary TSH-secreting adenoma', 'TSH would be normal or high.'],
+  ['Toxic multinodular goiter', 'No goiter.'],
+  ['Painless postpartum thyroiditis', 'Occurs after delivery.']
+ ], a:1,
+ k:'Gestational transient thyrotoxicosis: high hCG (twins, mole, hyperemesis) stimulates TSH receptor; low TSH, mild ↑FT4; resolves by mid-pregnancy.'
+},
+{
+ id:'et127', s:'Ethics & communication', d:'Ethics',
+ q:'A 16-year-old girl comes alone to the clinic for a pregnancy test, which is positive. She is tearful and says her parents would be very angry. She asks you not to tell them. She lives in a state where minors can consent to pregnancy-related care. She is unsure what she wants to do.',
+ ask:'What is the most appropriate response?',
+ c:[
+  ['Keep her information confidential, discuss all of her options in a supportive way, encourage (but not require) her to involve a trusted adult, and screen for safety', 'Correct. Many U.S. states allow minors to consent to pregnancy, contraception, STI and substance use care confidentially. Physicians should protect confidentiality, provide nondirective counseling on all options, encourage involving a parent or trusted adult, and screen for abuse, coercion or statutory rape (which may require reporting). Abortion laws on parental involvement vary by state.'],
+  ['Refer her to a psychiatrist immediately', 'Not indicated as a first step.'],
+  ['Call her parents because she is a minor', 'She can consent to pregnancy care confidentially.'],
+  ['Tell her you will keep it secret only if she agrees to tell her parents within a week', 'Confidentiality should not be conditional.'],
+  ['Tell her she must continue the pregnancy', 'Counseling should be nondirective.'],
+  ['Refuse to discuss options until a parent is present', 'Delays care and breaches her rights.']
+ ], a:0,
+ k:'Adolescent pregnancy: confidential care where minors can consent; nondirective options counseling; encourage trusted adult; screen for abuse.'
+},
+{
+ id:'et128', s:'Ethics & communication', d:'Ethics',
+ q:'A mother whose own mother died of Huntington disease at 52 has just tested positive for the HTT expansion. She asks for her healthy 10-year-old son to be tested now "so we can plan for his future." There is no treatment that prevents or delays the disease, and symptoms usually begin in adulthood.',
+ ask:'What is the most appropriate response?',
+ c:[
+  ['Test and keep the result secret from the family', 'Not appropriate.'],
+  ['Refuse to discuss genetic counseling', 'Support should be offered.'],
+  ['Test only if the son agrees', 'A 10-year-old cannot meaningfully weigh this.'],
+  ['Order brain MRI instead', 'Not indicated.'],
+  ['Test immediately because the parent has authority', 'Parental authority is limited to the child\'s interests.'],
+  ['Recommend deferring testing until he is an adult who can decide for himself, while offering counseling and support to the family', 'Correct. Professional guidelines advise against predictive testing of minors for adult-onset conditions without childhood interventions (Huntington, BRCA1/2 in most cases), to preserve the child\'s future autonomy and avoid stigma and psychological harm. Testing is appropriate when results change childhood care (e.g., FAP, MEN2, retinoblastoma). Offer genetic counseling.']
+ ], a:5,
+ k:'Predictive testing of minors for adult-onset disease without childhood treatment (Huntington): defer until adulthood; test when it changes childhood care (FAP, MEN2).'
+},
+{
+ id:'et129', s:'Ethics & communication', d:'Ethics',
+ q:'A 31-year-old man is diagnosed with syphilis and HIV at a clinic. He says he has had two male partners in the past 6 months and does not want them to know he was the source. He asks you not to tell anyone.',
+ ask:'What is the most appropriate action?',
+ c:[
+  ['Refuse to treat him unless he tells his partners', 'Treatment cannot be conditional.'],
+  ['Report the infections to the health department as required, explain partner notification options (including anonymous notification by health department staff), and encourage him to notify partners', 'Correct. Syphilis and HIV are reportable diseases. Partner services allow anonymous notification so partners can be tested and treated without revealing the index patient\'s identity. Physicians should encourage the patient to disclose, and laws vary on the duty to warn identifiable partners when the patient refuses.'],
+  ['Report to his employer', 'Not appropriate.'],
+  ['Call his partners yourself and tell them his name', 'Anonymous notification protects him.'],
+  ['Post the information in his chart where his partners might see it', 'Not appropriate.'],
+  ['Keep the diagnosis completely confidential with no report', 'Reporting is required.']
+ ], a:1,
+ k:'STIs/HIV: mandatory reporting; partner notification via anonymous health department services; encourage disclosure; treat regardless.'
+},
+{
+ id:'et130', s:'Ethics & communication', d:'Behavioral science',
+ q:'A second-year internal medicine resident tells her program director she feels emotionally exhausted, cynical about patients and that "nothing I do matters." She has trouble sleeping but enjoys time with friends on her day off and denies hopelessness or suicidal thoughts. She has been working 75 hours a week.',
+ ask:'What is the most appropriate next step?',
+ c:[
+  ['Increase her clinical load to build resilience', 'Harmful.'],
+  ['Prescribe a sleeping pill and send her back to work', 'Does not address causes.'],
+  ['Tell her that all residents feel this way and to keep going', 'Dismissive.'],
+  ['Dismiss her from the program', 'Not appropriate.'],
+  ['Recognize burnout, acknowledge it without stigma, address workload and system factors, and offer confidential support and mental health resources while screening for depression and suicide risk', 'Correct. Burnout = emotional exhaustion, depersonalization (cynicism) and reduced sense of accomplishment, mostly driven by work systems (workload, EHR burden, lack of control). It increases errors and turnover. Effective responses combine organizational changes and individual support. Screen for depression and suicidality, which are higher among physicians; reduce barriers to care.'],
+  ['Report her to the medical board', 'Not indicated.']
+ ], a:4,
+ k:'Physician burnout: exhaustion, depersonalization, low accomplishment; system-level fixes + individual support; screen for depression/suicide.'
+},
+{
+ id:'et131', s:'Ethics & communication', d:'Ethics',
+ q:'A 38-year-old truck driver has a generalized tonic-clonic seizure at work and is diagnosed with epilepsy. He says he cannot lose his job and plans to keep driving. In his state, physicians are not required to report but are allowed to report patients to the motor vehicle agency.',
+ ask:'What is the most appropriate next step?',
+ c:[
+  ['Report him to the police', 'Not the right agency.'],
+  ['Report him to his employer immediately', 'Report to the motor vehicle agency, not the employer.'],
+  ['Tell him he should not drive, document the counseling, and explain that you may report if he continues driving and endangers others', 'Correct. Physicians must counsel patients with conditions that impair driving (seizures, dementia, syncope) and know state laws. Some states mandate reporting; in others, physicians may report when there is risk to public safety. Commercial drivers face stricter federal rules. Document the discussion.'],
+  ['Refuse to treat him unless he quits', 'Not appropriate.'],
+  ['Keep it confidential with no counseling', 'Public safety requires counseling.'],
+  ['Allow him to drive if he takes his medication', 'Driving restrictions apply until seizure-free per state rules.']
+ ], a:2,
+ k:'Unsafe driving (seizures, dementia): counsel not to drive, document; report per state law (mandatory or permissive) to DMV.'
+},
+{
+ id:'et132', s:'Ethics & communication', d:'Ethics',
+ q:'At 6:45 PM, a resident finishing a 14-hour shift is called by a nurse because a patient\'s blood pressure has dropped to 82/50 mm Hg. The overnight resident will arrive at 7:00 PM. The day resident is tired and late for a family dinner.',
+ ask:'What is the most appropriate action?',
+ c:[
+  ['Leave because the shift is over', 'Care has not been transferred.'],
+  ['Evaluate the patient promptly and begin management, then give a clear, structured handoff of the situation to the overnight resident', 'Correct. A physician\'s duty to a patient continues until care is formally transferred. Acute deterioration must be addressed promptly; handoffs should be structured (e.g., I-PASS) with clear action items. Duty-hour limits are respected but do not override immediate patient safety needs.'],
+  ['Ask the nurse to call the attending at home first', 'The resident on site should assess first.'],
+  ['Order fluids by phone without seeing the patient and leave', 'Patient needs evaluation and a handoff.'],
+  ['Document that the patient was stable', 'Inaccurate.'],
+  ['Tell the nurse to wait for the overnight resident', 'Delaying care is unsafe.']
+ ], a:1,
+ k:'Duty continues until care is formally handed off; address acute deterioration; structured handoffs (I-PASS).'
+},
+{
+ id:'et133', s:'Ethics & communication', d:'Ethics',
+ q:'A transplant committee reviews two candidates for one available liver. Candidate 1 is a 54-year-old wealthy donor to the hospital with a MELD score of 22. Candidate 2 is a 48-year-old unemployed man with a MELD score of 34 and similar expected outcome. A board member urges the committee to give the liver to candidate 1 because of his donations.',
+ ask:'What should guide the allocation?',
+ c:[
+  ['The younger patient regardless of MELD', 'Need and benefit come first.'],
+  ['Social contribution, so the donor should get it', 'Social worth criteria are unjust.'],
+  ['First-come, first-served regardless of urgency', 'Urgency matters for livers.'],
+  ['Medical need and expected benefit using established, transparent criteria (here, MELD score), not wealth or social worth', 'Correct. Organ allocation follows justice: need, urgency, likelihood of benefit, and fair processes (e.g., MELD for livers). Social worth, wealth, fame and donations must not affect allocation. Transparent, consistent rules maintain trust in the donation system.'],
+  ['A lottery between the two', 'Not when need clearly differs.'],
+  ['The patient who can pay more', 'Ability to pay is not a criterion.']
+ ], a:3,
+ k:'Organ allocation: justice; need, urgency, expected benefit via transparent criteria (MELD); never wealth or social worth.'
+},
+{
+ id:'et134', s:'Ethics & communication', d:'Behavioral science',
+ q:'A third-year medical student presents a patient on rounds. The history is complete but disorganized, and she forgot to report the patient\'s kidney function before suggesting an NSAID. After rounds, the attending wants to give feedback that will help her improve.',
+ ask:'Which approach to feedback is most effective?',
+ c:[
+  ['Criticize her in front of the team so others learn', 'Public criticism is harmful.'],
+  ['Ask her self-assessment first, then give timely, specific feedback on observed behaviors (what went well and what to change, such as checking creatinine before NSAIDs), and agree on a plan', 'Correct. Effective feedback is timely, private when corrective, specific, focused on behavior (not personality), balanced, based on direct observation, invites self-assessment (e.g., "ask-tell-ask") and ends with an action plan. Vague praise or criticism in front of the team is less helpful.'],
+  ['Wait until the end-of-rotation evaluation', 'Feedback should be timely.'],
+  ['Tell her she is not suited to medicine', 'Personal and not behavior-based.'],
+  ['Give feedback only on her strengths', 'Needs balanced, specific feedback.'],
+  ['Say "good job" to protect her confidence', 'Too vague to help her improve.']
+ ], a:1,
+ k:'Feedback: timely, specific, behavior-based, balanced, ask-tell-ask, private for correction, ends with action plan.'
+},
+{
+ id:'et135', s:'Ethics & communication', d:'Ethics',
+ q:'A 24-year-old man comes to the emergency department with a gunshot wound to the thigh. He says he was shot during an argument and asks the staff not to call the police because he fears retaliation. He has capacity and his injury is not life-threatening. State law requires reporting of gunshot wounds.',
+ ask:'What is the most appropriate action?',
+ c:[
+  ['Report without telling him', 'Transparency is preferred.'],
+  ['Treat the wound, explain that the law requires reporting gunshot wounds, report as required while sharing only the minimum necessary information, and offer support services', 'Correct. Most states require reporting of gunshot and stab wounds regardless of patient wishes. Be transparent with the patient, share only required information, and continue care. Offer violence intervention, safety planning and social support. Treatment must not be withheld.'],
+  ['Give police full access to his chart', 'Share only the minimum necessary.'],
+  ['Delay treatment until police arrive', 'Treatment comes first.'],
+  ['Discharge him without treatment', 'Unethical.'],
+  ['Honor his request and not report', 'The law requires reporting.']
+ ], a:1,
+ k:'Gunshot wounds: mandatory reporting in most states; tell patient, share minimum necessary, keep treating, offer support.'
+},
+{
+ id:'gi141', s:'Gastrointestinal', d:'Physiology',
+ q:'A 56-year-old man with alcohol-related cirrhosis and tense ascites has had falling urine output for 5 days after a large-volume paracentesis without albumin. He takes no NSAIDs or nephrotoxins. Kidney ultrasound is normal. Stopping diuretics and giving IV albumin for 2 days does not improve his creatinine.',
+ labs:[['Creatinine','2.8 mg/dL (baseline 0.9)'],['Urine sodium','<10 mEq/L'],['FENa','0.2%'],['Urinalysis','bland, no protein or blood'],['Serum sodium','126 mEq/L'],['Mean arterial pressure','64 mm Hg']],
+ ask:'What is the main mechanism of his kidney failure?',
+ c:[
+  ['Obstruction of the ureters by ascites', 'Ultrasound is normal.'],
+  ['Simple volume depletion that will respond to albumin', 'It did not respond.'],
+  ['Acute tubular necrosis from toxins', 'Urine Na would be high with muddy casts.'],
+  ['Glomerulonephritis from IgA deposits', 'Sediment is bland.'],
+  ['Splanchnic vasodilation (from nitric oxide and other mediators) lowers effective arterial volume, activating RAAS, sympathetic tone and ADH, which severely constrict the renal arteries', 'Correct. Hepatorenal syndrome: functional kidney failure in advanced cirrhosis with structurally normal kidneys (they work when transplanted). Prerenal pattern (low urine Na, bland sediment) that does not respond to albumin. Triggers: SBP, GI bleeding, large paracentesis without albumin, diuretics. Treat with vasoconstrictors (terlipressin, or norepinephrine; midodrine + octreotide) plus albumin; definitive therapy is liver transplant.'],
+  ['Renal vein thrombosis', 'Not suggested.']
+ ], a:4,
+ k:'Hepatorenal syndrome: splanchnic vasodilation → renal vasoconstriction; prerenal, no response to albumin; terlipressin/NE + albumin; transplant.'
+},
+{
+ id:'gi142', s:'Gastrointestinal', d:'Pathology',
+ q:'A 67-year-old man who smokes has lost 9 kg over 3 months and has dull epigastric pain radiating to the back. He has painless jaundice, pale stools, dark urine and itching. Exam shows a palpable nontender gallbladder. Two weeks ago he had a DVT in the left leg and now has a tender cord in the right arm. He was recently diagnosed with diabetes.',
+ labs:[['Total bilirubin','11.2 mg/dL (mostly direct)'],['Alkaline phosphatase','620 U/L'],['CA 19-9','2,400 U/mL'],['Lipase','normal']],
+ ask:'Which explains the palpable gallbladder and the migratory thrombosis?',
+ c:[
+  ['A tumor in the pancreatic head obstructs the common bile duct (distending the gallbladder), and tumor mucins and tissue factor create a hypercoagulable state', 'Correct. Pancreatic adenocarcinoma (KRAS, CDKN2A, SMAD4; risk: smoking, chronic pancreatitis, new diabetes in older adults). Head tumors cause obstructive jaundice; Courvoisier sign = painless jaundice with palpable nontender gallbladder (gallstone disease scars the gallbladder so it does not distend). Trousseau syndrome = migratory superficial thrombophlebitis. CA 19-9 tracks disease. Whipple procedure if resectable.'],
+  ['Primary sclerosing cholangitis', 'IBD-related with beaded ducts.'],
+  ['Hepatitis with intrahepatic cholestasis', 'Would not distend the gallbladder.'],
+  ['Gallstones obstructing the cystic duct', 'Stones cause pain and a scarred gallbladder.'],
+  ['Factor V Leiden', 'Does not explain the jaundice.'],
+  ['Hepatocellular carcinoma', 'AFP-producing liver mass.']
+ ], a:0,
+ k:'Pancreatic head adenocarcinoma: Courvoisier sign (painless jaundice + palpable gallbladder), Trousseau migratory thrombophlebitis, CA 19-9, new diabetes.'
+},
+{
+ id:'gi143', s:'Gastrointestinal', d:'Pharmacology',
+ q:'A 44-year-old woman has had loose stools for 2 days after a trip, with no fever or blood. She takes an over-the-counter antidiarrheal that reduces stool frequency. It is a μ-opioid agonist in the gut wall that does not produce euphoria at normal doses because it is pumped out of the central nervous system. Her friend says people take huge doses to ease opioid withdrawal, which has caused cardiac arrhythmias.',
+ ask:'Why does this drug normally have few central effects?',
+ c:[
+  ['It is a substrate of P-glycoprotein at the blood-brain barrier, which pumps it out of the CNS', 'Correct. Loperamide is a peripherally acting μ agonist that slows intestinal motility and increases water absorption. P-glycoprotein efflux and first-pass metabolism keep it out of the brain at normal doses. Very high doses (or P-gp inhibitors) produce central opioid effects and block cardiac Na⁺/K⁺ channels (QT/QRS prolongation, torsades). Avoid in bloody diarrhea or C. difficile.'],
+  ['It acts only on κ receptors', 'μ agonist.'],
+  ['It is renally excreted unchanged', 'Hepatically metabolized.'],
+  ['It is an opioid antagonist', 'It is an agonist.'],
+  ['It is converted into an inactive prodrug in the brain', 'Not the mechanism.'],
+  ['It is not absorbed from the gut at all', 'It is absorbed but undergoes first-pass metabolism and efflux.']
+ ], a:0,
+ k:'Loperamide: peripheral μ agonist kept out of CNS by P-gp; high doses → QT/QRS prolongation; avoid in bloody diarrhea, C. difficile.'
+},
+{
+ id:'gi144', s:'Gastrointestinal', d:'Biochemistry',
+ q:'A 7-month-old girl was weaned from breast milk to a formula 2 months ago. She now has red, scaly, crusted plaques around the mouth, eyes, perineum and on the hands and feet, with hair loss and diarrhea. She is irritable and has had several infections. Her older sibling had the same problem as an infant.',
+ labs:[['Serum zinc','28 µg/dL (low)'],['Alkaline phosphatase','low']],
+ ask:'What is the mechanism of her disease?',
+ c:[
+  ['Biotin deficiency from raw egg whites', 'Similar dermatitis, but zinc is low here.'],
+  ['Cow milk protein allergy', 'Would not cause low zinc.'],
+  ['Essential fatty acid deficiency', 'Scaly dermatitis but zinc would be normal.'],
+  ['Copper transport defect', 'Menkes: kinky hair.'],
+  ['Inherited defect of an intestinal zinc transporter (SLC39A4), causing zinc deficiency that impairs zinc-dependent enzymes involved in growth, skin and immunity', 'Correct. Acrodermatitis enteropathica (AR, ZIP4) presents when breast milk (with a zinc-binding ligand) is stopped: periorificial and acral dermatitis, alopecia, diarrhea, poor growth, infections. Acquired zinc deficiency occurs with malabsorption, alcohol, TPN, bariatric surgery. Zinc is needed for >300 enzymes (alkaline phosphatase, carbonic anhydrase, metallothionein) and zinc fingers. Lifelong zinc supplements cure it.'],
+  ['Niacin deficiency', 'Pellagra affects sun-exposed skin.']
+ ], a:4,
+ k:'Zinc deficiency/acrodermatitis enteropathica (ZIP4, AR): periorificial/acral dermatitis, alopecia, diarrhea after weaning; low alk phos; zinc cures.'
+},
+{
+ id:'gi145', s:'Gastrointestinal', d:'Anatomy',
+ q:'Three patients have GI cancers. Patient 1 has a rectal adenocarcinoma 4 cm above the dentate line. Patient 2 has a squamous cell carcinoma of the anal canal below the dentate line. Patient 3 has a gastric adenocarcinoma and a firm, enlarged node above the left clavicle.',
+ ask:'Which lymphatic drainage is correct?',
+ c:[
+  ['Anal tumor → mesenteric nodes', 'Not below the dentate line.'],
+  ['Rectal tumor above the line → superficial inguinal nodes', 'Above the line drains to internal iliac/IMA nodes.'],
+  ['Gastric cancer → right supraclavicular node', 'Left supraclavicular via thoracic duct.'],
+  ['All GI tumors drain to the para-aortic nodes only', 'Drainage follows arteries regionally.'],
+  ['Rectal tumor above the dentate line → internal iliac and inferior mesenteric nodes; anal tumor below the line → superficial inguinal nodes; gastric cancer → thoracic duct to the left supraclavicular (Virchow) node', 'Correct. The dentate (pectinate) line separates endoderm (above: internal iliac/IMA nodes, autonomic innervation, columnar epithelium, internal hemorrhoids painless, adenocarcinoma) from ectoderm (below: superficial inguinal nodes, somatic pudendal innervation, squamous epithelium, external hemorrhoids painful, squamous carcinoma). Virchow node receives thoracic duct lymph from abdominal organs.'],
+  ['Anal tumor below the line → internal iliac nodes', 'Below the line drains to superficial inguinal nodes.']
+ ], a:4,
+ k:'Dentate line: above → internal iliac/IMA nodes, adenocarcinoma, painless; below → superficial inguinal, SCC, painful; gastric → Virchow node.'
+},
+{
+ id:'gi146', s:'Gastrointestinal', d:'Pathology',
+ q:'A 49-year-old man had acute alcoholic pancreatitis 6 weeks ago. He now has early satiety, epigastric fullness and a persistently elevated amylase. CT shows a 9-cm round, well-defined fluid collection next to the pancreas with a thick wall and no solid debris. Aspiration shows fluid rich in amylase and lipase. Biopsy of the wall shows granulation tissue and fibrosis with no epithelial lining.',
+ ask:'What is this collection?',
+ c:[
+  ['An intraductal papillary mucinous neoplasm', 'Communicates with ducts; epithelial lined.'],
+  ['A mucinous cystic neoplasm with ovarian-type stroma', 'Epithelial lined, women.'],
+  ['A serous cystadenoma', 'Microcystic, glycogen-rich epithelium.'],
+  ['A hydatid cyst', 'Echinococcus with daughter cysts.'],
+  ['A pancreatic pseudocyst: an encapsulated collection of pancreatic fluid walled off by granulation and fibrous tissue without an epithelial lining', 'Correct. Pseudocysts form ≥4 weeks after pancreatitis (or with chronic pancreatitis) from duct disruption. The wall lacks epithelium (true cysts have it). Complications: infection, rupture, hemorrhage (splenic artery pseudoaneurysm), compression of stomach/bile duct. Many resolve; symptomatic ones are drained endoscopically.'],
+  ['A pancreatic abscess with solid necrotic debris', 'This has no debris (walled-off necrosis would).']
+ ], a:4,
+ k:'Pancreatic pseudocyst: ≥4 weeks after pancreatitis; fibrous/granulation wall without epithelium; amylase-rich; drain if symptomatic.'
+},
+{
+ id:'gi147', s:'Gastrointestinal', d:'Histology',
+ q:'A pathologist reviews three biopsies from along the esophagus of a man undergoing surgery for an unrelated problem. The upper third has skeletal muscle in the muscularis externa; the lower third has smooth muscle. The lining throughout is nonkeratinized stratified squamous epithelium with scattered submucosal mucous glands. A biopsy taken 1 cm above the gastroesophageal junction in another patient shows columnar epithelium with goblet cells.',
+ ask:'Which statement about these findings is correct?',
+ c:[
+  ['The normal esophagus is lined by keratinized squamous epithelium', 'It is nonkeratinized.'],
+  ['Goblet cells are normal in the distal esophagus', 'They indicate Barrett metaplasia.'],
+  ['The esophagus has a serosa along its entire length', 'Mostly adventitia.'],
+  ['The esophagus has villi and crypts', 'That is small intestine.'],
+  ['The normal esophagus has nonkeratinized stratified squamous epithelium and lacks a serosa in most of its length; columnar epithelium with goblet cells above the GE junction is Barrett metaplasia', 'Correct. Esophagus: nonkeratinized stratified squamous epithelium, submucosal glands, muscularis externa transitions from skeletal (upper third) to mixed to smooth (lower third), and adventitia rather than serosa (except the short abdominal segment), which lets cancers spread easily. Barrett esophagus = intestinal metaplasia (columnar with goblet cells) from chronic GERD; risk of adenocarcinoma.'],
+  ['The upper esophagus has only smooth muscle', 'Upper third is skeletal.']
+ ], a:4,
+ k:'Esophagus: nonkeratinized stratified squamous, skeletal→smooth muscle, adventitia (no serosa); goblet cells = Barrett metaplasia.'
+},
+{
+ id:'gi148', s:'Gastrointestinal', d:'Microbiology',
+ q:'Two family members who recently moved from rural Guatemala are seen. The father passes flat white segments in his stool and has mild abdominal discomfort; he often ate undercooked pork. His 12-year-old son has had a new-onset focal seizure. The son\'s brain MRI shows several small cysts with a visible eccentric dot (scolex), some with surrounding enhancement. The son does not eat pork.',
+ ask:'How did the son most likely acquire his infection?',
+ c:[
+  ['By ingesting Taenia solium eggs shed in the feces of a human tapeworm carrier (fecal-oral)', 'Correct. Eating undercooked pork with cysticerci causes the intestinal tapeworm (taeniasis; treat with praziquantel or niclosamide). Ingesting eggs from human feces (fecal-oral, even in vegetarians) causes cysticercosis, with cysts in brain (neurocysticercosis, a leading cause of acquired epilepsy worldwide), muscle and eyes. Treat neurocysticercosis with albendazole plus steroids and antiseizure drugs.'],
+  ['By eating undercooked fish', 'Diphyllobothrium (B12 deficiency).'],
+  ['By drinking water with Echinococcus eggs from dogs', 'Echinococcus causes hydatid cysts in the liver.'],
+  ['By eating undercooked beef', 'Taenia saginata does not cause cysticercosis.'],
+  ['By eating undercooked pork containing cysticerci', 'That causes the intestinal tapeworm, not cysticercosis.'],
+  ['By a mosquito bite', 'Not the route.']
+ ], a:0,
+ k:'Taenia solium: pork cysticerci → intestinal tapeworm; eggs (fecal-oral from human carrier) → cysticercosis/neurocysticercosis; albendazole + steroids.'
+},
+{
+ id:'gi149', s:'Gastrointestinal', d:'Pharmacology',
+ q:'A 58-year-old man with cirrhosis vomits large amounts of bright red blood. BP is 86/52 mm Hg and pulse 126/min. He is given blood, IV ceftriaxone and an infusion of a peptide analog that lowers portal pressure. Endoscopy then shows bleeding esophageal varices, which are banded.',
+ ask:'How does the peptide analog reduce portal pressure?',
+ c:[
+  ['It promotes clotting by raising factor VIII', 'That is desmopressin.'],
+  ['It is a β-blocker that reduces cardiac output', 'Nonselective β-blockers are oral and for prevention.'],
+  ['It blocks gastric acid secretion', 'PPIs are used after banding but do not lower portal pressure.'],
+  ['It increases portal venous drainage through a shunt', 'That is TIPS.'],
+  ['It is a direct venodilator', 'Not octreotide.'],
+  ['It is a somatostatin analog that inhibits release of vasodilatory gut hormones (such as glucagon), causing splanchnic vasoconstriction and reduced portal inflow', 'Correct. Octreotide reduces splanchnic blood flow and portal pressure; used with endoscopic band ligation and prophylactic antibiotics (ceftriaxone reduces infections and rebleeding). Terlipressin (vasopressin analog) is an alternative. For long-term prevention: nonselective β-blockers (propranolol, nadolol, carvedilol) and banding; TIPS for refractory bleeding.']
+ ], a:5,
+ k:'Variceal bleeding: octreotide (splanchnic vasoconstriction) or terlipressin + band ligation + ceftriaxone; NSBB for prevention; TIPS if refractory.'
+},
+{
+ id:'gi150', s:'Gastrointestinal', d:'Pathology',
+ q:'Two newborns are evaluated for jaundice. Baby 1 is a 3-day-old breastfed boy with yellow skin, normal stools and urine, total bilirubin 11 mg/dL (direct 0.4). Baby 2 is a 5-week-old girl with jaundice since 2 weeks of age, pale clay-colored stools and dark urine; total bilirubin 9 mg/dL (direct 6.2). Ultrasound in baby 2 shows a small or absent gallbladder and a triangular echogenic area near the porta hepatis.',
+ ask:'Which statement best explains the two cases?',
+ c:[
+  ['Baby 2 has Gilbert syndrome', 'Gilbert is unconjugated and mild.'],
+  ['Both have physiologic jaundice', 'Conjugated hyperbilirubinemia is not physiologic.'],
+  ['Baby 1 has Crigler-Najjar type I', 'Would be much higher bilirubin.'],
+  ['Baby 2 has breast milk jaundice', 'Unconjugated with normal stools.'],
+  ['Baby 1 has physiologic unconjugated jaundice from high RBC turnover and immature UGT1A1; baby 2 has biliary atresia, an obliterative cholangiopathy needing an early Kasai procedure', 'Correct. Physiologic jaundice: day 2–7, unconjugated, normal stools. Any conjugated hyperbilirubinemia (direct >1 mg/dL or >20%) is abnormal. Biliary atresia: progressive fibrosis of extrahepatic bile ducts; acholic stools, dark urine, hepatomegaly, triangular cord sign; Kasai portoenterostomy best before 60 days; most common reason for pediatric liver transplant.'],
+  ['Baby 2 has ABO hemolytic disease', 'Unconjugated, early onset.']
+ ], a:4,
+ k:'Neonatal jaundice: physiologic = unconjugated, days 2–7; conjugated = always abnormal; biliary atresia → acholic stools, Kasai before 60 days.'
+},
+{
+ id:'gp150', s:'General principles', d:'Pathology',
+ q:'At autopsy, an 88-year-old man who died of pneumonia has a small brown heart and liver. Microscopy of cardiac myocytes shows fine yellow-brown granules clustered near the nuclei. The granules do not stain with Prussian blue. Electron microscopy shows them inside membrane-bound lysosomal residual bodies. He had no history of hemochromatosis, transfusions or heart failure.',
+ ask:'What are the granules?',
+ c:[
+  ['Amyloid with apple-green birefringence', 'Extracellular, Congo red positive.'],
+  ['Lipofuscin, an insoluble pigment of oxidized lipids and proteins from free radical damage that accumulates in long-lived cells with age (brown atrophy)', 'Correct. Lipofuscin ("wear-and-tear" pigment) is a marker of past free radical injury and lipid peroxidation. It accumulates in postmitotic cells (heart, liver, neurons) with aging and atrophy and is not harmful itself. It is Prussian blue negative, unlike hemosiderin (iron), and not black like melanin (Fontana-Masson positive).'],
+  ['Bilirubin crystals', 'In hepatocytes with cholestasis.'],
+  ['Hemosiderin from iron overload', 'Prussian blue would be positive.'],
+  ['Glycogen granules', 'PAS positive, not brown pigment.'],
+  ['Melanin from neural crest cells', 'Not in myocytes.']
+ ], a:1,
+ k:'Lipofuscin: perinuclear yellow-brown wear-and-tear pigment (lipid peroxidation) in aging heart/liver/neurons; Prussian blue negative.'
+},
+{
+ id:'gp151', s:'General principles', d:'Biochemistry',
+ q:'Researchers study a growth factor receptor in cultured cells. When the ligand binds, two receptor molecules come together and each phosphorylates tyrosines on the other. Phosphotyrosines then recruit adaptor proteins with SH2 domains (such as GRB2), which activate SOS and then RAS. A mutation that locks RAS in its GTP-bound state makes cells grow even without ligand.',
+ ask:'Why does the RAS mutation cause constant signaling?',
+ c:[
+  ['The mutation impairs RAS GTPase activity (often by blocking GAP-assisted hydrolysis), so RAS stays active and keeps stimulating RAF–MEK–ERK', 'Correct. Receptor tyrosine kinases (EGFR, HER2, insulin, PDGF, VEGF receptors) dimerize and autophosphorylate. RAS is a small G protein: GEFs (SOS) load GTP; GAPs (e.g., NF1 neurofibromin) increase GTP hydrolysis. Oncogenic KRAS (codon 12, 13, 61) mutations reduce hydrolysis, keeping MAPK signaling on. Other RTK pathways: PI3K–AKT–mTOR.'],
+  ['RAS is a receptor tyrosine kinase', 'RAS is a small G protein.'],
+  ['The mutation inactivates RAF', 'RAF must be active for signaling.'],
+  ['The mutation increases GAP activity', 'That would inactivate RAS.'],
+  ['The mutation blocks receptor dimerization', 'Downstream of the receptor.'],
+  ['RAS directly phosphorylates DNA', 'RAS is a GTPase.']
+ ], a:0,
+ k:'RTK: dimerize, autophosphorylate → GRB2/SOS → RAS-GTP → RAF–MEK–ERK; oncogenic RAS loses GTPase activity; NF1 is a RAS-GAP.'
+},
+{
+ id:'gp152', s:'General principles', d:'Microbiology',
+ q:'A hospital sees a rise in surgical wound infections with a gram-positive coccus in clusters that is coagulase positive and resistant to oxacillin. Genetic testing shows the isolates carry the mecA gene in a mobile chromosomal cassette. Infection control finds that many staff carry the organism in their noses and that hand hygiene compliance is 45%.',
+ ask:'What is the mechanism of resistance, and what is the most effective prevention?',
+ c:[
+  ['β-lactamase production; add clavulanate', 'MRSA resistance is due to PBP2a, not β-lactamase alone.'],
+  ['Altered D-Ala-D-Lac peptidoglycan precursors', 'That is vancomycin resistance.'],
+  ['mecA encodes an altered penicillin-binding protein (PBP2a) with low affinity for β-lactams; prevention relies on hand hygiene, contact precautions and decolonization where appropriate', 'Correct. MRSA resistance: PBP2a (mecA on SCCmec) resists nearly all β-lactams (except ceftaroline). Treat with vancomycin, daptomycin (not for pneumonia), linezolid. Hospital spread is by hands of health care workers; hand hygiene is the most important prevention. Contact precautions, screening and mupirocin/chlorhexidine decolonization reduce infections.'],
+  ['Ribosomal methylation; give macrolides', 'Not relevant.'],
+  ['Efflux pumps; prevent with antibiotic cycling alone', 'Not the main mechanism.'],
+  ['Thickened capsule; prevent with vaccination', 'No vaccine.']
+ ], a:2,
+ k:'MRSA: mecA → PBP2a (low β-lactam affinity); vancomycin, linezolid, daptomycin, ceftaroline; hand hygiene is key prevention.'
+},
+{
+ id:'gp153', s:'General principles', d:'Pathology',
+ q:'A 41-year-old man who repairs old thermometers and blood pressure gauges in a small poorly ventilated workshop has had tremor, irritability, shyness, memory problems and insomnia for 6 months. He has gum inflammation with excess salivation. Urinalysis shows proteinuria. He has had no fish-heavy diet.',
+ ask:'Which toxic exposure is most likely, and which organ systems does it target?',
+ c:[
+  ['Arsenic exposure causing garlic odor and hyperkeratosis', 'Different features.'],
+  ['Lead exposure causing microcytic anemia', 'Lead: basophilic stippling, wrist drop, abdominal pain.'],
+  ['Organophosphate exposure', 'Cholinergic crisis.'],
+  ['Carbon monoxide exposure', 'Headache, cherry-red skin.'],
+  ['Chronic inhalation of elemental mercury vapor, which crosses the blood-brain barrier and damages the CNS (erethism, tremor) and kidneys', 'Correct. Elemental mercury vapor (thermometers, gauges, dental amalgam work, gold mining) is absorbed by the lungs and oxidized to Hg²⁺ in tissues. Chronic exposure: erethism (shyness, irritability, memory loss), intention tremor, gingivostomatitis, salivation, proteinuria/nephrotic syndrome. Organic methylmercury (fish) causes neurotoxicity and fetal harm (Minamata). Mercury binds sulfhydryl groups; treat with chelators (succimer, dimercaprol).'],
+  ['Cyanide exposure', 'Acute lactic acidosis.']
+ ], a:4,
+ k:'Mercury vapor (thermometers, gauges): erethism, tremor, gingivitis, salivation, proteinuria; methylmercury from fish (fetal neurotoxicity); succimer.'
+},
+{
+ id:'gp154', s:'General principles', d:'Pathology',
+ q:'An 81-year-old man has heart failure with preserved ejection fraction. Echo shows thick ventricular walls with a speckled appearance, but ECG has low voltage. He had carpal tunnel surgery on both hands 8 years ago and has lumbar spinal stenosis. There is no monoclonal protein in serum or urine, and free light chains are normal. A technetium pyrophosphate scan shows intense uptake in the heart.',
+ ask:'Which protein forms the amyloid deposits?',
+ c:[
+  ['Immunoglobulin light chains', 'No monoclonal protein.'],
+  ['Amyloid β', 'Alzheimer and cerebral amyloid angiopathy.'],
+  ['β2-microglobulin', 'Dialysis-related, joints.'],
+  ['Wild-type transthyretin, which with aging dissociates from its tetramer form and misfolds into amyloid fibrils', 'Correct. ATTR amyloidosis: wild-type (senile, older men; carpal tunnel and spinal stenosis often precede heart failure) or hereditary (TTR mutations such as V122I in people of African descent; neuropathy). Diagnosed by technetium PYP scan with no monoclonal protein. Tafamidis stabilizes the TTR tetramer. AL amyloidosis (light chains) needs a monoclonal protein and is treated with plasma cell therapy.'],
+  ['Atrial natriuretic peptide', 'Isolated atrial amyloid, not this pattern.'],
+  ['Serum amyloid A', 'AA amyloidosis follows chronic inflammation; kidney predominant.']
+ ], a:3,
+ k:'ATTR amyloid: wild-type TTR in older men (carpal tunnel, spinal stenosis, HFpEF) or hereditary (V122I); Tc-PYP scan; tafamidis.'
+},
+{
+ id:'gp155', s:'General principles', d:'Pharmacology',
+ q:'A 30-year-old woman with epilepsy has been seizure-free on lamotrigine for 3 years. At 20 weeks of pregnancy she has two breakthrough seizures. Her lamotrigine dose has not changed and she has taken every dose. Her serum level has fallen to 40% of her prepregnancy level.',
+ ask:'Which pregnancy change best explains the fall in drug level?',
+ c:[
+  ['Reduced gastric absorption in all pregnant women', 'Not the main cause.'],
+  ['Increased hepatic glucuronidation (estrogen induces UGT enzymes) together with higher GFR and larger volume of distribution', 'Correct. Pregnancy raises plasma volume and Vd, GFR (~50% higher), and activity of some enzymes (UGT1A4, CYP3A4, CYP2D6), while lowering albumin (raising free fraction). Lamotrigine (glucuronidated) levels fall sharply; levetiracetam (renal) also falls. Monitor levels and adjust doses, then reduce after delivery.'],
+  ['Decreased GFR during pregnancy', 'GFR increases.'],
+  ['Increased albumin binding', 'Albumin decreases.'],
+  ['Inhibition of liver enzymes by progesterone', 'Several enzymes are induced.'],
+  ['Placental metabolism of the drug', 'Not the main cause.']
+ ], a:1,
+ k:'Pregnancy PK: ↑Vd, ↑GFR, ↓albumin, ↑UGT/CYP3A4/2D6 → ↓lamotrigine and levetiracetam levels; monitor and adjust.'
+},
+{
+ id:'gp156', s:'General principles', d:'Pharmacology',
+ q:'A 62-year-old man takes simvastatin, amlodipine and a calcium channel blocker for atrial fibrillation rate control. He started drinking a large glass of grapefruit juice every morning. Three weeks later he has diffuse muscle aches and dark urine. Creatine kinase is 12,400 U/L.',
+ ask:'What is the mechanism of the interaction?',
+ c:[
+  ['Grapefruit induces CYP3A4', 'It inhibits.'],
+  ['Furanocoumarins in grapefruit irreversibly inhibit intestinal CYP3A4, increasing oral bioavailability of drugs with high first-pass metabolism', 'Correct. Grapefruit juice inactivates CYP3A4 in enterocytes (mechanism-based inhibition lasting ~24–72 h), raising levels of simvastatin, lovastatin, atorvastatin, some calcium channel blockers (felodipine), cyclosporine, tacrolimus and others. Statins with little CYP3A4 metabolism (pravastatin, rosuvastatin) are less affected. Toxicity here: statin myopathy/rhabdomyolysis.'],
+  ['Grapefruit blocks the LDL receptor', 'Not related.'],
+  ['Grapefruit inhibits CYP2C9 only', 'CYP3A4 is the target.'],
+  ['Grapefruit displaces statins from albumin', 'Not the mechanism.'],
+  ['Grapefruit inhibits renal excretion of statins', 'Not the mechanism.']
+ ], a:1,
+ k:'Grapefruit: furanocoumarins irreversibly inhibit intestinal CYP3A4 → ↑simvastatin, felodipine, cyclosporine; pravastatin/rosuvastatin less affected.'
+},
+{
+ id:'gp157', s:'General principles', d:'Biochemistry',
+ q:'A cell biologist fuses green fluorescent protein to a transcription factor. Normally the fusion protein moves into the nucleus within minutes of stimulation. When a short stretch of positively charged amino acids (lysine and arginine) in the protein is mutated, the protein stays in the cytoplasm. Another fusion protein with a mutated N-terminal hydrophobic sequence is no longer found in the ER.',
+ ask:'Which statement about protein targeting is correct?',
+ c:[
+  ['Ubiquitin targets proteins to the nucleus', 'Ubiquitin targets proteins to the proteasome.'],
+  ['A nuclear localization signal (basic amino acids) is recognized by importins that carry the protein through nuclear pores using a Ran-GTP gradient', 'Correct. Nuclear import: NLS (Lys/Arg-rich) binds importins; transport through nuclear pore complexes is driven by Ran-GTP (high in nucleus). Other targeting signals: N-terminal hydrophobic signal peptide → SRP → ER (secretory pathway); mannose-6-phosphate → lysosomes; KDEL → return to ER; N-terminal amphipathic helix → mitochondria; SKL (C-terminal) → peroxisomes.'],
+  ['Nuclear proteins enter by simple diffusion regardless of size', 'Large proteins need importins.'],
+  ['The nuclear localization signal is a hydrophobic N-terminal sequence', 'That is an ER signal peptide.'],
+  ['Mannose-6-phosphate targets proteins to the nucleus', 'It targets lysosomes.'],
+  ['KDEL sends proteins to mitochondria', 'KDEL keeps proteins in the ER.']
+ ], a:1,
+ k:'Protein targeting: NLS (Lys/Arg) + importin + Ran-GTP → nucleus; signal peptide/SRP → ER; M6P → lysosome; KDEL → ER retention; SKL → peroxisome.'
+},
+{
+ id:'gp158', s:'General principles', d:'Microbiology',
+ q:'A microbiology lab characterizes resistance mechanisms in four isolates. Isolate 1 (Klebsiella) hydrolyzes carbapenems. Isolate 2 (Enterococcus faecium) has altered cell wall precursors ending in D-Ala-D-Lac. Isolate 3 (Streptococcus pneumoniae) has penicillin-binding proteins with low β-lactam affinity from DNA taken up from other streptococci. Isolate 4 (Pseudomonas) has lost an outer membrane porin and overexpresses efflux pumps.',
+ ask:'Which isolate uses transformation to gain resistance?',
+ c:[
+  ['Isolate 2', 'vanA is on transposons/plasmids.'],
+  ['Isolate 3, which took up free DNA from related species and recombined it into its PBP genes (mosaic PBPs)', 'Correct. Resistance mechanisms: enzymatic inactivation (β-lactamases, carbapenemases such as KPC, NDM; aminoglycoside-modifying enzymes), target modification (altered PBPs in pneumococcus via transformation; PBP2a in MRSA; D-Ala-D-Lac in VRE via vanA; ribosomal methylation), reduced permeability (porin loss, OprD in Pseudomonas) and efflux pumps (tetracyclines, fluoroquinolones). Gene transfer: transformation (S. pneumoniae, H. influenzae, Neisseria), conjugation (plasmids), transduction (phages).'],
+  ['None of the isolates is naturally competent', 'S. pneumoniae is naturally competent.'],
+  ['Isolate 1', 'Carbapenemases are usually plasmid-borne (conjugation).'],
+  ['Isolate 4', 'Chromosomal mutations, not transformation.'],
+  ['All four', 'Different mechanisms.']
+ ], a:1,
+ k:'Resistance: enzymes (β-lactamase/carbapenemase), target change (mosaic PBPs via transformation in pneumococcus, PBP2a, D-Ala-D-Lac), porin loss, efflux.'
+},
+{
+ id:'gp159', s:'General principles', d:'Immunology',
+ q:'Researchers infect macrophages with Salmonella. Bacterial flagellin in the cytoplasm is sensed by a multiprotein complex that activates caspase-1. Caspase-1 cleaves pro-IL-1β and pro-IL-18 into active forms and cleaves gasdermin D, which forms pores in the cell membrane. The macrophages swell and burst, releasing cytokines. A patient with a gain-of-function mutation in one such sensor (NLRP3) has recurrent fevers, hives and hearing loss.',
+ ask:'Which process do these findings describe?',
+ c:[
+  ['Ferroptosis from iron-dependent lipid peroxidation', 'Different pathway.'],
+  ['Autophagy that recycles organelles', 'Not cell lysis.'],
+  ['Apoptosis through caspase-3 without inflammation', 'Apoptosis is non-inflammatory.'],
+  ['Inflammasome activation leading to pyroptosis, an inflammatory form of programmed cell death', 'Correct. Inflammasomes (NLRP3, NLRC4, AIM2) sense microbial products and danger signals (uric acid, cholesterol crystals, ATP) and activate caspase-1. Caspase-1 matures IL-1β and IL-18 and cleaves gasdermin D to cause pyroptosis (lytic, inflammatory), unlike apoptosis (non-inflammatory, intact membranes). NLRP3 gain-of-function causes cryopyrin-associated periodic syndromes, treated with IL-1 blockers (anakinra, canakinumab). Gout and atherosclerosis also involve NLRP3.'],
+  ['Complement membrane attack complex lysis', 'Not caspase-1-driven.'],
+  ['Necrosis caused by ischemia', 'Not programmed.']
+ ], a:3,
+ k:'Inflammasome (NLRP3) → caspase-1 → IL-1β/IL-18 + gasdermin D pores → pyroptosis; CAPS (NLRP3 gain) → anakinra; gout crystals activate NLRP3.'
+},
+{
+ id:'gp160', s:'General principles', d:'Behavioral science',
+ q:'In a randomized, double-blind trial of a new migraine drug, 32% of patients taking placebo report meaningful pain relief. In the same trial, 18% of placebo patients stop treatment because of side effects such as fatigue and dizziness, similar to the side effects listed on the consent form.',
+ ask:'Which phenomena explain these placebo-group findings?',
+ c:[
+  ['Recall bias', 'Not relevant.'],
+  ['Confounding and selection bias', 'Randomization addresses these.'],
+  ['Type I and type II error', 'Statistical errors.'],
+  ['Hawthorne and Pygmalion effects', 'These concern behavior from being observed and expectations of others.'],
+  ['Lead-time bias', 'Not relevant.'],
+  ['The placebo effect (benefit from expectations and conditioning) and the nocebo effect (adverse effects caused by negative expectations)', 'Correct. Placebo responses involve expectation, conditioning and endogenous opioid and dopamine release; they are large for subjective outcomes like pain. Nocebo effects cause side effects from negative expectations (e.g., reading the consent form). Blinded placebo arms let investigators separate true drug effects. Regression to the mean and natural history also contribute to apparent placebo improvement.']
+ ], a:5,
+ k:'Placebo (benefit from expectation/conditioning, endogenous opioids) and nocebo (adverse effects from negative expectation); blinded placebo arms separate drug effects.'
+},
+{
+ id:'gp161', s:'General principles', d:'Pharmacology',
+ q:'In an isolated tissue experiment, an agonist produces a maximal contraction when only 10% of its receptors are occupied. After an irreversible antagonist inactivates 70% of the receptors, the agonist\'s dose-response curve shifts to the right, but the maximal response is unchanged. After 95% of receptors are inactivated, the maximal response finally falls.',
+ ask:'What explains the unchanged maximal response after 70% receptor inactivation?',
+ c:[
+  ['The agonist acts on a different receptor', 'Not suggested.'],
+  ['The tissue has spare receptors (receptor reserve): maximal effect needs only a fraction of receptors, so losing some lowers potency before efficacy', 'Correct. Spare receptors exist when maximal response occurs at less than full occupancy (EC50 < Kd), due to signal amplification. Irreversible (noncompetitive) antagonists first shift the curve right; once the reserve is gone, Emax falls. Competitive antagonists shift the curve right without lowering Emax (surmountable); noncompetitive antagonists lower Emax.'],
+  ['The antagonist is competitive', 'It is irreversible.'],
+  ['Tachyphylaxis occurred', 'Rapid desensitization would lower response.'],
+  ['The agonist is a partial agonist', 'Partial agonists have lower Emax.'],
+  ['The antagonist is an inverse agonist', 'Not described.']
+ ], a:1,
+ k:'Spare receptors: Emax at partial occupancy (EC50 < Kd); irreversible antagonist shifts right first, lowers Emax only after reserve is used up.'
+},
+{
+ id:'gp162', s:'General principles', d:'Pharmacology',
+ q:'A 6-day-old preterm infant in a low-resource setting is treated for meningitis with an antibiotic that inhibits the 50S peptidyl transferase. On day 4 of therapy the infant becomes limp, with abdominal distension, vomiting, an ashen gray color and hypotension. Serum drug levels are very high.',
+ ask:'Why are neonates at particular risk of this toxicity?',
+ c:[
+  ['Neonates have low UDP-glucuronosyltransferase activity and immature renal excretion, so the drug accumulates', 'Correct. Gray baby syndrome: chloramphenicol accumulates in neonates because of immature hepatic glucuronidation and renal clearance, inhibiting mitochondrial function, causing vomiting, cyanosis/gray color, hypotension and cardiovascular collapse. Chloramphenicol also causes dose-dependent anemia and idiosyncratic aplastic anemia. Other neonatal glucuronidation problems: physiologic jaundice.'],
+  ['Neonates have increased plasma protein binding', 'Albumin is lower.'],
+  ['The drug causes kernicterus by displacing bilirubin', 'That is sulfonamides/ceftriaxone.'],
+  ['Neonates metabolize drugs faster than adults', 'Neonatal metabolism is slower.'],
+  ['The drug prolongs the QT interval', 'Not the mechanism here.'],
+  ['The drug crosses the blood-brain barrier poorly', 'It crosses well; not the issue.']
+ ], a:0,
+ k:'Gray baby syndrome: chloramphenicol accumulates (↓neonatal UGT, immature kidneys) → gray color, hypotension, collapse; also aplastic anemia.'
+},
+{
+ id:'gp163', s:'General principles', d:'Pharmacology',
+ q:'A 45-year-old man weighing 160 kg (ideal body weight 75 kg) is in the ICU. He needs a loading dose of a very lipophilic sedative and a loading dose of an aminoglycoside (hydrophilic). The pharmacist calculates the doses differently.',
+ ask:'Which dosing approach is most appropriate?',
+ c:[
+  ['Use ideal body weight for both drugs', 'Underdoses lipophilic loading.'],
+  ['Use a weight closer to total body weight for the lipophilic drug, because its volume of distribution expands with fat, and ideal or adjusted body weight for the hydrophilic drug', 'Correct. Loading dose = Cp target × Vd. Lipophilic drugs distribute into fat (larger Vd in obesity), so loading doses are based on total body weight; they may also have prolonged effects (fat stores). Hydrophilic drugs distribute mainly in lean tissue and water, so use ideal or adjusted body weight. Maintenance doses depend on clearance, not Vd.'],
+  ['Use total body weight for both drugs', 'Overdoses hydrophilic drugs.'],
+  ['Loading doses are not affected by body composition', 'They are.'],
+  ['Base maintenance doses on volume of distribution', 'Maintenance depends on clearance.'],
+  ['Base loading doses on clearance', 'Loading doses depend on Vd.']
+ ], a:1,
+ k:'Obesity dosing: loading dose = Cp × Vd; lipophilic drugs use total body weight; hydrophilic use ideal/adjusted weight; maintenance depends on clearance.'
+},
+{
+ id:'gp164', s:'General principles', d:'Pharmacology',
+ q:'Four patients have unexpected drug responses. Patient 1, a CYP2C19 poor metabolizer, has a stent thrombosis on clopidogrel. Patient 2 has no response to codeine and is a CYP2D6 poor metabolizer. Patient 3 receives cyclophosphamide and develops hemorrhagic cystitis. Patient 4 takes an ACE inhibitor that must be hydrolyzed to its active form by liver esterases.',
+ ask:'Which concept links these drugs?',
+ c:[
+  ['They are all inactivated by acetylation', 'Not shared.'],
+  ['They are prodrugs that need metabolic activation, so enzyme variation or activation sites shape their effects and toxicities', 'Correct. Prodrugs: clopidogrel (CYP2C19), codeine → morphine (CYP2D6; ultrarapid metabolizers risk toxicity), cyclophosphamide (CYP activation → acrolein causes hemorrhagic cystitis; mesna protects), enalapril → enalaprilat, levodopa, valacyclovir, azathioprine → 6-MP, tamoxifen (CYP2D6). Poor activation lowers efficacy; ultrarapid activation raises toxicity.'],
+  ['They are all CYP450 inducers', 'Not shared.'],
+  ['They all act on the same receptor', 'Different targets.'],
+  ['They are all eliminated unchanged by the kidney', 'They require metabolism.'],
+  ['They all follow zero-order kinetics', 'Not shared.']
+ ], a:1,
+ k:'Prodrugs: clopidogrel (2C19), codeine (2D6), cyclophosphamide (→ acrolein; mesna), enalapril, levodopa, valacyclovir, azathioprine, tamoxifen.'
 }
 );
