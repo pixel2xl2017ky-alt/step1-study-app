@@ -1062,5 +1062,274 @@ window.ORIGINAL_QUESTIONS.push(
   ['They all follow zero-order kinetics', 'Not shared.']
  ], a:1,
  k:'Prodrugs: clopidogrel (2C19), codeine (2D6), cyclophosphamide (→ acrolein; mesna), enalapril, levodopa, valacyclovir, azathioprine, tamoxifen.'
+},
+{
+ id:'hm117', s:'Heme & onc', d:'Pathology',
+ q:'A 74-year-old man who had chemotherapy with an alkylating agent for lymphoma 6 years ago has fatigue and easy bruising. He has had two pneumonias this year. Blood smear shows oval macrocytes, neutrophils with only two nuclear lobes (pseudo-Pelger-Huët) and hypogranular cytoplasm. Bone marrow is hypercellular with dysplasia in all three cell lines, 7% blasts and ringed sideroblasts on iron stain. Cytogenetics show loss of chromosome 7.',
+ labs:[['Hemoglobin','8.6 g/dL'],['MCV','108 fL'],['WBC','2,400/mm³'],['Platelets','48,000/mm³'],['Reticulocytes','0.4%'],['B12 and folate','normal']],
+ ask:'Which statement best describes his disease?',
+ c:[
+  ['A clonal stem cell disorder with ineffective hematopoiesis (cytopenias despite a cellular marrow) and dysplasia, at risk of transforming to acute myeloid leukemia', 'Correct. Myelodysplastic syndromes: older adults or after alkylating agents/radiation (therapy-related, often −5/−7). Cytopenias with hypercellular marrow from intramedullary apoptosis; dysplasia (pseudo-Pelger-Huët, ringed sideroblasts, micromegakaryocytes); blasts <20% (≥20% = AML). Del(5q) responds to lenalidomide. Treat with transfusions, hypomethylating agents (azacitidine), or stem cell transplant.'],
+  ['Aplastic anemia with an empty fatty marrow', 'The marrow is hypercellular.'],
+  ['Megaloblastic anemia from B12 deficiency', 'B12 and folate are normal.'],
+  ['Chronic lymphocytic leukemia', 'Lymphocytosis with smudge cells.'],
+  ['Acute myeloid leukemia', 'Blasts are under 20%.'],
+  ['Primary myelofibrosis', 'Fibrosis, teardrop cells, dry tap.']
+ ], a:0,
+ k:'MDS: clonal, ineffective hematopoiesis, dysplasia (pseudo-Pelger-Huët, ringed sideroblasts), blasts <20%; therapy-related −5/−7; del(5q) → lenalidomide; AML risk.'
+},
+{
+ id:'hm118', s:'Heme & onc', d:'Pharmacology',
+ q:'A 24-year-old man with Hodgkin lymphoma is treated with a chemotherapy regimen. After the fourth cycle he has numbness and tingling in his fingers and feet, loss of ankle reflexes, constipation and difficulty buttoning his shirt. His blood counts remain near normal. One drug in the regimen is a plant alkaloid.',
+ ask:'What is the mechanism of the drug that causes these symptoms?',
+ c:[
+  ['It crosslinks DNA strands', 'Alkylating agents.'],
+  ['It binds β-tubulin and prevents microtubule polymerization, impairing axonal transport in long peripheral and autonomic nerves', 'Correct. Vincristine inhibits microtubule assembly (M-phase arrest). Its dose-limiting toxicity is peripheral sensorimotor neuropathy (areflexia, paresthesias, foot drop) and autonomic neuropathy (constipation, paralytic ileus), with little myelosuppression. Vinblastine is more myelosuppressive. Never give vincristine intrathecally (fatal). Taxanes stabilize microtubules and also cause neuropathy.'],
+  ['It generates free radicals that cause lung fibrosis', 'Bleomycin.'],
+  ['It inhibits dihydrofolate reductase', 'Methotrexate.'],
+  ['It stabilizes microtubules', 'That is paclitaxel; vincristine prevents polymerization.'],
+  ['It inhibits topoisomerase II', 'Etoposide, anthracyclines.']
+ ], a:1,
+ k:'Vincristine: blocks microtubule polymerization; peripheral and autonomic neuropathy (ileus), minimal myelosuppression; never intrathecal.'
+},
+{
+ id:'hm119', s:'Heme & onc', d:'Genetics',
+ q:'A molecular biology lab analyzes the β-globin gene from a child with recurrent painful crises. Sequencing shows a single base substitution (GAG→GTG) in codon 6. Hemoglobin electrophoresis shows a band that migrates more slowly toward the anode than HbA at alkaline pH. When the child\'s blood is deoxygenated in vitro, red cells become elongated and rigid.',
+ ask:'How does this mutation cause red cells to sickle?',
+ c:[
+  ['A nonsense mutation truncates the β chain', 'It is a missense mutation.'],
+  ['A deletion removes the α-globin genes', 'That is α-thalassemia.'],
+  ['A splice site mutation reduces β-globin production', 'That is β-thalassemia.'],
+  ['Glutamate (charged, hydrophilic) is replaced by valine (hydrophobic), which creates a sticky patch that binds neighboring deoxy-hemoglobin molecules and forms polymers', 'Correct. HbS: missense mutation (Glu6Val). Loss of a negative charge slows migration toward the anode. In the deoxy state the hydrophobic valine fits into a pocket on another β chain, forming long polymers that distort red cells. Sickling increases with low O₂, acidosis, dehydration and high altitude; HbF inhibits polymerization (hydroxyurea raises HbF). HbC (Glu6Lys) migrates even slower and forms crystals.'],
+  ['The mutation raises oxygen affinity, preventing release', 'Not the mechanism of sickling.'],
+  ['Lysine replaces glutamate, forming crystals', 'That is HbC.']
+ ], a:3,
+ k:'HbS: Glu6Val missense → hydrophobic patch → deoxy-HbS polymerization; slower anodal migration; HbF inhibits; HbC = Glu6Lys (crystals).'
+},
+{
+ id:'hm120', s:'Heme & onc', d:'Immunology',
+ q:'A 62-year-old man with metastatic melanoma is treated with an antibody that blocks PD-1 on T cells. His tumors shrink by 60% over 3 months. He then develops watery diarrhea 8 times daily with abdominal cramps; colonoscopy shows colitis. A month later he is fatigued with low TSH and free T4, low ACTH and low cortisol.',
+ ask:'What is the mechanism of these adverse effects?',
+ c:[
+  ['Direct cytotoxic damage to rapidly dividing gut cells', 'That is conventional chemotherapy.'],
+  ['IgE-mediated allergy to the antibody', 'Not the pattern.'],
+  ['Tumor lysis syndrome', 'Electrolyte disorders.'],
+  ['Releasing an inhibitory checkpoint on T cells breaks peripheral tolerance, so T cells attack normal tissues (immune-related adverse events)', 'Correct. PD-1 (pembrolizumab, nivolumab) and CTLA-4 (ipilimumab) inhibitors boost antitumor T cells by blocking inhibitory signals but cause autoimmunity: colitis, hepatitis, pneumonitis, dermatitis, thyroiditis, hypophysitis (more with CTLA-4), adrenalitis, type 1 diabetes, myocarditis. Treat with glucocorticoids and hormone replacement. PD-L1 on tumors mediates immune evasion.'],
+  ['Metastases to the pituitary and colon', 'Inflammatory, immune-mediated.'],
+  ['Opportunistic infection from neutropenia', 'Not the mechanism.']
+ ], a:3,
+ k:'Checkpoint inhibitors (PD-1, PD-L1, CTLA-4): immune-related AEs (colitis, hepatitis, pneumonitis, thyroiditis, hypophysitis, T1DM, myocarditis); steroids.'
+},
+{
+ id:'hm121', s:'Heme & onc', d:'Immunology',
+ q:'A blood bank is preparing products for three patients. Patient 1 is type AB positive and needs red cells urgently, but AB units are unavailable. Patient 2 is type O negative and needs fresh frozen plasma. Patient 3 is type A positive and needs platelets.',
+ ask:'Which statement about ABO compatibility is correct?',
+ c:[
+  ['ABO antibodies are IgG formed only after transfusion', 'They are natural IgM.'],
+  ['Rh status does not matter for red cells', 'Rh-negative women of childbearing age should get Rh-negative cells.'],
+  ['Patient 1 can receive only AB red cells', 'AB recipients can receive any RBC type.'],
+  ['Patient 2 must receive type O plasma only', 'O plasma contains anti-A and anti-B; O recipients can receive any plasma.'],
+  ['Patient 1 can receive red cells of any ABO type (AB is the universal RBC recipient); patient 2 can receive plasma of any ABO type (O is the universal plasma recipient)', 'Correct. Red cells: donor antigens must not meet recipient antibodies. Type O RBCs (no A/B antigens) are the universal donor; AB recipients have no anti-A/anti-B, so they can receive any RBCs. Plasma is the reverse: AB plasma (no antibodies) is the universal plasma donor; O recipients (no A/B antigens) can receive any plasma. Anti-A and anti-B are IgM (natural, from gut flora), so mismatch causes acute intravascular hemolysis.'],
+  ['Type O plasma is the universal plasma donor', 'AB plasma is the universal donor.']
+ ], a:4,
+ k:'ABO: O RBCs universal donor, AB universal RBC recipient; AB plasma universal donor, O universal plasma recipient; natural IgM anti-A/B.'
+},
+{
+ id:'hm122', s:'Heme & onc', d:'Pharmacology',
+ q:'A 38-year-old woman with acute promyelocytic leukemia is started on all-trans retinoic acid and arsenic trioxide. On day 9 she has fever, dyspnea and a 5-kg weight gain. Chest x-ray shows bilateral pulmonary infiltrates and pleural effusions. Her WBC has risen from 2,800 to 38,000/mm³, mostly maturing granulocytes. BP is 92/58 mm Hg and creatinine has doubled.',
+ ask:'What is the mechanism of this complication?',
+ c:[
+  ['The drugs induce rapid maturation of leukemic promyelocytes into neutrophils that release cytokines and infiltrate tissues, causing capillary leak', 'Correct. Differentiation syndrome: ATRA (binds the RARα portion of PML-RARA, releasing transcriptional repression) and arsenic trioxide (degrades PML-RARA) drive differentiation. Rising maturing WBC with fever, respiratory distress, infiltrates, effusions, weight gain, hypotension and kidney injury. Treat with dexamethasone; temporarily stop the drugs if severe.'],
+  ['DIC causing pulmonary hemorrhage', 'Pattern fits differentiation syndrome.'],
+  ['Transfusion-related acute lung injury', 'No transfusion described.'],
+  ['Bacterial pneumonia from neutropenia', 'WBC is high and rising.'],
+  ['Hypervitaminosis A causing pseudotumor cerebri', 'Headache, not this pattern.'],
+  ['Tumor lysis syndrome', 'Electrolyte abnormalities.']
+ ], a:0,
+ k:'APL differentiation syndrome (ATRA/arsenic): maturing neutrophils → cytokines, capillary leak (fever, infiltrates, effusions, weight gain, AKI); dexamethasone.'
+},
+{
+ id:'hm123', s:'Heme & onc', d:'Pathology',
+ q:'A 61-year-old woman has had fatigue and shortness of breath for 3 months. She has no bleeding or infections. A chest CT done for cough shows an anterior mediastinal mass. Blood counts are below. Bone marrow shows normal myeloid cells and megakaryocytes but almost no erythroid precursors. Parvovirus PCR is negative.',
+ labs:[['Hemoglobin','6.8 g/dL'],['MCV','92 fL'],['Reticulocytes','0.1%'],['WBC','6,200/mm³'],['Platelets','240,000/mm³'],['Anti-acetylcholine receptor antibodies','positive']],
+ ask:'What explains her anemia?',
+ c:[
+  ['Myelodysplastic syndrome', 'Dysplasia in multiple lineages.'],
+  ['Anemia of chronic disease', 'Mild, with erythroid precursors present.'],
+  ['Aplastic anemia', 'Would affect all three cell lines.'],
+  ['Pure red cell aplasia from an autoimmune (often T-cell mediated) attack on erythroid precursors associated with thymoma', 'Correct. Thymomas are linked to autoimmune paraneoplastic syndromes: myasthenia gravis (most common), pure red cell aplasia, and hypogammaglobulinemia (Good syndrome). PRCA = isolated anemia with very low reticulocytes and absent erythroid precursors. Other causes: parvovirus B19 (in immunocompromised), drugs, large granular lymphocytic leukemia. Thymectomy and immunosuppression may help.'],
+  ['Hemolytic anemia', 'Reticulocytes would be high.'],
+  ['Iron deficiency anemia', 'Microcytic.']
+ ], a:3,
+ k:'Thymoma: myasthenia gravis, pure red cell aplasia, hypogammaglobulinemia (Good syndrome); PRCA = isolated anemia, no erythroid precursors.'
+},
+{
+ id:'hm124', s:'Heme & onc', d:'Pharmacology',
+ q:'A 54-year-old woman with breast cancer receives a chemotherapy regimen that previously caused febrile neutropenia. With the next cycle she is given a recombinant growth factor injection 24 hours after chemotherapy. Her neutrophil nadir is now higher and shorter. She notices bone pain in her back and pelvis for a few days after each injection.',
+ ask:'What is the mechanism of the growth factor and the bone pain?',
+ c:[
+  ['It inhibits apoptosis of tumor cells', 'Not its action.'],
+  ['It is an IL-2 analog that activates T cells', 'Aldesleukin.'],
+  ['It is erythropoietin that stimulates red cell production', 'Erythropoietin targets red cells.'],
+  ['It is a TPO receptor agonist', 'Raises platelets.'],
+  ['It is interferon-α', 'Flu-like symptoms, not neutrophil recovery.'],
+  ['Recombinant G-CSF binds receptors on myeloid progenitors, stimulating neutrophil proliferation and release; marrow expansion causes bone pain', 'Correct. Filgrastim/pegfilgrastim (G-CSF) shorten neutropenia and reduce febrile neutropenia after chemotherapy; also mobilize stem cells for collection. Adverse effects: bone pain, rarely splenic rupture. Sargramostim is GM-CSF. Epoetin stimulates red cells; romiplostim/eltrombopag stimulate platelets (TPO receptor).']
+ ], a:5,
+ k:'Filgrastim (G-CSF): ↑neutrophil production; prevents febrile neutropenia, mobilizes stem cells; bone pain, splenic rupture (rare).'
+},
+{
+ id:'hm125', s:'Heme & onc', d:'Pharmacology',
+ q:'Four patients have macrocytic anemia with hypersegmented neutrophils. Patient 1 takes low-dose methotrexate for rheumatoid arthritis without folic acid. Patient 2 takes high-dose trimethoprim-sulfamethoxazole for Pneumocystis. Patient 3 has taken metformin for 10 years and has numbness in his feet. Patient 4 takes hydroxyurea for sickle cell disease and is macrocytic without hypersegmentation.',
+ ask:'Which mechanism is correctly matched?',
+ c:[
+  ['Hydroxyurea blocks intrinsic factor', 'It inhibits ribonucleotide reductase.'],
+  ['All four cause hemolysis', 'They impair DNA synthesis.'],
+  ['Trimethoprim inhibits thymidylate synthase', 'It inhibits DHFR.'],
+  ['Metformin inhibits DHFR', 'Metformin reduces B12 absorption.'],
+  ['Methotrexate blocks B12 absorption', 'It inhibits DHFR.'],
+  ['Methotrexate and trimethoprim inhibit dihydrofolate reductase; metformin reduces B12 absorption in the ileum; hydroxyurea inhibits ribonucleotide reductase', 'Correct. Drug-induced megaloblastic anemia: impaired DNA synthesis from DHFR inhibitors (methotrexate, trimethoprim, pyrimethamine), folate antagonists/absorption (phenytoin), B12 malabsorption (metformin, PPIs, nitrous oxide inactivates B12), and direct DNA synthesis inhibition (hydroxyurea, azathioprine, zidovudine). Leucovorin (folinic acid) bypasses DHFR.']
+ ], a:5,
+ k:'Drug megaloblastic anemia: DHFR (methotrexate, TMP, pyrimethamine), B12 (metformin, PPI, N₂O), DNA synthesis (hydroxyurea, AZT, azathioprine); leucovorin rescue.'
+},
+{
+ id:'im72', s:'Immunology', d:'Immunology',
+ q:'A 4-year-old boy had hives and vomiting within 15 minutes of eating a peanut butter cookie at age 2. Skin prick test to peanut is now 9 mm and specific IgE to Ara h 2 is elevated. His parents ask whether he is still allergic. An allergist performs a supervised oral food challenge with gradually increasing doses of peanut protein in the clinic. After the third dose he develops hives and wheezing, which are treated with IM epinephrine.',
+ ask:'Which statement about this testing approach is correct?',
+ c:[
+  ['A positive skin or IgE test shows sensitization only; the supervised oral food challenge is the gold standard to confirm clinical allergy', 'Correct. IgE-mediated food allergy: skin prick and specific IgE (especially component tests like Ara h 2) indicate sensitization; many sensitized people tolerate the food. Double-blind placebo-controlled food challenge is the gold standard. Management: avoidance, epinephrine autoinjector, action plan; oral immunotherapy may induce desensitization. Early peanut introduction in infancy reduces peanut allergy risk.'],
+  ['Food challenges are safe to do at home', 'Must be supervised.'],
+  ['IgG food panels diagnose food allergy', 'IgG testing is not useful.'],
+  ['Antihistamines alone are first-line for anaphylaxis', 'Epinephrine is first-line.'],
+  ['A positive skin test proves clinical allergy', 'Sensitization is not allergy.'],
+  ['Delaying peanut introduction prevents allergy', 'Early introduction reduces risk.']
+ ], a:0,
+ k:'Food allergy: skin/IgE tests show sensitization; supervised oral food challenge is gold standard; epinephrine; early peanut introduction prevents.'
+},
+{
+ id:'im73', s:'Immunology', d:'Immunology',
+ q:'A 22-year-old woman has sneezing, itchy watery eyes, nasal congestion and clear rhinorrhea every spring when trees pollinate. Exam shows pale, boggy nasal turbinates, dark circles under the eyes and a transverse nasal crease. Nasal smear shows eosinophils. Skin testing is positive to tree pollens.',
+ ask:'Which mechanism explains the late-phase nasal congestion several hours after exposure?',
+ c:[
+  ['Direct cytotoxic T-cell injury', 'Type IV.'],
+  ['Th2 cytokines (IL-4, IL-5, IL-13) recruit eosinophils and other cells that release leukotrienes and other mediators, causing sustained inflammation and congestion', 'Correct. Allergic rhinitis is a type I hypersensitivity. Early phase (minutes): allergen cross-links IgE on mast cells → histamine (sneezing, itching, rhinorrhea). Late phase (4–8 h): eosinophils, basophils and Th2 cells cause congestion. Intranasal corticosteroids are most effective (treat both phases); antihistamines help itch/sneeze; leukotriene antagonists and immunotherapy are options.'],
+  ['Vasomotor instability without immune involvement', 'Skin tests are positive.'],
+  ['Immune complex deposition in the nasal mucosa', 'Type III.'],
+  ['Complement activation by IgM', 'Not the mechanism.'],
+  ['Neutrophil infiltration from bacterial infection', 'Nasal smear shows eosinophils.']
+ ], a:1,
+ k:'Allergic rhinitis: type I; early phase histamine, late phase eosinophils/Th2 → congestion; intranasal steroids most effective.'
+},
+{
+ id:'im74', s:'Immunology', d:'Pharmacology',
+ q:'A 30-year-old man has severe asthma with blood eosinophils of 650/µL, nasal polyps and moderate-to-severe atopic dermatitis, despite high-dose inhaled corticosteroids and a LABA. His physician chooses a biologic that blocks a receptor subunit shared by two Th2 cytokines, expecting it to help all three conditions.',
+ ask:'Which drug and mechanism fit?',
+ c:[
+  ['Dupilumab, which blocks IL-4 receptor α and inhibits both IL-4 and IL-13 signaling', 'Correct. Dupilumab (anti-IL-4Rα) treats atopic dermatitis, eosinophilic asthma, chronic rhinosinusitis with nasal polyps and eosinophilic esophagitis. Side effects: conjunctivitis, transient eosinophilia. Omalizumab (anti-IgE) treats allergic asthma and urticaria; mepolizumab/reslizumab (anti-IL-5) and benralizumab (anti-IL-5R) treat eosinophilic asthma; tezepelumab blocks TSLP.'],
+  ['Ustekinumab, which blocks IL-12/23', 'Psoriasis, IBD.'],
+  ['Infliximab, which blocks TNF-α', 'Not for asthma.'],
+  ['Tocilizumab, which blocks IL-6 receptors', 'Rheumatoid arthritis, CRS.'],
+  ['Omalizumab, which binds free IgE', 'Not FDA-approved for atopic dermatitis.'],
+  ['Mepolizumab, which binds IL-5', 'Targets eosinophils, not atopic dermatitis.']
+ ], a:0,
+ k:'Dupilumab: anti-IL-4Rα (IL-4 + IL-13) → atopic dermatitis, asthma, nasal polyps, EoE; omalizumab anti-IgE; mepolizumab anti-IL-5.'
+},
+{
+ id:'im75', s:'Immunology', d:'Immunology',
+ q:'A 56-year-old woman receives IV iodinated contrast for a CT scan. She has never had contrast before. Within 5 minutes she has diffuse hives, flushing and wheezing, with BP 84/50 mm Hg. She responds to IM epinephrine. Serum tryptase drawn 1 hour later is elevated. Later testing shows no IgE antibodies against the contrast agent.',
+ ask:'What best explains her reaction?',
+ c:[
+  ['Complement deficiency', 'Not suggested.'],
+  ['Direct, IgE-independent activation of mast cells and basophils (in part through MRGPRX2) causing degranulation: a non-allergic anaphylactic reaction', 'Correct. Many reactions to contrast, vancomycin (red man syndrome), opioids and some neuromuscular blockers are non-IgE-mediated (formerly "anaphylactoid"): drugs directly trigger mast cell degranulation. They can occur on first exposure and look like anaphylaxis. Treat the same way (epinephrine). Premedication with steroids and antihistamines and using a different agent lowers future risk. Shellfish allergy does not predict contrast reactions.'],
+  ['Contrast-induced acute kidney injury', 'Not this presentation.'],
+  ['Immune complex formation', 'Type III takes days.'],
+  ['IgE-mediated sensitization from a prior exposure', 'No prior exposure and no IgE.'],
+  ['Iodine allergy linked to shellfish allergy', 'Not a valid concept.']
+ ], a:1,
+ k:'Contrast reactions: often non-IgE direct mast cell activation (MRGPRX2), first exposure possible; treat like anaphylaxis; premedicate; shellfish irrelevant.'
+},
+{
+ id:'im76', s:'Immunology', d:'Immunology',
+ q:'A 35-year-old beekeeper had a severe reaction 3 months ago after a honeybee sting, with hives, throat tightness and hypotension. Venom-specific IgE is positive. He wants to keep beekeeping. His allergist starts weekly subcutaneous injections of increasing doses of honeybee venom, then monthly maintenance for 3–5 years. Over time, venom-specific IgG4 rises and IL-10-producing regulatory T cells increase.',
+ ask:'How does this therapy reduce his risk?',
+ c:[
+  ['It increases IgE production to saturate receptors', 'Not the mechanism.'],
+  ['It blocks histamine H1 receptors', 'That is an antihistamine.'],
+  ['It destroys IgE-producing plasma cells', 'Not the mechanism.'],
+  ['It induces a type III hypersensitivity', 'Not the mechanism.'],
+  ['Allergen immunotherapy shifts the response toward tolerance: regulatory T cells (IL-10, TGF-β), blocking IgG4 antibodies and reduced Th2 and mast cell activity', 'Correct. Venom immunotherapy reduces the risk of systemic reactions from ~60% to <5%. Mechanisms: Tregs, IgG4 "blocking" antibodies that intercept allergen before it binds IgE, Th2-to-Th1 shift, later reduced IgE. Also used for allergic rhinitis and asthma. He should carry epinephrine.'],
+  ['It depletes mast cells', 'Not the mechanism.']
+ ], a:4,
+ k:'Venom immunotherapy: Tregs (IL-10, TGF-β), IgG4 blocking antibodies, Th2→Th1 shift; cuts systemic sting reactions; carry epinephrine.'
+},
+{
+ id:'mu86', s:'Multisystem', d:'Microbiology',
+ q:'An HIV clinic reviews three patients who have not been on antiretroviral therapy. Patient 1 (CD4 420/mm³) has oral thrush and shingles. Patient 2 (CD4 140/mm³) has dry cough, hypoxemia with exertion and bilateral ground-glass opacities. Patient 3 (CD4 30/mm³) has fever, weight loss, anemia and high alkaline phosphatase, with acid-fast bacilli in blood cultures.',
+ ask:'Which organisms best match patients 2 and 3, with their prophylaxis thresholds?',
+ c:[
+  ['Patient 2: MAC; patient 3: Pneumocystis', 'Reversed.'],
+  ['Patient 2: influenza; patient 3: Salmonella', 'Not acid-fast.'],
+  ['Patient 2: Pneumocystis jirovecii (prophylaxis with TMP-SMX when CD4 <200); patient 3: Mycobacterium avium complex (CD4 <50)', 'Correct. HIV OIs by CD4: >500 (bacterial, TB reactivation risk always), <500 (thrush, zoster, oral hairy leukoplakia, Kaposi), <200 (Pneumocystis, HIV encephalopathy), <100 (Toxoplasma, Cryptococcus, histoplasma), <50 (MAC, CMV retinitis, PML, primary CNS lymphoma). Starting ART is key; prophylaxis for MAC is no longer routine when ART is started promptly.'],
+  ['Patient 2: Histoplasma; patient 3: Candida', 'Candida does not grow acid-fast.'],
+  ['Patient 2: Cryptococcus; patient 3: CMV', 'Cryptococcus causes meningitis; CMV causes retinitis, colitis.'],
+  ['Patient 2: Mycobacterium tuberculosis; patient 3: Toxoplasma', 'Toxoplasma causes brain abscesses.']
+ ], a:2,
+ k:'HIV OIs: <500 thrush/zoster/Kaposi; <200 PCP (TMP-SMX); <100 toxo, crypto; <50 MAC, CMV retinitis, PML, CNS lymphoma.'
+},
+{
+ id:'mu87', s:'Multisystem', d:'Immunology',
+ q:'A 48-year-old man has had painful, red, swollen ears for 2 weeks; the earlobes are spared. He has a saddle nose deformity that developed over a year, hoarseness, red eyes, and pain in his knees and wrists. Ear biopsy shows inflammation at the cartilage-perichondrium junction with loss of cartilage. Antibodies to type II collagen are detected.',
+ ask:'What is the most likely diagnosis and its most dangerous complication?',
+ c:[
+  ['Granulomatosis with polyangiitis with kidney failure', 'GPA causes saddle nose but also sinus, lung and kidney disease; earlobes and cartilage pattern fit polychondritis.'],
+  ['Sarcoidosis', 'Granulomas; not cartilage-targeted.'],
+  ['Gout with tophi in the ear', 'Painless tophi.'],
+  ['Relapsing polychondritis, an immune-mediated attack on cartilage that can collapse the airway (tracheal or laryngeal cartilage)', 'Correct. Relapsing polychondritis: inflammation of cartilage of the ears (lobes spared, as they lack cartilage), nose (saddle nose), larynx/trachea (stridor, airway collapse), joints, eyes (scleritis), and heart valves (aortic regurgitation). Associated with MDS and other autoimmune diseases. Treat with glucocorticoids and immunosuppressants.'],
+  ['Cellulitis of the ear', 'Would involve the earlobe and be infectious.'],
+  ['Congenital syphilis', 'Saddle nose from childhood.']
+ ], a:3,
+ k:'Relapsing polychondritis: auricular chondritis sparing lobes, saddle nose, airway collapse, scleritis, aortic regurgitation; steroids.'
+},
+{
+ id:'mu88', s:'Multisystem', d:'Genetics',
+ q:'A 22-year-old man of Armenian descent has had attacks since childhood of fever to 39.5°C lasting 1–3 days with severe abdominal pain, pleuritic chest pain and a red rash on his lower legs, every few weeks. Between attacks he is well. Laparotomy at age 14 for suspected appendicitis found only sterile peritonitis. His urine now shows 3 g/day of protein.',
+ ask:'What is the mechanism of his disease and his proteinuria?',
+ c:[
+  ['TNF receptor deficiency', 'TRAPS has longer attacks; AD.'],
+  ['Gain-of-function mutations in pyrin (MEFV) increase inflammasome activity and IL-1β; chronic inflammation raises serum amyloid A, which deposits in the kidney (AA amyloidosis)', 'Correct. Familial Mediterranean fever: AR (MEFV), Mediterranean populations (Armenian, Turkish, Arab, Sephardic Jewish). Short attacks of fever with serositis (peritonitis, pleuritis), arthritis, erysipelas-like rash. Daily colchicine prevents attacks and AA amyloidosis (nephrotic syndrome). IL-1 blockers for colchicine-resistant disease.'],
+  ['Recurrent appendicitis', 'Not recurrent.'],
+  ['Immune complex glomerulonephritis from strep infection', 'Recurrent fevers since childhood fit FMF.'],
+  ['Complement C1 inhibitor deficiency', 'Angioedema without fever.'],
+  ['Light-chain amyloid from a plasma cell clone', 'Chronic inflammation produces AA amyloid.']
+ ], a:1,
+ k:'FMF: AR MEFV (pyrin), Mediterranean; brief fever + serositis; AA amyloidosis (nephrotic); colchicine prevents attacks and amyloid.'
+},
+{
+ id:'mu89', s:'Multisystem', d:'Immunology',
+ q:'A 31-year-old woman has had daily spiking fevers to 39.8°C each evening for 4 weeks, returning to normal by morning. With each fever a salmon-pink, evanescent rash appears on her trunk. She has sore throat, swollen wrists and knees, and an enlarged spleen. Blood cultures, ANA and RF are negative.',
+ labs:[['WBC','24,000/mm³ (88% neutrophils)'],['Ferritin','12,800 ng/mL'],['Glycosylated ferritin','<20%'],['ALT','98 U/L'],['ESR','92 mm/h']],
+ ask:'Which statement best fits her condition?',
+ c:[
+  ['Systemic lupus erythematosus', 'ANA would be positive.'],
+  ['Rheumatoid arthritis', 'RF/anti-CCP, symmetric small joints, no high fevers.'],
+  ['Infective endocarditis', 'Blood cultures negative and rash pattern differs.'],
+  ['Acute rheumatic fever', 'Prior strep, carditis, erythema marginatum.'],
+  ['Adult-onset Still disease, an autoinflammatory disorder driven by IL-1 and IL-18 with markedly high ferritin and a risk of macrophage activation syndrome', 'Correct. Adult-onset Still disease: quotidian fever, salmon-colored evanescent rash, arthritis, sore throat, neutrophilic leukocytosis, hepatosplenomegaly, very high ferritin (low glycosylated fraction), negative ANA/RF. A diagnosis of exclusion (infection, malignancy). Complication: macrophage activation syndrome (secondary HLH). Treat with NSAIDs, steroids, IL-1 (anakinra) or IL-6 blockers.'],
+  ['Hemochromatosis', 'High ferritin but no fevers.']
+ ], a:4,
+ k:'Adult-onset Still disease: quotidian fever, salmon rash, arthritis, neutrophilia, ferritin very high; IL-1/IL-18; risk MAS; anakinra.'
+},
+{
+ id:'mu90', s:'Multisystem', d:'Microbiology',
+ q:'A 38-year-old man from Ohio with untreated HIV (CD4 22/mm³) has had fever, weight loss and diarrhea for 6 weeks. Exam shows oral ulcers, enlarged liver and spleen, and lymphadenopathy. He worked demolishing old barns. Labs show pancytopenia, high LDH and high ferritin. Bone marrow shows macrophages packed with small (2–4 µm) oval yeasts. Urine antigen testing is positive.',
+ ask:'Which organism is most likely and what is the initial treatment?',
+ c:[
+  ['Histoplasma capsulatum; liposomal amphotericin B', 'Correct. Disseminated histoplasmosis in advanced AIDS (CD4 <100–150): fever, weight loss, hepatosplenomegaly, pancytopenia, oral ulcers, GI involvement; tiny intracellular yeasts in macrophages. Bird and bat droppings in the Ohio/Mississippi River valleys. Diagnose with urine/serum antigen. Severe disease: liposomal amphotericin B, then itraconazole.'],
+  ['Leishmania donovani; amphotericin B', 'Amastigotes with kinetoplasts; sandfly.'],
+  ['Coccidioides; ceftriaxone', 'Southwest US, spherules.'],
+  ['Mycobacterium avium complex; isoniazid', 'Acid-fast bacilli, not yeast.'],
+  ['Blastomyces; caspofungin', 'Large broad-based budding yeast.'],
+  ['Cryptococcus neoformans; fluconazole', 'Large encapsulated yeast; meningitis.']
+ ], a:0,
+ k:'Disseminated histoplasmosis (AIDS, Ohio/Mississippi): tiny intracellular yeast in macrophages, pancytopenia, HSM; urine antigen; liposomal amphotericin B then itraconazole.'
 }
 );
