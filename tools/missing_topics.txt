@@ -1,0 +1,14 @@
+Topics not written (safety stop; listed for the user at the end)
+bs41 Odds ratio approximates RR rare disease
+bs42 Absolute vs relative risk communication
+bs43 Number needed to harm
+bs44 Likelihood ratios
+bs45 Pretest probability and Bayes
+cv60 Pacemaker cell If current and autonomic effects
+cv61 Stable angina vs unstable angina pathophysiology
+cv62 Ezetimibe mechanism
+cv63 Venous return curve and mean systemic filling pressure
+gp57 Pharmacogenomics: CYP2D6 codeine ultra-rapid metabolizers
+gp58 Tetracyclines teeth and photosensitivity
+gp59 Beta-blocker selectivity
+gp60 Teratogenic period
