@@ -1682,5 +1682,490 @@ window.ORIGINAL_QUESTIONS.push(
   ['Most patients have coprolalia', 'Coprolalia occurs in only a minority.']
  ], a:0,
  k:'Tourette: multiple motor + ≥1 vocal tic >1 year, onset <18; premonitory urge, suppressible; OCD and ADHD common; habit reversal, α2 agonists, antipsychotics.'
+},
+{
+ id:'rn68', s:'Renal', d:'Pathology',
+ q:'A 62-year-old man who smokes has had blood in his urine and a dull left flank ache for 2 months, with 6 kg weight loss and night sweats. His face looks flushed. Exam shows a palpable left flank mass and a left-sided varicocele that does not go away when he lies down. CT shows a 9-cm enhancing mass in the left kidney with tumor extending into the left renal vein.',
+ ex:[{t:'table',title:'Nephrectomy pathology',head:['Feature','Finding'],rows:[['Gross','Golden-yellow mass with hemorrhage'],['Cells','Polygonal cells with clear cytoplasm (glycogen and lipid)'],['Origin','Proximal tubule epithelium'],['Genetics','Loss of chromosome 3p']]}],
+ labs:[['Hemoglobin','19.2 g/dL'],['Hematocrit','57%'],['Calcium','11.4 mg/dL'],['Erythropoietin','High'],['Urinalysis','Many RBCs']],
+ ask:'Which mechanism best explains his high hemoglobin?',
+ c:[
+  ['A JAK2 mutation in bone marrow stem cells', 'Polycythemia vera has low EPO.'],
+  ['Increased red cell survival', 'Polycythemia here is from increased production.'],
+  ['Chronic hypoxia from smoking-related lung disease', 'This could raise EPO, but the tumor is the likely source here.'],
+  ['Testosterone excess from the tumor', 'This is not a typical RCC paraneoplastic effect.'],
+  ['Dehydration causing relative polycythemia', 'EPO is high, indicating true polycythemia from EPO.'],
+  ['Tumor production of erythropoietin', 'Correct. Clear cell renal cell carcinoma arises from proximal tubule cells and is linked to smoking, obesity and VHL loss (3p). Classic triad: hematuria, flank pain, flank mass. Paraneoplastic effects: EPO (polycythemia), PTHrP (hypercalcemia), renin (hypertension), ACTH. It invades the renal vein and IVC; a left-sided varicocele that does not drain lying down suggests left renal vein obstruction (the left gonadal vein drains into it).']
+ ], a:5,
+ k:'RCC (clear cell, proximal tubule, VHL/3p, smoking): hematuria, flank pain, mass; paraneoplastic EPO, PTHrP, renin, ACTH; renal vein invasion → left varicocele.'
+},
+{
+ id:'rn69', s:'Renal', d:'Biochemistry',
+ q:'A 9-year-old boy with newly diagnosed Burkitt lymphoma and a very high white count starts chemotherapy. Twenty-four hours later he has muscle cramps, palpitations and decreased urine output. An ECG shows peaked T waves.',
+ labs:[['Potassium','6.9 mEq/L'],['Phosphate','9.8 mg/dL'],['Calcium','6.4 mg/dL'],['Uric acid','16 mg/dL'],['Creatinine','2.8 mg/dL (baseline 0.5)'],['LDH','3,200 U/L']],
+ ask:'Which drug, if given before chemotherapy, would have most directly lowered his uric acid by breaking it down?',
+ c:[
+  ['Allopurinol, which converts uric acid to allantoin', 'Allopurinol inhibits xanthine oxidase; it doesn\'t break down existing uric acid.'],
+  ['Colchicine, which inhibits microtubules', 'Colchicine treats gout inflammation.'],
+  ['Sevelamer, which binds uric acid in the gut', 'Sevelamer binds phosphate.'],
+  ['Rasburicase, which converts uric acid to allantoin', 'Correct. Tumor lysis syndrome follows rapid cell death in fast-growing tumors (Burkitt lymphoma, ALL): release of potassium, phosphate and nucleic acids (purines → uric acid). Hyperphosphatemia binds calcium (hypocalcemia), and uric acid and calcium phosphate crystals cause acute kidney injury. Prevention: aggressive IV fluids plus allopurinol (blocks xanthine oxidase, preventing new uric acid) or rasburicase (recombinant urate oxidase, breaks down existing uric acid to soluble allantoin; contraindicated in G6PD deficiency).'],
+  ['Probenecid, which increases renal uric acid excretion', 'Increasing urinary uric acid could worsen crystal injury.'],
+  ['Febuxostat, which converts uric acid to allantoin', 'Febuxostat inhibits xanthine oxidase.']
+ ], a:3,
+ k:'Tumor lysis syndrome: ↑K, ↑phosphate, ↓Ca, ↑uric acid → AKI; prevent with fluids + allopurinol (blocks xanthine oxidase) or rasburicase (urate → allantoin; avoid in G6PD).'
+},
+{
+ id:'rn70', s:'Renal', d:'Physiology',
+ q:'In a physiology lab, three healthy volunteers each receive 1 liter of a different IV fluid over 1 hour. Investigators then estimate how the volume distributes among body fluid compartments before the kidneys respond. Volunteer 1 receives 0.9% saline. Volunteer 2 receives 5% dextrose in water. Volunteer 3 receives 3% saline.',
+ ex:[{t:'table',title:'Body fluid compartments (70-kg adult)',head:['Compartment','Share of total body water','Volume'],rows:[['Intracellular fluid','2/3','~28 L'],['Extracellular fluid','1/3','~14 L'],['  Interstitial','3/4 of ECF','~10.5 L'],['  Plasma','1/4 of ECF','~3.5 L']]}],
+ ask:'In Volunteer 1, approximately how much of the infused liter stays in the plasma?',
+ c:[
+  ['About 500 mL', 'Distribution between plasma and interstitium is about 1:3, not 1:1.'],
+  ['About 250 mL', 'Correct. Isotonic saline stays in the ECF because it does not change osmolality, so no water shifts into cells. It distributes between interstitial fluid and plasma in about a 3:1 ratio, leaving about 250 mL in plasma. D5W (Volunteer 2) behaves like free water after glucose is metabolized, spreading through total body water; only about 1/12 (~83 mL) stays in plasma. Hypertonic saline (Volunteer 3) expands the ECF more than its volume by drawing water out of cells.'],
+  ['About 333 mL', 'This assumes even distribution across ECF and ICF, then all ECF in plasma.'],
+  ['About 83 mL', 'This applies to D5W (free water).'],
+  ['About 1,000 mL', 'Crystalloid does not stay entirely in plasma.'],
+  ['About 750 mL', 'This is the amount that goes to the interstitium.']
+ ], a:1,
+ k:'Isotonic saline stays in ECF (¼ plasma, ¾ interstitial) → ~250 mL/L in plasma. D5W = free water → spreads through total body water (~1/12 in plasma). Hypertonic saline pulls water from cells.'
+},
+{
+ id:'rn71', s:'Renal', d:'Microbiology',
+ q:'A 34-year-old man who moved to the US from Egypt 2 years ago has had painless blood at the end of urination for several months. As a boy he often swam in the Nile and irrigation canals. Cystoscopy shows sandy patches and a mass on the bladder wall. Biopsy of the mass shows keratinizing squamous cell carcinoma. A urine sample collected around midday shows eggs with a terminal spine.',
+ ask:'Which statement best explains the link between this infection and his cancer?',
+ c:[
+  ['The worms live in the mesenteric veins and cause portal hypertension', 'This describes S. mansoni and S. japonicum.'],
+  ['He acquired the infection by eating undercooked fish', 'This describes Clonorchis (cholangiocarcinoma).'],
+  ['The infection causes adenocarcinoma from a urachal remnant', 'Urachal adenocarcinoma is at the bladder dome and unrelated.'],
+  ['Eggs lodged in the bladder wall cause chronic inflammation and squamous metaplasia that can progress to carcinoma', 'Correct. Schistosoma haematobium is acquired when cercariae from freshwater snails penetrate the skin. Adult worms live in the venous plexus of the bladder and lay eggs (terminal spine) that lodge in the bladder wall, causing granulomas, fibrosis, hematuria and calcification. Chronic irritation leads to squamous metaplasia and squamous cell carcinoma of the bladder. Treat with praziquantel.'],
+  ['The parasite produces a toxin that mutates urothelial DNA', 'Cancer results from chronic inflammation, not a toxin.'],
+  ['The parasite causes urothelial carcinoma like aniline dyes do', 'Schistosomiasis causes squamous cell carcinoma.']
+ ], a:3,
+ k:'Schistosoma haematobium: skin penetration in fresh water; eggs with terminal spine in bladder wall → hematuria, fibrosis, squamous cell carcinoma; praziquantel.'
+},
+{
+ id:'rn72', s:'Renal', d:'Pathology',
+ q:'A 3-year-old boy is seen for a firm abdominal mass his mother felt while bathing him. He was born without an iris in either eye. He has had developmental delay, and he has undescended testes and hypospadias. Exam shows a smooth, firm left flank mass that does not cross the midline. CT shows a solid mass arising from the left kidney.',
+ ex:[{t:'table',title:'Tumor pathology',head:['Component','Finding'],rows:[['Blastema','Sheets of small round blue cells'],['Epithelium','Primitive tubules and glomeruli'],['Stroma','Spindle cells, some skeletal muscle']]}],
+ ask:'Which genetic change best explains this syndrome?',
+ c:[
+  ['Mutation of TSC2 on chromosome 16', 'Tuberous sclerosis causes angiomyolipomas.'],
+  ['t(11;22) creating EWS-FLI1', 'This is Ewing sarcoma.'],
+  ['Loss of VHL on chromosome 3p', 'This is linked to renal cell carcinoma in adults.'],
+  ['Loss of RB1 on chromosome 13', 'This causes retinoblastoma.'],
+  ['Deletion on chromosome 11p13 including WT1 and the adjacent PAX6 gene', 'Correct. Wilms tumor (nephroblastoma) is the most common renal tumor in children, with a triphasic histology (blastema, epithelium, stroma). WAGR syndrome (Wilms tumor, Aniridia, Genitourinary anomalies, Range of developmental delays) is a contiguous gene deletion on 11p13 involving WT1 and PAX6. Other syndromes: Denys-Drash (WT1 mutation, early nephropathy, ambiguous genitalia) and Beckwith-Wiedemann (11p15, macroglossia, hemihypertrophy).'],
+  ['Amplification of MYCN on chromosome 2', 'This is neuroblastoma, which often crosses the midline.']
+ ], a:4,
+ k:'Wilms tumor: triphasic (blastema, epithelium, stroma), child 2–5, flank mass not crossing midline; WAGR (11p13: WT1 + PAX6), Denys-Drash, Beckwith-Wiedemann (11p15).'
+},
+{
+ id:'rn73', s:'Renal', d:'Physiology',
+ q:'A 64-year-old man with type 2 diabetes and mild chronic kidney disease (eGFR 48 mL/min) is found to have high potassium on routine labs. He takes metformin and lisinopril. He has no symptoms. His blood pressure is 138/82 mm Hg.',
+ labs:[['Sodium','138 mEq/L'],['Potassium','6.0 mEq/L'],['Chloride','112 mEq/L'],['Bicarbonate','18 mEq/L'],['Anion gap','8'],['Urine pH','5.2'],['Renin','Low'],['Aldosterone','Low']],
+ ask:'Which mechanism best explains his acid-base and potassium findings?',
+ c:[
+  ['The α-intercalated cells cannot secrete H+, so urine pH stays above 5.5', 'This is type 1 (distal) RTA, with hypokalemia.'],
+  ['Low aldosterone effect reduces potassium secretion; high potassium suppresses ammonia production, limiting acid excretion', 'Correct. Type 4 RTA (hyperkalemic) results from hypoaldosteronism or aldosterone resistance, common with diabetic nephropathy (hyporeninemic hypoaldosteronism), ACE inhibitors, ARBs, potassium-sparing diuretics, NSAIDs, heparin and trimethoprim. Low aldosterone reduces K+ and H+ secretion in the collecting duct; hyperkalemia also suppresses proximal tubule ammoniagenesis, reducing acid excretion. This causes a normal anion gap acidosis with acidic urine (pH < 5.5). Treat with fludrocortisone, loop diuretics, potassium restriction and stopping offending drugs.'],
+  ['Metformin causes lactic acidosis', 'Lactic acidosis has a high anion gap.'],
+  ['The proximal tubule cannot reabsorb bicarbonate', 'This is type 2 RTA, with hypokalemia.'],
+  ['Diarrhea causes loss of bicarbonate', 'He has no diarrhea, and potassium would be low.'],
+  ['Primary hyperaldosteronism causes potassium retention', 'Hyperaldosteronism causes hypokalemia and alkalosis.']
+ ], a:1,
+ k:'Type 4 RTA: hypoaldosteronism (diabetes, ACEi/ARB, K-sparing diuretics, NSAIDs, heparin, TMP) → hyperkalemia, ↓ammoniagenesis → NAGMA, urine pH <5.5.'
+},
+{
+ id:'rn74', s:'Renal', d:'Anatomy',
+ q:'A 26-year-old man has a tender, red swelling just below his umbilicus for 5 days, with fever and pain when urinating. He says a small amount of clear, urine-smelling fluid has leaked from his umbilicus at times since childhood. Ultrasound shows a fluid-filled tubular structure running from the bladder dome to the umbilicus along the midline of the lower abdominal wall.',
+ ask:'Failure of which embryologic process best explains his condition?',
+ c:[
+  ['Obliteration of the urachus, the remnant of the allantois connecting the bladder to the umbilicus', 'Correct. The allantois becomes the urachus, which normally closes to form the median umbilical ligament. If it stays fully open (patent urachus), urine leaks from the umbilicus. Partial persistence forms a urachal cyst (which can become infected) or a sinus. Urachal remnants also carry a risk of adenocarcinoma of the bladder dome. Bladder exstrophy is a different defect from failure of the lower abdominal wall to close.'],
+  ['Fusion of the lower poles of the kidneys', 'This causes a horseshoe kidney.'],
+  ['Return of the midgut after herniation', 'This causes omphalocele.'],
+  ['Closure of the lower anterior abdominal wall over the bladder', 'This defect causes bladder exstrophy.'],
+  ['Obliteration of the vitelline duct', 'This causes Meckel diverticulum or an omphalomesenteric fistula with stool drainage.'],
+  ['Closure of the processus vaginalis', 'This causes indirect inguinal hernia or hydrocele.']
+ ], a:0,
+ k:'Urachus (from allantois) → median umbilical ligament; patent urachus (urine from umbilicus), urachal cyst (infection), sinus; adenocarcinoma at bladder dome. Vitelline duct → Meckel.'
+},
+{
+ id:'rn75', s:'Renal', d:'Pathology',
+ q:'A 66-year-old man has painless visible blood in his urine for 3 weeks. He smoked 1 pack a day for 40 years and worked for 25 years in a factory making dyes. Cystoscopy shows a papillary mass on the left lateral wall of the bladder. Biopsy shows a papillary tumor lined by atypical urothelial cells that invades the lamina propria.',
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is squamous cell carcinoma caused by Schistosoma infection', 'Biopsy shows urothelial cells, and he has no exposure history.'],
+  ['It is clear cell carcinoma linked to VHL', 'That is renal cell carcinoma.'],
+  ['It is benign and rarely recurs', 'Urothelial carcinoma often recurs.'],
+  ['It is caused by HPV infection', 'HPV is not the main cause.'],
+  ['It is the most common bladder cancer, linked to smoking and aromatic amines, and often recurs throughout the urothelium', 'Correct. Urothelial (transitional cell) carcinoma is the most common bladder and ureter/renal pelvis cancer. Risk factors: smoking (most important), aromatic amines (aniline dyes, benzidine), cyclophosphamide and phenacetin. It is multifocal and recurs often ("field effect"). Painless hematuria is the classic symptom. Noninvasive disease is treated with resection plus intravesical BCG; muscle-invasive disease needs cystectomy or chemoradiation.'],
+  ['It is adenocarcinoma from a urachal remnant at the bladder dome', 'The mass is on the lateral wall.']
+ ], a:4,
+ k:'Urothelial carcinoma: most common bladder cancer; smoking, aniline dyes/aromatic amines, cyclophosphamide, phenacetin; painless hematuria; multifocal recurrence; BCG for superficial.'
+},
+{
+ id:'rn76', s:'Renal', d:'Physiology',
+ q:'A 4-year-old boy with growth failure and bowed legs is evaluated. He drinks a lot and urinates frequently. Radiographs show rickets. His eyes show crystal deposits in the cornea on slit-lamp exam, and testing finds high cystine levels inside his white blood cells.',
+ labs:[['Sodium','137 mEq/L'],['Potassium','2.9 mEq/L'],['Chloride','114 mEq/L'],['Bicarbonate','15 mEq/L'],['Phosphate','2.0 mg/dL'],['Glucose (serum)','88 mg/dL'],['Urine glucose','Positive'],['Urine amino acids','Generalized increase'],['Urine pH (when acidotic)','5.3']],
+ ask:'Which defect best explains his acid-base disturbance?',
+ c:[
+  ['Low aldosterone causing hyperkalemia', 'This is type 4 RTA; he is hypokalemic.'],
+  ['Failure of α-intercalated cells to secrete H+', 'This is type 1 RTA, with urine pH above 5.5.'],
+  ['Defective cystine transporter causing only cystine stones', 'Cystinuria causes stones without Fanconi syndrome.'],
+  ['Ketoacid production from diabetes', 'This causes a high anion gap acidosis with high glucose.'],
+  ['Impaired bicarbonate reabsorption in the proximal tubule', 'Correct. Fanconi syndrome is generalized proximal tubule dysfunction with loss of glucose, amino acids, phosphate, bicarbonate (type 2 RTA) and other solutes. In children it is often caused by cystinosis (lysosomal cystine buildup); in adults by multiple myeloma, drugs (ifosfamide, tenofovir, expired tetracycline) and heavy metals. Bicarbonate wasting causes normal anion gap acidosis with hypokalemia; urine can still be acidified once serum bicarbonate falls enough (urine pH < 5.5). Phosphate loss causes rickets.'],
+  ['Loss of gastric acid from vomiting', 'This causes metabolic alkalosis.']
+ ], a:4,
+ k:'Type 2 RTA / Fanconi: proximal tubule loss of HCO₃⁻, glucose, amino acids, phosphate; NAGMA, hypokalemia, urine pH <5.5 when acidotic; cystinosis (children), myeloma, drugs.'
+},
+{
+ id:'rp77', s:'Reproductive', d:'Microbiology',
+ q:'A 27-year-old man returns from a trip to Southeast Asia, where he had unprotected sex. One week later he has two very painful genital ulcers with ragged, undermined edges and a gray, purulent base that bleeds easily. He also has a large, tender, swollen lymph node in his right groin that feels fluctuant. Gram stain from the ulcer base shows small gram-negative rods in parallel chains, described as a "school of fish." Culture grows only on special chocolate agar.',
+ labs:[['RPR','Nonreactive'],['HSV PCR','Negative'],['HIV test','Negative']],
+ ask:'Which organism is most likely responsible?',
+ c:[
+  ['Haemophilus ducreyi', 'Correct. Chancroid is caused by Haemophilus ducreyi, a gram-negative coccobacillus that forms "school of fish" chains and needs enriched media. It causes painful, ragged ulcers with a purulent base and tender inguinal lymphadenopathy that can become fluctuant buboes. "You do cry with ducreyi." Treat with azithromycin or ceftriaxone. Syphilis causes a painless, clean-based chancre.'],
+  ['Herpes simplex virus 2', 'Herpes causes painful grouped vesicles; PCR is negative.'],
+  ['Neisseria gonorrhoeae', 'Gonorrhea causes urethritis, not genital ulcers.'],
+  ['Treponema pallidum', 'Syphilis causes a painless chancre, and RPR is negative.'],
+  ['Chlamydia trachomatis serovars L1–L3', 'LGV causes a small painless ulcer followed by painful nodes.'],
+  ['Klebsiella granulomatis', 'Granuloma inguinale causes painless beefy-red ulcers without adenopathy.']
+ ], a:0,
+ k:'Chancroid: H. ducreyi; painful ragged ulcers + tender suppurative nodes; "school of fish" gram-negative rods; azithromycin/ceftriaxone. Syphilis chancre is painless.'
+},
+{
+ id:'rp78', s:'Reproductive', d:'Anatomy',
+ q:'A 32-year-old man has a bulge in his right groin that appears when he lifts heavy boxes. During repair, the surgeon finds a hernia sac that enters the deep inguinal ring lateral to the inferior epigastric vessels and follows the spermatic cord through the inguinal canal into the scrotum. While dissecting, the surgeon identifies the structures inside the cord and a nerve lying on the cord that, if injured, would cause numbness of the upper medial thigh and anterior scrotum.',
+ ask:'Which nerve is at risk, and which type of hernia is this?',
+ c:[
+  ['Obturator nerve; indirect inguinal hernia', 'The obturator nerve does not pass through the inguinal canal.'],
+  ['Femoral nerve; femoral hernia', 'Femoral hernias are below the inguinal ligament; the femoral nerve is not in the canal.'],
+  ['Iliohypogastric nerve; femoral hernia', 'The iliohypogastric nerve supplies the suprapubic skin.'],
+  ['Ilioinguinal nerve; indirect inguinal hernia', 'Correct. An indirect inguinal hernia passes through the deep ring lateral to the inferior epigastric vessels, through the canal within the spermatic cord, and can reach the scrotum; it results from a patent processus vaginalis. A direct hernia goes through Hesselbach triangle medial to the vessels. The spermatic cord contains the ductus deferens, testicular artery, pampiniform plexus, genital branch of the genitofemoral nerve, lymphatics and cremaster. The ilioinguinal nerve runs through the canal on the cord and supplies the upper medial thigh and anterior scrotum or labia.'],
+  ['Genitofemoral nerve femoral branch; direct hernia', 'The femoral branch supplies the upper anterior thigh and is outside the canal.'],
+  ['Ilioinguinal nerve; direct inguinal hernia', 'Direct hernias are medial to the inferior epigastric vessels.']
+ ], a:3,
+ k:'Indirect inguinal hernia: deep ring lateral to inferior epigastrics, patent processus vaginalis. Direct: Hesselbach triangle, medial. Ilioinguinal nerve in canal → medial thigh/anterior scrotum.'
+},
+{
+ id:'rp79', s:'Reproductive', d:'Pathology',
+ q:'A 61-year-old woman has a vague thickening in her left breast. Mammography shows only an area of subtle architectural distortion without calcifications. MRI shows non-mass enhancement in both breasts. Core biopsy shows small, uniform, discohesive cells infiltrating the stroma in single-file lines and surrounding normal ducts in a target pattern.',
+ ex:[{t:'table',title:'Immunohistochemistry',head:['Marker','Result'],rows:[['E-cadherin','Negative (lost)'],['Estrogen receptor','Positive'],['HER2','Negative']]}],
+ ask:'Which statement best explains the growth pattern of this tumor?',
+ c:[
+  ['Comedonecrosis inside ducts causes microcalcifications', 'This describes comedo DCIS.'],
+  ['Loss of E-cadherin, a cell adhesion protein, makes the cells discohesive and grow in single file', 'Correct. Invasive lobular carcinoma results from loss of E-cadherin (CDH1), so cells do not stick together and infiltrate in single-file lines. It is often bilateral and multifocal, can be hard to see on mammography, and is usually ER-positive. It tends to spread to unusual sites (peritoneum, GI tract, meninges, ovaries). Hereditary diffuse gastric cancer syndrome (germline CDH1) raises the risk of both lobular breast cancer and signet ring gastric cancer.'],
+  ['Dermal lymphatic invasion causes skin edema', 'This describes inflammatory breast cancer.'],
+  ['Mucin pools surround floating tumor cells', 'This describes mucinous carcinoma.'],
+  ['HER2 amplification drives rapid proliferation', 'HER2 is negative.'],
+  ['BRCA1 loss causes triple-negative medullary features', 'This tumor is ER-positive and lobular.']
+ ], a:1,
+ k:'Invasive lobular carcinoma: loss of E-cadherin (CDH1) → single-file discohesive cells; often bilateral, multifocal, ER+, subtle on mammogram; unusual metastasis sites.'
+},
+{
+ id:'rp80', s:'Reproductive', d:'Physiology',
+ q:'A 51-year-old woman has had irregular periods for a year and none for the past 4 months. She has sudden episodes of intense heat in her face and chest followed by sweating, several times a day and at night, which disrupt her sleep. She also has vaginal dryness and pain with intercourse. She has no history of breast cancer, blood clots or liver disease.',
+ labs:[['FSH','78 mIU/mL (high)'],['LH','42 mIU/mL (high)'],['Estradiol','<20 pg/mL (low)'],['hCG','Negative'],['TSH','2.1 mU/L']],
+ ask:'Which mechanism best explains her high FSH?',
+ c:[
+  ['Hypothalamic suppression from stress', 'This would cause low FSH.'],
+  ['High estrogen stimulates FSH release', 'Estrogen is low.'],
+  ['A pituitary tumor secretes FSH', 'Gonadotroph tumors are rare; low estrogen and age point to menopause.'],
+  ['Primary hypothyroidism', 'TSH is normal.'],
+  ['Ovarian follicles are depleted, so estrogen and inhibin fall and no longer suppress FSH', 'Correct. In menopause the ovaries run out of responsive follicles, so estradiol and inhibin B fall, removing negative feedback; FSH (most sensitive) and LH rise. Low estrogen causes hot flashes (thought to involve a narrowed thermoregulatory zone driven by KNDy neurons and neurokinin B), vaginal atrophy, bone loss and lipid changes. Treatment of vasomotor symptoms: hormone therapy (with a progestin if the uterus is present), SSRIs/SNRIs, gabapentin, or fezolinetant (NK3 receptor antagonist).'],
+  ['Elevated prolactin', 'High prolactin lowers FSH.']
+ ], a:4,
+ k:'Menopause: follicle depletion → ↓estradiol, ↓inhibin → ↑FSH (> LH); hot flashes, vaginal atrophy, bone loss; HT, SSRIs/SNRIs, gabapentin, fezolinetant (NK3 antagonist).'
+},
+{
+ id:'rp81', s:'Reproductive', d:'Histology',
+ q:'A 7-year-old boy is evaluated for early puberty. Over 6 months he has grown pubic hair, his voice has deepened and he has grown 8 cm. Exam shows a firm, painless mass in the left testis; the right testis is small and prepubertal. Scrotal ultrasound shows a 1.5-cm solid mass in the left testis. After orchiectomy, the tumor is golden brown on cut surface.',
+ ex:[{t:'table',title:'Histology',head:['Feature','Finding'],rows:[['Cells','Large polygonal cells with abundant eosinophilic cytoplasm'],['Inclusions','Rod-shaped cytoplasmic crystals'],['Stain','Inhibin positive']]}],
+ labs:[['Testosterone','420 ng/dL (high for age)'],['LH','<0.1 mIU/mL (suppressed)'],['AFP','Normal'],['β-hCG','Normal']],
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is a lymphoma in an older man', 'Testicular lymphoma occurs in older men.'],
+  ['It is caused by a pituitary tumor secreting LH', 'LH is suppressed.'],
+  ['It is a Sertoli cell tumor forming tubules', 'Sertoli cell tumors usually do not make androgens.'],
+  ['It makes very high AFP and has Schiller-Duval bodies', 'This describes yolk sac tumor.'],
+  ['It is a sex cord-stromal tumor that makes androgens (or estrogen) and has rod-shaped Reinke crystals', 'Correct. Leydig cell tumors are sex cord-stromal tumors that produce androgens (causing precocious puberty in boys) or estrogens (gynecomastia in men). They are golden brown with Reinke crystals and are usually benign. LH is suppressed because testosterone comes from the tumor. The contralateral testis stays small because it receives no LH stimulation. Germ cell tumor markers (AFP, hCG) are normal.'],
+  ['It is a germ cell tumor with fried-egg cells', 'This describes seminoma.']
+ ], a:4,
+ k:'Leydig cell tumor: sex cord-stromal; golden brown, Reinke crystals, inhibin+; androgens (precocious puberty) or estrogens (gynecomastia); LH suppressed; usually benign.'
+},
+{
+ id:'rp82', s:'Reproductive', d:'Pathology',
+ q:'A 48-year-old woman has had a red, swollen, warm right breast for 4 weeks. She was given a course of antibiotics for presumed mastitis without improvement. She is not breastfeeding and has no fever. Exam shows redness over more than a third of the breast, skin thickening with dimpling like an orange peel, and firm, matted right axillary lymph nodes. No discrete mass is felt.',
+ ex:[{t:'table',title:'Skin punch biopsy',head:['Feature','Finding'],rows:[['Dermis','Clusters of carcinoma cells within dermal lymphatic channels'],['Inflammatory cells','Few'],['Receptor status','ER negative, HER2 positive']]}],
+ ask:'Which mechanism best explains the skin changes?',
+ c:[
+  ['Tumor fixation to Cooper ligaments causing retraction', 'This causes dimpling over a mass, not diffuse edema.'],
+  ['Bacterial infection of milk ducts', 'Antibiotics failed, and biopsy shows tumor cells.'],
+  ['Duct ectasia with periductal inflammation', 'This causes nipple discharge and retraction.'],
+  ['Fat necrosis after trauma', 'Fat necrosis causes a firm mass after injury.'],
+  ['Malignant cells in the nipple epidermis', 'This is Paget disease of the nipple.'],
+  ['Tumor cells block dermal lymphatics, causing lymphedema and peau d\'orange', 'Correct. Inflammatory breast cancer is an aggressive form in which tumor emboli block dermal lymphatics, causing redness, warmth, edema and peau d\'orange (dimpling at hair follicles tethered by skin ligaments). It often has no discrete mass, is often mistaken for mastitis and has a poor prognosis. It is treated with neoadjuvant chemotherapy (plus HER2-directed therapy here), mastectomy and radiation.']
+ ], a:5,
+ k:'Inflammatory breast cancer: dermal lymphatic invasion → erythema, edema, peau d\'orange; often no mass, mimics mastitis; poor prognosis; neoadjuvant chemo.'
+},
+{
+ id:'rp83', s:'Reproductive', d:'Microbiology',
+ q:'A 29-year-old man who has sex with men noticed a small painless sore on his penis 4 weeks ago that healed in a few days. Now he has fever, malaise and very painful swelling in his left groin. Exam shows a large tender inguinal mass that is divided into upper and lower parts by the inguinal ligament (a "groove sign"), and a draining sinus tract. He also has rectal pain and bloody discharge.',
+ labs:[['RPR','Nonreactive'],['NAAT of rectal swab','Positive for a specific serovar'],['HIV test','Negative']],
+ ask:'Which organism is most likely responsible?',
+ c:[
+  ['Treponema pallidum', 'RPR is nonreactive and syphilis nodes are painless.'],
+  ['Chlamydia trachomatis serovars D–K', 'These cause urethritis, cervicitis and PID, not LGV.'],
+  ['Chlamydia trachomatis serovars L1–L3', 'Correct. Lymphogranuloma venereum is caused by the invasive L1–L3 serovars of C. trachomatis, an obligate intracellular bacterium. It begins with a small painless ulcer that heals, followed by painful inguinal lymphadenopathy (buboes) that can drain, with the groove sign. Rectal infection causes proctocolitis and can lead to strictures. Treat with doxycycline for 3 weeks.'],
+  ['Klebsiella granulomatis', 'Granuloma inguinale causes painless beefy-red ulcers and pseudobuboes.'],
+  ['Haemophilus ducreyi', 'Chancroid ulcers are painful.'],
+  ['Herpes simplex virus', 'HSV causes painful grouped vesicles.']
+ ], a:2,
+ k:'LGV: C. trachomatis L1–L3; painless ulcer → painful buboes (groove sign), proctocolitis; doxycycline 3 weeks.'
+},
+{
+ id:'rp84', s:'Reproductive', d:'Physiology',
+ q:'Two 30-year-old men are evaluated for infertility and low libido. Man A had mumps orchitis as a teenager and now has small, soft testes. Man B has headaches, visual field loss and a large pituitary mass on MRI; his testes are small. Semen analysis shows very low sperm counts in both.',
+ ex:[{t:'table',title:'Hormone levels',head:['Test','Man A','Man B'],rows:[['Testosterone','Low','Low'],['LH','High','Low'],['FSH','High','Low'],['Prolactin','Normal','Normal']]}],
+ ask:'Which treatment would most likely restore sperm production in Man B but not in Man A?',
+ c:[
+  ['Cabergoline', 'This treats high prolactin; prolactin is normal.'],
+  ['Gonadotropin therapy (hCG plus FSH) to stimulate the testes', 'Correct. Man A has primary hypogonadism (testicular failure, high LH/FSH, from mumps orchitis, Klinefelter, chemotherapy or radiation). Man B has secondary hypogonadism (low LH/FSH from pituitary or hypothalamic disease). Because Man B\'s testes are intact, giving hCG (acts like LH on Leydig cells) plus FSH (acts on Sertoli cells) can restore spermatogenesis. Testosterone alone treats symptoms but suppresses LH/FSH and sperm production.'],
+  ['Testosterone replacement', 'Testosterone treats symptoms but lowers sperm counts by suppressing gonadotropins.'],
+  ['Clomiphene, which blocks estrogen feedback on the hypothalamus', 'Clomiphene needs a working pituitary, which Man B lacks.'],
+  ['Anastrozole', 'Aromatase inhibitors also rely on pituitary response.'],
+  ['Finasteride', 'This blocks DHT formation and is not used here.']
+ ], a:1,
+ k:'Primary hypogonadism: ↓T, ↑LH/FSH (testis failure). Secondary: ↓T, ↓LH/FSH (pituitary/hypothalamus) → fertility restored with hCG + FSH. Exogenous testosterone suppresses sperm.'
+},
+{
+ id:'rp85', s:'Reproductive', d:'Pathology',
+ q:'A 58-year-old woman has had an itchy, scaly, red rash on her left nipple for 4 months that has not improved with steroid cream. The nipple is now eroded and crusted, with a small amount of bloody discharge. Exam shows no palpable breast mass. Mammography shows a cluster of microcalcifications behind the nipple. A skin biopsy of the nipple is done.',
+ ex:[{t:'table',title:'Nipple biopsy',head:['Feature','Finding'],rows:[['Epidermis','Large cells with clear cytoplasm and large nuclei scattered among keratinocytes'],['Stains','CK7 positive, HER2 positive, S-100 negative'],['Dermis','No invasion seen']]}],
+ ask:'Which finding is most likely to be found in the underlying breast?',
+ c:[
+  ['Squamous cell carcinoma of the skin', 'Paget cells are glandular (CK7+), not squamous.'],
+  ['Melanoma in situ of the nipple', 'Melanoma cells are S-100 positive and CK7 negative.'],
+  ['Ductal carcinoma in situ or invasive ductal carcinoma', 'Correct. Paget disease of the nipple is caused by malignant ductal cells spreading from an underlying DCIS or invasive ductal carcinoma into the nipple epidermis, causing eczema-like changes. The cells are CK7+, often HER2+, and S-100 negative (unlike melanoma). Any nonhealing nipple rash should be biopsied. Extramammary Paget disease occurs on the vulva.'],
+  ['Eczema with no underlying disease', 'Biopsy shows malignant cells.'],
+  ['A benign intraductal papilloma', 'Papillomas cause bloody discharge but not Paget cells in the skin.'],
+  ['Fibroadenoma', 'Fibroadenomas do not spread into the nipple.']
+ ], a:2,
+ k:'Paget disease of the nipple: malignant ductal cells in nipple epidermis (CK7+, HER2+, S-100−) from underlying DCIS or invasive ductal carcinoma; biopsy nonhealing nipple eczema.'
+},
+{
+ id:'rs70', s:'Respiratory', d:'Histology',
+ q:'In a lung biology lab, researchers expose mice to naphthalene, an inhaled chemical that is activated by cytochrome P450 enzymes. Within 24 hours, one cell type in the terminal bronchioles dies selectively, while ciliated cells and alveolar cells survive. Over 2 weeks, the surviving population of these same cells divides and restores both the injured cells and ciliated cells. These dome-shaped, nonciliated cells also normally secrete a protein that protects the airway from inflammation.',
+ ask:'Which cell type was injured?',
+ c:[
+  ['Goblet cells', 'Goblet cells make mucus in larger airways and are sparse in terminal bronchioles.'],
+  ['Type I pneumocytes', 'These line alveoli for gas exchange and are not in bronchioles.'],
+  ['Club (Clara) cells in the bronchioles', 'Correct. Club cells are nonciliated, dome-shaped secretory cells in the terminal and respiratory bronchioles. They secrete club cell secretory protein (anti-inflammatory) and surfactant-like components, detoxify inhaled substances with cytochrome P450 enzymes (which is why naphthalene, bioactivated by P450, kills them), and act as progenitor cells that regenerate bronchiolar epithelium.'],
+  ['Basal cells of the trachea', 'These are stem cells of the larger airways.'],
+  ['Alveolar macrophages', 'These are phagocytes in the alveoli.'],
+  ['Type II pneumocytes', 'These make surfactant and regenerate alveolar epithelium.']
+ ], a:2,
+ k:'Club cells: nonciliated dome-shaped bronchiolar cells; secrete club cell protein, detoxify via P450, progenitor for bronchiolar epithelium.'
+},
+{
+ id:'rs71', s:'Respiratory', d:'Physiology',
+ q:'In an exercise physiology study, a healthy 25-year-old volunteer pedals a stationary bike at increasing intensity while arterial blood gases and ventilation are measured. During moderate exercise below the lactate threshold, his minute ventilation rises from 6 to 45 L/min and his oxygen consumption rises about sevenfold.',
+ ex:[{t:'table',title:'Measurements',head:['Measure','Rest','Moderate exercise'],rows:[['Minute ventilation','6 L/min','45 L/min'],['O2 consumption','250 mL/min','1,800 mL/min'],['Arterial PO2','95 mm Hg','?'],['Arterial PCO2','40 mm Hg','?'],['Mixed venous PO2','40 mm Hg','22 mm Hg']]}],
+ ask:'Which pattern of arterial PO2 and PCO2 is expected during moderate exercise?',
+ c:[
+  ['Arterial PO2 stays normal and PCO2 rises', 'Ventilation increases enough to keep PCO2 stable.'],
+  ['Both fall below normal', 'Arterial PO2 does not fall in healthy people during moderate exercise.'],
+  ['Arterial PO2 falls and PCO2 rises', 'This would suggest hypoventilation, not normal exercise.'],
+  ['Arterial PO2 falls and PCO2 stays normal', 'Healthy lungs keep arterial PO2 near normal.'],
+  ['Both stay close to normal while venous PO2 falls', 'Correct. During moderate aerobic exercise, ventilation rises in proportion to CO2 production, so arterial PO2 and PCO2 stay near normal. More oxygen is extracted by tissues, lowering venous PO2. V/Q matching improves as apical perfusion rises, and pulmonary blood flow increases. Above the lactate threshold, ventilation rises further, lowering PCO2 to compensate for metabolic acidosis.'],
+  ['Arterial PO2 rises sharply and PCO2 falls sharply', 'Ventilation matches metabolic needs during moderate exercise.']
+ ], a:4,
+ k:'Moderate exercise: ↑ventilation matches ↑CO2 → arterial PO2, PCO2 near normal; ↓venous PO2 (more extraction); improved V/Q; above lactate threshold PCO2 falls.'
+},
+{
+ id:'rs72', s:'Respiratory', d:'Microbiology',
+ q:'A public health lecture compares two flu seasons. In Season 1, the circulating influenza A strain has small point mutations in its hemagglutinin, so existing immunity partly protects people and illness is moderate. In Season 2, a new influenza A strain appears with a completely different hemagglutinin subtype after a pig was co-infected with a human and an avian strain. Few people have immunity and a worldwide pandemic follows.',
+ ask:'Which mechanism best explains the new strain in Season 2?',
+ c:[
+  ['Reassortment of segmented RNA genomes between two strains infecting the same cell', 'Correct. Influenza has a segmented negative-sense RNA genome (8 segments). When two strains infect the same cell (often in pigs, which have receptors for both human and avian viruses), whole segments can be exchanged (reassortment), creating a new HA or NA subtype: antigenic shift, which can cause pandemics. Antigenic drift is gradual point mutations in HA or NA from error-prone RNA polymerase, causing seasonal epidemics and requiring yearly vaccine updates.'],
+  ['Recombination within a single strand of DNA', 'Influenza is an RNA virus with segments.'],
+  ['Transfer of plasmids between viruses', 'Plasmids are bacterial.'],
+  ['Integration of viral DNA into the host genome', 'Influenza does not integrate.'],
+  ['Phenotypic mixing without genetic change', 'Phenotypic mixing does not create a stable new strain.'],
+  ['Point mutations in the hemagglutinin gene', 'This is antigenic drift (Season 1).']
+ ], a:0,
+ k:'Influenza: drift = point mutations in HA/NA (seasonal epidemics); shift = reassortment of segmented genome (new subtype, pandemics; pigs as mixing vessels).'
+},
+{
+ id:'rs73', s:'Respiratory', d:'Pathology',
+ q:'A 64-year-old man who has smoked for 45 years has had swelling of his face, neck and arms for 3 weeks, worse when he bends over or lies down. He feels fullness in his head and has mild shortness of breath. Exam shows facial plethora, distended neck veins that do not collapse when he sits up, and dilated veins across his upper chest. Raising both arms above his head causes his face to turn red and congested. CT shows a large right paratracheal mass.',
+ labs:[['Sodium','128 mEq/L'],['Biopsy','Small round blue cells with scant cytoplasm, crush artifact']],
+ ask:'Which mechanism best explains his swelling?',
+ c:[
+  ['Allergic angioedema', 'This is sudden and not linked to a mass.'],
+  ['Right heart failure from pulmonary hypertension', 'This would cause leg edema and an enlarged liver.'],
+  ['Cardiac tamponade', 'Tamponade causes hypotension and muffled heart sounds.'],
+  ['Tumor compression of the superior vena cava blocks venous return from the head and arms', 'Correct. Superior vena cava syndrome is obstruction of the SVC, usually by a lung tumor (often small cell carcinoma) or lymphoma, or by thrombosis from catheters. It causes swelling and cyanosis of the face, neck and arms, distended neck and chest wall veins (collateral flow), headache, and positive Pemberton sign. Severe cases can cause raised intracranial pressure or airway compromise. His low sodium suggests SIADH from small cell cancer.'],
+  ['Compression of the inferior vena cava', 'This causes leg swelling.'],
+  ['Lymphatic obstruction of the thoracic duct', 'This causes chylothorax.']
+ ], a:3,
+ k:'SVC syndrome: tumor (small cell lung cancer, lymphoma) or catheter thrombosis → facial/arm swelling, plethora, distended neck/chest veins, Pemberton sign.'
+},
+{
+ id:'rs74', s:'Respiratory', d:'Physiology',
+ q:'In a physiology study on an isolated perfused lung, investigators measure pulmonary vascular resistance while inflating the lung from residual volume to total lung capacity. They find that resistance is lowest at about functional residual capacity and higher at both extremes. They explain this using two types of pulmonary vessels.',
+ ex:[{t:'line',title:'Pulmonary vascular resistance vs lung volume',x:{label:'Lung volume',min:0,max:100,step:20},y:{label:'Resistance (relative)',min:0,max:10},series:[{name:'Total PVR',pts:[[0,8],[20,5.5],[40,3.5],[50,3],[60,3.5],[80,5.5],[100,8.5]]},{name:'Extra-alveolar vessels',pts:[[0,7],[20,4.5],[40,2.5],[50,2],[60,1.6],[80,1.2],[100,1]],dash:true},{name:'Alveolar vessels',pts:[[0,1],[20,1],[40,1],[50,1],[60,1.9],[80,4.3],[100,7.5]],dash:true}]}],
+ ask:'Why is pulmonary vascular resistance high at large lung volumes?',
+ c:[
+  ['Surfactant is depleted at high lung volumes', 'Surfactant affects surface tension, not this pattern.'],
+  ['Extra-alveolar vessels collapse at high volumes', 'Extra-alveolar vessels are pulled open at high volumes.'],
+  ['Hypoxic vasoconstriction increases at high volumes', 'Hypoxic vasoconstriction is more relevant at low volumes.'],
+  ['Alveolar capillaries are stretched and compressed by expanding alveoli', 'Correct. Alveolar vessels (capillaries in alveolar walls) are squeezed and lengthened as alveoli expand, so their resistance rises at high volumes. Extra-alveolar vessels (larger arteries and veins) are pulled open by radial traction at high volumes but narrow at low volumes, raising resistance there (along with hypoxic vasoconstriction). Total PVR is lowest near FRC.'],
+  ['Pulmonary arterial pressure falls at high lung volumes', 'This does not explain increased resistance.'],
+  ['Blood viscosity increases at high lung volumes', 'Viscosity does not change with lung volume.']
+ ], a:3,
+ k:'PVR is lowest at FRC. High volume: alveolar vessels compressed. Low volume: extra-alveolar vessels narrow (less radial traction) + hypoxic vasoconstriction.'
+},
+{
+ id:'rs75', s:'Respiratory', d:'Anatomy',
+ q:'A 70-year-old woman has fever and a cough for 4 days. On auscultation, crackles and bronchial breath sounds are heard over the right anterior chest between the 4th and 6th ribs, just right of the sternum, but the lung bases posteriorly sound clear. A lateral chest x-ray shows an opacity bordered above by the horizontal fissure and below by the oblique fissure. The right heart border is blurred on the frontal film.',
+ ask:'Which lobe is most likely involved?',
+ c:[
+  ['Lingula of the left upper lobe', 'The lingula blurs the left heart border.'],
+  ['Azygos lobe', 'This is a normal variant in the right upper lobe.'],
+  ['Left lower lobe', 'This is heard on the left posterior chest.'],
+  ['Right middle lobe', 'Correct. The right lung has three lobes separated by the horizontal (minor) fissure at the 4th rib anteriorly and the oblique (major) fissure. The right middle lobe lies anteriorly between these fissures and is best heard on the anterior chest; it borders the right heart, so pneumonia there blurs the right heart border (silhouette sign). The lower lobes are mainly heard posteriorly. The left lung has two lobes; the lingula borders the left heart.'],
+  ['Right lower lobe', 'Right lower lobe disease is heard posteriorly and blurs the diaphragm.'],
+  ['Right upper lobe', 'The upper lobe lies above the horizontal fissure.']
+ ], a:3,
+ k:'Right lung: 3 lobes; horizontal fissure (4th rib anteriorly) and oblique fissure; middle lobe heard anteriorly, blurs right heart border. Lower lobes heard posteriorly. Lingula blurs left heart border.'
+},
+{
+ id:'rs76', s:'Respiratory', d:'Microbiology',
+ q:'A 4-month-old girl born at 34 weeks has had a runny nose for 3 days, followed by cough, fast breathing and poor feeding. It is January and her older brother in daycare has a cold. Her temperature is 38.0°C, respiratory rate is 64/min and oxygen saturation is 91% on room air. Exam shows nasal flaring, intercostal retractions, diffuse wheezes and fine crackles. Chest x-ray shows hyperinflation with patchy atelectasis.',
+ ask:'Which feature of the most likely virus explains how it spreads between cells in the airway?',
+ c:[
+  ['Its capsid resists acid and spreads by the fecal-oral route', 'This describes enteroviruses.'],
+  ['Its hemagglutinin and neuraminidase mediate release from cells', 'These are influenza proteins.'],
+  ['It integrates into the host genome', 'RSV does not integrate.'],
+  ['Its F (fusion) glycoprotein causes infected cells to fuse into multinucleated syncytia', 'Correct. Respiratory syncytial virus (a paramyxovirus/pneumovirus, enveloped negative-sense RNA) is the most common cause of bronchiolitis in infants, peaking in winter. Its F protein fuses cell membranes, forming syncytia and spreading cell to cell. Infection of small airways causes mucus plugging, wheezing and hypoxia. Prevention for infants: nirsevimab or palivizumab (monoclonal antibodies against F protein) and maternal vaccination. Treatment is mainly supportive.'],
+  ['It stays latent in sensory ganglia', 'This describes herpesviruses.'],
+  ['It produces a toxin that ADP-ribosylates Gi', 'This is pertussis toxin.']
+ ], a:3,
+ k:'RSV: paramyxovirus, F protein → syncytia; infant bronchiolitis in winter; prevention with nirsevimab/palivizumab (anti-F) or maternal vaccine; supportive care.'
+},
+{
+ id:'rs77', s:'Respiratory', d:'Pathology',
+ q:'A 38-year-old woman who has never smoked has had recurrent pneumonia in the same area of her right lung and a cough with occasional blood-streaked sputum for a year. Bronchoscopy shows a smooth, round, pink-red polypoid mass blocking the right middle lobe bronchus. It bleeds easily when touched. She has no flushing or diarrhea.',
+ ex:[{t:'table',title:'Resection pathology',head:['Feature','Finding'],rows:[['Pattern','Nests and cords of uniform cells'],['Nuclei','Salt-and-pepper chromatin, few mitoses'],['Stains','Chromogranin and synaptophysin positive'],['Lymph nodes','Negative']]}],
+ ask:'Which statement about this tumor is most accurate?',
+ c:[
+  ['It is small cell carcinoma, which is strongly linked to smoking and very aggressive', 'Small cell cancer has high mitotic activity and occurs in smokers.'],
+  ['It is a low-grade neuroendocrine tumor, unrelated to smoking, that often causes airway obstruction', 'Correct. Bronchial carcinoid tumors are low-grade neuroendocrine tumors arising from Kulchitsky cells. They occur in younger adults, are not linked to smoking, often grow in central airways causing obstruction (recurrent pneumonia, atelectasis) and hemoptysis. Histology: uniform nests with salt-and-pepper chromatin, chromogranin/synaptophysin positive. Carcinoid syndrome is rare unless metastatic. Surgical resection is usually curative.'],
+  ['It is squamous cell carcinoma with keratin pearls', 'Histology shows neuroendocrine features.'],
+  ['It is a hamartoma with popcorn calcification', 'Hamartomas are peripheral, made of cartilage and fat.'],
+  ['It usually causes carcinoid syndrome', 'Carcinoid syndrome is uncommon without metastases.'],
+  ['It is adenocarcinoma in situ', 'This is peripheral and does not stain for neuroendocrine markers.']
+ ], a:1,
+ k:'Bronchial carcinoid: low-grade neuroendocrine (Kulchitsky), young nonsmokers, central polypoid mass → obstruction, hemoptysis; chromogranin+; carcinoid syndrome rare; resection.'
+},
+{
+ id:'rs78', s:'Respiratory', d:'Physiology',
+ q:'Two patients have arterial blood gases drawn. Patient A is a 30-year-old woman who took a large amount of a sedative 2 hours ago and is breathing slowly. Patient B is a 68-year-old man with severe COPD and chronic CO2 retention who is at his usual baseline.',
+ ex:[{t:'table',title:'Arterial blood gases',head:['Test','Patient A','Patient B'],rows:[['pH','7.20','7.35'],['PaCO2','70 mm Hg','70 mm Hg'],['HCO₃⁻','27 mEq/L','37 mEq/L']]}],
+ ask:'Which statement best explains why Patient B\'s pH is closer to normal?',
+ c:[
+  ['Patient B\'s lungs excrete bicarbonate', 'Lungs remove CO2, not bicarbonate.'],
+  ['Patient A\'s kidneys have already fully compensated', 'Renal compensation takes days.'],
+  ['Patient B breathes faster to remove CO2', 'His PaCO2 is the same as Patient A\'s.'],
+  ['Hemoglobin buffering is greater in chronic disease', 'Cellular buffering is the same; renal compensation adds the difference.'],
+  ['Patient B has a superimposed metabolic acidosis', 'His bicarbonate is appropriately high, not low.'],
+  ['Over days, the kidneys increase acid excretion and bicarbonate reabsorption', 'Correct. In acute respiratory acidosis, only cellular buffering acts: HCO₃⁻ rises about 1 mEq/L per 10 mm Hg rise in PaCO2 (Patient A: 24 + 3 = 27). In chronic respiratory acidosis, over 3–5 days the kidneys raise H+ excretion (ammonium) and HCO₃⁻ reabsorption, so HCO₃⁻ rises about 3.5–4 mEq/L per 10 mm Hg (Patient B: 24 + 3 × 4.3 ≈ 37). This brings pH closer to normal.']
+ ], a:5,
+ k:'Respiratory acidosis: acute ↑HCO₃⁻ ~1 per 10 mm Hg PaCO2 (cell buffers); chronic ~3.5–4 per 10 (renal compensation over 3–5 days).'
+},
+{
+ id:'sk44', s:'Skin', d:'Immunology',
+ q:'A 42-year-old man started an anticonvulsant for new-onset seizures 4 weeks ago. He now has fever, a widespread itchy red rash covering most of his body, facial swelling and tender lymph nodes in his neck and groin. There are no blisters, and his mouth and eyes are not affected.',
+ labs:[['WBC','16,400/mm³'],['Eosinophils','2,300/mm³'],['Atypical lymphocytes','Present'],['ALT','412 U/L'],['AST','368 U/L'],['Creatinine','1.6 mg/dL (baseline 0.9)']],
+ ask:'Which statement about this reaction is most accurate?',
+ c:[
+  ['It is serum sickness from immune complexes', 'Serum sickness has low complement and joint pains without marked eosinophilia and hepatitis.'],
+  ['It is an IgE-mediated reaction within minutes of a dose', 'DRESS develops weeks after starting the drug.'],
+  ['It is acute generalized exanthematous pustulosis', 'AGEP causes many small sterile pustules within days.'],
+  ['It is a delayed T cell-mediated drug reaction with eosinophilia and organ involvement, and it can involve reactivation of HHV-6', 'Correct. DRESS (drug reaction with eosinophilia and systemic symptoms) appears 2–8 weeks after starting a drug (anticonvulsants like carbamazepine and phenytoin, allopurinol, sulfonamides, vancomycin, minocycline). It causes fever, widespread rash, facial edema, lymphadenopathy, eosinophilia, atypical lymphocytes and organ injury (liver most often, also kidney, lung, heart). It is a type IV hypersensitivity, often with HHV-6 reactivation. Stop the drug and give systemic corticosteroids.'],
+  ['It is a fixed drug eruption that recurs at the same site', 'Fixed drug eruptions are localized.'],
+  ['It is Stevens-Johnson syndrome with epidermal detachment', 'SJS involves blisters, skin detachment and mucosal lesions.']
+ ], a:3,
+ k:'DRESS: 2–8 weeks after drug (anticonvulsants, allopurinol, sulfonamides); fever, rash, facial edema, eosinophilia, atypical lymphocytes, hepatitis; type IV, HHV-6; stop drug, steroids.'
+},
+{
+ id:'sk45', s:'Skin', d:'Pathology',
+ q:'A 32-year-old woman who is 24 weeks pregnant has symmetric brown patches on her cheeks, forehead and upper lip that appeared over the past 3 months. They are not itchy or scaly and darken after she spends time outdoors. She had similar but milder patches when she took combined oral contraceptives. She has medium-brown skin. Wood lamp exam accentuates the patches.',
+ ask:'Which statement best explains her skin changes?',
+ c:[
+  ['Autoimmune destruction of melanocytes', 'This is vitiligo, causing depigmentation.'],
+  ['Deposition of iron in the skin', 'Hemochromatosis causes generalized bronze skin.'],
+  ['Increased ACTH stimulating melanocortin receptors', 'This happens in Addison disease, with generalized darkening.'],
+  ['Malassezia yeast infection of the stratum corneum', 'Tinea versicolor causes scaly patches on the trunk.'],
+  ['Estrogen, progesterone and UV light increase melanin production by melanocytes in sun-exposed facial skin', 'Correct. Melasma ("mask of pregnancy") is acquired symmetric hyperpigmentation of the face linked to pregnancy, oral contraceptives and UV exposure, more common in women with darker skin. Hormones and UV stimulate melanocytes to make more melanin (epidermal pattern accentuated by Wood lamp). It often fades after pregnancy. Treatment: strict sun protection, then hydroquinone, retinoids or azelaic acid after pregnancy.'],
+  ['A malignant proliferation of melanocytes', 'Melanoma is asymmetric with irregular borders.']
+ ], a:4,
+ k:'Melasma: symmetric facial hyperpigmentation with pregnancy, OCPs, UV; ↑melanin production; sun protection, hydroquinone after pregnancy.'
+},
+{
+ id:'sk46', s:'Skin', d:'Microbiology',
+ q:'A 10-month-old girl had a fever of 40°C for 3 days, during which she was irritable but otherwise alert. On the fourth day the fever suddenly went away and a pink, blanching rash of small spots appeared on her trunk and spread to her neck and arms. During the fever she had a brief generalized seizure. She is now playful and eating well.',
+ ask:'Which statement about the cause of this illness is most accurate?',
+ c:[
+  ['It is caused by measles virus, with a rash starting on the face', 'Measles rash starts on the face during fever.'],
+  ['It is caused by group A strep producing an erythrogenic toxin', 'Scarlet fever causes a sandpaper rash with sore throat.'],
+  ['It is caused by parvovirus B19, which infects red cell precursors', 'Parvovirus causes slapped cheeks and a lacy rash.'],
+  ['It is caused by varicella-zoster virus', 'Chickenpox causes vesicles in different stages.'],
+  ['It is caused by rubella, with postauricular lymph nodes', 'Rubella rash starts on the face with mild fever.'],
+  ['It is caused by human herpesvirus 6, which stays latent in T cells', 'Correct. Roseola infantum (exanthem subitum, sixth disease) is caused by HHV-6 (sometimes HHV-7) in children 6 months to 2 years. High fever for 3–5 days is followed, as the fever breaks, by a pink maculopapular rash on the trunk. Febrile seizures can occur. HHV-6 infects CD4+ T cells and stays latent. It is self-limited.']
+ ], a:5,
+ k:'Roseola: HHV-6 (or 7), 6–24 months; high fever 3–5 days then rash on trunk as fever breaks; febrile seizures; latent in T cells.'
+},
+{
+ id:'sk47', s:'Skin', d:'Pathology',
+ q:'A 54-year-old man with alcohol-related cirrhosis is examined. On his upper chest and face there are several small red lesions with a central red dot and thin radiating vessels; pressing the center makes the whole lesion blanch, and it refills from the center outward. He also has red palms and enlarged breasts. On his trunk there are also many small, bright red, dome-shaped papules that have slowly increased in number since his 30s; his healthy brother has the same papules.',
+ ask:'Which mechanism best explains the lesions with radiating vessels?',
+ c:[
+  ['Infection with Bartonella causing vascular proliferation', 'This is bacillary angiomatosis in immunosuppressed people.'],
+  ['HHV-8 infection of endothelial cells', 'This is Kaposi sarcoma.'],
+  ['High estrogen levels from reduced hepatic breakdown cause arteriolar dilation', 'Correct. Spider angiomas (spider telangiectasias) are a central arteriole with radiating small vessels that blanch with central pressure. They are linked to high estrogen (cirrhosis, pregnancy, oral contraceptives) because the damaged liver metabolizes less estrogen; other signs include palmar erythema, gynecomastia and testicular atrophy. Cherry angiomas are benign capillary proliferations that increase with age, are common and are not linked to liver disease.'],
+  ['Benign capillary proliferation that increases with age', 'This describes cherry angiomas, the dome-shaped papules.'],
+  ['Low platelet count causing petechiae', 'Petechiae do not blanch and have no radiating vessels.'],
+  ['Germline mutations in ENG or ACVRL1', 'This causes hereditary hemorrhagic telangiectasia.']
+ ], a:2,
+ k:'Spider angiomas: central arteriole + radiating vessels, blanch; ↑estrogen (cirrhosis, pregnancy). Cherry angiomas: benign capillary papules increasing with age.'
+},
+{
+ id:'sk48', s:'Skin', d:'Histology',
+ q:'A 16-year-old boy has many open and closed comedones and inflamed papules on his face, chest and upper back that began at puberty. A dermatology teaching session uses his case to review the structure of skin appendages. A biopsy of normal facial skin shows hair follicles with attached glands that release their entire cells, filled with lipid, into the follicle canal. Separate coiled glands open directly onto the skin surface.',
+ ask:'Which statement about the glands attached to hair follicles is most accurate?',
+ c:[
+  ['They are eccrine glands that secrete sweat by merocrine secretion', 'Eccrine glands open directly onto the skin surface.'],
+  ['They are sebaceous glands that secrete by holocrine secretion and enlarge in response to androgens', 'Correct. Sebaceous glands are attached to hair follicles (pilosebaceous unit) and secrete sebum by holocrine secretion (whole cells disintegrate). Androgens at puberty enlarge them and raise sebum output, contributing to acne along with follicular hyperkeratinization, Cutibacterium acnes and inflammation. Eccrine sweat glands (merocrine) open directly onto the skin and are innervated by sympathetic cholinergic fibers. Apocrine glands in the axillae and groin open into follicles and become active at puberty.'],
+  ['They shrink under the influence of androgens', 'Androgens enlarge them.'],
+  ['They are innervated by sympathetic adrenergic fibers that stimulate sebum release', 'Sebum production is controlled mainly by hormones.'],
+  ['They secrete by exocytosis without cell loss', 'This is merocrine secretion.'],
+  ['They are apocrine glands found mainly on the face', 'Apocrine glands are in the axillae, groin and areola.']
+ ], a:1,
+ k:'Sebaceous glands: attached to follicles, holocrine, androgen-driven (acne). Eccrine: merocrine, open onto skin, sympathetic cholinergic. Apocrine: axilla/groin, into follicles.'
+},
+{
+ id:'sk49', s:'Skin', d:'Biochemistry',
+ q:'A 52-year-old man with hepatitis C and heavy alcohol use has fragile skin on the backs of his hands that blisters and erodes after minor trauma or sun exposure, healing with scars and small white cysts. He also has increased hair growth on his cheeks and temples. His urine looks reddish-brown and fluoresces pink-orange under a Wood lamp. He has no abdominal pain or neurologic symptoms.',
+ labs:[['Urine uroporphyrin','Markedly high'],['Urine porphobilinogen','Normal'],['Ferritin','980 ng/mL'],['ALT','88 U/L']],
+ ask:'Deficiency of which enzyme best explains this condition?',
+ c:[
+  ['Ferrochelatase', 'This causes erythropoietic protoporphyria with painful photosensitivity without blisters.'],
+  ['δ-aminolevulinic acid dehydratase', 'This is inhibited by lead.'],
+  ['Uroporphyrinogen decarboxylase', 'Correct. Porphyria cutanea tarda, the most common porphyria, results from reduced hepatic uroporphyrinogen decarboxylase activity (inherited or acquired). Triggers include alcohol, hepatitis C, HIV, iron overload and estrogens. Uroporphyrins build up and cause photosensitive blistering on sun-exposed skin, milia, scarring, hypertrichosis and tea-colored urine, without the abdominal pain or neuropathy of acute porphyrias. Treat with phlebotomy, low-dose hydroxychloroquine and avoiding triggers.'],
+  ['Porphobilinogen deaminase', 'Acute intermittent porphyria causes abdominal pain and neuropsychiatric symptoms, not skin blisters.'],
+  ['ALA synthase', 'Deficiency causes sideroblastic anemia.'],
+  ['Heme oxygenase', 'This breaks down heme and is not a porphyria enzyme.']
+ ], a:2,
+ k:'Porphyria cutanea tarda: ↓uroporphyrinogen decarboxylase; alcohol, HCV, iron, estrogen triggers; photosensitive blisters, milia, hypertrichosis, tea urine; phlebotomy, hydroxychloroquine.'
 }
 );
