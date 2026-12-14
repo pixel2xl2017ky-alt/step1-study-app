@@ -52,10 +52,16 @@ for (const q of [...own, ...mm]) {
   if (q.labs && !(Array.isArray(q.labs) && q.labs.every(r => Array.isArray(r) && r.length === 2 && r[0] && r[1])))
     bad(id, 'labs must be a list of [test, result] pairs');
   for (const e of q.ex || []) {
-    if (!['table', 'record', 'line', 'bar', 'ecg'].includes(e.t)) bad(id, `unknown exhibit type "${e.t}"`);
+    if (!['table', 'record', 'line', 'bar', 'ecg', 'pedigree', 'img'].includes(e.t)) bad(id, `unknown exhibit type "${e.t}"`);
     if (e.t === 'line' && !(e.x && e.y && e.series && e.series.every(s => s.pts.every(p => p.length === 2)))) bad(id, 'line graph needs x, y and series of [x, y] points');
     if (e.t === 'bar' && !(e.cats && e.y && e.series.every(s => s.vals.length === e.cats.length))) bad(id, 'bar graph needs one value per category in every series');
     if (e.t === 'ecg' && !RHYTHMS.includes(e.rhythm)) bad(id, `unknown EKG rhythm "${e.rhythm}"`);
+    if (e.t === 'pedigree') {
+      const ids = new Set((e.people || []).map(p => p.id));
+      if (!ids.size || (e.people || []).some(p => !p.id || !p.g || !p.x || !['m', 'f', 'u'].includes(p.sex))) bad(id, 'pedigree people need id, g, x and sex m/f/u');
+      for (const c of e.couples || []) for (const k of [c.m, c.f, ...(c.kids || [])]) if (!ids.has(k)) bad(id, `pedigree refers to unknown person "${k}"`);
+    }
+    if (e.t === 'img' && !(e.src && e.alt && e.credit)) bad(id, 'images need src, alt text and a credit line with the licence');
   }
   if (mine && Array.isArray(q.c)) {
     // Exam wording rules: no negative questions, no "all/none of the above", no absolute words in choices.
