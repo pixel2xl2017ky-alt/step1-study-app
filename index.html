@@ -125,6 +125,8 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
     <div class="chips" id="bSys"></div>
     <label for="bCount">Questions</label>
     <select id="bCount"><option>5</option><option selected>10</option><option>20</option><option value="999">All available</option></select>
+    <label for="bBank">Question bank</label>
+    <select id="bBank"><option value="all">Both banks</option><option value="own">Written for this app (vignettes)</option><option value="mm">MedMCQA (short recall)</option></select>
     <label for="bSrc">Pick from</label>
     <select id="bSrc"><option value="new">Not yet answered</option><option value="wrong">Answered wrong</option><option value="all">All questions</option></select>
     <label for="bMode">Mode</label>
@@ -159,9 +161,10 @@ select,input[type=date]{width:100%;min-height:44px;border:1.5px solid var(--line
   <p style="max-width:70ch;margin:8px 0 0">Clear your due flashcards first. Then do one question block in the week's systems, in timed mode once you're past the first two weeks. Read the explanation for every answer choice, including the ones you got right, and turn anything you missed into a flashcard.</p>
   <div class="weeks" id="weeks"></div>
 </div></section>
-<div class="band" style="padding-top:0"><p class="wrap note">Prototype content: 24 sample questions and 36 flashcards written for this app. Have a physician or medical educator check content before relying on it. For real practice, use the free official sample questions at usmle.org and NBME self-assessments. <span id="saveMsg">Progress is saved in this browser.</span></p></div>
+<div class="band" style="padding-top:0"><p class="wrap note">Prototype content: 24 sample questions and 36 flashcards written for this app, plus practice questions from the open MedMCQA dataset (Apache License 2.0; Pal, Umapathi and Sankarasubbu, 2022), which come from Indian medical entrance exams and have not been reviewed for this app. Have a physician or medical educator check content before relying on it. For real practice, use the free official sample questions at usmle.org and NBME self-assessments. <span id="saveMsg">Progress is saved in this browser.</span></p></div>
 </main>
 
+<script src="questions-medmcqa.js"></script>
 <script>
 {
 const Q=[
@@ -310,6 +313,8 @@ const Q=[
 ['FGFR3','Achondroplasia: short limbs.'],
 ['COL1A1','Osteogenesis imperfecta: fractures and blue sclerae.']],a:0,k:'Lens dislocation: Marfan goes up and out; homocystinuria goes down and in.'}
 ];
+// Extra practice questions from MedMCQA (Apache-2.0), loaded from questions-medmcqa.js.
+if(Array.isArray(window.MEDMCQA))Q.push(...window.MEDMCQA);
 const C=[
 ['cc1','Cardiovascular','Drug used to close a patent ductus arteriosus','Indomethacin or ibuprofen. Prostaglandin E1 keeps it open.'],
 ['cc2','Cardiovascular','Holosystolic murmur at the apex radiating to the axilla','Mitral regurgitation'],
@@ -406,16 +411,16 @@ function renderQ(){
     let cls='';
     if(r){if(i===q.a)cls='right';else if(i===mine)cls='wrong'}
     else if(i===sel)cls='sel';
-    return `<li><button data-i="${i}" class="${cls}" ${r?'disabled':''} aria-pressed="${i===sel}"><span class="l">${L[i]}</span><span>${t}</span>${r?`<span class="n">${n}</span>`:''}</button></li>`}).join('');
+    return `<li><button data-i="${i}" class="${cls}" ${r?'disabled':''} aria-pressed="${i===sel}"><span class="l">${L[i]}</span><span>${t}</span>${r&&n?`<span class="n">${n}</span>`:''}</button></li>`}).join('');
   let verdict='';
   if(r)verdict=mine==null?`<p style="color:var(--red);font-weight:600">Not answered. The answer is ${L[q.a]}.</p>`:mine===q.a?`<p style="color:var(--ok);font-weight:600">Correct.</p>`:`<p style="color:var(--red);font-weight:600">You chose ${L[mine]}. The answer is ${L[q.a]}.</p>`;
   const timed=blk.mode==='timed'&&!blk.done;
   $('qMain').innerHTML=`
-   <div class="meta"><b style="color:var(--ink)">Question ${qi+1} of ${blk.ids.length}</b><span class="tag">${q.s}</span><span class="tag">${q.d}</span>${timed?'<span class="timer" id="tm"></span>':blk.mode==='timed'?'<span class="timer">Block review</span>':''}</div>
+   <div class="meta"><b style="color:var(--ink)">Question ${qi+1} of ${blk.ids.length}</b><span class="tag">${q.s}</span><span class="tag">${q.d}</span>${q.src?`<span class="tag">${q.src}</span>`:''}${timed?'<span class="timer" id="tm"></span>':blk.mode==='timed'?'<span class="timer">Block review</span>':''}</div>
    <p class="stem">${q.q}</p>
    <ol class="ch" id="ch">${ch}</ol>
    ${verdict}
-   ${r?`<div class="key"><b>Key point.</b> ${q.k}</div>`:''}
+   ${r?`<div class="key"><b>${q.src?'Explanation':'Key point'}.</b> ${q.k}${q.src==='MedMCQA'?'<br><span class="small">From the MedMCQA dataset (Apache License 2.0), written for Indian medical entrance exams. Not reviewed for this app.</span>':''}</div>`:''}
    <div class="row">
      <button class="btn" id="qPrev" ${qi?'':'disabled'}>Previous</button>
      ${!r&&!timed?`<button class="btn p" id="qSub" ${sel==null?'disabled':''}>Submit answer</button>`:''}
@@ -454,7 +459,8 @@ $('bSys').addEventListener('click',e=>{
   renderChips();
 });
 function pool(src){
-  return Q.filter(q=>pick.has(q.s)&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)));
+  const bank=$('bBank').value;
+  return Q.filter(q=>pick.has(q.s)&&(bank==='all'||(bank==='mm')===(q.src==='MedMCQA'))&&(src==='all'||(src==='new'&&!S.ans[q.id])||(src==='wrong'&&S.ans[q.id]&&!S.ans[q.id].ok)));
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 $('bStart').addEventListener('click',()=>{

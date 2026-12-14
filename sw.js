@@ -1,9 +1,10 @@
 // Offline support. Bump VERSION whenever you change the files listed in SHELL.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'step1-' + VERSION;
 const SHELL = [
   './',
   './index.html',
+  './questions-medmcqa.js',
   './manifest.webmanifest',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',
