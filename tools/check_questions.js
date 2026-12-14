@@ -16,7 +16,8 @@ const mm = box.window.MEDMCQA || [];
 
 const SYSTEMS = ['Cardiovascular', 'Renal', 'Respiratory', 'Gastrointestinal', 'Endocrine', 'Reproductive',
   'Neurology', 'Psychiatry', 'Musculoskeletal', 'Heme & onc', 'Immunology', 'Biochem & genetics', 'Biostats & ethics',
-  'Infectious disease', 'General principles', 'Skin'];
+  'Infectious disease', 'General principles', 'Skin', 'Multisystem', 'Ethics & communication',
+  'Biostatistics & epidemiology'];
 const DISCIPLINES = ['Anatomy', 'Behavioral science', 'Biochemistry', 'Biostatistics', 'Ethics', 'Genetics',
   'Histology', 'Immunology', 'Microbiology', 'Pathology', 'Pharmacology', 'Physiology'];
 
@@ -56,7 +57,7 @@ for (const q of [...own, ...mm]) {
     if (e.t === 'bar' && !(e.cats && e.y && e.series.every(s => s.vals.length === e.cats.length))) bad(id, 'bar graph needs one value per category in every series');
     if (e.t === 'ecg' && !RHYTHMS.includes(e.rhythm)) bad(id, `unknown EKG rhythm "${e.rhythm}"`);
   }
-  if (mine && /\b(choice|option|answer) [A-F]\b|\([A-F]\)/.test((q.x || '') + q.k + q.c.map(c => c[1]).join(' ')))
+  if (mine && /\b(choice|option|answer) [A-F]\b|(?<!Rh)\([A-F]\)/.test((q.x || '') + q.k + q.c.map(c => c[1]).join(' ')))
     bad(id, 'refers to a choice by letter, but letters change when choices are shuffled');
 }
 
