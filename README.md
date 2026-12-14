@@ -32,3 +32,8 @@ This is a prototype. The 24 questions and 36 flashcards were written for this ap
 ## License
 
 The app's code and the questions and flashcards written for it are released under the [MIT License](LICENSE). Content from other sources keeps its own license, listed below.
+
+## Question sources
+
+- **Written for this app:** the 24 original sample questions and 36 flashcards (MIT License).
+- **MedMCQA** (coming soon): a selection of basic-science questions from [MedMCQA](https://medmcqa.github.io) by Pal, Umapathi and Sankarasubbu (CHIL 2022), used under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). These come from Indian medical entrance exams, so they are shorter recall questions rather than Step 1-style patient vignettes. `tools/import_medmcqa.py` rebuilds the selection from the original data.

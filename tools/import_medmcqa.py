@@ -1,0 +1,140 @@
+"""Build questions-medmcqa.js from the MedMCQA dataset.
+
+MedMCQA (https://medmcqa.github.io) is released under the Apache License 2.0.
+This script picks a small, Step 1-relevant subset and writes it as a JavaScript
+file the app loads next to index.html.
+
+Usage:
+    python tools/import_medmcqa.py path/to/train.json [--count 500] [--seed 1]
+
+The input is MedMCQA's JSON Lines file (one question per line), with fields
+question, opa, opb, opc, opd, cop, exp, subject_name, topic_name, choice_type, id.
+cop is 1-4 in the original release and 0-3 in the Hugging Face copy; both work.
+"""
+import argparse
+import html
+import json
+import random
+import re
+from collections import defaultdict
+
+# MedMCQA subject -> discipline label used in the app. Clinical subjects are left out.
+SUBJECTS = {
+    'Anatomy': 'Anatomy',
+    'Physiology': 'Physiology',
+    'Biochemistry': 'Biochemistry',
+    'Pathology': 'Pathology',
+    'Pharmacology': 'Pharmacology',
+    'Microbiology': 'Microbiology',
+    'Psychiatry': 'Behavioral science',
+    'Social & Preventive Medicine': 'Biostatistics',
+}
+
+# Organ system, guessed from keywords in the topic and question. First match wins.
+SYSTEMS = [
+    ('Biostats & ethics', r'sensitivity|specificity|predictive value|odds ratio|relative risk|incidence|prevalence|bias|study design|cohort|case.control|confidence interval|p.value|ethic|consent'),
+    ('Psychiatry', r'schizophren|depress|bipolar|anxiety|antipsychotic|antidepressant|lithium|personality disorder|psychos|delusion|hallucinat|benzodiazepine'),
+    ('Cardiovascular', r'heart|cardiac|myocard|coronary|aort|arter|vein|venous|atri|ventric|valve|murmur|hypertens|angina|ecg|endocardit|pericard|digoxin|statin|antiarrhythm'),
+    ('Respiratory', r'lung|pulmon|bronch|alveol|pleura|trache|larynx|asthma|copd|pneumon|tubercul|respirat|surfactant|ventilation|dead space|spirometr'),
+    ('Renal', r'kidney|renal|nephr|glomerul|tubul|urin|bladder|ureter|diuretic|acid.base|acidosis|alkalosis|sodium|potassium'),
+    ('Gastrointestinal', r'liver|hepat|biliar|gall|pancrea|stomach|gastr|duoden|jejun|ileum|colon|bowel|intestin|esophag|oesophag|cirrhos|jaundice|bilirubin|diarrh'),
+    ('Endocrine', r'thyroid|parathyroid|adrenal|cortisol|insulin|diabet|pituitar|hypothalam|growth hormone|aldosterone|pheochromocytoma|glucagon'),
+    ('Reproductive', r'ovar|uter|cervi|testi|prostat|breast|pregnan|placent|sperm|estrogen|oestrogen|progesterone|testosterone|menstru|gonad'),
+    ('Neurology', r'brain|cereb|spinal|nerve|neuro|cranial|seizure|epilep|stroke|mening|parkinson|alzheimer|dementia|plexus|thalam|cortex|cortical|basal ganglia|retina|eye|ear'),
+    ('Musculoskeletal', r'bone|muscle|joint|tendon|ligament|fractur|arthrit|osteo|gout|skin|derm|collagen|cartilage'),
+    ('Heme & onc', r'anemi|anaemi|hemoglobin|haemoglobin|platelet|coagul|bleeding|thromb|leukemi|leukaemi|lymphoma|myeloma|blood|erythro|neutrophil|iron|b12|folate|tumou?r|cancer|carcinoma|sarcoma|oncogene|chemotherap'),
+    ('Immunology', r'immun|antibod|antigen|hypersensitiv|complement|t.cell|b.cell|mhc|hla|cytokine|vaccin|transplant'),
+    ('Biochem & genetics', r'enzyme|metabol|glycoly|krebs|citric acid|gluconeogen|glycogen|lipid|cholesterol|amino acid|urea cycle|vitamin|dna|rna|gene|chromosom|mutation|inherit|purine|pyrimidine'),
+]
+DEFAULT_SYSTEM = {
+    'Anatomy': 'Musculoskeletal', 'Physiology': 'General principles', 'Biochemistry': 'Biochem & genetics',
+    'Pathology': 'General principles', 'Pharmacology': 'General principles', 'Microbiology': 'Infectious disease',
+    'Psychiatry': 'Psychiatry', 'Social & Preventive Medicine': 'Biostats & ethics',
+}
+
+# Question styles that don't fit a single-best-answer quiz.
+SKIP = re.compile(r'all of the above|none of the above|both a and b|all except|except\b|not true|false statement|\ba\s*&\s*b\b|\(\s*[a-d]\s*\)\s*&', re.I)
+
+def clean(s):
+    s = re.sub(r'\s+', ' ', (s or '').replace(' ', ' ')).strip()
+    return html.escape(s, quote=False)
+
+def short_exp(s, limit=700):
+    s = clean(s)
+    s = re.sub(r'^(ans(wer)?[\s.:\-]*(is)?\s*[\'"(]?[a-d][\'")]?[\s.:\-]*(i\.?\s?e\.?[\s,:]*)?)', '', s, flags=re.I)
+    s = re.sub(r'\s*ref[\s.:\-]+.*$', '', s, flags=re.I)  # drop textbook page references
+    if len(s) > limit:
+        cut = s[:limit]
+        s = cut[:cut.rfind('. ') + 1] if '. ' in cut else cut + '...'
+    return s
+
+def system_for(row):
+    text = ((row.get('topic_name') or '') + ' ' + row['question']).lower()
+    for name, pat in SYSTEMS:
+        if re.search(pat, text):
+            return name
+    return DEFAULT_SYSTEM[row['subject_name']]
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('src')
+    ap.add_argument('--count', type=int, default=500)
+    ap.add_argument('--seed', type=int, default=1)
+    ap.add_argument('--out', default='questions-medmcqa.js')
+    args = ap.parse_args()
+
+    pools = defaultdict(list)
+    one_based = True
+    with open(args.src, encoding='utf-8') as f:
+        rows = [json.loads(line) for line in f if line.strip()]
+    if any(r.get('cop') == 0 for r in rows):
+        one_based = False
+    for r in rows:
+        if r.get('subject_name') not in SUBJECTS or r.get('choice_type') != 'single':
+            continue
+        exp = r.get('exp') or ''
+        opts = [r.get(k) or '' for k in ('opa', 'opb', 'opc', 'opd')]
+        if len(exp.strip()) < 80 or not all(o.strip() for o in opts) or len(set(o.strip().lower() for o in opts)) < 4:
+            continue
+        if SKIP.search(r['question']) or any(SKIP.search(o) for o in opts):
+            continue
+        if len(r['question']) < 25 or '?' in r['question'][:3]:
+            continue
+        pools[r['subject_name']].append(r)
+
+    rng = random.Random(args.seed)
+    per = args.count // len(SUBJECTS)
+    picked = []
+    for subj in SUBJECTS:
+        pool = sorted(pools[subj], key=lambda r: r['id'])
+        rng.shuffle(pool)
+        picked += pool[:per]
+
+    out = []
+    for r in picked:
+        a = r['cop'] - 1 if one_based else r['cop']
+        out.append({
+            'id': 'mm-' + r['id'],
+            's': system_for(r),
+            'd': SUBJECTS[r['subject_name']],
+            'q': clean(r['question']),
+            'c': [[clean(r[k]), ''] for k in ('opa', 'opb', 'opc', 'opd')],
+            'a': a,
+            'k': short_exp(r['exp']),
+            'src': 'MedMCQA',
+        })
+    with open(args.out, 'w', encoding='utf-8') as f:
+        f.write('// Generated by tools/import_medmcqa.py from MedMCQA (https://medmcqa.github.io), Apache License 2.0.\n')
+        f.write('// Pal, Umapathi and Sankarasubbu, "MedMCQA", CHIL 2022. Do not edit by hand.\n')
+        f.write('window.MEDMCQA=')
+        json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+        f.write(';\n')
+    counts = defaultdict(int)
+    for q in out:
+        counts[q['s']] += 1
+    print(len(out), 'questions written to', args.out)
+    for k, v in sorted(counts.items(), key=lambda x: -x[1]):
+        print(f'  {v:4d}  {k}')
+
+if __name__ == '__main__':
+    main()
