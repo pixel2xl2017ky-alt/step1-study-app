@@ -2332,24 +2332,40 @@ window.ORIGINAL_QUESTIONS=[
  k:'Phenytoin, ethanol and high-dose aspirin follow zero-order kinetics: a constant amount is eliminated per unit time, so small dose increases can cause large rises in concentration.'
 },
 {
- id:'gp4', s:'General principles', d:'Pharmacology',
- q:'A pharmacology student studies an isolated strip of guinea pig ileum suspended in an oxygenated organ bath at 37°C. The strip is attached to a force transducer, and increasing concentrations of acetylcholine are added to the bath. The strength of contraction is recorded at each concentration and expressed as a percentage of the largest contraction the tissue can make. The bath is then washed out, the tissue is allowed to recover for 30 minutes, and the experiment is repeated after an unknown drug X is added to the bath at a fixed concentration. A third run is done with a higher fixed concentration of drug X. Between runs, contraction in response to a high concentration of potassium chloride stays the same, showing that the muscle itself is not damaged. The student notes that the effect of drug X disappears completely after the bath is washed several times. Tetrodotoxin, which blocks nerve conduction, does not change the response to acetylcholine. The results are shown.',
- ex:[
-  {"t":"line","title":"Ileum contraction in response to acetylcholine","x":{"label":"log [acetylcholine] (M)","min":-9,"max":-3,"step":1},"y":{"label":"Contraction (% of maximum)","min":0,"max":100,"step":20},"series":[{"name":"Acetylcholine alone","pts":[[-9,2],[-8,10],[-7.5,30],[-7,55],[-6.5,80],[-6,93],[-5,99],[-4,100]]},{"name":"With drug X (low)","dash":true,"pts":[[-8,2],[-7,10],[-6.5,30],[-6,55],[-5.5,80],[-5,93],[-4,99],[-3,100]]},{"name":"With drug X (high)","dash":true,"pts":[[-7,2],[-6,10],[-5.5,30],[-5,55],[-4.5,80],[-4,93],[-3,99]]}]}
- ],
- ask:'Drug X is most likely which of the following?',
- c:[
-  ['Neostigmine', 'A cholinesterase inhibitor that slows breakdown of acetylcholine. It would shift the curve to the left (more potent), not to the right.'],
-  ['Pancuronium', 'Blocks nicotinic receptors at the skeletal neuromuscular junction. Ileal smooth muscle contracts through M3 muscarinic receptors.'],
-  ['Phenoxybenzamine', 'An irreversible (noncompetitive) α-adrenergic antagonist. Irreversible antagonists lower the maximum response, and it acts on α receptors, not on muscarinic receptors in the ileum.'],
-  ['Atropine', 'Correct. Atropine is a reversible, competitive muscarinic antagonist. The curves shift to the right in parallel with the same maximum, and more antagonist shifts them further. Washing removes it.'],
-  ['Hexamethonium', 'Blocks nicotinic receptors in autonomic ganglia. Acetylcholine acts directly on muscarinic receptors on the smooth muscle, and tetrodotoxin showed nerves are not needed for the response.'],
-  ["Edrophonium", "Edrophonium inhibits acetylcholinesterase, which would increase, not block, the effect of acetylcholine."]
- ],
- a:3,
- x:'A competitive antagonist binds the same site as the agonist reversibly. Enough agonist can outcompete it, so the maximum (efficacy) is unchanged while potency falls (higher EC50): a parallel rightward shift. A noncompetitive or irreversible antagonist lowers the maximum response. A partial agonist alone produces a lower maximum.',
- k:'Competitive antagonists shift the dose-response curve to the right without lowering the maximum; noncompetitive antagonists lower the maximum.'
-},
+  "id": "gp4",
+  "s": "General principles",
+  "d": "Pharmacology",
+  "q": "In a tissue-bath experiment, strips of guinea pig ileum are exposed to increasing concentrations of a full muscarinic agonist, and contraction is recorded as a percentage of the maximal response. Curve 1 is the control. The experiment is repeated after adding a fixed concentration of drug Y, giving curve 2: the maximal contraction falls to 55% of control and the concentration producing half of that reduced maximum is unchanged from control. When drug Y is given alone at high concentration, it produces a contraction of about 55% of the maximal response seen with the full agonist, and this effect is abolished by atropine. Washing the tissue restores the control curve.",
+  "ask": "Which best describes drug Y?",
+  "c": [
+   [
+    "A competitive antagonist at the muscarinic receptor",
+    "A competitive antagonist shifts the curve rightward without lowering the maximum and produces no effect of its own."
+   ],
+   [
+    "An irreversible antagonist at the muscarinic receptor",
+    "An irreversible antagonist lowers the maximum but is not reversed by washing and does not contract the tissue by itself."
+   ],
+   [
+    "A partial agonist at the muscarinic receptor, which lowers the maximum achievable response when it competes with a full agonist",
+    "A partial agonist binds the same receptor but has lower intrinsic efficacy, so it produces a submaximal effect alone and, by occupying receptors, caps the response to a full agonist. Its own effect is blocked by a competitive antagonist such as atropine, and washout reverses it."
+   ],
+   [
+    "An inverse agonist at the muscarinic receptor",
+    "An inverse agonist reduces constitutive activity below baseline rather than producing contraction."
+   ],
+   [
+    "A physiologic antagonist acting through a different receptor",
+    "Its blockade by atropine shows it acts at the muscarinic receptor itself."
+   ],
+   [
+    "An allosteric potentiator of the muscarinic receptor",
+    "A potentiator would shift the agonist curve leftward or raise the response, not cap it."
+   ]
+  ],
+  "a": 2,
+  "k": "A partial agonist has submaximal intrinsic efficacy: alone it gives a partial response blocked by a competitive antagonist, and with a full agonist it lowers the maximal response without changing the EC50 of the reduced curve."
+ },
 {
  id:'gp5', s:'General principles', d:'Pathology',
  q:'A 61-year-old man is admitted to the coronary care unit with crushing chest pain that began 6 hours earlier while he was shoveling snow. He has hypertension, hyperlipidemia and type 2 diabetes and smokes 1 pack a day. He takes lisinopril, metformin and atorvastatin. He works as a bus driver and lives with his wife. An ECG on arrival showed ST elevation in leads V1 through V4, and troponin I was 18 ng/mL. Reperfusion could not be performed because of a delay in transfer, and he was treated with aspirin, heparin, a β-blocker and a statin. His pain resolved over the first day. On day 3 he suddenly becomes short of breath and loses consciousness. Temperature before the event was 37.9°C, pulse was 98/min and blood pressure was 104/66 mm Hg. Resuscitation is unsuccessful. At autopsy, the anterior wall of the left ventricle is soft and yellow-tan with a red-brown rim, and there is a rupture of the interventricular septum. A section from the center of the infarct is examined under the microscope. He had felt well enough to walk in the hallway on day 2. He had no chest pain after day 1, and his ECG on day 2 showed evolving Q waves. He had no arrhythmias on the monitor before the collapse. His wife says he was in good spirits. He had no fever before day 2.',
