@@ -1921,10 +1921,10 @@ window.ORIGINAL_QUESTIONS.push(
  c:[
   ['Angiotensin-converting enzyme 2 (ACE2), bound by the viral spike protein and primed by the host protease TMPRSS2', 'Correct. SARS-CoV-2 (coronavirus, +ssRNA, enveloped) spike protein binds ACE2 on respiratory epithelium (type II pneumocytes, nasal cells), heart, gut, kidney and endothelium; TMPRSS2 cleaves spike for fusion. Severe disease: ARDS (diffuse alveolar damage), hypercoagulability (microthrombi, VTE), cytokine release. Risk factors: age, obesity, diabetes, immunosuppression. Anosmia from infection of olfactory support cells. mRNA vaccines encode spike.'],
   ['Sialic acid residues via hemagglutinin', 'Influenza.'],
-  ['The acetylcholine receptor', 'Rabies.'],
-  ['CD21 (CR2)', 'EBV.'],
+  ['The acetylcholine receptor', 'Used by rabies virus.'],
+  ['CD21 (CR2)', 'Used by EBV.'],
   ['ICAM-1', 'Rhinovirus.'],
-  ['CD4 with CCR5', 'HIV.']
+  ['CD4 with CCR5', 'Used by HIV.']
  ], a:0,
  k:'SARS-CoV-2: +ssRNA coronavirus; spike binds ACE2, TMPRSS2 priming; ARDS, microthrombi, anosmia; risk age, obesity, diabetes.'
 },
