@@ -782,7 +782,7 @@ gp64	4	General principles	Pharmacology	Clinical trial phases
 gp65	4	General principles	Behavioral science	Developmental milestones toddler
 gp66	4	General principles	Microbiology	Bacterial capsule and vaccines
 gp67	4	General principles	Pharmacology	Penicillin mechanism and beta-lactamase
-hm45	4	Heme & onc	Physiology	Hemoglobin structure and oxygen binding
+hm45	4	Heme & onc	Physiology	Myoglobin vs hemoglobin oxygen binding (cooperativity)
 hm46	4	Heme & onc	Pathology	Factor V Leiden
 hm47	4	Heme & onc	Microbiology	Babesiosis
 hm48	4	Heme & onc	Pathology	Prothrombin mutation
@@ -800,7 +800,7 @@ im34	4	Immunology	Pharmacology	Azathioprine
 mu40	4	Multisystem	Physiology	Malignant hyperthermia
 mu41	4	Multisystem	Biochemistry	Refeeding hypophosphatemia
 mu42	4	Multisystem	Microbiology	Leptospirosis
-mu43	4	Multisystem	Pathology	Serotonin vs neuroleptic syndromes in polypharmacy
+mu43	4	Multisystem	Pathology	Hemophagocytic lymphohistiocytosis
 mu44	4	Multisystem	Biochemistry	Bariatric surgery deficiencies
 ms40	4	Musculoskeletal	Anatomy	Meniscal tear and unhappy triad
 ms41	4	Musculoskeletal	Pathology	Polymyositis vs inclusion body myositis
@@ -853,7 +853,7 @@ rs49	4	Respiratory	Physiology	CO2 transport as bicarbonate (chloride shift)
 rs50	4	Respiratory	Anatomy	Pleural reflection and thoracentesis site
 rs51	4	Respiratory	Pathology	Fat embolism after femur fracture
 rs52	4	Respiratory	Physiology	Haldane and Bohr effects
-sk28	4	Skin	Genetics	Albinism tyrosinase
+sk28	4	Skin	Genetics	Epidermolysis bullosa simplex (keratin 5/14)
 sk29	4	Skin	Microbiology	Molluscum contagiosum
 sk30	4	Skin	Pathology	Stevens-Johnson and TEN
 sk31	4	Skin	Histology	Langerhans cells
