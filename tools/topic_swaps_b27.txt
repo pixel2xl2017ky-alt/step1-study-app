@@ -1,0 +1,2 @@
+rs251	Pathology	Ventilator-associated pneumonia: diagnosis and prevention
+mu319	Pharmacology	Lipid emulsion rescue in local anesthetic systemic toxicity
