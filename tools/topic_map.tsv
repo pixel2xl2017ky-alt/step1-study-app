@@ -3392,7 +3392,7 @@ ms139	16	Musculoskeletal	Pathology	Polymyositis
 ms140	17	Musculoskeletal	Pharmacology	Glucocorticoids in rheumatology
 ms141	17	Musculoskeletal	Immunology	Anti-dsDNA and anti-Smith (new angle vs ms52)
 ms142	17	Musculoskeletal	Microbiology	Borrelia burgdorferi
-ms143	17	Musculoskeletal	Anatomy	Guyon canal
+ms143	17	Musculoskeletal	Anatomy	Popliteal (Baker) cyst rupture
 ms144	17	Musculoskeletal	Histology	Endochondral vs intramembranous ossification (new angle vs ms51)
 ms145	17	Musculoskeletal	Physiology	Bone remodeling: RANKL and OPG (new angle vs ms68)
 ms146	17	Musculoskeletal	Pathology	Enchondroma
@@ -3926,9 +3926,9 @@ gp202	17	General principles	Physiology	Action potential ion conductance (new ang
 gp203	17	General principles	Pharmacology	Dose-response curves: potency vs efficacy
 gp204	17	General principles	Microbiology	Transposons
 gp205	17	General principles	Immunology	Vaccine immune response: primary vs secondary (new angle vs im22)
-gp206	17	General principles	Biochemistry	Enzyme inhibition: competitive vs noncompetitive
+gp206	17	General principles	Biochemistry	Irreversible enzyme inhibition: aspirin and platelet COX-1
 gp207	17	General principles	Genetics	Robertsonian translocation (new angle vs bc41)
-gp208	17	General principles	Pathology	Amyloidosis overview
+gp208	17	General principles	Pathology	AL amyloidosis (light chain)
 gp209	17	General principles	Physiology	Body fluid compartments (new angle vs mu51, gp154)
 gp210	18	General principles	Pharmacology	Partial agonists
 gp211	18	General principles	Microbiology	Acid-fast staining
@@ -4258,7 +4258,7 @@ mu156	17	Multisystem	Behavioral science	Sleep physiology across life span
 mu157	17	Multisystem	Immunology	Cryoglobulinemic vasculitis with hepatitis C
 mu158	17	Multisystem	Histology	Telomeres and cellular senescence
 mu159	17	Multisystem	Anatomy	Body cavity formation and diaphragm development
-mu160	17	Multisystem	Pharmacology	Scombroid poisoning: histamine from spoiled fish
+mu160	17	Multisystem	Pharmacology	Pit viper envenomation: venom coagulopathy and antivenom
 mu161	17	Multisystem	Microbiology	African trypanosomiasis: sleeping sickness
 mu162	17	Multisystem	Pathology	Anorexia nervosa medical complications: bradycardia, osteoporosis, hypokalemia
 mu163	17	Multisystem	Physiology	Physiologic changes of pregnancy across systems
