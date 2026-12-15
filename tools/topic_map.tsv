@@ -316,7 +316,7 @@ en22	1	Endocrine	Pathology	Thyroid storm (fever, delirium, tachyarrhythmia, hear
 en23	1	Endocrine	Physiology	Resistance to thyroid hormone (THRB): ↑free T4/T3 with normal/↑TSH, normal TRH response and α-subunit; mixed h
 en24	1	Endocrine	Anatomy	Thyroglossal duct cysts are midline neck masses that move with swallowing and tongue protrusion, remnants of t
 et20	1	Ethics & communication	Ethics	Valid informed consent requires capacity, disclosure (nature of procedure, risks, benefits, alternatives inclu
-et21	1	Ethics & communication	Behavioral science	To explore nonadherence, use reflective listening and open-ended questions (for example "Tell me more about…")
+et21	1	Ethics & communication	Behavioral science	"To explore nonadherence, use reflective listening and open-ended questions (for example ""Tell me more about…"")"
 et22	1	Ethics & communication	Ethics	Research informed consent requires disclosure of purpose, procedures, risks, benefits, alternatives, confident
 et23	1	Ethics & communication	Ethics	A capable patient has the right to her diagnosis. Therapeutic privilege (withholding information) is reserved 
 et24	1	Ethics & communication	Ethics	Emergency exception: when a patient lacks capacity, no surrogate or known wishes are available, and delay woul
@@ -337,7 +337,7 @@ gi29	1	Gastrointestinal	Pathology	Boerhaave syndrome: transmural esophageal rupt
 gi30	1	Gastrointestinal	Physiology	Secretin (duodenal S cells) responds to acid in the duodenum and stimulates bicarbonate secretion from pancrea
 gi31	1	Gastrointestinal	Microbiology	Hepatitis C: enveloped RNA flavivirus spread by blood, chronic in most adults because hypervariable envelope p
 gp21	1	General principles	Pharmacology	Bioavailability F = (AUC oral/dose oral) ÷ (AUC IV/dose IV). Drugs with high hepatic extraction (morphine, pro
-gp22	1	General principles	Pharmacology	Anticholinergic toxidrome ("hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter, full
+gp22	1	General principles	Pharmacology	"Anticholinergic toxidrome (""hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter, full"
 gp23	1	General principles	Microbiology	Gram-positive bacteria have thick peptidoglycan (with teichoic acids) that retains crystal violet; gram-negati
 gp24	1	General principles	Histology	Reversible injury: ATP depletion → Na+/K+-ATPase failure → cellular swelling, blebs, ER dilation and ribosome 
 gp25	1	General principles	Pharmacology	Maintenance dose rate = clearance × target steady-state concentration (÷ bioavailability for oral drugs). Load
@@ -352,7 +352,7 @@ hm17	1	Heme & onc	Pathology	Iron deficiency anemia (low ferritin, high TIBC, mic
 hm18	1	Heme & onc	Pharmacology	Unfractionated heparin: antithrombin inhibits thrombin and Xa equally, IV, aPTT monitoring, protamine reversal
 hm19	1	Heme & onc	Immunology	Febrile nonhemolytic transfusion reaction: fever/chills within hours, no hemolysis; donor leukocyte cytokines 
 hm20	1	Heme & onc	Pathology	β-Thalassemia major: β-globin mutations (often splice or promoter) leave excess α chains that precipitate, cau
-hm21	1	Heme & onc	Physiology	Fetal blood formation: yolk sac → liver → spleen → bone marrow ("Young Liver Synthesizes Blood"). Marrow fibro
+hm21	1	Heme & onc	Physiology	"Fetal blood formation: yolk sac → liver → spleen → bone marrow (""Young Liver Synthesizes Blood""). Marrow fibro"
 hm22	1	Heme & onc	Pathology	α-Thalassemia: 1 gene deleted = silent; 2 = trait (mild microcytosis); 3 = HbH disease (β4 tetramers, hemolysi
 hm23	1	Heme & onc	Histology	Hairy cell leukemia: older men, massive splenomegaly, pancytopenia with monocytopenia, dry tap, hair-like proj
 hm24	1	Heme & onc	Pathology	Aplastic anemia: pancytopenia with low reticulocytes and an empty, fatty marrow without fibrosis or malignant 
@@ -397,7 +397,7 @@ ps18	1	Psychiatry	Behavioral science	Bipolar II = hypomania (4 or more days, no 
 ps19	1	Psychiatry	Pharmacology	SSRI/SNRI discontinuation syndrome (paroxetine, venlafaxine): dizziness, brain zaps, nausea, irritability, flu
 rn14	1	Renal	Physiology	Afferent constriction: GFR and RPF fall, FF same. Efferent constriction: GFR rises, RPF falls, FF rises (angio
 rn15	1	Renal	Pathology	IgA nephropathy: episodic gross hematuria 1–3 days after a URI or GI infection, mesangial IgA deposits, normal
-rn16	1	Renal	Anatomy	The ureter passes under the uterine artery ("water under the bridge") near the cervix, a common site of ureter
+rn16	1	Renal	Anatomy	"The ureter passes under the uterine artery (""water under the bridge"") near the cervix, a common site of ureter"
 rn17	1	Renal	Physiology	In low renal perfusion, GFR depends on prostaglandin afferent dilation and angiotensin II efferent constrictio
 rn18	1	Renal	Pathology	Rapidly progressive GN = crescents (parietal epithelial cells, macrophages, fibrin). By immunofluorescence: li
 rn19	1	Renal	Physiology	Ammoniagenesis: PCT glutamine → NH₄⁺ + new HCO₃⁻; diffusion trapping in collecting duct; main adaptive acid ex
@@ -540,7 +540,7 @@ ps20	2	Psychiatry	Behavioral science	Schizophrenia: ≥6 months with ≥2 of del
 ps21	2	Psychiatry	Behavioral science	Psychosis by duration: brief psychotic disorder 1 day–<1 month; schizophreniform 1–6 months; schizophrenia ≥6 
 ps22	2	Psychiatry	Behavioral science	Delusional disorder: ≥1 month of nonbizarre (or bizarre) delusions without other prominent psychotic symptoms;
 ps23	2	Psychiatry	Behavioral science	Schizoaffective disorder: mood episodes (manic or depressive) for most of the illness + ≥2 weeks of psychosis 
-ps24	2	Psychiatry	Pharmacology	TCA adverse effects ("3 Cs": convulsions, coma, cardiotoxicity): anticholinergic (muscarinic), α1 blockade (or
+ps24	2	Psychiatry	Pharmacology	"TCA adverse effects (""3 Cs"": convulsions, coma, cardiotoxicity): anticholinergic (muscarinic), α1 blockade (or"
 ps25	2	Psychiatry	Behavioral science	GAD: excessive worry ≥6 months about multiple things + ≥3 of restlessness, fatigue, poor concentration, irrita
 rn23	2	Renal	Physiology	Glucose titration: threshold ~200 mg/dL (first appears in urine), Tm ~375 mg/min (all nephrons saturated). Spl
 rn24	2	Renal	Histology	Chronic pyelonephritis: recurrent infection with reflux or obstruction; asymmetric coarse scars over blunted c
@@ -613,7 +613,7 @@ et42	3	Ethics & communication	Ethics	Best-interest standard: used when the patie
 et43	3	Ethics & communication	Ethics	Living will: instructions for specific situations (often terminal illness or permanent unconsciousness). If th
 et44	3	Ethics & communication	Ethics	Durable power of attorney for health care (health care proxy) designates the surrogate and outranks default fa
 et45	3	Ethics & communication	Behavioral science	Cultural humility: explore the patient's explanatory model (what she thinks causes the illness and how it shou
-et46	3	Ethics & communication	Ethics	DNR in the operating room: not automatically suspended; "required reconsideration" with the patient to define 
+et46	3	Ethics & communication	Ethics	"DNR in the operating room: not automatically suspended; ""required reconsideration"" with the patient to define "
 et47	3	Ethics & communication	Ethics	Consent extends to who performs the operation when the patient has been told; substituting the primary surgeon
 et48	3	Ethics & communication	Ethics	Brain death: irreversible coma, absent brainstem reflexes, apnea (no breaths at PaCO2 ≥60 or +20); exclude con
 gi43	3	Gastrointestinal	Pharmacology	Cimetidine: H2 blocker that inhibits CYP450 (↑warfarin, phenytoin, theophylline), antiandrogenic (gynecomastia
@@ -751,8 +751,8 @@ en52	4	Endocrine	Pathology	Empty sella: primary (arachnoid herniation, obese hyp
 en53	4	Endocrine	Physiology	HHS: older T2DM, glucose often >600, osmolality >320, minimal ketones (residual insulin suppresses lipolysis),
 et49	4	Ethics & communication	Behavioral science	Spiritual history (FICA: Faith, Importance, Community, Address in care): open, respectful exploration; offer c
 et50	4	Ethics & communication	Ethics	Organ donation: hospitals must refer deaths/imminent deaths to the OPO; trained requesters approach families; 
-et51	4	Ethics & communication	Ethics	Requests for nonbeneficial ("futile") treatment: communicate, explore goals, recommend clearly, involve pallia
-et52	4	Ethics & communication	Behavioral science	Discussing weight: ask permission, use neutral terms ("weight," "BMI"), person-first language, link to patient
+et51	4	Ethics & communication	Ethics	"Requests for nonbeneficial (""futile"") treatment: communicate, explore goals, recommend clearly, involve pallia"
+et52	4	Ethics & communication	Behavioral science	"Discussing weight: ask permission, use neutral terms (""weight,"" ""BMI""), person-first language, link to patient"
 et53	4	Ethics & communication	Ethics	Medical aid in dying (some US states): capable adult, terminal illness (<6 months), self-administered prescrip
 et54	4	Ethics & communication	Ethics	Palliative sedation: proportional sedation for refractory symptoms at end of life with consent; justified by d
 et55	4	Ethics & communication	Ethics	Hospice: prognosis ≤6 months if disease runs usual course (2 physicians certify), comfort-focused care, any di
@@ -802,7 +802,7 @@ mu41	4	Multisystem	Physiology	Thyrotoxic periodic paralysis: Asian men, hyperthy
 mu42	4	Multisystem	Immunology	Behçet disease: recurrent painful oral and genital aphthous ulcers, uveitis with hypopyon, erythema nodosum an
 mu43	4	Multisystem	Pathology	HLH: defective cytotoxic lymphocyte killing (perforin) or triggers (EBV, malignancy) → IFN-gamma-driven macrop
 mu44	4	Multisystem	Biochemistry	After gastric bypass: deficiencies in B12 (less IF/acid), iron (duodenal bypass), calcium/vitamin D, folate, t
-ms40	4	Musculoskeletal	Anatomy	"Unhappy triad": lateral blow to planted knee → ACL (Lachman/anterior drawer), MCL (valgus laxity), meniscus t
+ms40	4	Musculoskeletal	Anatomy	Unhappy triad: lateral blow to planted knee → ACL (Lachman/anterior drawer), MCL (valgus laxity), meniscus t
 ms41	4	Musculoskeletal	Pathology	Inclusion body myositis: age >50, quadriceps and finger flexor weakness, slow, steroid-resistant; biopsy shows
 ms42	4	Musculoskeletal	Anatomy	Supracondylar humerus fracture (child, extension type): brachial artery + median/anterior interosseous nerve (
 ms43	4	Musculoskeletal	Pathology	Osteoporosis: ↓bone mass with normal mineralization; labs normal. Postmenopausal: estrogen loss → ↑RANKL/osteo
@@ -810,7 +810,7 @@ ms44	4	Musculoskeletal	Anatomy	Scaphoid fracture: FOOSH, anatomic snuffbox tende
 ms45	4	Musculoskeletal	Physiology	Smooth muscle contraction: Ca2+–calmodulin → MLCK → myosin light chain phosphorylation → cross-bridge cycling.
 ms46	4	Musculoskeletal	Pathology	Osteopetrosis: failed osteoclast resorption (carbonic anhydrase II, proton pump, CLCN7) → dense brittle bone, 
 ms47	4	Musculoskeletal	Pharmacology	TNF-alpha inhibitors (infliximab, adalimumab, certolizumab, golimumab, etanercept decoy receptor): screen for 
-ne48	4	Neurology	Pathology	Watershed infarcts: systemic hypotension → ACA–MCA border (bilateral proximal arm/leg weakness, "man in a barr
+ne48	4	Neurology	Pathology	"Watershed infarcts: systemic hypotension → ACA–MCA border (bilateral proximal arm/leg weakness, ""man in a barr"
 ne49	4	Neurology	Behavioral science	Sleep deprivation: ↑adenosine (homeostatic drive) → slow-wave (N3) rebound first, then REM rebound. N3 = delta
 ne50	4	Neurology	Physiology	Blood-brain barrier: endothelial tight junctions + basement membrane + astrocyte foot processes. Lipid-soluble
 ne51	4	Neurology	Pathology	Carotid stenosis TIA: amaurosis fugax (ipsilateral eye) + contralateral hemiparesis. Symptomatic 70–99% stenos
@@ -818,7 +818,7 @@ ne52	4	Neurology	Anatomy	Central cord syndrome: hyperextension in elderly with s
 ne53	4	Neurology	Microbiology	Poliovirus: picornavirus, fecal–oral; destroys anterior horn cells → asymmetric flaccid paralysis, areflexia, 
 ne54	4	Neurology	Pathology	MS: autoimmune CNS demyelination, lesions separated in time and space; optic neuritis, INO, Lhermitte sign; pe
 ne55	4	Neurology	Physiology	Cushing reflex: ↑ICP → ↓CPP → brainstem ischemia → sympathetic hypertension → baroreceptor bradycardia; irregu
-ne56	4	Neurology	Histology	Oligodendroglioma: adult frontal lobe, seizures, calcified; "fried egg" cells, chicken-wire capillaries; IDH m
+ne56	4	Neurology	Histology	"Oligodendroglioma: adult frontal lobe, seizures, calcified; ""fried egg"" cells, chicken-wire capillaries; IDH m"
 ne57	4	Neurology	Pathology	PML: JC virus reactivation (AIDS, natalizumab, rituximab) destroys oligodendrocytes → nonenhancing multifocal 
 ne58	4	Neurology	Anatomy	Facial palsy: UMN lesion (stroke) → contralateral lower face only (forehead spared, bilateral input). LMN lesi
 ps31	4	Psychiatry	Behavioral science	Trauma-related disorders: acute stress disorder = 3 days to 1 month; PTSD = >1 month. Symptoms: intrusions, av
@@ -889,7 +889,7 @@ cv83	5	Cardiovascular	Pathology	GPA: necrotizing granulomas + small-vessel vascu
 en54	5	Endocrine	Genetics	Glucocorticoid-remediable aldosteronism: CYP11B1 promoter/CYP11B2 fusion → ACTH-driven aldosterone; AD early H
 en55	5	Endocrine	Pathology	Waterhouse-Friderichsen syndrome: bilateral adrenal hemorrhage from sepsis (usually N meningitidis) with DIC a
 en56	5	Endocrine	Physiology	Hypoglycemia unawareness: recurrent lows lower the threshold for sympathoadrenal response; long-standing T1DM 
-en57	5	Endocrine	Histology	Adrenal cortex "GFR": glomerulosa (aldosterone, AT II/K+), fasciculata (cortisol, ACTH), reticularis (androgen
+en57	5	Endocrine	Histology	"Adrenal cortex ""GFR"": glomerulosa (aldosterone, AT II/K+), fasciculata (cortisol, ACTH), reticularis (androgen"
 en58	5	Endocrine	Pathology	Adrenal crisis after steroid withdrawal: HPA suppression (↓ACTH) → fasciculata atrophy; no hyperpigmentation, 
 en59	5	Endocrine	Physiology	Euthyroid sick syndrome: severe illness → ↓5'-deiodinase → ↓T3, ↑reverse T3, normal TSH (± ↓T4 when severe). A
 en60	5	Endocrine	Biochemistry	CAH: 21-hydroxylase (salt wasting, virilization, ↑17-OHP); 11-beta-hydroxylase (virilization + hypertension fr
@@ -937,13 +937,13 @@ hm58	5	Heme & onc	Immunology	GVHD: donor T cells attack host (skin rash on palms
 hm59	5	Heme & onc	Immunology	CAR-T cytokine release syndrome: days after infusion, fever, hypotension, hypoxia, ↑ferritin/CRP/IL-6; treat w
 hm60	5	Heme & onc	Biochemistry	Methotrexate: DHFR inhibitor. Leucovorin (folinic acid) rescue bypasses DHFR in normal cells; alkalinize urine
 hm61	5	Heme & onc	Physiology	PT = extrinsic (VII) + common (X, V, II, I); aPTT = intrinsic (XII, XI, IX, VIII) + common. In vivo clotting s
-hm62	5	Heme & onc	Pathology	Adult T-cell leukemia/lymphoma: HTLV-1 (Japan, Caribbean), Tax protein; CD4+ CD25+ "flower cells," skin lesion
+hm62	5	Heme & onc	Pathology	"Adult T-cell leukemia/lymphoma: HTLV-1 (Japan, Caribbean), Tax protein; CD4+ CD25+ ""flower cells,"" skin lesion"
 im35	5	Immunology	Immunology	C3 deficiency: loss of C3b opsonization and immune complex clearance + no MAC → severe recurrent pyogenic infe
 im36	5	Immunology	Immunology	Complement: classical (IgM/IgG + C1 → C4b2a), alternative (spontaneous C3, microbial surfaces, factor B/D, pro
 im37	5	Immunology	Immunology	Asplenia: loss of filtering of opsonized encapsulated bacteria and marginal zone IgM → overwhelming sepsis (S 
 im38	5	Immunology	Immunology	Antibody: Fab (light chain + VH/CH1; antigen binding, idiotype) and Fc (CH2/CH3 heavy chains; complement, Fc r
 im39	5	Immunology	Biochemistry	Mycophenolate: inhibits IMP dehydrogenase (↓GMP) → lymphocytes depend on de novo purine synthesis. Adverse: GI
-mu45	5	Multisystem	Microbiology	Dengue: flavivirus, Aedes; fever, retro-orbital pain, severe myalgia ("breakbone"); severe dengue with second 
+mu45	5	Multisystem	Microbiology	"Dengue: flavivirus, Aedes; fever, retro-orbital pain, severe myalgia (""breakbone""); severe dengue with second "
 mu46	5	Multisystem	Genetics	Tuberous sclerosis (TSC1 hamartin/TSC2 tuberin, AD): ↑mTOR → cortical tubers, SEGA, cardiac rhabdomyoma, renal
 mu47	5	Multisystem	Microbiology	Severe falciparum malaria: PfEMP1 knobs → endothelial sequestration (cerebral malaria, AKI, lactic acidosis, h
 mu48	5	Multisystem	Microbiology	Zika: flavivirus (Aedes, sexual, vertical); mild adult illness; congenital Zika syndrome: severe microcephaly,
@@ -986,7 +986,7 @@ rp59	5	Reproductive	Pathology	Placenta accreta spectrum (accreta → increta →
 rp60	5	Reproductive	Pharmacology	Aromatase inhibitors (letrozole, anastrozole, exemestane): block peripheral estrogen synthesis; ER+ breast can
 rp61	5	Reproductive	Microbiology	Candida vaginitis: thick white discharge, itching, pH <4.5, pseudohyphae on KOH; risk: antibiotics, diabetes, 
 rp62	5	Reproductive	Pathology	HELLP: severe preeclampsia with hemolysis (schistocytes), ↑liver enzymes, ↓platelets; RUQ pain (capsule stretc
-rp63	5	Reproductive	Physiology	Male sexual response: erection = parasympathetic (pelvic splanchnics, NO/cGMP; "point"); emission = sympatheti
+rp63	5	Reproductive	Physiology	"Male sexual response: erection = parasympathetic (pelvic splanchnics, NO/cGMP; ""point""); emission = sympatheti"
 rp64	5	Reproductive	Histology	Intraductal papilloma: large duct beneath nipple, bloody nipple discharge; fibrovascular cores with epithelial
 rp65	5	Reproductive	Pathology	Eclampsia: preeclampsia + seizures. Magnesium sulfate first-line; monitor reflexes, respiration, urine output;
 rp66	5	Reproductive	Anatomy	Lymphatic drainage: testes/ovaries → para-aortic (follow gonadal vessels); scrotum, vulva, lower vagina, anal 
@@ -1107,10 +1107,10 @@ ne75	6	Neurology	Microbiology	Neurocysticercosis: ingest T solium eggs (fecal–
 ne76	6	Neurology	Physiology	Pain: A-delta (thinly myelinated, fast sharp pain), C fibers (unmyelinated, slow burning pain); spinothalamic 
 ne77	6	Neurology	Pathology	Friedreich ataxia: AR GAA repeat (FXN, frataxin) → mitochondrial iron overload; ataxia, areflexia + Babinski, 
 ne78	6	Neurology	Anatomy	Visual fields: optic chiasm (crossing nasal fibers) → bitemporal hemianopia (pituitary adenoma, craniopharyngi
-ps42	6	Psychiatry	Behavioral science	Cluster A ("weird"): paranoid (distrust), schizoid (detached, solitary, flat), schizotypal (magical thinking, 
+ps42	6	Psychiatry	Behavioral science	"Cluster A (""weird""): paranoid (distrust), schizoid (detached, solitary, flat), schizotypal (magical thinking, "
 ps43	6	Psychiatry	Pharmacology	Bipolar anticonvulsants: valproate (mania; teratogenic NTDs, hepatotoxicity, pancreatitis), lamotrigine (bipol
-ps44	6	Psychiatry	Behavioral science	Cluster C ("worried"): avoidant (wants relationships, fears rejection), dependent (needs care, can't decide al
-ps45	6	Psychiatry	Behavioral science	Cluster B ("wild"): antisocial, borderline, histrionic (attention-seeking, seductive, shallow), narcissistic (
+ps44	6	Psychiatry	Behavioral science	"Cluster C (""worried""): avoidant (wants relationships, fears rejection), dependent (needs care, can't decide al"
+ps45	6	Psychiatry	Behavioral science	"Cluster B (""wild""): antisocial, borderline, histrionic (attention-seeking, seductive, shallow), narcissistic ("
 ps46	6	Psychiatry	Behavioral science	Immature defenses: denial, displacement, regression, splitting, projection, acting out, reaction formation, di
 ps47	6	Psychiatry	Pathology	Atypical antipsychotic metabolic syndrome: highest with clozapine and olanzapine (also quetiapine); lower with
 rn59	6	Renal	Physiology	Delta-delta: ΔAG vs ΔHCO3. If HCO3 higher than expected → added metabolic alkalosis (e.g., vomiting); lower → 
@@ -1247,7 +1247,7 @@ ne80	7	Neurology	Pathology	NF1: chromosome 17, neurofibromin (RAS GAP) loss → 
 ne81	7	Neurology	Physiology	Hypothalamus: ventromedial = satiety (lesion → obesity); lateral = hunger (lesion → anorexia); suprachiasmatic
 ne82	7	Neurology	Microbiology	Naegleria fowleri: warm freshwater, nasal entry → olfactory nerves → cribriform plate → rapidly fatal meningoe
 ne83	7	Neurology	Pathology	NF2: chromosome 22, merlin; bilateral vestibular schwannomas, meningiomas, ependymomas, juvenile cataracts.
-ne84	7	Neurology	Anatomy	Meyer loop (temporal lobe): contralateral superior quadrantanopia ("pie in the sky"). Baum loop (parietal): co
+ne84	7	Neurology	Anatomy	"Meyer loop (temporal lobe): contralateral superior quadrantanopia (""pie in the sky""). Baum loop (parietal): co"
 ne85	7	Neurology	Histology	Nissl substance = rough ER in soma/dendrites (absent from axon hillock/axon). Axonal reaction (chromatolysis):
 ne86	7	Neurology	Pathology	Sturge-Weber: somatic GNAQ mutation (sporadic); port-wine stain V1/V2, ipsilateral leptomeningeal angioma (sei
 ne87	7	Neurology	Physiology	Phototransduction: light → 11-cis to all-trans retinal → transducin → PDE → ↓cGMP → Na⁺ channels close → hyper
@@ -1268,7 +1268,7 @@ rn73	7	Renal	Physiology	Type 4 RTA: hypoaldosteronism (diabetes, ACEi/ARB, K-spa
 rn74	7	Renal	Anatomy	Urachus (from allantois) → median umbilical ligament; patent urachus (urine from umbilicus), urachal cyst (inf
 rn75	7	Renal	Pathology	Urothelial carcinoma: most common bladder cancer; smoking, aniline dyes/aromatic amines, cyclophosphamide, phe
 rn76	7	Renal	Physiology	Type 2 RTA / Fanconi: proximal tubule loss of HCO₃⁻, glucose, amino acids, phosphate; NAGMA, hypokalemia, urin
-rp77	7	Reproductive	Microbiology	Chancroid: H. ducreyi; painful ragged ulcers + tender suppurative nodes; "school of fish" gram-negative rods; 
+rp77	7	Reproductive	Microbiology	"Chancroid: H. ducreyi; painful ragged ulcers + tender suppurative nodes; ""school of fish"" gram-negative rods; "
 rp78	7	Reproductive	Anatomy	Indirect inguinal hernia: deep ring lateral to inferior epigastrics, patent processus vaginalis. Direct: Hesse
 rp79	7	Reproductive	Pathology	Invasive lobular carcinoma: loss of E-cadherin (CDH1) → single-file discohesive cells; often bilateral, multif
 rp80	7	Reproductive	Pharmacology	Emergency contraception: levonorgestrel (≤72 h; delays LH surge/ovulation; less effective with BMI, after surg
@@ -1341,7 +1341,7 @@ et97	8	Ethics & communication	Ethics	Caregiver strain in dementia: validate, scr
 gi97	8	Gastrointestinal	Pathology	Peutz-Jeghers: AD STK11; hamartomatous small-bowel polyps (arborizing smooth muscle), mucocutaneous pigmentati
 gi98	8	Gastrointestinal	Microbiology	Norovirus: nonenveloped +ssRNA (Calicivirus); outbreaks (cruise ships, nursing homes); low infectious dose, su
 gi99	8	Gastrointestinal	Histology	Peyer patches (ileum GALT): M cells transcytose antigens → dendritic cells/lymphocytes → IgA class switch (TGF
-gi100	8	Gastrointestinal	Pathology	Right colon cancer: exophytic, occult bleeding → iron deficiency anemia. Left colon: annular "apple core," obs
+gi100	8	Gastrointestinal	Pathology	"Right colon cancer: exophytic, occult bleeding → iron deficiency anemia. Left colon: annular ""apple core,"" obs"
 gi101	8	Gastrointestinal	Physiology	Bilirubin: conjugated in liver → bile → gut bacteria → urobilinogen (some in urine) → stercobilin. Obstruction
 gi102	8	Gastrointestinal	Biochemistry	Hereditary fructose intolerance: aldolase B deficiency → fructose-1-P traps phosphate → ↓glycogenolysis/glucon
 gi103	8	Gastrointestinal	Pathology	SBP: cirrhosis + low-protein ascites; gram-negative gut bacteria; ascitic PMN ≥250; cefotaxime/ceftriaxone + a
@@ -1562,7 +1562,7 @@ rp100	9	Reproductive	Histology	Spermatogenesis: spermatogonium (mitosis) → pri
 rp101	9	Reproductive	Physiology	TTTS: monochorionic twins, placental anastomoses; donor (oligohydramnios, growth restriction), recipient (poly
 rp102	9	Reproductive	Anatomy	Hydrocele: fluid in tunica vaginalis; communicating type from patent processus vaginalis; transilluminates; mo
 rp103	9	Reproductive	Pharmacology	Adolescent contraception: LARC (implant, IUD) first-line; etonogestrel implant suppresses ovulation and thicke
-rp104	9	Reproductive	Pathology	Lichen sclerosus: thin white "cigarette paper" vulvar skin, figure-of-eight; clobetasol; ↑ HPV-negative vulvar
+rp104	9	Reproductive	Pathology	"Lichen sclerosus: thin white ""cigarette paper"" vulvar skin, figure-of-eight; clobetasol; ↑ HPV-negative vulvar"
 rs87	9	Respiratory	Microbiology	Diphtheria: β-prophage toxin ADP-ribosylates EF-2 → pseudomembrane, myocarditis, neuropathy; antitoxin + antib
 rs88	9	Respiratory	Physiology	Decompression sickness: dissolved N2 bubbles on rapid ascent (Henry law) → bends, chokes, spinal cord; 100% O2
 rs89	9	Respiratory	Pathology	Cannonball lung metastases: hematogenous (choriocarcinoma, RCC, sarcoma, colorectal); metastases > primary lun
@@ -1655,7 +1655,7 @@ hm104	10	Heme & onc	Pathology	Carcinogens: aflatoxin → HCC (TP53 249); vinyl c
 hm105	10	Heme & onc	Biochemistry	B12: methionine synthase + methylmalonyl-CoA mutase; folate trap; folate fixes anemia but not neuropathy; ↑ MM
 hm106	10	Heme & onc	Physiology	RPI = (retic% × Hct/45)/maturation time; >2–3 adequate (hemolysis, bleeding); <2 hypoproliferative.
 hm107	10	Heme & onc	Microbiology	Oncogenic viruses: HPV (cervix; E6–p53, E7–Rb), EBV (Burkitt, NPC, Hodgkin), HHV-8 (Kaposi), HTLV-1 (ATL), HBV
-im61	10	Immunology	Immunology	NK cells: CD16/CD56, kill MHC I–low cells ("missing self"), perforin/granzyme, ADCC via CD16; activated by IL-
+im61	10	Immunology	Immunology	"NK cells: CD16/CD56, kill MHC I–low cells (""missing self""), perforin/granzyme, ADCC via CD16; activated by IL-"
 im62	10	Immunology	Microbiology	Neutropenic fever: immediate antipseudomonal β-lactam; prolonged neutropenia → Aspergillus (halo sign; voricon
 im63	10	Immunology	Immunology	Thymus: positive selection (cortex, MHC restriction) → negative selection (medulla, AIRE, deletes self-reactiv
 im64	10	Immunology	Immunology	Germinal center: AID (cytidine deaminase) → somatic hypermutation (affinity maturation) and class switch recom
@@ -2016,7 +2016,7 @@ gp162	12	General principles	Pharmacology	Gray baby syndrome: chloramphenicol acc
 gp163	12	General principles	Pharmacology	Obesity dosing: loading dose = Cp × Vd; lipophilic drugs use total body weight; hydrophilic use ideal/adjusted
 gp164	12	General principles	Pharmacology	Prodrugs: clopidogrel (2C19), codeine (2D6), cyclophosphamide (→ acrolein; mesna), enalapril, levodopa, valacy
 rp132	12	Reproductive	Pathology	Peyronie disease: fibrous plaque in tunica albuginea → painful curvature, ED; linked to Dupuytren, diabetes; c
-# Phase 2 (Dec 2026): batches 13-32 add 2,800 questions toward ~4,815. "(new angle vs ID)" = same disease as an existing question; test a different fact.
+"# Phase 2 (Dec 2026): batches 13-32 add 2,800 questions toward ~4,815. ""(new angle vs ID)"" = same disease as an existing question; test a different fact."
 cv171	13	Cardiovascular	Anatomy	Coronary territories and ECG leads: inferior MI right coronary
 cv172	13	Cardiovascular	Histology	Cardiac muscle histology: intercalated discs, gap junctions
 cv173	13	Cardiovascular	Physiology	Cardiac action potential phases in ventricular myocytes
@@ -2106,14 +2106,14 @@ cv256	21	Cardiovascular	Pharmacology	Glycoprotein IIb/IIIa inhibitors
 cv257	21	Cardiovascular	Physiology	Pulse pressure and arterial compliance in aging
 cv258	21	Cardiovascular	Pathology	Secondary hypertension causes
 cv259	22	Cardiovascular	Pharmacology	Thrombolytics: contraindications
-cv260	22	Cardiovascular	Physiology	Murmur maneuvers: handgrip, squatting, Valsalva
+cv260	22	Cardiovascular	Anatomy	Sinus of Valsalva aneurysm
 cv261	22	Cardiovascular	Pathology	Hypertensive heart disease: concentric hypertrophy
 cv262	22	Cardiovascular	Pharmacology	Heparin vs low molecular weight heparin
 cv263	22	Cardiovascular	Physiology	Pulsus parvus et tardus
 cv264	22	Cardiovascular	Pathology	Heart failure with reduced vs preserved ejection fraction
-cv265	22	Cardiovascular	Pharmacology	Direct oral anticoagulants
+cv265	22	Cardiovascular	Anatomy	Right ventricular internal anatomy: moderator band and trabeculae carneae
 cv266	22	Cardiovascular	Physiology	Bisferiens pulse
-cv267	22	Cardiovascular	Pathology	Right heart failure from pulmonary hypertension (cor pulmonale)
+cv267	22	Cardiovascular	Anatomy	Chordae tendineae and papillary muscle rupture
 cv268	23	Cardiovascular	Pharmacology	Vasopressin in shock
 cv269	23	Cardiovascular	Physiology	Cardiac reserve in athletes: athlete's heart
 cv270	23	Cardiovascular	Pathology	Cardiac tumors: metastases most common
@@ -2458,7 +2458,7 @@ rn189	21	Renal	Pharmacology	Lithium-induced nephrogenic diabetes insipidus and a
 rn190	22	Renal	Physiology	Renal handling of urea (new angle vs rn89)
 rn191	22	Renal	Pathology	Chronic kidney disease stages
 rn192	22	Renal	Pharmacology	Sodium bicarbonate (new angle vs another phase-2 topic)
-rn193	22	Renal	Physiology	Afferent vs efferent arteriole constriction effects (new angle vs rn14, cv140)
+rn193	22	Renal	Histology	Bladder trigone and urothelium histology
 rn194	22	Renal	Pathology	Dialysis complications
 rn195	22	Renal	Pharmacology	ARBs (new angle vs rn6, mu41)
 rn196	22	Renal	Physiology	Acid-base: metabolic acidosis compensation (new angle vs new, another phase-2 topic)
@@ -2626,15 +2626,15 @@ gi234	21	Gastrointestinal	Physiology	Cholecystokinin: gallbladder and pancreas (
 gi235	21	Gastrointestinal	Pathology	Familial adenomatous polyposis
 gi236	21	Gastrointestinal	Pharmacology	Lubiprostone and linaclotide for constipation
 gi237	22	Gastrointestinal	Microbiology	Campylobacter: Guillain-Barre (new angle vs ne8)
-gi238	22	Gastrointestinal	Anatomy	Hesselbach triangle (new angle vs gi46)
+gi238	22	Gastrointestinal	Histology	Myenteric and submucosal plexuses
 gi239	22	Gastrointestinal	Physiology	Somatostatin inhibitory actions (new angle vs en84)
 gi240	22	Gastrointestinal	Pathology	Anal cancer: HPV
-gi241	22	Gastrointestinal	Pharmacology	H pylori triple and quadruple therapy (new angle vs gi93)
+gi241	22	Gastrointestinal	Physiology	Gastric mucosal barrier: mucus, bicarbonate, prostaglandins
 gi242	22	Gastrointestinal	Microbiology	Shigella: invasion (new angle vs gi52)
-gi243	22	Gastrointestinal	Anatomy	Epiploic foramen (of Winslow) and Pringle maneuver (new angle vs gi115)
-gi244	22	Gastrointestinal	Physiology	Motilin and migrating motor complex (new angle vs gi65)
+gi243	22	Gastrointestinal	Anatomy	Teniae coli and haustra
+gi244	22	Gastrointestinal	Physiology	Bilirubin conjugation and enterohepatic circulation
 gi245	22	Gastrointestinal	Pathology	Carcinoid tumor of small intestine
-gi246	22	Gastrointestinal	Pharmacology	Metoclopramide: D2 antagonist (new angle vs gi128)
+gi246	22	Gastrointestinal	Pharmacology	Alosetron and tegaserod for irritable bowel syndrome
 gi247	23	Gastrointestinal	Microbiology	Enterohemorrhagic E coli O157:H7 (new angle vs rn85)
 gi248	23	Gastrointestinal	Anatomy	Internal vs external hemorrhoids (new angle vs gi125)
 gi249	23	Gastrointestinal	Physiology	GIP and incretin effect (new angle vs gi131)
@@ -2805,13 +2805,13 @@ en202	21	Endocrine	Pathology	Adrenal incidentaloma evaluation
 en203	21	Endocrine	Pharmacology	Denosumab
 en204	21	Endocrine	Physiology	Calcium-sensing receptor
 en205	21	Endocrine	Pathology	Mineralocorticoid escape in primary aldosteronism
-en206	22	Endocrine	Pharmacology	Testosterone replacement
+en206	22	Endocrine	Pharmacology	Growth hormone therapy (somatropin)
 en207	22	Endocrine	Physiology	ADH regulation and actions
 en208	22	Endocrine	Pathology	Adrenocortical carcinoma
-en209	22	Endocrine	Pharmacology	Phenoxybenzamine before pheochromocytoma surgery
+en209	22	Endocrine	Pharmacology	Mitotane and adrenal steroidogenesis inhibition
 en210	22	Endocrine	Physiology	Puberty endocrinology
 en211	22	Endocrine	Pathology	Diabetes complications: microvascular
-en212	22	Endocrine	Pharmacology	Radioactive iodine (new angle vs en25)
+en212	22	Endocrine	Physiology	Thyroid hormone and basal metabolic rate
 en213	22	Endocrine	Physiology	Endocrine changes in starvation
 en214	23	Endocrine	Pathology	MEN 1
 en215	23	Endocrine	Pharmacology	Fludrocortisone (new angle vs en77)
@@ -2972,11 +2972,11 @@ rp206	21	Reproductive	Histology	Seminal vesicle histology and fructose
 rp207	22	Reproductive	Physiology	Fetal growth and gestational age (new angle vs en99)
 rp208	22	Reproductive	Pathology	Gestational hypertension
 rp209	22	Reproductive	Pharmacology	Tocolytics (new angle vs rp123)
-rp210	22	Reproductive	Microbiology	Granuloma inguinale (new angle vs rp91)
+rp210	22	Reproductive	Microbiology	Mycoplasma genitalium urethritis
 rp211	22	Reproductive	Anatomy	Wolffian duct derivatives (new angle vs rp106)
 rp212	22	Reproductive	Physiology	Amniotic fluid production (new angle vs another phase-2 topic)
 rp213	22	Reproductive	Pathology	Vasa previa
-rp214	22	Reproductive	Pharmacology	Magnesium sulfate (new angle vs rp65)
+rp214	22	Reproductive	Pharmacology	Oxytocin and misoprostol for labor induction
 rp215	23	Reproductive	Microbiology	Listeria in pregnancy (new angle vs another phase-2 topic)
 rp216	23	Reproductive	Anatomy	Genital homologues male and female (new angle vs rp32)
 rp217	23	Reproductive	Physiology	Fetal lung maturity (new angle vs rp68, rs107)
@@ -3142,12 +3142,12 @@ ne220	21	Neurology	Physiology	Temperature regulation hypothalamus (new angle vs 
 ne221	21	Neurology	Pathology	Neurocutaneous syndromes
 ne222	22	Neurology	Pharmacology	Opioid analgesics
 ne223	22	Neurology	Anatomy	Brown-Sequard syndrome
-ne224	22	Neurology	Physiology	Hunger and satiety: arcuate nucleus (new angle vs ne81)
+ne224	22	Neurology	Physiology	Cerebral blood flow autoregulation
 ne225	22	Neurology	Pathology	Bacterial meningitis by age
-ne226	22	Neurology	Pharmacology	Baclofen and tizanidine
-ne227	22	Neurology	Anatomy	Cauda equina vs conus medullaris
-ne228	22	Neurology	Pathology	Viral encephalitis: HSV temporal lobe
-ne229	22	Neurology	Pharmacology	Glaucoma drugs
+ne226	22	Neurology	Pharmacology	Modafinil for wakefulness
+ne227	22	Neurology	Anatomy	Filum terminale and the level for lumbar puncture
+ne228	22	Neurology	Pathology	Subacute sclerosing panencephalitis
+ne229	22	Neurology	Pharmacology	Cycloplegics and mydriatics
 ne230	23	Neurology	Anatomy	Dermatome landmarks
 ne231	23	Neurology	Pathology	Neurosyphilis
 ne232	23	Neurology	Pharmacology	Nimodipine in subarachnoid hemorrhage
@@ -3426,10 +3426,10 @@ ms173	21	Musculoskeletal	Pathology	Hypothyroid myopathy
 ms174	21	Musculoskeletal	Pharmacology	Leflunomide (new angle vs ms66)
 ms175	22	Musculoskeletal	Anatomy	Plantar fasciitis
 ms176	22	Musculoskeletal	Pathology	Trigger finger
-ms177	22	Musculoskeletal	Pharmacology	Dantrolene (new angle vs another phase-2 topic)
-ms178	22	Musculoskeletal	Anatomy	Gluteal injection site
+ms177	22	Musculoskeletal	Anatomy	Femoral triangle contents
+ms178	22	Musculoskeletal	Anatomy	Quadrangular space and the axillary nerve course
 ms179	22	Musculoskeletal	Pathology	Ganglion cyst
-ms180	22	Musculoskeletal	Pharmacology	Neuromuscular blockers (new angle vs another phase-2 topic)
+ms180	22	Musculoskeletal	Physiology	Skeletal muscle fiber types I and II
 ms181	22	Musculoskeletal	Anatomy	Popliteal fossa contents
 ms182	23	Musculoskeletal	Pathology	Adhesive capsulitis
 ms183	23	Musculoskeletal	Pharmacology	Acetaminophen (new angle vs mu1, gp34)
@@ -3551,10 +3551,10 @@ sk122	21	Skin	Pathology	Leser-Trelat sign
 sk123	21	Skin	Microbiology	Hot tub folliculitis: Pseudomonas aeruginosa
 sk124	21	Skin	Pharmacology	Imiquimod
 sk125	22	Skin	Pathology	Granuloma annulare
-sk126	22	Skin	Microbiology	Tinea corporis (new angle vs sk21)
+sk126	22	Skin	Microbiology	Cutaneous anthrax
 sk127	22	Skin	Pharmacology	5-FU topical
 sk128	22	Skin	Pathology	Sarcoidosis skin
-sk129	22	Skin	Microbiology	Tinea versicolor (new angle vs sk26)
+sk129	22	Skin	Microbiology	Mycobacterium marinum (fish tank granuloma)
 sk130	23	Skin	Pharmacology	Hydroquinone
 sk131	23	Skin	Pathology	Lupus skin
 sk132	23	Skin	Microbiology	Scabies (new angle vs sk54)
@@ -3687,10 +3687,10 @@ hm201	21	Heme & onc	Pharmacology	Cell-cycle specific chemotherapy
 hm202	21	Heme & onc	Histology	Schistocytes (new angle vs hm8, hm9, hm33)
 hm203	22	Heme & onc	Pathology	Hypersplenism
 hm204	22	Heme & onc	Pharmacology	Chemotherapy-induced nausea
-hm205	22	Heme & onc	Histology	Spherocytes (new angle vs hm13, hm31, hm110)
+hm205	22	Heme & onc	Histology	Platelet alpha and dense granules
 hm206	22	Heme & onc	Pathology	Transfusion reactions
 hm207	22	Heme & onc	Pharmacology	Chemotherapy resistance: P-glycoprotein
-hm208	22	Heme & onc	Histology	Lymph node architecture: follicles, paracortex, medulla (new angle vs mu7, gi19, hm69)
+hm208	22	Heme & onc	Histology	Bone marrow erythroblastic island and stem cell niche
 hm209	22	Heme & onc	Pathology	Cancer epidemiology: incidence vs mortality
 hm210	22	Heme & onc	Pharmacology	Rasburicase
 hm211	23	Heme & onc	Histology	Spleen: red vs white pulp (new angle vs hm21, hm91, cv155)
@@ -3828,10 +3828,10 @@ im123	21	Immunology	Immunology	Aging immune system
 im124	21	Immunology	Immunology	Pregnancy immunology
 im125	21	Immunology	Immunology	Germinal center dark and light zones
 im126	22	Immunology	Immunology	Immune privilege sites
-im127	22	Immunology	Immunology	Regulatory T cells: FOXP3 (new angle vs im18)
+im127	22	Immunology	Immunology	MHC class I assembly and the TAP transporter
 im128	22	Immunology	Immunology	Macrophage activation (new angle vs another phase-2 topic)
 im129	22	Immunology	Immunology	Dendritic cells antigen presentation (new angle vs gi99)
-im130	22	Immunology	Immunology	T-independent antigens (new angle vs gp66)
+im130	22	Immunology	Immunology	Original antigenic sin
 im131	23	Immunology	Immunology	Somatic hypermutation (new angle vs im64)
 im132	23	Immunology	Immunology	VDJ recombination (new angle vs bc81)
 im133	23	Immunology	Immunology	IgG subclasses (new angle vs im19)
@@ -3965,13 +3965,13 @@ gp241	21	General principles	Pathology	Neoplasia: benign vs malignant features (n
 gp242	21	General principles	Pharmacology	Phenoxybenzamine vs phentolamine and epinephrine reversal
 gp243	21	General principles	Microbiology	Obligate anaerobes and oxygen tolerance
 gp244	21	General principles	Biochemistry	Mitochondrial vs nuclear protein import
-gp245	22	General principles	Pathology	Oncogenes vs tumor suppressors (new angle vs bc81, hm101)
+gp245	22	General principles	Pathology	Hypertrophy vs hyperplasia as adaptations
 gp246	22	General principles	Pharmacology	Dopamine receptor subtypes
 gp247	22	General principles	Microbiology	Viral genetics: complementation, phenotypic mixing
-gp248	22	General principles	Biochemistry	Golgi vs endoplasmic reticulum functions
+gp248	22	General principles	Biochemistry	Molybdenum cofactor and sulfite oxidase deficiency
 gp249	22	General principles	Pathology	Metastasis mechanism: epithelial-mesenchymal transition (new angle vs gp130, hm103)
-gp250	22	General principles	Pharmacology	Cholinomimetics: bethanechol, pilocarpine
-gp251	22	General principles	Microbiology	Prions structure
+gp250	22	General principles	Pharmacology	Beta-blocker selectivity and partial agonism
+gp251	22	General principles	Microbiology	Quorum sensing and bacterial conjugation
 gp252	22	General principles	Biochemistry	Cell cycle regulation: cyclins and CDKs (new angle vs another phase-2 topic)
 gp253	22	General principles	Pathology	Carcinogens: chemical and radiation (new angle vs hm104, another phase-2 topic)
 gp254	23	General principles	Pharmacology	Alpha blockers: prazosin vs phenoxybenzamine
@@ -4333,19 +4333,19 @@ mu231	21	Multisystem	Pathology	Disseminated intravascular coagulation in sepsis
 mu232	21	Multisystem	Physiology	Stress response: cortisol, catecholamines, metabolism
 mu233	21	Multisystem	Biochemistry	Magnesium in enzyme function and PTH secretion
 mu234	21	Multisystem	Immunology	Periodic fever syndromes: TRAPS, CAPS
-mu235	22	Multisystem	Anatomy	Malrotation with volvulus in newborn
+mu235	22	Multisystem	Anatomy	Diaphragm openings and structures traversing them
 mu236	22	Multisystem	Pharmacology	P-glycoprotein interactions
 mu237	22	Multisystem	Microbiology	Melioidosis: Burkholderia pseudomallei
 mu238	22	Multisystem	Pathology	Acute vs chronic inflammation cells
-mu239	22	Multisystem	Physiology	Circadian rhythms and hormone secretion
-mu240	22	Multisystem	Biochemistry	Iodine metabolism and Wolff-Chaikoff effect
+mu239	22	Multisystem	Physiology	Body water compartments and tracer dilution
+mu240	22	Multisystem	Biochemistry	Pantothenate and coenzyme A synthesis
 mu241	22	Multisystem	Pharmacology	Teratogens by organ effect
 mu242	22	Multisystem	Microbiology	Nontuberculous mycobacteria (MAC) in AIDS
 mu243	22	Multisystem	Pathology	Granulomatous inflammation causes
 mu244	22	Multisystem	Physiology	Dehydration assessment in infants
 mu245	22	Multisystem	Pharmacology	Drugs safe in pregnancy and lactation
 mu246	22	Multisystem	Microbiology	Anaplasmosis: morulae in granulocytes
-mu247	22	Multisystem	Pathology	Lipofuscin and hemosiderin accumulation
+mu247	22	Multisystem	Immunology	Opsonization and Fc receptor-mediated phagocytosis
 mu248	22	Multisystem	Physiology	Oxygen delivery equation: hemoglobin, saturation, cardiac output
 mu249	22	Multisystem	Pharmacology	Chemotherapy toxicities by organ: cardio, pulm, renal, neuro
 mu250	22	Multisystem	Microbiology	Scrub typhus: eschar
@@ -4569,9 +4569,9 @@ bs160	21	Biostatistics & epidemiology	Biostatistics	Number needed to screen
 bs161	22	Biostatistics & epidemiology	Biostatistics	Validity types (new angle vs bs50)
 bs162	22	Biostatistics & epidemiology	Biostatistics	Age adjustment (new angle vs ps33)
 bs163	22	Biostatistics & epidemiology	Biostatistics	Attributable risk (new angle vs bs13)
-bs164	22	Biostatistics & epidemiology	Biostatistics	Absolute risk reduction (new angle vs bs4)
-bs165	22	Biostatistics & epidemiology	Biostatistics	Crossover trial (new angle vs bs23)
-bs166	22	Biostatistics & epidemiology	Biostatistics	Cluster randomized trial (new angle vs bs100)
+bs164	22	Biostatistics & epidemiology	Biostatistics	Channeling bias (confounding by indication)
+bs165	22	Biostatistics & epidemiology	Biostatistics	Kappa statistic and interrater agreement
+bs166	22	Biostatistics & epidemiology	Biostatistics	Stepped-wedge cluster randomized design
 bs167	23	Biostatistics & epidemiology	Biostatistics	Phases of clinical trials (new angle vs bs95)
 bs168	23	Biostatistics & epidemiology	Biostatistics	Meta-analysis (new angle vs bs25)
 bs169	23	Biostatistics & epidemiology	Biostatistics	Funnel plot and publication bias (new angle vs bs26)
@@ -4723,7 +4723,7 @@ et220	22	Ethics & communication	Ethics	Elective termination counseling
 et221	22	Ethics & communication	Ethics	Forced cesarean refusal
 et222	22	Ethics & communication	Ethics	Elderly driving safety discussion
 et223	22	Ethics & communication	Ethics	Human trafficking recognition
-et224	22	Ethics & communication	Ethics	Child neglect recognition
+et224	22	Ethics & communication	Ethics	Informed consent elements and capacity assessment
 et225	22	Ethics & communication	Ethics	Munchausen by proxy (factitious disorder imposed on another)
 et226	22	Ethics & communication	Ethics	Request for a chaperone by patient
 et227	23	Ethics & communication	Ethics	Patient recording the visit
