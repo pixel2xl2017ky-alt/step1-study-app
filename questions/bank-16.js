@@ -2177,5 +2177,86 @@ window.ORIGINAL_QUESTIONS.push(
   ['Answer his questions honestly, because his current request as a capable patient overrides the earlier arrangement, and then offer to include his wife in further discussions', 'Correct. A capable patient may change his preferences about information at any time. When he directly asks for the truth, the physician must answer honestly and sensitively; continuing a family arrangement that conceals the diagnosis would be collusion and deception. Afterward, explore his concerns, discuss next steps (including stopping chemotherapy and hospice), and offer to involve his wife as he wishes.']
  ], a:6,
  k:'Collusion: a capable patient may change preferences anytime; when he asks directly, answer honestly and sensitively, then involve family as he wishes; continuing family-requested concealment is deception.'
+},
+{
+ "id": "rn145",
+ "s": "Renal",
+ "d": "Physiology",
+ "q": "A 64-year-old woman comes to the physician because of 3 weeks of progressive muscle weakness and cramping of the legs. She was found to have resistant hypertension 2 months ago and was started on a thiazide diuretic, with an increase in dose 3 weeks ago. She also takes a long-acting inhaled bronchodilator for asthma and reports using it more often since a recent upper respiratory illness. Her temperature is 36.8 C, pulse is 82/min, respirations are 15/min, and blood pressure is 152/92 mm Hg. Examination shows symmetric proximal weakness of the hip and shoulder girdles, diminished deep tendon reflexes and no sensory loss. There is no edema and the lungs are clear. Electrocardiography shows flattened T waves with prominent U waves and a prolonged QU interval. Her physician explains that most filtered potassium is reclaimed before the distal nephron, so that the amount appearing in the urine is set almost entirely by secretion from principal cells of the cortical collecting duct through apical channels, driven by the lumen-negative voltage that sodium reabsorption through the epithelial sodium channel creates, and amplified by aldosterone and by high distal flow. Both the diuretic and the bronchodilator are contributing through different mechanisms. Laboratory studies are shown.",
+ "labs": [
+  [
+   "Potassium",
+   "2.4 mEq/L (normal 3.5-5.0)"
+  ],
+  [
+   "Sodium",
+   "136 mEq/L (normal 135-145)"
+  ],
+  [
+   "Bicarbonate",
+   "32 mEq/L (normal 22-28)"
+  ],
+  [
+   "Chloride",
+   "94 mEq/L (normal 98-106)"
+  ],
+  [
+   "Magnesium",
+   "1.4 mg/dL (normal 1.7-2.4)"
+  ],
+  [
+   "Creatinine",
+   "1.0 mg/dL (normal 0.6-1.2)"
+  ],
+  [
+   "Arterial pH",
+   "7.49 (normal 7.35-7.45)"
+  ],
+  [
+   "Urine potassium",
+   "44 mEq/L"
+  ],
+  [
+   "Urine sodium",
+   "72 mEq/L"
+  ],
+  [
+   "Plasma renin and aldosterone",
+   "both elevated"
+  ]
+ ],
+ "ask": "Which of the following best explains the renal potassium loss in this patient?",
+ "c": [
+  [
+   "Impaired potassium reabsorption in the proximal tubule",
+   "Proximal reabsorption of potassium follows sodium and water and is not the regulated step; urinary potassium is set in the collecting duct."
+  ],
+  [
+   "Reduced activity of the sodium-potassium-2-chloride cotransporter in the thick ascending limb",
+   "Thiazides do not act at this site, and a defect there would also waste calcium rather than retain it."
+  ],
+  [
+   "Shift of potassium out of cells because of metabolic alkalosis",
+   "Alkalosis shifts potassium into cells rather than out, and the urine potassium is inappropriately high for the hypokalemia."
+  ],
+  [
+   "Increased sodium delivery to the cortical collecting duct raises the lumen-negative voltage across principal cells and drives potassium secretion through apical channels",
+   "Thiazides block the sodium-chloride cotransporter in the distal convoluted tubule, so more sodium and more flow reach the cortical collecting duct. Sodium entry through the epithelial sodium channel makes the lumen more electronegative, which favors potassium exit through apical potassium channels, and the accompanying volume contraction raises aldosterone, which increases both the channel number and the driving force."
+  ],
+  [
+   "Loss of potassium in the stool from altered colonic secretion",
+   "A urine potassium of 44 mEq/L during hypokalemia indicates renal rather than gastrointestinal loss."
+  ],
+  [
+   "Decreased aldosterone action on the collecting duct",
+   "Aldosterone is elevated and its action promotes rather than limits potassium secretion."
+  ],
+  [
+   "Direct inhibition of apical potassium channels by the diuretic",
+   "Thiazides do not block these channels; they act on the upstream sodium-chloride cotransporter."
+  ]
+ ],
+ "a": 3,
+ "k": "Urinary potassium excretion is determined by secretion from cortical collecting duct principal cells: sodium entry through the epithelial sodium channel creates a lumen-negative voltage that drives potassium out through apical channels, and thiazide-induced distal sodium delivery, high flow and secondary hyperaldosteronism all increase it. Beta-2 agonists add an intracellular shift, and hypomagnesemia makes the hypokalemia refractory."
 }
 );
