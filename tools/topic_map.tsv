@@ -1235,7 +1235,7 @@ mu60	7	Multisystem	Biochemistry	Vitamin A deficiency: night blindness, conjuncti
 mu61	7	Multisystem	Microbiology	Tularemia: Francisella tularensis; rabbits, ticks, deer flies; ulceroglandular; intracellular; lab hazard; cys
 mu62	7	Multisystem	Biochemistry	Ketogenic diet: low insulin → lipolysis, hepatic β-oxidation → ketones (liver can't use, lacks thiophorase); b
 ms64	7	Musculoskeletal	Pathology	Osteochondroma: most common benign bone tumor; cartilage-capped exostosis continuous with marrow; adolescent m
-ms65	7	Musculoskeletal	Anatomy	axillary nerve at the surgical neck
+ms65	7	Musculoskeletal	Anatomy	branches of the axillary artery
 ms66	7	Musculoskeletal	Pharmacology	Leflunomide: inhibits dihydroorotate dehydrogenase (pyrimidine synthesis) → ↓T-cell proliferation; RA; hepatot
 ms67	7	Musculoskeletal	Pathology	Chondrosarcoma: malignant cartilage tumor, adults 40–60, pelvis/proximal femur; ring-and-arc calcifications, e
 ms68	7	Musculoskeletal	Physiology	Bone remodeling: osteoblast RANKL + M-CSF → osteoclasts; OPG = decoy. Estrogen ↑OPG; menopause ↑RANKL. Denosum
@@ -2041,7 +2041,7 @@ cv191	15	Cardiovascular	Immunology	Transplant coronary vasculopathy (new angle v
 cv192	15	Cardiovascular	Anatomy	Ischemic preconditioning
 cv193	15	Cardiovascular	Histology	Endothelial functions: nitric oxide, prostacyclin, vWF
 cv194	15	Cardiovascular	Physiology	Frank-Starling mechanism and preload
-cv195	15	Cardiovascular	Pathology	ruptured sinus of Valsalva aneurysm
+cv195	15	Cardiovascular	Pathology	chronic Chagas cardiomyopathy
 cv196	15	Cardiovascular	Pharmacology	Angiotensin receptor blockers
 cv197	15	Cardiovascular	Microbiology	Tuberculous pericarditis
 cv198	15	Cardiovascular	Genetics	Long QT genes and triggers (new angle vs hm9)
@@ -2062,7 +2062,7 @@ cv212	17	Cardiovascular	Pharmacology	Mineralocorticoid antagonists in heart fail
 cv213	17	Cardiovascular	Microbiology	Streptococcus viridans endocarditis on damaged valve (new angle vs cv101)
 cv214	17	Cardiovascular	Genetics	Familial hypercholesterolemia homozygous (new angle vs bc11)
 cv215	17	Cardiovascular	Biochemistry	Apolipoproteins: ApoB-48, ApoB-100, ApoC-II, ApoE (new angle vs mu14)
-cv216	17	Cardiovascular	Anatomy	coronary sinus and cardiac venous drainage
+cv216	17	Cardiovascular	Anatomy	aortopulmonary window and great vessel septation
 cv217	17	Cardiovascular	Histology	Monckeberg medial calcific sclerosis
 cv218	17	Cardiovascular	Physiology	Wiggers diagram: timing of heart sounds and valves
 cv219	17	Cardiovascular	Pathology	Alcoholic cardiomyopathy
@@ -2433,7 +2433,7 @@ rn164	18	Renal	Histology	Collecting duct principal and intercalated cells (new a
 rn165	18	Renal	Physiology	Magnesium handling
 rn166	18	Renal	Pathology	Renal amyloidosis
 rn167	19	Renal	Pharmacology	Tamsulosin for ureteral stone passage (alpha-1A/1D, medical expulsive therapy) (was mirabegron, dup rn161)
-rn168	19	Renal	Microbiology	urinary schistosomiasis
+rn168	19	Renal	Microbiology	Corynebacterium urealyticum and struvite encrustation
 rn169	19	Renal	Anatomy	retroaortic left renal vein and renal vascular variants
 rn170	19	Renal	Physiology	Erythropoietin production
 rn171	19	Renal	Pathology	fibrillary glomerulonephritis
@@ -2503,7 +2503,7 @@ rn234	27	Renal	Pathology	Urothelial carcinoma (new angle vs rn75)
 rn235	27	Renal	Pathology	Medullary sponge kidney (new angle vs rn104)
 rn236	28	Renal	Pathology	Bartter syndrome (new angle vs rn78)
 rn237	28	Renal	Pathology	light chain deposition disease
-rn238	28	Renal	Pathology	atheroembolic (cholesterol embolization) renal disease
+rn238	28	Renal	Pathology	granulomatous interstitial nephritis in sarcoidosis
 rn239	28	Renal	Pathology	Apparent mineralocorticoid excess (new angle vs en110)
 rn240	28	Renal	Pathology	Hypophosphatemia (new angle vs another phase-2 topic)
 rn241	28	Renal	Pathology	Hyperphosphatemia (new angle vs rn65)
@@ -2727,7 +2727,7 @@ gi335	32	Gastrointestinal	Pathology	benign recurrent intrahepatic cholestasis
 gi336	32	Gastrointestinal	Pathology	Gallbladder carcinoma: porcelain gallbladder (new angle vs gi142)
 gi337	32	Gastrointestinal	Pathology	Pancreatic pseudocyst (new angle vs gi146)
 gi338	32	Gastrointestinal	Pathology	Pancreatic adenocarcinoma: Trousseau, Courvoisier (new angle vs gi142)
-gi339	32	Gastrointestinal	Pathology	collagenous colitis
+gi339	32	Gastrointestinal	Pathology	diversion colitis
 gi340	32	Gastrointestinal	Pathology	Gastroschisis vs omphalocele (new angle vs another phase-2 topic)
 gi341	32	Gastrointestinal	Pathology	Esophageal varices (new angle vs gi32)
 en131	13	Endocrine	Anatomy	Pituitary anatomy: anterior vs posterior origins
@@ -2781,7 +2781,7 @@ en178	18	Endocrine	Genetics	MEN1 gene menin (new angle vs en67)
 en179	18	Endocrine	Biochemistry	Insulin and glycolysis regulation (new angle vs en39, bc51)
 en180	18	Endocrine	Anatomy	Hypophyseal portal system (new angle vs another phase-2 topic)
 en181	19	Endocrine	Histology	Parathyroid chief and oxyphil cells (new angle vs en124)
-en182	19	Endocrine	Physiology	Catecholamine synthesis in adrenal medulla
+en182	19	Endocrine	Physiology	growth hormone pulsatility and secretagogue control
 en183	19	Endocrine	Pathology	Neonatal severe hyperparathyroidism from homozygous CaSR loss (new angle vs en163 FHH)
 en184	19	Endocrine	Pharmacology	Cabergoline and bromocriptine
 en185	19	Endocrine	Genetics	new angle vs rp11: hormone pattern (LH high, aromatization) in CAIS
@@ -3343,7 +3343,7 @@ ps183	29	Psychiatry	Pathology	Dissociative identity disorder (new angle vs ps68)
 ps184	29	Psychiatry	Pathology	Depersonalization disorder (new angle vs ps68)
 ps185	29	Psychiatry	Pathology	Dissociative amnesia (new angle vs ps68)
 ps186	29	Psychiatry	Pathology	Anorexia nervosa (new angle vs another phase-2 topic)
-ps187	30	Psychiatry	Pharmacology	Bulimia nervosa: fluoxetine, bupropion contraindicated
+ps187	30	Psychiatry	Pharmacology	lamotrigine and serious cutaneous reactions
 ps188	30	Psychiatry	Pathology	Sleepwalking and night terrors (new angle vs ps57)
 ps189	30	Psychiatry	Pathology	Borderline personality (new angle vs ps40)
 ps190	30	Psychiatry	Behavioral science	internet gaming disorder
@@ -3485,7 +3485,7 @@ ms232	30	Musculoskeletal	Pathology	Lipoma (new angle vs rn95)
 ms233	30	Musculoskeletal	Pathology	Fibrous dysplasia (new angle vs ms84)
 ms234	30	Musculoskeletal	Pathology	Osgood-Schlatter (new angle vs ms99)
 ms235	30	Musculoskeletal	Pathology	Mitochondrial myopathy (new angle vs gp74)
-ms236	30	Musculoskeletal	Pharmacology	Glucocorticoid myopathy: type 2 fiber atrophy
+ms236	30	Musculoskeletal	Pharmacology	colchicine myopathy and neuromyopathy
 ms237	30	Musculoskeletal	Anatomy	carpal tunnel contents
 ms238	31	Musculoskeletal	Pathology	Dupuytren contracture (new angle vs ms15)
 ms239	31	Musculoskeletal	Pathology	Lateral epicondylitis (new angle vs ms80)
@@ -4178,7 +4178,7 @@ bc213	30	Biochem & genetics	Biochemistry	Peroxisomal beta-oxidation and Zellwege
 bc214	30	Biochem & genetics	Biochemistry	Medium-chain acyl-CoA dehydrogenase deficiency
 bc215	30	Biochem & genetics	Biochemistry	Amino acid derivatives: tyrosine to catecholamines (new angle vs rn26, bc57, en78)
 bc216	31	Biochem & genetics	Biochemistry	citrate shuttle for lipogenesis
-bc217	31	Biochem & genetics	Biochemistry	glycogen debranching enzyme deficiency
+bc217	31	Biochem & genetics	Biochemistry	Fanconi-Bickel syndrome (GLUT2 deficiency)
 bc218	31	Biochem & genetics	Biochemistry	Albinism (new angle vs bc33, sk23, bc60)
 bc219	31	Biochem & genetics	Biochemistry	Homocystinuria (new angle vs ms2, bc13, mu66)
 bc220	31	Biochem & genetics	Biochemistry	Cystinuria (new angle vs ms2, bc13, rn51)

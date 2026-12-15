@@ -1,6 +1,9 @@
 # Review pass 2: duplicate questions rewritten (2026-12-15)
-# 226 candidate pairs reviewed; 200 genuine repeats replaced with fresh topics.
-# Columns: id, system, discipline, new topic
+# 226 candidate pairs reviewed; 200 genuine repeats replaced, then a re-scan
+# found 10 further overlaps, which were rewritten again (listed here once, with
+# their final topic). The 19 pairs still flagged at Jaccard 0.34 were each read
+# and judged to test different facts.
+# Columns: id, system, discipline, final topic
 bc101	Biochem & genetics	Biochemistry	S-adenosylmethionine as universal methyl donor
 bc103	Biochem & genetics	Biochemistry	pyrimidine salvage and uridine rescue
 bc104	Biochem & genetics	Genetics	somatic mosaicism
@@ -15,7 +18,7 @@ bc203	Biochem & genetics	Biochemistry	hepatic lipase deficiency
 bc205	Biochem & genetics	Biochemistry	myoadenylate deaminase deficiency
 bc212	Biochem & genetics	Biochemistry	sucrase-isomaltase deficiency
 bc216	Biochem & genetics	Biochemistry	citrate shuttle for lipogenesis
-bc217	Biochem & genetics	Biochemistry	glycogen debranching enzyme deficiency
+bc217	Biochem & genetics	Biochemistry	Fanconi-Bickel syndrome (GLUT2 deficiency)
 bc223	Biochem & genetics	Biochemistry	serine biosynthesis defect
 bc36	Biochem & genetics	Genetics	codominance
 bs10	Biostatistics & epidemiology	Biostatistics	incidence density ratio and person-time
@@ -30,10 +33,10 @@ bs209	Biostatistics & epidemiology	Biostatistics	overmatching
 cv184	Cardiovascular	Histology	cardiac myocyte T tubule and dyad
 cv186	Cardiovascular	Pathology	papillary fibroelastoma
 cv188	Cardiovascular	Microbiology	Granulicatella endocarditis
-cv195	Cardiovascular	Pathology	ruptured sinus of Valsalva aneurysm
+cv195	Cardiovascular	Pathology	chronic Chagas cardiomyopathy
 cv202	Cardiovascular	Physiology	ventricular wall stress and Laplace
 cv206	Cardiovascular	Genetics	Wolf-Hirschhorn syndrome
-cv216	Cardiovascular	Anatomy	coronary sinus and cardiac venous drainage
+cv216	Cardiovascular	Anatomy	aortopulmonary window and great vessel septation
 cv225	Cardiovascular	Histology	fenestrated vs continuous capillary endothelium
 cv231	Cardiovascular	Histology	Purkinje fiber histology
 cv341	Cardiovascular	Pathology	intramural hematoma of the aorta
@@ -77,7 +80,7 @@ gi210	Gastrointestinal	Pathology	intraductal papillary mucinous neoplasm
 gi213	Gastrointestinal	Anatomy	arc of Riolan
 gi289	Gastrointestinal	Pathology	solid pseudopapillary neoplasm
 gi335	Gastrointestinal	Pathology	benign recurrent intrahepatic cholestasis
-gi339	Gastrointestinal	Pathology	collagenous colitis
+gi339	Gastrointestinal	Pathology	diversion colitis
 gp85	General principles	Pathology	foreign body giant cell reaction
 gp119	General principles	Biochemistry	tyrosinemia type II
 gp147	General principles	Pharmacology	sildenafil and nitrate interaction
@@ -119,7 +122,7 @@ ms210	Musculoskeletal	Anatomy	popliteal fossa boundaries
 ms216	Musculoskeletal	Pathology	synovial chondromatosis
 ms228	Musculoskeletal	Pathology	melorheostosis
 ms237	Musculoskeletal	Anatomy	carpal tunnel contents
-ms65	Musculoskeletal	Anatomy	axillary nerve at the surgical neck
+ms65	Musculoskeletal	Anatomy	branches of the axillary artery
 mu36	Multisystem	Microbiology	chromoblastomycosis
 mu82	Multisystem	Pathology	hypertrophic osteoarthropathy
 mu90	Multisystem	Microbiology	Scedosporium
@@ -160,11 +163,11 @@ rn37	Renal	Physiology	renal handling of uric acid
 rn78	Renal	Physiology	aldosterone escape
 rn101	Renal	Genetics	nail-patella syndrome
 rn158	Renal	Histology	urothelium (transitional epithelium) umbrella cells
-rn168	Renal	Microbiology	urinary schistosomiasis
+rn168	Renal	Microbiology	Corynebacterium urealyticum and struvite encrustation
 rn169	Renal	Anatomy	retroaortic left renal vein and renal vascular variants
 rn171	Renal	Pathology	fibrillary glomerulonephritis
 rn237	Renal	Pathology	light chain deposition disease
-rn238	Renal	Pathology	atheroembolic (cholesterol embolization) renal disease
+rn238	Renal	Pathology	granulomatous interstitial nephritis in sarcoidosis
 rn244	Renal	Pathology	bile cast nephropathy
 rn250	Renal	Pathology	warfarin-related nephropathy
 rn265	Renal	Pathology	multilocular cystic nephroma
@@ -201,3 +204,6 @@ sk155	Skin	Pathology	linear IgA bullous dermatosis
 sk164	Skin	Biochemistry	transglutaminase 1 lamellar ichthyosis
 sk171	Skin	Pathology	paraneoplastic pemphigus
 sk178	Skin	Pathology	atypical fibroxanthoma
+en182	Endocrine	Physiology	growth hormone pulsatility and secretagogue control
+ps187	Psychiatry	Pharmacology	lamotrigine and serious cutaneous reactions
+ms236	Musculoskeletal	Pharmacology	colchicine myopathy and neuromyopathy
