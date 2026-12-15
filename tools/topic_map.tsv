@@ -2175,7 +2175,7 @@ cv325	28	Cardiovascular	Pathology	Atheroembolic renal disease
 cv326	28	Cardiovascular	Pathology	Mesenteric ischemia from atrial fibrillation
 cv327	29	Cardiovascular	Pathology	Vascular dementia relation to hypertension
 cv328	29	Cardiovascular	Pathology	Hypertensive retinopathy
-cv329	29	Cardiovascular	Pathology	Aortic stenosis and GI bleeding (Heyde)
+cv329	29	Cardiovascular	Pathology	Takotsubo (stress) cardiomyopathy
 cv330	29	Cardiovascular	Pathology	Pericardial effusion in hypothyroidism
 cv331	29	Cardiovascular	Pathology	Uremic pericarditis
 cv332	29	Cardiovascular	Pathology	Postpericardiotomy syndrome
@@ -4452,15 +4452,15 @@ mu350	29	Multisystem	Microbiology	Varicella-zoster reactivation: disseminated in
 mu351	29	Multisystem	Pathology	Blast injury: tympanic membrane and lung
 mu352	29	Multisystem	Pharmacology	Antiepileptic hypersensitivity syndrome cross-reactivity (aromatic)
 mu353	29	Multisystem	Microbiology	Primary HIV testing algorithm: 4th generation
-mu354	29	Multisystem	Pharmacology	Allopurinol hypersensitivity and HLA-B*58:01
+mu354	29	Multisystem	Pharmacology	UGT1A1 polymorphism and irinotecan toxicity
 mu355	29	Multisystem	Microbiology	HIV viral reservoir and treatment principles
 mu356	29	Multisystem	Pharmacology	Glucose-6-phosphate dehydrogenase deficiency drug triggers
 mu357	29	Multisystem	Microbiology	Hepatitis B serology interpretation
-mu358	29	Multisystem	Pharmacology	Thiopurine methyltransferase deficiency and azathioprine toxicity
+mu358	29	Multisystem	Pharmacology	Dihydropyrimidine dehydrogenase deficiency and fluorouracil toxicity
 mu359	29	Multisystem	Microbiology	Hepatitis C extrahepatic manifestations
-mu360	29	Multisystem	Pharmacology	Warfarin sensitivity: CYP2C9 and VKORC1
+mu360	29	Multisystem	Pharmacology	Pseudocholinesterase deficiency and prolonged succinylcholine block
 mu361	29	Multisystem	Microbiology	Hepatitis E in pregnancy
-mu362	29	Multisystem	Pharmacology	Grapefruit juice CYP3A4 inhibition
+mu362	29	Multisystem	Pharmacology	Aminoglycoside mitochondrial variant and irreversible deafness
 mu363	30	Multisystem	Microbiology	Influenza complications: secondary bacterial pneumonia
 mu364	30	Multisystem	Pharmacology	Rifampin induction: oral contraceptive failure
 mu365	30	Multisystem	Microbiology	Rubeola vs rubella vs roseola
@@ -4610,7 +4610,7 @@ bs201	28	Biostatistics & epidemiology	Biostatistics	Gold standard comparison (ne
 bs202	28	Biostatistics & epidemiology	Biostatistics	Reliability: inter-rater kappa (new angle vs bs49, bs50)
 bs203	28	Biostatistics & epidemiology	Biostatistics	Attack rate in outbreak (new angle vs bs55, bs102)
 bs204	28	Biostatistics & epidemiology	Biostatistics	Mortality rate (new angle vs bs6, bs53)
-bs205	29	Biostatistics & epidemiology	Biostatistics	Hazard ratio (new angle vs bs15, bs40)
+bs205	29	Biostatistics & epidemiology	Biostatistics	Hazard ratio: non-proportional hazards and crossing curves
 bs206	29	Biostatistics & epidemiology	Biostatistics	Cohort study: prospective (new angle vs bs16, bs21)
 bs207	29	Biostatistics & epidemiology	Biostatistics	Retrospective cohort study (new angle vs bs16, bs21)
 bs208	29	Biostatistics & epidemiology	Biostatistics	Case-control study (new angle vs bs10, bs36)
