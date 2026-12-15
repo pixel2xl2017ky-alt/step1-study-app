@@ -2092,7 +2092,7 @@ cv242	20	Cardiovascular	Physiology	Valsalva maneuver phases
 cv243	20	Cardiovascular	Pathology	Raynaud phenomenon
 cv244	20	Cardiovascular	Pharmacology	Class III antiarrhythmics: amiodarone, sotalol
 cv245	20	Cardiovascular	Anatomy	Venous drainage: coronary sinus and persistent left SVC
-cv246	20	Cardiovascular	Physiology	Hemodynamic effect of standing: orthostatic response
+cv246	20	Cardiovascular	Physiology	Venous return curve and mean systemic filling pressure (was orthostatic response, dup cv43)
 cv247	20	Cardiovascular	Pathology	Buerger disease (thromboangiitis obliterans)
 cv248	20	Cardiovascular	Pharmacology	Atropine for bradycardia
 cv249	21	Cardiovascular	Anatomy	Coronary artery dominance and SA/AV nodal supply (new angle vs cv27)
@@ -2273,12 +2273,12 @@ rs179	19	Respiratory	Pharmacology	CF modulators: ivacaftor
 rs180	19	Respiratory	Microbiology	Blastomyces dermatitidis
 rs181	19	Respiratory	Anatomy	Thymus location and anterior mediastinal mass
 rs182	19	Respiratory	Histology	Type I and type II pneumocytes (new angle vs rs19, rs56, rp68)
-rs183	20	Respiratory	Physiology	Fixed upper airway obstruction loop (new angle vs rs61)
+rs183	20	Respiratory	Physiology	Obstructive sleep apnea pathophysiology (was fixed upper airway loop, dup rs61)
 rs184	20	Respiratory	Pathology	Bronchopulmonary dysplasia
 rs185	20	Respiratory	Pharmacology	Oxygen therapy in COPD
 rs186	20	Respiratory	Microbiology	Coccidioides immitis
 rs187	20	Respiratory	Anatomy	Nasal cavity and sinuses drainage
-rs188	20	Respiratory	Histology	Emphysema: centriacinar vs panacinar (new angle vs rs1, rs9, rs18)
+rs188	20	Respiratory	Histology	Respiratory bronchiolitis-interstitial lung disease (was centriacinar vs panacinar, dup rs20)
 rs189	20	Respiratory	Physiology	Spirometry: FEV1/FVC (new angle vs rs102)
 rs190	20	Respiratory	Pathology	Empyema
 rs191	21	Respiratory	Pharmacology	Nicotine replacement
@@ -2442,11 +2442,11 @@ rn173	19	Renal	Microbiology	Adenovirus hemorrhagic cystitis (new angle vs hm109)
 rn174	19	Renal	Anatomy	Ureteropelvic junction obstruction (new angle vs rn32)
 rn175	20	Renal	Physiology	Fractional excretion of sodium
 rn176	20	Renal	Pathology	Polycystic kidney disease autosomal dominant
-rn177	20	Renal	Pharmacology	Allopurinol and stones
+rn177	20	Renal	Pharmacology	Primary hyperoxaluria type 1 and pyridoxine responsiveness (was allopurinol and stones, dup ms39/rn35)
 rn178	20	Renal	Anatomy	Multicystic dysplastic kidney (new angle vs rn96)
 rn179	20	Renal	Physiology	Renal clearance calculation
 rn180	20	Renal	Pathology	Autosomal recessive polycystic kidney disease
-rn181	20	Renal	Pharmacology	Potassium citrate
+rn181	20	Renal	Pharmacology	Urinary citrate mechanism in calcium stone prevention (new angle vs rn35, rn171)
 rn182	20	Renal	Anatomy	Posterior urethral valves (new angle vs rn79, rp126)
 rn183	21	Renal	Physiology	GFR measurement: inulin vs creatinine (new angle vs bs33)
 rn184	21	Renal	Pathology	Malignant nephrosclerosis
@@ -2610,8 +2610,8 @@ gi218	20	Gastrointestinal	Anatomy	Diaphragmatic hiatus structures
 gi219	20	Gastrointestinal	Physiology	D-xylose test
 gi220	20	Gastrointestinal	Pathology	Diverticulosis vs diverticulitis
 gi221	20	Gastrointestinal	Pharmacology	Hepatitis C direct-acting antivirals
-gi222	20	Gastrointestinal	Microbiology	Diphyllobothrium latum and B12
-gi223	20	Gastrointestinal	Anatomy	Posterior duodenal ulcer eroding gastroduodenal artery (new angle vs gi17)
+gi222	20	Gastrointestinal	Microbiology	Taenia solium: neurocysticercosis vs intestinal taeniasis (was Diphyllobothrium, dup hm155)
+gi223	20	Gastrointestinal	Anatomy	Ligament of Treitz and the upper/lower GI bleeding boundary (was posterior duodenal ulcer, dup gi17)
 gi224	20	Gastrointestinal	Physiology	Stool elastase
 gi225	20	Gastrointestinal	Pathology	Intussusception in a toddler
 gi226	20	Gastrointestinal	Pharmacology	Hepatitis B antivirals: tenofovir, entecavir
@@ -2794,7 +2794,7 @@ en191	20	Endocrine	Pharmacology	Vasopressin antagonists: tolvaptan
 en192	20	Endocrine	Anatomy	Ectopic thyroid: lingual thyroid (new angle vs en38, en44)
 en193	20	Endocrine	Histology	Anterior pituitary cell types: acidophils and basophils (new angle vs rp46, ne53, en88)
 en194	20	Endocrine	Physiology	Glucagon actions
-en195	20	Endocrine	Pathology	Hypocalcemia signs: Chvostek, Trousseau
+en195	20	Endocrine	Pathology	Ionized vs total calcium: alkalosis, albumin binding and tetany (was Chvostek/Trousseau, dup en63)
 en196	20	Endocrine	Pharmacology	Meglitinides
 en197	21	Endocrine	Anatomy	Recurrent laryngeal nerve during thyroidectomy (new angle vs en64, new, another phase-2 topic)
 en198	21	Endocrine	Physiology	GLUT4 vs GLUT2
@@ -2955,11 +2955,11 @@ rp189	19	Reproductive	Physiology	Andropause
 rp190	19	Reproductive	Pathology	Mucinous tumors
 rp191	20	Reproductive	Pharmacology	Oral contraceptives (new angle vs another phase-2 topic)
 rp192	20	Reproductive	Microbiology	Bacterial vaginosis (new angle vs rp49)
-rp193	20	Reproductive	Anatomy	Ovarian artery and suspensory ligament (new angle vs rp26)
-rp194	20	Reproductive	Histology	Ovarian follicle stages (new angle vs rp18, rp88)
+rp193	20	Reproductive	Anatomy	Ovarian artery in the suspensory ligament and asymmetric venous drainage, in torsion (new angle vs rp26, rp133)
+rp194	20	Reproductive	Histology	Follicular atresia and corpus albicans histology (new angle vs rp88)
 rp195	20	Reproductive	Physiology	Sexual response cycle (new angle vs rp63)
 rp196	20	Reproductive	Pathology	Brenner tumor
-rp197	20	Reproductive	Pharmacology	Emergency contraception (new angle vs rp80)
+rp197	20	Reproductive	Pharmacology	Emergency contraception: weight and enzyme inducers, copper IUD (new angle vs rp80, rp143)
 rp198	20	Reproductive	Microbiology	Candida vaginitis (new angle vs rp61)
 rp199	21	Reproductive	Anatomy	Pudendal nerve block landmarks (new angle vs rp47)
 rp200	21	Reproductive	Histology	Corpus luteum (new angle vs rp3, rp34)
@@ -3126,11 +3126,11 @@ ne204	20	Neurology	Physiology	Thirst and ADH hypothalamic control
 ne205	20	Neurology	Pathology	Charcot-Marie-Tooth
 ne206	20	Neurology	Pharmacology	General anesthetics: inhaled
 ne207	20	Neurology	Anatomy	Hypoglossal nerve: tongue deviation
-ne208	20	Neurology	Physiology	Resting membrane potential in neurons (new angle vs ne18)
+ne208	20	Neurology	Physiology	Absolute and relative refractory periods (was resting membrane potential, dup ne18)
 ne209	20	Neurology	Pathology	Spinal muscular atrophy
 ne210	20	Neurology	Pharmacology	Intravenous anesthetics
 ne211	20	Neurology	Anatomy	Spinal accessory nerve injury
-ne212	20	Neurology	Physiology	Upper vs lower motor neuron signs (new angle vs ne12)
+ne212	20	Neurology	Physiology	Cervical spondylotic myelopathy: segmental LMN with UMN signs below (new angle vs ne12)
 ne213	21	Neurology	Pathology	Botulism neurologic
 ne214	21	Neurology	Pharmacology	Neuromuscular blockers: depolarizing vs nondepolarizing
 ne215	21	Neurology	Anatomy	Visual pathway lesions
@@ -3818,7 +3818,7 @@ im113	19	Immunology	Immunology	Maternal antibodies in newborn
 im114	19	Immunology	Immunology	Immunosuppressants: cyclosporine
 im115	20	Immunology	Immunology	Glucocorticoids immunology
 im116	20	Immunology	Immunology	Monoclonal antibodies naming
-im117	20	Immunology	Immunology	Interferons therapeutic
+im117	20	Immunology	Immunology	Interferon gamma in chronic granulomatous disease (new angle vs im27, im84)
 im118	20	Immunology	Immunology	Immunology lab: flow cytometry
 im119	20	Immunology	Immunology	Tumor immunology
 im120	21	Immunology	Immunology	Immune evasion by pathogens
@@ -4557,7 +4557,7 @@ bs148	20	Biostatistics & epidemiology	Biostatistics	Interpreting abstracts: prim
 bs149	20	Biostatistics & epidemiology	Biostatistics	Interpreting drug advertisements
 bs150	20	Biostatistics & epidemiology	Biostatistics	External validity
 bs151	20	Biostatistics & epidemiology	Biostatistics	Internal validity
-bs152	20	Biostatistics & epidemiology	Biostatistics	Run-in period
+bs152	20	Biostatistics & epidemiology	Biostatistics	N-of-1 trial design (was run-in period, dup bs147)
 bs153	20	Biostatistics & epidemiology	Biostatistics	Adherence measures
 bs154	21	Biostatistics & epidemiology	Biostatistics	Pragmatic vs explanatory trials
 bs155	21	Biostatistics & epidemiology	Biostatistics	Control charts
@@ -4701,7 +4701,7 @@ et198	19	Ethics & communication	Ethics	Fee-for-service vs capitation incentives
 et199	19	Ethics & communication	Ethics	Malpractice elements: duty, breach, causation, damages
 et200	20	Ethics & communication	Ethics	Statute of limitations concept
 et201	20	Ethics & communication	Ethics	Abandonment of patient
-et202	20	Ethics & communication	Ethics	Terminating the physician-patient relationship
+et202	20	Ethics & communication	Ethics	Reporting an impaired colleague (was terminating the relationship, dup et88)
 et203	20	Ethics & communication	Ethics	Physician with HIV or hepatitis B
 et204	20	Ethics & communication	Ethics	Needle-stick to physician: source testing consent
 et205	20	Ethics & communication	Ethics	Students performing procedures: disclosure
