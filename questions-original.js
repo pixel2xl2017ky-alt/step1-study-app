@@ -4392,21 +4392,85 @@ window.ORIGINAL_QUESTIONS=[
  k:'A 95% confidence interval for a relative risk that excludes 1 means p < 0.05; one that includes 1 means no significant difference. The p value is not the probability that the hypothesis is true.'
 },
 {
- id:'bs10', s:'Biostatistics & epidemiology', d:'Biostatistics',
- q:'Investigators want to know whether long-term use of a common acid-reducing drug increases the risk of hip fracture in older adults. They identify 1,200 adults aged 65 or older who were admitted to five hospitals with a hip fracture over 3 years. For each one, they choose two people of the same age, sex and neighborhood who did not have a hip fracture, from the same health system\'s records. They then review pharmacy records from the previous 5 years to find out who in each group had taken the drug for more than a year. They also collect data on smoking, alcohol, body weight and steroid use. The results show that long-term use was more common among people with hip fracture. Some participants were asked to recall their past drug use when pharmacy records were incomplete. Among people with hip fracture, 380 of 1,200 (32%) had taken the drug for more than a year, compared with 520 of 2,400 controls (22%). The investigators adjusted for smoking, alcohol, weight and steroid use, and the association remained. They note that people with more illnesses may be more likely to be prescribed acid-reducing drugs. Pharmacy records were complete for 92% of cases and 90% of controls. Interviewers who asked about past drug use were told which participants had fractures. The investigators conclude that long-term use of the drug is associated with a 60% higher odds of hip fracture.',
- labs:[['Cases with long-term use','380 of 1,200'], ['Controls with long-term use','520 of 2,400'], ['Adjusted measure of association','1.6 (95% CI 1.3–1.9)']],
- ask:'Which study design is this, and which measure of association should be reported?',
- c:[
-  ['Randomized controlled trial; number needed to treat', 'The investigators did not assign the drug.'],
-  ['Prospective cohort study; relative risk', 'A cohort study starts with exposure and follows people forward to see who develops the outcome.'],
-  ['Cross-sectional study; prevalence ratio', 'Measures exposure and outcome at the same time point, giving prevalence.'],
-  ['Retrospective cohort study; relative risk', 'A retrospective cohort selects people by past exposure and uses records to find later outcomes.'],
-  ['Case-control study; odds ratio', 'Correct. Participants were chosen by outcome (hip fracture or not) and then compared for past exposure. Because the investigators set the number of cases and controls, incidence and relative risk cannot be calculated; the odds ratio estimates the relative risk when the outcome is rare.'],
-  ["Nested case-control study; hazard ratio", "A nested design also uses an odds ratio; hazard ratios need time-to-event data from follow-up of a cohort."]
+ "id": "bs10",
+ "s": "Biostatistics & epidemiology",
+ "d": "Biostatistics",
+ "q": "Investigators follow 8,400 adults with treated hypertension to compare two antihypertensive strategies for the development of new-onset heart failure. Participants enter the study on different dates over 4 years, some withdraw, some die of other causes, and recruitment continues throughout, so follow-up time differs widely among participants. The investigators therefore do not divide events by the number of people enrolled. Instead they add the time each participant remains under observation and free of heart failure, express the denominator in person-years, and compute the number of new cases per unit of that denominator in each group, then divide one by the other to obtain a single ratio with a confidence interval. A reviewer asks why they did not simply compare the proportion of participants who developed heart failure in each group, pointing out that the two groups had similar numbers of participants. The investigators reply that the groups differed substantially in the average length of follow-up, so a simple proportion would misattribute the difference. Baseline characteristics, event counts and accumulated follow-up are summarized. The analysis is prespecified and the groups were balanced on age, sex and baseline ejection fraction. Study data are shown.",
+ "labs": [
+  [
+   "Strategy A participants",
+   "4,180"
+  ],
+  [
+   "Strategy B participants",
+   "4,220"
+  ],
+  [
+   "Strategy A heart failure events",
+   "210"
+  ],
+  [
+   "Strategy B heart failure events",
+   "252"
+  ],
+  [
+   "Strategy A person-years",
+   "16,100"
+  ],
+  [
+   "Strategy B person-years",
+   "12,600"
+  ],
+  [
+   "Strategy A rate",
+   "13.0 per 1,000 person-years"
+  ],
+  [
+   "Strategy B rate",
+   "20.0 per 1,000 person-years"
+  ],
+  [
+   "Ratio of rates",
+   "0.65"
+  ],
+  [
+   "95 percent confidence interval",
+   "0.54 to 0.78"
+  ]
  ],
- a:4,
- x:'Case-control studies are efficient for rare outcomes and diseases with long latency. They are prone to recall bias (when exposure is recalled by participants, cases may remember differently) and selection bias. Matching on age and sex controls for those confounders. Cohort studies give incidence and relative risk and are better for rare exposures.',
- k:'A case-control study selects people by outcome and looks back at exposure; the odds ratio is reported. A cohort study selects by exposure and measures relative risk.'
+ "ask": "The value of 0.65 reported by these investigators is best described as which of the following?",
+ "c": [
+  [
+   "A risk ratio",
+   "A risk ratio divides the proportion developing disease in each group and ignores differences in follow-up time."
+  ],
+  [
+   "An odds ratio",
+   "An odds ratio compares the odds of disease and is the usual measure in case-control studies."
+  ],
+  [
+   "A hazard ratio",
+   "A hazard ratio comes from a time-to-event model and compares instantaneous event rates over time rather than a single pooled rate."
+  ],
+  [
+   "An incidence rate ratio",
+   "Correct. Dividing new cases by accumulated person-time gives an incidence rate in each group, and the ratio of those rates is an incidence rate ratio, which is the appropriate comparison when follow-up time differs between groups."
+  ],
+  [
+   "A prevalence ratio",
+   "Prevalence counts existing cases at a point in time, not new cases accrued over person-time."
+  ],
+  [
+   "A standardized mortality ratio",
+   "That compares observed deaths with the number expected from reference rates, which was not done here."
+  ],
+  [
+   "An attributable risk percent",
+   "That expresses the proportion of risk in the exposed attributable to exposure, not a ratio of rates."
+  ]
+ ],
+ "a": 3,
+ "k": "When follow-up time varies between groups, events are divided by accumulated person-time to give incidence rates, and their ratio is the incidence rate ratio; risk ratios use the number of people as the denominator and are biased by unequal follow-up."
 },
 {
  id:'bs11', s:'Biostatistics & epidemiology', d:'Biostatistics',

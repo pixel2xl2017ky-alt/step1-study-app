@@ -1,0 +1,36 @@
+cv281	Physiology	Coronary flow reserve and subendocardial perfusion
+rs221	Physiology	Closing capacity and dependent airway closure
+rs225	Physiology	Regional time constants and pendelluft
+rn208	Physiology	Urea recycling and the medullary concentrating gradient
+gi257	Microbiology	Aeromonas hydrophila wound and gastrointestinal infection
+gi259	Physiology	Migrating motor complex and motilin
+gi260	Pathology	Peliosis hepatis
+gi264	Pathology	Progressive familial intrahepatic cholestasis
+gi265	Microbiology	Balantidium coli dysentery
+en222	Physiology	Deiodinases and reverse T3 in nonthyroidal illness
+en228	Physiology	Inhibin B and activin in the pituitary-gonadal axis
+rp225	Anatomy	Imperforate hymen and hematocolpos
+rp228	Anatomy	Gubernaculum and layers of the spermatic cord
+ne241	Pharmacology	Vigabatrin and irreversible visual field loss
+ne242	Anatomy	Deep cerebellar nuclei and the dentatorubrothalamic tract
+ne246	Pathology	Retinitis pigmentosa
+ne247	Pharmacology	Riluzole in amyotrophic lateral sclerosis
+ps150	Pathology	Schizotypal personality disorder
+ms192	Anatomy	Suprascapular nerve entrapment at the spinoglenoid notch
+ms194	Anatomy	Scaphoid fracture and retrograde blood supply
+ms195	Microbiology	Prosthetic joint infection with Cutibacterium acnes
+sk135	Microbiology	Orf virus (parapoxvirus) in sheep handlers
+hm220	Genetics	Dyskeratosis congenita and telomerase mutations
+hm222	Pathology	Hereditary elliptocytosis
+hm224	Biochemistry	Rapoport-Luebering shunt and 2,3-bisphosphoglycerate
+hm226	Pathology	Hereditary persistence of fetal hemoglobin
+im136	Immunology	Serum sickness from antivenom or chimeric antibody
+gp268	Biochemistry	Alternative splicing and exon skipping
+gp271	Biochemistry	Peroxisome biogenesis and Zellweger spectrum
+bc172	Biochemistry	PCSK9 and low-density lipoprotein receptor recycling
+bc175	Genetics	Canavan disease and aspartoacylase deficiency
+bc176	Genetics	Refsum disease and phytanic acid alpha-oxidation
+bc177	Biochemistry	Mevalonate kinase deficiency
+mu275	Pathology	Myxedema coma precipitated by cold and sedatives
+bs175	Biostatistics	Immortal time bias in cohort studies
+bs177	Biostatistics	Competing risks and cumulative incidence

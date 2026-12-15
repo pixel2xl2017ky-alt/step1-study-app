@@ -1,0 +1,42 @@
+cv290	Pathology	Arrhythmogenic right ventricular cardiomyopathy
+cv291	Physiology	Brugada syndrome and sodium channel loss of function
+rs229	Pathology	Pulmonary alveolar proteinosis
+rs230	Pathology	Lymphangioleiomyomatosis
+rs233	Anatomy	Bronchopulmonary sequestration
+rn216	Physiology	Type 4 renal tubular acidosis
+rn218	Pathology	Medullary sponge kidney and nephrocalcinosis
+rn219	Pathology	Retroperitoneal fibrosis and ureteral obstruction
+gi266	Anatomy	Pancreas divisum
+gi267	Pathology	Eosinophilic esophagitis
+gi269	Pathology	Boerhaave syndrome
+gi270	Anatomy	Superior mesenteric artery syndrome
+en230	Pathology	VIPoma and the WDHA syndrome
+en233	Pathology	Glucagonoma and necrolytic migratory erythema
+en234	Immunology	Autoimmune polyglandular syndrome type 1 and AIRE
+en237	Pathology	Craniopharyngioma
+rp236	Anatomy	Mullerian agenesis
+ps156	Behavioral science	Functional neurological symptom disorder
+ps157	Behavioral science	Body dysmorphic disorder
+ms196	Pathology	Lumbar spinal stenosis and neurogenic claudication
+ms198	Pathology	Osteoid osteoma
+ms199	Pathology	Fibrous dysplasia and McCune-Albright syndrome
+ms200	Pathology	Pigmented villonodular synovitis
+ms202	Pathology	Chondrosarcoma
+sk144	Pathology	Pyoderma gangrenosum
+sk145	Pathology	Hidradenitis suppurativa
+hm228	Pathology	Paroxysmal nocturnal hemoglobinuria
+hm231	Pathology	Hairy cell leukemia
+hm236	Pathology	Essential thrombocythemia
+gp272	Biochemistry	Ubiquitin-proteasome degradation
+gp277	Biochemistry	Autophagy and mTOR regulation
+bc181	Biochemistry	Galactokinase deficiency
+bc182	Biochemistry	Carnitine palmitoyltransferase I deficiency
+mu293	Pathology	Osmotic demyelination from rapid sodium correction
+mu296	Genetics	Tuberous sclerosis complex
+mu298	Biochemistry	Propionic acidemia
+bs180	Biostatistics	Funnel plot and publication bias
+bs181	Biostatistics	Regression to the mean
+bs184	Biostatistics	Simpson paradox
+bs185	Biostatistics	Interim analysis and stopping rules
+et248	Ethics	Disclosure of a medical error
+et251	Ethics	Working with a professional medical interpreter

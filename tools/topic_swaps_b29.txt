@@ -1,0 +1,6 @@
+cv329	Pathology	Takotsubo (stress) cardiomyopathy
+mu354	Pharmacology	UGT1A1 polymorphism and irinotecan toxicity
+mu358	Pharmacology	Dihydropyrimidine dehydrogenase deficiency and fluorouracil toxicity
+mu360	Pharmacology	Pseudocholinesterase deficiency and prolonged succinylcholine block
+mu362	Pharmacology	Aminoglycoside mitochondrial variant and irreversible deafness
+bs205	Biostatistics	Hazard ratio: non-proportional hazards and crossing curves
