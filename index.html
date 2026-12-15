@@ -146,6 +146,32 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
 .exh-img{display:block;max-width:100%;max-height:460px;height:auto;border-radius:8px;cursor:zoom-in;background:#000}
 .aud{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.aud-play{display:inline-flex;align-items:center;gap:8px}.aud-ic{display:inline-block;width:1.2em;text-align:center}
 .aud-bar{flex:1;min-width:120px;max-width:320px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.aud-bar i{display:block;height:100%;width:0;background:var(--blue)}
+/* Account and dashboard */
+header .acct{margin-top:12px;min-height:40px;padding:6px 14px;border-radius:10px;border:1.5px solid #cfe0f2;background:transparent;color:#fff;font-weight:600;font-size:14px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+header .acct::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:#cfe0f2;vertical-align:middle}header .acct.in::before{background:#5ad69a}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;margin:6px 0 4px}
+.seg button{border:0;background:var(--bg);padding:8px 16px;font-weight:600;min-height:40px}.seg button[aria-selected=true]{background:var(--blue);color:light-dark(#fff,#0c1a2b)}
+#acct input[type=email],#acct input[type=password]{width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 10px}
+#acct .chk{margin-top:14px}.amsg{padding:10px 12px;border-radius:8px;background:var(--redbg);margin:12px 0 0}.amsg.ok{background:var(--okbg)}
+.lk{border:0;background:none;padding:0;color:var(--blue);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;text-align:left}
+.dfil{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 16px;max-width:900px;margin:8px 0 22px}
+.dk>div{display:flex;flex-direction:column}.dk .small{margin-top:4px}
+#v-dash h3{margin:30px 0 12px}
+.dchart{margin:0;max-width:900px}.dchart figcaption{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-bottom:6px}
+.dchart .lg{display:inline-flex;align-items:center;gap:6px}.dchart .sw{display:inline-block;width:18px;height:2px;background:var(--blue)}.dchart .sw.av{background:none;border-top:2px dashed var(--mut);height:0}
+.dchart .cw{position:relative}.dchart svg{display:block;width:100%;height:auto;font:12px Inter,system-ui,sans-serif;touch-action:pan-y}
+.dchart .gl{stroke:var(--line)}.dchart .ax{fill:var(--mut)}.dchart .ln{fill:none;stroke:var(--blue);stroke-width:2;stroke-linejoin:round}
+.dchart .pt{fill:var(--blue);stroke:var(--bg);stroke-width:2}.dchart .avl{stroke:var(--mut);stroke-width:1.5;stroke-dasharray:5 4}.dchart .xh{stroke:var(--mut);stroke-width:1}.dchart .hit{fill:transparent}
+.dchart .tip{position:absolute;transform:translate(-50%,-100%);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px;pointer-events:none;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.15)}
+.tw{overflow-x:auto;max-width:900px}
+table.dt{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.dt th,.dt td{padding:8px 12px 8px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}.dt thead th{font-size:14px;color:var(--mut);font-weight:600}
+.dt tbody th{font-weight:500}.dt .num{white-space:nowrap}.dt .bc{width:30%;min-width:90px}.dt tr.sel>*{background:var(--soft)}
+.dt .det>td{background:var(--soft);padding:6px 12px}.dt.in td,.dt.in th{border-bottom:0;padding:4px 12px 4px 0}
+.dt .mo{display:none}
+@media(max-width:560px){.dt .bc,.dt .md{display:none}.dt .mo{display:inline}.dt .when{white-space:normal}.dt td,.dt th{padding-right:8px}}
+.dt .when{white-space:nowrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .zoom{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;cursor:zoom-out}
 .zoom img{max-width:100%;max-height:calc(100% - 40px);object-fit:contain}.zoom p{color:#ccc;font-size:14px;margin:10px 0 0}
 .exh svg.ecg{min-width:520px;fill:#111}.ecg .g1{stroke:#f6c9c9;stroke-width:.6}.ecg .g5{stroke:#e48b8b;stroke-width:1}.ecg .ld{font-weight:700;font-size:15px}
@@ -154,7 +180,7 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <div><h1>Step 1 study app</h1><p>Practice questions, flashcards and a plan for the USMLE Step 1 exam.</p></div>
+  <div><h1>Step 1 study app</h1><p>Practice questions, flashcards and a plan for the USMLE Step 1 exam.</p><button class="acct" id="acctBtn" hidden>Sign in</button></div>
   <div class="figs">
     <div class="fig"><b id="fDays">–</b><span>days to exam</span></div>
     <div class="fig"><b id="fDone">0</b><span>questions answered</span></div>
@@ -163,7 +189,7 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
   </div>
 </div></header>
 <nav><div class="wrap scroll" id="tabs">
-  <a href="#questions">Questions</a><a href="#flashcards">Flashcards</a><a href="#progress">Progress</a><a href="#plan">Study plan</a>
+  <a href="#questions">Questions</a><a href="#flashcards">Flashcards</a><a href="#progress">Progress</a><a href="#dash">Dashboard</a><a href="#plan">Study plan</a>
 </div></nav>
 <main>
 <section id="v-questions" class="band"><div class="wrap grid">
@@ -211,6 +237,8 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
   <div class="row"><button class="btn" id="pReset">Reset all progress</button></div>
   <div id="pDlg"></div>
 </div></section>
+
+<section id="v-dash" class="band"><div class="wrap" id="dMain"></div></section>
 
 <section id="v-plan" class="band"><div class="wrap">
   <h2>Study plan</h2>
@@ -301,11 +329,12 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
 <dialog class="labdlg" id="priv" aria-labelledby="privT">
   <div class="hd"><h2 id="privT">Privacy</h2><button class="btn" id="privClose">Close</button></div>
   <div class="bd">
-  <p>There are no accounts, and the app never asks for your name or email.</p>
-  <p><b>Saved on your device:</b> your answers, flashcard reviews, marks, notes and exam date. They stay in this browser and are not sent anywhere.</p>
+  <p>You can use the app without an account. It never asks for your name.</p>
+  <p><b>Without an account:</b> your answers, Dashboard history, flashcard reviews, marks, notes and exam date stay in this browser and are not sent anywhere (except the anonymous shared answers below).</p>
+  <p><b>With an account:</b> your email and password go to Supabase Auth, the sign-in service (the app never stores your password). The same things listed above are also saved to your account so they follow you to other devices: each answer's question, category, choice, whether it was right, time and study session, plus your flashcard reviews, marks, notes and exam date. Only you can read them. You can delete your account and all of it from the Account window.</p>
   <p id="privShared"></p>
-  <p><b>Not collected:</b> names, emails, location, contacts, or anything you type in notes. The answer data has no IP addresses. Supabase, the service that stores the shared totals, keeps ordinary short-term server logs like any website.</p>
-  <p class="small">The app is open source, so anyone can check exactly what it sends: see <code>stats.js</code> and <code>supabase/setup.sql</code> in the code.</p>
+  <p><b>Not collected:</b> names, location or contacts. Notes leave your device only if you sign in, and then only to your own account. The answer data has no IP addresses. Supabase, the service that stores the shared totals, keeps ordinary short-term server logs like any website.</p>
+  <p class="small">The app is open source, so anyone can check exactly what it sends: see <code>stats.js</code>, <code>account.js</code>, <code>supabase/setup.sql</code> and <code>supabase/accounts.sql</code> in the code.</p>
   </div>
 </dialog>
 
@@ -326,6 +355,8 @@ dialog.labdlg::backdrop{background:rgb(0 0 0/.45)}
 <script src="questions-medmcqa.js"></script>
 <script src="config.js"></script>
 <script src="stats.js"></script>
+<script src="account.js"></script>
+<script src="dashboard.js"></script>
 <script>
 {
 const Q=[...(window.ORIGINAL_QUESTIONS||[])];
@@ -382,9 +413,10 @@ const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
 const daysTo=s=>Math.round((parse(s)-parse(today()))/864e5);
 
 let S={ans:{},cards:{},set:{},marks:{},notes:{}};
-try{const v=JSON.parse(localStorage.getItem('step1')||'null');if(v)S={ans:v.ans||{},cards:v.cards||{},set:v.set||{},marks:v.marks||{},notes:v.notes||{}}}catch(e){}
+const SKEY=Account.key('step1'); // each signed-in person has their own saved state; guests use 'step1'
+try{const v=JSON.parse(localStorage.getItem(SKEY)||'null');if(v)S={ans:v.ans||{},cards:v.cards||{},set:v.set||{},marks:v.marks||{},notes:v.notes||{}}}catch(e){}
 let db=null,base=null;
-function local(){try{localStorage.setItem('step1',JSON.stringify(S))}catch(e){}}
+function local(){try{localStorage.setItem(SKEY,JSON.stringify(S))}catch(e){}Account.saveProgress()}
 function persist(kind,id,val){
   local();
   if(db)db.doc(base+'/'+kind+'_'+id).set({k:kind,id,v:val}).catch(()=>{});
@@ -397,11 +429,12 @@ let blk=null,qi=0,tick=null,picked=null,noteT=null;
 const pick=new Set(SYS);
 
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const newSid=()=>Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8);
 function startBlock(ids,mode,opt={}){
   clearInterval(tick);
   // Each question gets its own random choice order for this block, so the right answer isn't always in the same spot.
   const order=opt.order||{};for(const id of ids)if(!order[id]){const q=Q.find(x=>x.id===id);order[id]=shuffle(q.c.map((_,i)=>i))}
-  blk={ids,mode,order,strike:{},picks:opt.picks||{},done:mode==='tutor'?{}:false,end:mode==='timed'?(opt.end||Date.now()+ids.length*90e3):0,exam:!!opt.exam};
+  blk={sid:opt.sid||newSid(),ids,mode,order,strike:{},picks:opt.picks||{},done:mode==='tutor'?{}:false,end:mode==='timed'?(opt.end||Date.now()+ids.length*90e3):0,exam:!!opt.exam};
   qi=0;picked=null;
   if(mode==='timed')tick=setInterval(()=>{if(Date.now()>=blk.end)finish();else timer()},1000);
   renderQ();
@@ -410,6 +443,7 @@ function record(id,c){
   const q=Q.find(x=>x.id===id);const p=S.ans[id];
   if(!p)Stats.send(id,c,c===q.a);
   S.ans[id]={c,ok:c===q.a,t:Date.now(),n:(p?.n||0)+1};
+  Account.logAnswer({q:id,s:q.s,b:q.src==='MedMCQA'?'mm':'own',m:blk&&blk.exam?'exam':blk?blk.mode:'',c,ok:c===q.a,t:S.ans[id].t,sid:blk?blk.sid:'other'});
   persist('ans',id,S.ans[id]);
 }
 function finish(){
@@ -432,14 +466,15 @@ function saveExam(){
 function startExam(ids,nBlocks){
   const blocks=[];for(let i=0;i<nBlocks&&i*BLOCK_N<ids.length;i++)blocks.push(ids.slice(i*BLOCK_N,(i+1)*BLOCK_N));
   const order={};for(const id of ids){const q=Q.find(x=>x.id===id);order[id]=shuffle(q.c.map((_,i)=>i))}
-  exam={blocks,order,picks:{},cur:0,phase:'block',breakUsed:0,breakStart:0,live:{},end:0};
+  exam={sid:newSid(),blocks,order,picks:{},cur:0,phase:'block',breakUsed:0,breakStart:0,live:{},end:0};
   runExamBlock();
 }
 function runExamBlock(){
   const ids=exam.blocks[exam.cur];
   if(!exam.end)exam.end=Date.now()+(ids.length>=BLOCK_N?BLOCK_MS:ids.length*90e3);
   exam.phase='block';
-  startBlock(ids,'timed',{exam:true,order:exam.order,picks:exam.live||{},end:exam.end});
+  if(!exam.sid)exam.sid=newSid();
+  startBlock(ids,'timed',{exam:true,sid:exam.sid,order:exam.order,picks:exam.live||{},end:exam.end});
   saveExam();
   if(Date.now()>=blk.end)finish();
 }
@@ -718,11 +753,11 @@ $('privBtn').addEventListener('click',()=>{
 });
 $('priv').addEventListener('click',e=>{if(e.target===$('priv')||e.target.id==='privClose')$('priv').close()});
 $('pReset').addEventListener('click',()=>{
-  $('pDlg').innerHTML=`<div class="dlg"><p style="margin-top:0">Erase every answer, flashcard review, mark and note? This can't be undone.</p><div class="row" style="margin-top:0"><button class="btn p" id="rYes" style="background:var(--red);border-color:var(--red)">Erase progress</button><button class="btn" id="rNo">Keep it</button></div></div>`;
+  $('pDlg').innerHTML=`<div class="dlg"><p style="margin-top:0">Erase every answer, flashcard review, mark and note, and your Dashboard history${Account.user()?' (in your account too)':''}? This can't be undone.</p><div class="row" style="margin-top:0"><button class="btn p" id="rYes" style="background:var(--red);border-color:var(--red)">Erase progress</button><button class="btn" id="rNo">Keep it</button></div></div>`;
 });
 $('pDlg').addEventListener('click',e=>{
   const id=e.target.closest('button')?.id;
-  if(id==='rYes'){for(const k in S.ans)persistDel('ans',k);for(const k in S.cards)persistDel('card',k);for(const k in S.marks)persistDel('mark',k);for(const k in S.notes)persistDel('note',k);S.ans={};S.cards={};S.marks={};S.notes={};cardHist=[];local();top();renderProg()}
+  if(id==='rYes'){for(const k in S.ans)persistDel('ans',k);for(const k in S.cards)persistDel('card',k);for(const k in S.marks)persistDel('mark',k);for(const k in S.notes)persistDel('note',k);S.ans={};S.cards={};S.marks={};S.notes={};cardHist=[];local();Account.clearHistory().catch(()=>{});top();renderProg()}
   if(id==='rYes'||id==='rNo')$('pDlg').innerHTML='';
 });
 
@@ -755,16 +790,30 @@ function top(){
   $('fAcc').textContent=a.length?Math.round(ok/a.length*100)+'%':'–';
   const t=today();$('fDue').textContent=C.filter(c=>!S.cards[c.id]||S.cards[c.id].d<=t).length;
 }
-const views=['questions','flashcards','progress','plan'];
+const views=['questions','flashcards','progress','dash','plan'];
 function route(){
   const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'questions';
   views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
   document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
-  if(v==='flashcards')renderCards();if(v==='progress')renderProg();if(v==='plan')renderPlan();
+  if(v==='flashcards')renderCards();if(v==='progress')renderProg();if(v==='plan')renderPlan();if(v==='dash')Dashboard.render($('dMain'),{sys:SYS});
 }
 addEventListener('hashchange',route);
 
 function renderAll(){top();renderChips();route()}
+// Accounts: dashboard history, sign-in button and syncing with the person's account.
+Account.seed(S.ans,id=>{const q=Q.find(x=>x.id===id);return q&&{s:q.s,b:q.src==='MedMCQA'?'mm':'own'}});
+if(Account.enabled){
+  const ab=$('acctBtn');ab.hidden=false;
+  const showUser=()=>{const u=Account.user();ab.textContent=u?u.email:'Sign in';ab.classList.toggle('in',!!u);ab.title=u?'Account: '+u.email:'Sign in or create an account'};
+  showUser();Account.onChange(showUser);
+  ab.addEventListener('click',()=>Account.openDialog());
+  if(Account.user())$('saveMsg').textContent='Progress is saved to your account, so it follows you to other devices.';
+}
+Account.start(()=>S,n=>{
+  S={ans:n.ans||{},cards:n.cards||{},set:n.set||{},marks:n.marks||{},notes:n.notes||{},u:n.u};
+  try{localStorage.setItem(SKEY,JSON.stringify(S))}catch(e){}
+  if(!blk||blk.mode!=='timed')renderAll();else top();
+},()=>{if(location.hash==='#dash')route()});
 const first=pool('new').length?pool('new'):Q;
 if(!resumeExam())startBlock(shuffle(first.slice()).slice(0,10).map(q=>q.id),'tutor');
 renderAll();
@@ -782,7 +831,7 @@ renderAll();
     if(snap.docs.length){
       const n={ans:{},cards:{},set:{},marks:{},notes:{}};
       for(const s of snap.docs){const x=s.data();if(x.k==='ans')n.ans[x.id]=x.v;else if(x.k==='card')n.cards[x.id]=x.v;else if(x.k==='mark')n.marks[x.id]=x.v;else if(x.k==='note')n.notes[x.id]=x.v;else if(x.k==='set')n.set=x.v||{}}
-      S=n;db=d;try{localStorage.setItem('step1',JSON.stringify(S))}catch(e){}
+      S=n;db=d;try{localStorage.setItem(SKEY,JSON.stringify(S))}catch(e){}
     }else{
       db=d;
       if(!snap.metadata?.fromCache){for(const k in S.ans)persist('ans',k,S.ans[k]);for(const k in S.cards)persist('card',k,S.cards[k]);for(const k in S.marks)persist('mark',k,1);for(const k in S.notes)persist('note',k,S.notes[k]);if(S.set.exam)persist('set','main',S.set)}
