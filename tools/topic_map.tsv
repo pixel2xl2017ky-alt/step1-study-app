@@ -2164,7 +2164,7 @@ cv314	27	Cardiovascular	Physiology	Heart sounds: S3 vs S4 (new angle vs cv15)
 cv315	27	Cardiovascular	Pathology	Coronary artery dissection in pregnancy
 cv316	27	Cardiovascular	Pharmacology	Ranolazine (new angle vs cv158)
 cv317	28	Cardiovascular	Physiology	Pulsus paradoxus physiology (new angle vs cv130)
-cv318	28	Cardiovascular	Pathology	Ruptured sinus of Valsalva
+cv318	28	Cardiovascular	Pathology	Cardiac myxoma: obstruction and embolism
 cv319	28	Cardiovascular	Pharmacology	Clonidine rebound hypertension (new angle vs cv148)
 cv320	28	Cardiovascular	Pathology	Mitral annular calcification
 cv321	28	Cardiovascular	Pharmacology	Drug-induced torsades (new angle vs another phase-2 topic)
@@ -2683,11 +2683,11 @@ gi291	27	Gastrointestinal	Pathology	Radiation enteritis
 gi292	27	Gastrointestinal	Pathology	Pneumatosis intestinalis
 gi293	27	Gastrointestinal	Pathology	Ischemic hepatitis
 gi294	27	Gastrointestinal	Pathology	Cholestasis of pregnancy
-gi295	28	Gastrointestinal	Pathology	Pancreatic neuroendocrine tumors
+gi295	28	Gastrointestinal	Pathology	Portal vein thrombosis and cavernous transformation
 gi296	28	Gastrointestinal	Pathology	Hepatoblastoma
 gi297	28	Gastrointestinal	Pathology	Fibrolamellar hepatocellular carcinoma
-gi298	28	Gastrointestinal	Pathology	Focal nodular hyperplasia
-gi299	28	Gastrointestinal	Pathology	Peliosis hepatis
+gi298	28	Gastrointestinal	Pathology	Intestinal lymphangiectasia and protein-losing enteropathy
+gi299	28	Gastrointestinal	Pathology	Eosinophilic gastroenteritis
 gi300	28	Gastrointestinal	Pathology	Polycystic liver disease
 gi301	28	Gastrointestinal	Pathology	Caroli disease
 gi302	28	Gastrointestinal	Pathology	Choledochal cyst

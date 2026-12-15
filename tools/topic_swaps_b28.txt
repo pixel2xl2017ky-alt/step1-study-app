@@ -1,0 +1,4 @@
+cv318	Pathology	Cardiac myxoma: obstruction and embolism
+gi295	Pathology	Portal vein thrombosis and cavernous transformation
+gi298	Pathology	Intestinal lymphangiectasia and protein-losing enteropathy
+gi299	Pathology	Eosinophilic gastroenteritis
