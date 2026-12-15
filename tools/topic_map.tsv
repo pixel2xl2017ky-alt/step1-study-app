@@ -3212,7 +3212,7 @@ ne290	29	Neurology	Pathology	Frontotemporal dementia (new angle vs ne65)
 ne291	29	Neurology	Anatomy	Neural tube development: alar and basal plates (new angle vs bc72)
 ne292	29	Neurology	Pathology	Lewy body dementia (new angle vs ne62)
 ne293	30	Neurology	Anatomy	Spinal cord tracts: dorsal columns, spinothalamic, corticospinal (new angle vs ne33, rs88)
-ne294	30	Neurology	Pathology	Essential tremor (new angle vs ne117)
+ne294	30	Neurology	Pharmacology	Essential tremor: primidone vs propranolol choice
 ne295	30	Neurology	Pathology	Restless legs syndrome (new angle vs ne135)
 ne296	30	Neurology	Pathology	Guillain-Barre syndrome (new angle vs another phase-2 topic)
 ne297	30	Neurology	Pathology	Amyotrophic lateral sclerosis (new angle vs ne12)
@@ -3343,12 +3343,12 @@ ps183	29	Psychiatry	Pathology	Dissociative identity disorder (new angle vs ps68)
 ps184	29	Psychiatry	Pathology	Depersonalization disorder (new angle vs ps68)
 ps185	29	Psychiatry	Pathology	Dissociative amnesia (new angle vs ps68)
 ps186	29	Psychiatry	Pathology	Anorexia nervosa (new angle vs another phase-2 topic)
-ps187	30	Psychiatry	Pathology	Bulimia nervosa (new angle vs gi83)
+ps187	30	Psychiatry	Pharmacology	Bulimia nervosa: fluoxetine, bupropion contraindicated
 ps188	30	Psychiatry	Pathology	Sleepwalking and night terrors (new angle vs ps57)
 ps189	30	Psychiatry	Pathology	Borderline personality (new angle vs ps40)
-ps190	30	Psychiatry	Pathology	Autism spectrum disorder (new angle vs ps50)
-ps191	30	Psychiatry	Pathology	Dementia vs depression (pseudodementia) (new angle vs et97)
-ps192	30	Psychiatry	Pathology	Alcohol withdrawal (new angle vs ps6)
+ps190	30	Psychiatry	Behavioral science	Autism spectrum: diagnostic criteria
+ps191	30	Psychiatry	Behavioral science	Depression with reversible cognitive impairment
+ps192	30	Psychiatry	Pharmacology	Alcohol withdrawal: benzodiazepine choice in cirrhosis
 ps193	31	Psychiatry	Pathology	Opioid withdrawal (new angle vs ps71)
 ps194	31	Psychiatry	Pathology	Cannabis hyperemesis (new angle vs ps76)
 ps195	31	Psychiatry	Pathology	PCP intoxication (new angle vs another phase-2 topic)
@@ -3485,8 +3485,8 @@ ms232	30	Musculoskeletal	Pathology	Lipoma (new angle vs rn95)
 ms233	30	Musculoskeletal	Pathology	Fibrous dysplasia (new angle vs ms84)
 ms234	30	Musculoskeletal	Pathology	Osgood-Schlatter (new angle vs ms99)
 ms235	30	Musculoskeletal	Pathology	Mitochondrial myopathy (new angle vs gp74)
-ms236	30	Musculoskeletal	Pathology	Steroid myopathy (new angle vs ms98)
-ms237	30	Musculoskeletal	Pathology	De Quervain tenosynovitis (new angle vs ms74)
+ms236	30	Musculoskeletal	Pharmacology	Glucocorticoid myopathy: type 2 fiber atrophy
+ms237	30	Musculoskeletal	Anatomy	De Quervain: first dorsal compartment tendons
 ms238	31	Musculoskeletal	Pathology	Dupuytren contracture (new angle vs ms15)
 ms239	31	Musculoskeletal	Pathology	Lateral epicondylitis (new angle vs ms80)
 ms240	31	Musculoskeletal	Pathology	Medial epicondylitis (new angle vs ms80)
@@ -3757,7 +3757,7 @@ hm271	30	Heme & onc	Pathology	Mastocytosis (new angle vs mu79)
 hm272	30	Heme & onc	Pathology	Massive transfusion protocol (new angle vs another phase-2 topic)
 hm273	30	Heme & onc	Pathology	Hyperviscosity (new angle vs hm80)
 hm274	30	Heme & onc	Pathology	Tumor markers (new angle vs hm99)
-hm275	30	Heme & onc	Pathology	Paraneoplastic syndromes (new angle vs another phase-2 topic)
+hm275	30	Heme & onc	Pathology	Lambert-Eaton syndrome paraneoplastic to small cell lung cancer
 hm276	30	Heme & onc	Pathology	Cancer cachexia (new angle vs hm54)
 hm277	30	Heme & onc	Pathology	Neutropenic fever (new angle vs im62)
 hm278	30	Heme & onc	Pathology	Superior vena cava syndrome (new angle vs another phase-2 topic)
@@ -4040,8 +4040,8 @@ gp316	30	General principles	Pharmacology	Receptor tyrosine kinases (new angle vs
 gp317	30	General principles	Pharmacology	Beta-1 vs beta-2 vs beta-3 (new angle vs gp71)
 gp318	30	General principles	Pharmacology	Cholinesterase inhibitors: neostigmine, donepezil (new angle vs ne89)
 gp319	30	General principles	Pharmacology	Muscarinic antagonists: atropine effects by organ (new angle vs rs29)
-gp320	30	General principles	Pharmacology	Ganglionic blockers: hexamethonium (new angle vs gp38)
-gp321	30	General principles	Pharmacology	Sympathomimetics: indirect vs direct (new angle vs gp47)
+gp320	30	General principles	Pharmacology	Nicotinic receptor subtypes and varenicline
+gp321	30	General principles	Pharmacology	Clonidine: alpha-2 agonism and rebound hypertension
 gp322	30	General principles	Pharmacology	Pregnancy pharmacokinetics changes (new angle vs another phase-2 topic)
 gp323	30	General principles	Pharmacology	Beta-lactams: PBP binding (new angle vs rn49)
 gp324	30	General principles	Pharmacology	Penicillinase-resistant penicillins (new angle vs gp67)
@@ -4170,12 +4170,12 @@ bc205	29	Biochem & genetics	Biochemistry	Scurvy (new angle vs gp7, mu59)
 bc206	29	Biochem & genetics	Biochemistry	Insulin vs glucagon enzyme regulation (new angle vs en39, bc51)
 bc207	29	Biochem & genetics	Biochemistry	Fanconi anemia DNA repair (new angle vs hm52, another phase-2 topic)
 bc208	29	Biochem & genetics	Biochemistry	ELISA (new angle vs bc89, another phase-2 topic)
-bc209	30	Biochem & genetics	Biochemistry	Microarray (new angle vs bc95, another phase-2 topic)
+bc209	30	Biochem & genetics	Genetics	Chromosomal microarray: what it misses
 bc210	30	Biochem & genetics	Biochemistry	TCA cycle (new angle vs rp3, ms34, bc84)
 bc211	30	Biochem & genetics	Biochemistry	ATP synthase (new angle vs bc13, bc28, bc49)
 bc212	30	Biochem & genetics	Biochemistry	Cori disease (new angle vs bc44, bc84, en110)
-bc213	30	Biochem & genetics	Biochemistry	Fatty acid synthesis: acetyl-CoA carboxylase (new angle vs bc28, bc40, bc46)
-bc214	30	Biochem & genetics	Biochemistry	Fatty acid oxidation: carnitine shuttle (new angle vs bc40, bc46, bc47)
+bc213	30	Biochem & genetics	Biochemistry	Peroxisomal beta-oxidation and Zellweger spectrum
+bc214	30	Biochem & genetics	Biochemistry	Medium-chain acyl-CoA dehydrogenase deficiency
 bc215	30	Biochem & genetics	Biochemistry	Amino acid derivatives: tyrosine to catecholamines (new angle vs rn26, bc57, en78)
 bc216	31	Biochem & genetics	Biochemistry	Tryptophan to serotonin and niacin (new angle vs gi20, ne131, rn113)
 bc217	31	Biochem & genetics	Biochemistry	Hyperammonemia (new angle vs bc7, bc54, another phase-2 topic)
@@ -4461,21 +4461,21 @@ mu359	29	Multisystem	Microbiology	Hepatitis C extrahepatic manifestations
 mu360	29	Multisystem	Pharmacology	Pseudocholinesterase deficiency and prolonged succinylcholine block
 mu361	29	Multisystem	Microbiology	Hepatitis E in pregnancy
 mu362	29	Multisystem	Pharmacology	Aminoglycoside mitochondrial variant and irreversible deafness
-mu363	30	Multisystem	Microbiology	Influenza complications: secondary bacterial pneumonia
-mu364	30	Multisystem	Pharmacology	Rifampin induction: oral contraceptive failure
+mu363	30	Multisystem	Pharmacology	Reye syndrome: aspirin in childhood viral illness
+mu364	30	Multisystem	Pharmacology	Metformin-associated lactic acidosis
 mu365	30	Multisystem	Microbiology	Rubeola vs rubella vs roseola
 mu366	30	Multisystem	Pharmacology	Drug-induced hyperkalemia: ACE inhibitor, spironolactone, trimethoprim
-mu367	30	Multisystem	Microbiology	Pertussis in infants: lymphocytosis, toxin
+mu367	30	Multisystem	Microbiology	Strongyloides hyperinfection in immunosuppression
 mu368	30	Multisystem	Pharmacology	Drug-induced SIADH: SSRIs, carbamazepine, cyclophosphamide
-mu369	30	Multisystem	Microbiology	Tetanus prophylaxis in wound management
-mu370	30	Multisystem	Pharmacology	Drug-induced nephrogenic diabetes insipidus: lithium, demeclocycline
+mu369	30	Multisystem	Microbiology	Schistosomiasis: egg-induced granulomatous disease
+mu370	30	Multisystem	Pharmacology	Drug-induced lupus: hydralazine and procainamide
 mu371	30	Multisystem	Microbiology	Endemic fungal exposure by region
 mu372	30	Multisystem	Pharmacology	Drug-induced pancreatitis
 mu373	30	Multisystem	Microbiology	Fever and eosinophilia in traveler
 mu374	30	Multisystem	Pharmacology	Drug-induced interstitial lung disease: nitrofurantoin, amiodarone
 mu375	30	Multisystem	Microbiology	Antibiotic resistance mechanisms: ESBL, carbapenemase
 mu376	30	Multisystem	Pharmacology	Drug-induced gingival hyperplasia
-mu377	30	Multisystem	Microbiology	MRSA vs MSSA: mecA
+mu377	30	Multisystem	Microbiology	Vancomycin-resistant Enterococcus: VanA D-Ala-D-Lac
 mu378	30	Multisystem	Pharmacology	Drug-induced photosensitivity
 mu379	31	Multisystem	Microbiology	VRE: vanA
 mu380	31	Multisystem	Pharmacology	Drug-induced osteoporosis

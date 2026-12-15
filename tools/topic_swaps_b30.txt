@@ -1,0 +1,19 @@
+mu363	Pharmacology	Reye syndrome: aspirin in childhood viral illness
+mu364	Pharmacology	Metformin-associated lactic acidosis
+mu367	Microbiology	Strongyloides hyperinfection in immunosuppression
+mu369	Microbiology	Schistosomiasis: egg-induced granulomatous disease
+mu370	Pharmacology	Drug-induced lupus: hydralazine and procainamide
+bc213	Biochemistry	Peroxisomal beta-oxidation and Zellweger spectrum
+bc214	Biochemistry	Medium-chain acyl-CoA dehydrogenase deficiency
+gp320	Pharmacology	Nicotinic receptor subtypes and varenicline
+gp321	Pharmacology	Clonidine: alpha-2 agonism and rebound hypertension
+ne294	Pharmacology	Essential tremor: primidone vs propranolol choice
+ps187	Pharmacology	Bulimia nervosa: fluoxetine, bupropion contraindicated
+ps192	Pharmacology	Alcohol withdrawal: benzodiazepine choice in cirrhosis
+ps191	Behavioral science	Depression with reversible cognitive impairment
+ps190	Behavioral science	Autism spectrum: diagnostic criteria
+ms236	Pharmacology	Glucocorticoid myopathy: type 2 fiber atrophy
+ms237	Anatomy	De Quervain: first dorsal compartment tendons
+hm275	Pathology	Lambert-Eaton syndrome paraneoplastic to small cell lung cancer
+bc209	Genetics	Chromosomal microarray: what it misses
+mu377	Microbiology	Vancomycin-resistant Enterococcus: VanA D-Ala-D-Lac
