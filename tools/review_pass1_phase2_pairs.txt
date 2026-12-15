@@ -1,0 +1,74 @@
+pairs 73
+0.68	rp114	rp168	Reproductive
+0.67	hm67	hm144	Heme & onc
+0.67	en74	en148	Endocrine
+0.66	rs53	mu142	Respiratory
+0.64	en24	en141	Endocrine
+0.63	cv55	cv208	Cardiovascular
+0.63	ne69	ne174	Neurology
+0.62	hm47	hm149	Heme & onc
+0.62	ms59	ms155	Musculoskeletal
+0.61	rs101	rs176	Respiratory
+0.60	rn36	rn126	Renal
+0.60	cv105	cv121	Cardiovascular
+0.59	sk11	sk83	Skin
+0.59	rn16	rp187	Renal
+0.59	rn60	rn148	Renal
+0.59	ms86	ms131	Musculoskeletal
+0.58	ne75	gi148	Neurology
+0.57	ne47	bc121	Neurology
+0.57	hm54	mu153	Heme & onc
+0.57	ne77	cv206	Neurology
+0.56	en67	mu117	Endocrine
+0.56	rs74	rs141	Respiratory
+0.55	cv39	gp92	Cardiovascular
+0.55	en66	rn97	Endocrine
+0.54	en64	rs151	Endocrine
+0.54	ms73	ms145	Musculoskeletal
+0.54	ne132	ne161	Neurology
+0.53	en34	bc115	Endocrine
+0.52	hm40	et170	Heme & onc
+0.52	et81	et159	Ethics & communication
+0.50	ms12	mu118	Musculoskeletal
+0.50	bs3	bs137	Biostatistics & epidemiology
+0.50	et10	et13	Ethics & communication
+0.50	bs19	bs114	Biostatistics & epidemiology
+0.50	cv49	cv192	Cardiovascular
+0.50	mu60	bc221	Multisystem
+0.50	ms72	ms121	Musculoskeletal
+0.49	rs25	rs140	Respiratory
+0.49	sk14	sk76	Skin
+0.48	rs9	rs45	Respiratory
+0.48	ne68	ne181	Neurology
+0.48	cv87	cv234	Cardiovascular
+0.48	ms60	ms225	Musculoskeletal
+0.48	hm89	hm262	Heme & onc
+0.48	rn237	rn272	Renal
+0.47	hm7	hm97	Heme & onc
+0.47	bc19	gp178	Biochem & genetics
+0.47	gp21	gp182	General principles
+0.47	hm23	hm156	Heme & onc
+0.47	rs44	hm139	Respiratory
+0.47	ne62	ne292	Neurology
+0.47	ms57	ms119	Musculoskeletal
+0.47	bs91	bs99	Biostatistics & epidemiology
+0.47	ms106	ms251	Musculoskeletal
+0.47	rs128	mu150	Respiratory
+0.47	bs103	bs104	Biostatistics & epidemiology
+0.47	hm140	hm185	Heme & onc
+0.46	bs1	bs3	Biostatistics & epidemiology
+0.46	mu8	gi20	Multisystem
+0.46	ms30	ms126	Musculoskeletal
+0.46	ne35	ne283	Neurology
+0.46	rs39	rs148	Respiratory
+0.46	bc39	mu198	Biochem & genetics
+0.46	rp55	rp156	Reproductive
+0.46	rs47	rs174	Respiratory
+0.46	ne60	ne168	Neurology
+0.46	rs53	rs180	Respiratory
+0.46	rn59	mu197	Renal
+0.46	rs117	mu200	Respiratory
+0.46	en269	ms245	Endocrine
+0.45	ne45	ne173	Neurology
+0.45	bs68	bs133	Biostatistics & epidemiology
+0.45	gp192	bc141	General principles
