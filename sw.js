@@ -1,12 +1,24 @@
 // Offline support. Bump VERSION whenever you change the files listed in SHELL or MEDIA.
 // tools/check_questions.js checks that every photo and sound a question uses is in MEDIA.
-const VERSION = 'v13';
+const VERSION = 'v15';
 const CACHE = 'step1-' + VERSION;
 const SHELL = [
   './',
   './index.html',
   './exhibits.js',
   './questions-original.js',
+  './questions/bank-01.js',
+  './questions/bank-02.js',
+  './questions/bank-03.js',
+  './questions/bank-04.js',
+  './questions/bank-05.js',
+  './questions/bank-06.js',
+  './questions/bank-07.js',
+  './questions/bank-08.js',
+  './questions/bank-09.js',
+  './questions/bank-10.js',
+  './questions/bank-11.js',
+  './questions/bank-12.js',
   './questions-medmcqa.js',
   './config.js',
   './stats.js',

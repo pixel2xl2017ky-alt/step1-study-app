@@ -54,7 +54,7 @@ This is a prototype. The questions and 36 flashcards were written for this app a
 
 ## Adding questions
 
-Questions written for this app live in `questions-original.js`. The top of that file explains the format, and `exhibits.js` explains how to add graphs, EKG strips, patient charts and tables. Write every question in your own words, then run `node tools/check_questions.js`, which flags missing explanations, duplicates and other mistakes. You can set a question's difficulty by hand with `df:'easy'`, `'medium'` or `'hard'`; otherwise the app works it out.
+Questions written for this app live in `questions-original.js` and, for the growing 2,000-question bank, in `questions/bank-01.js` to `questions/bank-12.js`. `tools/topic_map.tsv` lists every planned question slot by organ system, discipline and topic, balanced to the USMLE Step 1 content outline, so new questions do not repeat a topic. The top of `questions-original.js` explains the format, and `exhibits.js` explains how to add graphs, EKG strips, patient charts and tables. Write every question in your own words, then run `node tools/check_questions.js`, which flags missing explanations, duplicates and other mistakes. You can set a question's difficulty by hand with `df:'easy'`, `'medium'` or `'hard'`; otherwise the app works it out.
 
 ## License
 

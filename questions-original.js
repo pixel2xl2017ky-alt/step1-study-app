@@ -2332,24 +2332,40 @@ window.ORIGINAL_QUESTIONS=[
  k:'Phenytoin, ethanol and high-dose aspirin follow zero-order kinetics: a constant amount is eliminated per unit time, so small dose increases can cause large rises in concentration.'
 },
 {
- id:'gp4', s:'General principles', d:'Pharmacology',
- q:'A pharmacology student studies an isolated strip of guinea pig ileum suspended in an oxygenated organ bath at 37°C. The strip is attached to a force transducer, and increasing concentrations of acetylcholine are added to the bath. The strength of contraction is recorded at each concentration and expressed as a percentage of the largest contraction the tissue can make. The bath is then washed out, the tissue is allowed to recover for 30 minutes, and the experiment is repeated after an unknown drug X is added to the bath at a fixed concentration. A third run is done with a higher fixed concentration of drug X. Between runs, contraction in response to a high concentration of potassium chloride stays the same, showing that the muscle itself is not damaged. The student notes that the effect of drug X disappears completely after the bath is washed several times. Tetrodotoxin, which blocks nerve conduction, does not change the response to acetylcholine. The results are shown.',
- ex:[
-  {"t":"line","title":"Ileum contraction in response to acetylcholine","x":{"label":"log [acetylcholine] (M)","min":-9,"max":-3,"step":1},"y":{"label":"Contraction (% of maximum)","min":0,"max":100,"step":20},"series":[{"name":"Acetylcholine alone","pts":[[-9,2],[-8,10],[-7.5,30],[-7,55],[-6.5,80],[-6,93],[-5,99],[-4,100]]},{"name":"With drug X (low)","dash":true,"pts":[[-8,2],[-7,10],[-6.5,30],[-6,55],[-5.5,80],[-5,93],[-4,99],[-3,100]]},{"name":"With drug X (high)","dash":true,"pts":[[-7,2],[-6,10],[-5.5,30],[-5,55],[-4.5,80],[-4,93],[-3,99]]}]}
- ],
- ask:'Drug X is most likely which of the following?',
- c:[
-  ['Neostigmine', 'A cholinesterase inhibitor that slows breakdown of acetylcholine. It would shift the curve to the left (more potent), not to the right.'],
-  ['Pancuronium', 'Blocks nicotinic receptors at the skeletal neuromuscular junction. Ileal smooth muscle contracts through M3 muscarinic receptors.'],
-  ['Phenoxybenzamine', 'An irreversible (noncompetitive) α-adrenergic antagonist. Irreversible antagonists lower the maximum response, and it acts on α receptors, not on muscarinic receptors in the ileum.'],
-  ['Atropine', 'Correct. Atropine is a reversible, competitive muscarinic antagonist. The curves shift to the right in parallel with the same maximum, and more antagonist shifts them further. Washing removes it.'],
-  ['Hexamethonium', 'Blocks nicotinic receptors in autonomic ganglia. Acetylcholine acts directly on muscarinic receptors on the smooth muscle, and tetrodotoxin showed nerves are not needed for the response.'],
-  ["Edrophonium", "Edrophonium inhibits acetylcholinesterase, which would increase, not block, the effect of acetylcholine."]
- ],
- a:3,
- x:'A competitive antagonist binds the same site as the agonist reversibly. Enough agonist can outcompete it, so the maximum (efficacy) is unchanged while potency falls (higher EC50): a parallel rightward shift. A noncompetitive or irreversible antagonist lowers the maximum response. A partial agonist alone produces a lower maximum.',
- k:'Competitive antagonists shift the dose-response curve to the right without lowering the maximum; noncompetitive antagonists lower the maximum.'
-},
+  "id": "gp4",
+  "s": "General principles",
+  "d": "Pharmacology",
+  "q": "In a tissue-bath experiment, strips of guinea pig ileum are exposed to increasing concentrations of a full muscarinic agonist, and contraction is recorded as a percentage of the maximal response. Curve 1 is the control. The experiment is repeated after adding a fixed concentration of drug Y, giving curve 2: the maximal contraction falls to 55% of control and the concentration producing half of that reduced maximum is unchanged from control. When drug Y is given alone at high concentration, it produces a contraction of about 55% of the maximal response seen with the full agonist, and this effect is abolished by atropine. Washing the tissue restores the control curve.",
+  "ask": "Which best describes drug Y?",
+  "c": [
+   [
+    "A competitive antagonist at the muscarinic receptor",
+    "A competitive antagonist shifts the curve rightward without lowering the maximum and produces no effect of its own."
+   ],
+   [
+    "An irreversible antagonist at the muscarinic receptor",
+    "An irreversible antagonist lowers the maximum but is not reversed by washing and does not contract the tissue by itself."
+   ],
+   [
+    "A partial agonist at the muscarinic receptor, which lowers the maximum achievable response when it competes with a full agonist",
+    "A partial agonist binds the same receptor but has lower intrinsic efficacy, so it produces a submaximal effect alone and, by occupying receptors, caps the response to a full agonist. Its own effect is blocked by a competitive antagonist such as atropine, and washout reverses it."
+   ],
+   [
+    "An inverse agonist at the muscarinic receptor",
+    "An inverse agonist reduces constitutive activity below baseline rather than producing contraction."
+   ],
+   [
+    "A physiologic antagonist acting through a different receptor",
+    "Its blockade by atropine shows it acts at the muscarinic receptor itself."
+   ],
+   [
+    "An allosteric potentiator of the muscarinic receptor",
+    "A potentiator would shift the agonist curve leftward or raise the response, not cap it."
+   ]
+  ],
+  "a": 2,
+  "k": "A partial agonist has submaximal intrinsic efficacy: alone it gives a partial response blocked by a competitive antagonist, and with a full agonist it lowers the maximal response without changing the EC50 of the reduced curve."
+ },
 {
  id:'gp5', s:'General principles', d:'Pathology',
  q:'A 61-year-old man is admitted to the coronary care unit with crushing chest pain that began 6 hours earlier while he was shoveling snow. He has hypertension, hyperlipidemia and type 2 diabetes and smokes 1 pack a day. He takes lisinopril, metformin and atorvastatin. He works as a bus driver and lives with his wife. An ECG on arrival showed ST elevation in leads V1 through V4, and troponin I was 18 ng/mL. Reperfusion could not be performed because of a delay in transfer, and he was treated with aspirin, heparin, a β-blocker and a statin. His pain resolved over the first day. On day 3 he suddenly becomes short of breath and loses consciousness. Temperature before the event was 37.9°C, pulse was 98/min and blood pressure was 104/66 mm Hg. Resuscitation is unsuccessful. At autopsy, the anterior wall of the left ventricle is soft and yellow-tan with a red-brown rim, and there is a rupture of the interventricular septum. A section from the center of the infarct is examined under the microscope. He had felt well enough to walk in the hallway on day 2. He had no chest pain after day 1, and his ECG on day 2 showed evolving Q waves. He had no arrhythmias on the monitor before the collapse. His wife says he was in good spirits. He had no fever before day 2.',
@@ -3197,25 +3213,40 @@ window.ORIGINAL_QUESTIONS=[
  k:'Pellagra (niacin deficiency) causes dermatitis on sun-exposed skin, diarrhea and dementia; carcinoid syndrome and Hartnup disease cause it by using up or losing tryptophan.'
 },
 {
- id:'mu9', s:'Multisystem', d:'Biochemistry',
- q:'A 2-year-old boy is brought to the clinic because of 2 months of crankiness, poor appetite, constipation and belly pain. He has stopped saying several words he used before. The family lives in a house built in 1925 that they are renovating; the boy plays on the floor where old paint is being sanded off windowsills, and he often puts things in his mouth. He was born at term and his growth has been normal. His vaccinations are up to date. His older brother, age 7, is healthy, and his mother is 12 weeks pregnant. The family dog is well. The family\'s tap water comes from the city. He eats paint chips from the window sills when his parents are not watching. He has had no seizures or vomiting. His mother is concerned because her pregnancy is in the first trimester. Their house has not been inspected for lead. Temperature is 36.8°C, pulse is 110/min and blood pressure is 96/60 mm Hg. He is pale. The abdomen is mildly tender. There are gray-blue lines along his gums. A peripheral blood smear shows small, microcytic red cells with fine blue dots throughout the cytoplasm. Laboratory results are shown. An x-ray of his knees shows dense bands at the ends of the long bones.',
- ex:[
-  {"t":"img","title":"Peripheral blood smear","src":"images/basophilic-stippling.jpg","alt":"Blood smear with several red cells containing fine blue dots throughout the cytoplasm.","credit":"Prof. Erhabor Osaro, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Basophilic_stippling_2.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> (resized)"}
- ],
- labs:[['Hemoglobin','9.2 g/dL'], ['Mean corpuscular volume','68 fL'], ['Ferritin','Normal'], ['Blood lead','58 μg/dL (reference under 3.5)'], ['Zinc protoporphyrin','Very high'], ['Urine δ-aminolevulinic acid','High'], ['Reticulocytes','2%'], ['Hemoglobin electrophoresis','Normal'], ['Urinalysis','Mild glucose and amino acids']],
- ask:'Which two enzymes are inhibited to produce this anemia?',
- c:[
-  ['Uroporphyrinogen decarboxylase and ferrochelatase', 'Uroporphyrinogen decarboxylase deficiency causes porphyria cutanea tarda, with blistering on sun-exposed skin.'],
-  ['Ribonucleotide reductase and thymidylate synthase', 'These are DNA synthesis enzymes; their inhibition causes megaloblastic anemia.'],
-  ['δ-Aminolevulinic acid dehydratase and ferrochelatase', 'Correct. Lead blocks ALA dehydratase (so ALA builds up) and ferrochelatase (so protoporphyrin cannot take up iron and binds zinc instead). Lead also blocks the enzyme that breaks down ribosomal RNA, causing basophilic stippling.'],
-  ['Glucose-6-phosphate dehydrogenase and pyruvate kinase', 'Their deficiencies cause hemolytic anemias, not microcytic anemia with high protoporphyrin.'],
-  ['δ-Aminolevulinic acid synthase and porphobilinogen deaminase', 'ALA synthase is reduced in pyridoxine deficiency, and porphobilinogen deaminase is low in acute intermittent porphyria.'],
-  ["Heme oxygenase and biliverdin reductase", "These enzymes break down heme rather than build it."]
- ],
- a:2,
- x:'Lead poisoning in children: belly pain, constipation, irritability, developmental regression, lead lines in the gums and bones, microcytic anemia with basophilic stippling, and in severe cases encephalopathy. Adults get wrist or foot drop from neuropathy and kidney damage. Sources: old paint, old pipes, some imported cosmetics and remedies. Treatment depends on level: remove the source, and chelate with succimer (oral) or, for very high levels, dimercaprol and calcium EDTA.',
- k:'Lead inhibits ALA dehydratase and ferrochelatase, causing microcytic anemia with basophilic stippling, high zinc protoporphyrin and high urine ALA; old paint is the main source in children.'
-},
+  "id": "mu9",
+  "s": "Multisystem",
+  "d": "Pharmacology",
+  "q": "A 27-year-old man comes to the emergency department 90 minutes after being bitten on the right hand while reaching into a woodpile. He describes a sharp pinprick followed within 30 minutes by cramping that spread from his arm to his back and abdomen. He is diaphoretic and restless. Temperature is 37.4°C, pulse is 112/min and blood pressure is 168/98 mm Hg. The abdomen is rigid and boardlike but not tender to palpation, and bowel sounds are normal. There are two tiny puncture marks on the dorsum of the hand with mild surrounding erythema and no necrosis or blistering. Laboratory studies show a normal complete blood count, normal creatine kinase and normal lipase. An upright abdominal radiograph shows no free air.",
+  "ask": "Which mechanism best explains his symptoms?",
+  "c": [
+   [
+    "Sphingomyelinase D causing local dermal necrosis and hemolysis",
+    "That is Loxosceles (brown recluse) venom, which produces an expanding necrotic ulcer rather than generalized cramping."
+   ],
+   [
+    "Blockade of presynaptic acetylcholine release at the neuromuscular junction",
+    "Blocking release causes flaccid paralysis, the opposite of this rigidity."
+   ],
+   [
+    "A thrombin-like enzyme causing consumptive coagulopathy",
+    "Pit viper envenomation causes swelling, bruising and abnormal coagulation studies, which are normal here."
+   ],
+   [
+    "Perforation of a hollow viscus causing peritonitis",
+    "The abdomen is rigid but nontender with normal bowel sounds and no free air on radiograph."
+   ],
+   [
+    "A toxin that opens presynaptic channels and causes massive release of acetylcholine and norepinephrine from nerve terminals",
+    "Latrodectus (black widow) envenomation releases alpha-latrotoxin, which triggers unregulated exocytosis of neurotransmitters. The result is severe muscle cramping and rigidity (classically a boardlike but nontender abdomen), diaphoresis, tachycardia and hypertension, with only a trivial-looking bite. Treatment is analgesia, benzodiazepines and antivenom for severe cases."
+   ],
+   [
+    "Direct muscle injury with rhabdomyolysis",
+    "Creatine kinase is normal, so muscle breakdown is not the cause."
+   ]
+  ],
+  "a": 4,
+  "k": "Alpha-latrotoxin from the black widow spider causes massive presynaptic neurotransmitter release: severe cramping with a boardlike nontender abdomen, diaphoresis and hypertension after a minor-looking bite."
+ },
 {
  id:'mu10', s:'Multisystem', d:'Microbiology',
  q:'A 28-year-old man comes to the emergency department because of fever, shaking chills and headache for 3 days. The fevers come every day, with chills followed by heavy sweating. He returned 10 days ago from a 3-week trip to visit family in Nigeria. He did not take the antimalarial pills that were recommended. He works as an IT consultant and has no medical problems. Temperature is 40.1°C, pulse is 120/min and blood pressure is 102/64 mm Hg. He is drowsy but oriented. His sclerae are yellow. The spleen tip is palpable. Laboratory results show hemoglobin 9.8 g/dL, platelets 46,000/mm³, total bilirubin 4.2 mg/dL, creatinine 1.9 mg/dL and glucose 62 mg/dL. A thin blood smear shows that 8% of red cells contain small, delicate rings, some cells with two rings and some with two dots of chromatin in a ring. There are banana-shaped forms. Red cells are normal in size.',
@@ -4595,22 +4626,44 @@ window.ORIGINAL_QUESTIONS=[
  k:'Leukocyte adhesion deficiency type 1 (absent CD18) causes delayed cord separation, infections without pus and very high blood neutrophil counts, because neutrophils cannot adhere firmly and leave vessels.'
 },
 {
- id:'ms15', s:'Musculoskeletal', d:'Pathology',
- q:'A 74-year-old woman comes to the emergency department because of 2 days of pain, swelling and warmth in her right knee. She has been unable to put full weight on it. She had a similar, milder episode in her left wrist a year ago that settled after a week of naproxen. She has hypertension, chronic kidney disease stage 3 and hypothyroidism. She has also had high calcium on two blood tests, which her doctor planned to investigate. Her medications are amlodipine, levothyroxine and omeprazole; she does not take a diuretic or aspirin. She lives alone, gardens daily and walks a small dog. She drinks wine occasionally and eats little red meat. She had a total hip replacement on the left 6 years ago. Her mother had \'arthritis in the knees\' late in life. She has noticed no change in her weight, bowel habits or energy. She has had no recent injury, skin infection or urinary symptoms. Temperature is 37.8°C, pulse is 94/min and blood pressure is 146/82 mm Hg. The right knee is warm, swollen and tender with a large effusion and limited motion. There are no tophi, skin breaks or rash. Other joints are normal. Her results are shown. Arthrocentesis yields cloudy yellow fluid.',
- labs:[['White cells (blood)','10,800/mm³'], ['ESR','58 mm/h'], ['Uric acid','6.2 mg/dL'], ['Calcium','10.9 mg/dL'], ['Phosphate','2.4 mg/dL'], ['Magnesium','1.6 mg/dL'], ['PTH','92 pg/mL (high)'], ['Creatinine','1.3 mg/dL'], ['Knee x-ray','Thin line of calcification in the meniscus and articular cartilage'], ['Synovial fluid white cells','22,000/mm³ (85% neutrophils)'], ['Synovial fluid Gram stain','No organisms']],
- ask:'Under polarized light, the synovial fluid is most likely to show which crystals?',
- c:[
-  ['Maltese cross-shaped crystals', 'Cholesterol or lipid liquid crystals; they are not the cause of acute inflammatory arthritis like this.'],
-  ['Large numbers of bacteria within neutrophils', 'Septic arthritis must be ruled out, but the Gram stain is negative and the culture is pending.'],
-  ['Rhomboid-shaped crystals that are weakly positively birefringent (blue when parallel to the compensator axis)', 'Correct. This is acute calcium pyrophosphate crystal arthritis (pseudogout). Chondrocalcinosis on x-ray and her hyperparathyroidism and low magnesium are risk factors. Calcium pyrophosphate crystals are rhomboid and weakly positively birefringent.'],
-  ['Shiny coin-like clumps seen only with special stains', 'Basic calcium phosphate (hydroxyapatite) crystals are too small for light microscopy; they cause Milwaukee shoulder.'],
-  ['Needle-shaped crystals that are strongly negatively birefringent (yellow when parallel)', 'Monosodium urate crystals of gout; her uric acid is normal and the knee is more typical of pseudogout in an older woman with chondrocalcinosis.'],
-  ['Flat, notched rectangular plates', 'Cholesterol crystals in chronic effusions, such as in rheumatoid arthritis.']
- ],
- a:2,
- x:'Calcium pyrophosphate deposition disease: most often in the knees and wrists of older adults. Risk factors: aging, osteoarthritis, hyperparathyroidism, hemochromatosis, hypomagnesemia, hypophosphatasia and hypothyroidism. A young person with chondrocalcinosis should be checked for these. Treatment of attacks: joint aspiration and steroid injection, NSAIDs, colchicine or oral steroids. Mnemonic: gout crystals are yellow parallel (negative); pseudogout crystals are blue parallel (positive).',
- k:'Pseudogout (calcium pyrophosphate deposition) causes rhomboid, weakly positively birefringent crystals and chondrocalcinosis; look for hyperparathyroidism, low magnesium and hemochromatosis.'
-},
+  "id": "ms15",
+  "s": "Musculoskeletal",
+  "d": "Pathology",
+  "q": "A 63-year-old man of Northern European descent comes to the clinic because he can no longer lay his right hand flat on a table or put on gloves easily. Over 3 years, his ring and little fingers have been slowly pulled into flexion at the metacarpophalangeal joints. It is painless. He has type 2 diabetes and drinks about 4 beers a day. His father had the same problem. On examination, there are firm, nontender nodules and a thick cord in the palm along the ring finger ray, which tightens when he tries to extend the finger. The fourth and fifth MCP joints are held in 35° of flexion. Sensation, strength and pulses are normal. There are similar nodules on the soles of both feet. The flexor tendons glide normally beneath the cord.",
+  "ask": "Which process best explains his condition?",
+  "c": [
+   [
+    "Inflammation of the flexor tendon sheath causing triggering",
+    "Trigger finger causes catching of a flexor tendon at the A1 pulley; the tendons here glide normally."
+   ],
+   [
+    "Ischemic necrosis of forearm flexor muscles after compartment syndrome",
+    "Volkmann contracture follows forearm ischemia and involves wrist and finger flexors, not palmar fascia cords."
+   ],
+   [
+    "Ulnar nerve compression causing claw hand",
+    "Sensation and strength are normal; ulnar claw results from intrinsic muscle weakness."
+   ],
+   [
+    "Proliferation of myofibroblasts in the palmar fascia with deposition of type III collagen, forming nodules and contracting cords (a superficial fibromatosis)",
+    "Correct. Dupuytren contracture is a benign fibroproliferative disease of the palmar aponeurosis. Myofibroblasts (α-smooth muscle actin) form nodules and cords that contract, flexing the MCP and PIP joints, most often of the ring and little fingers. Risk factors include Northern European ancestry, family history (often autosomal dominant with variable penetrance), male sex, age, diabetes, alcohol use, smoking and epilepsy drugs. It is associated with plantar fibromatosis (Ledderhose) and Peyronie disease. Treatments include needle fasciotomy, collagenase injection or surgical fasciectomy when function is limited."
+   ],
+   [
+    "Rheumatoid synovitis with ulnar deviation of the fingers",
+    "RA causes painful swollen MCP joints and ulnar deviation, not palmar cords."
+   ],
+   [
+    "Calcium pyrophosphate deposition in the MCP joints",
+    "CPPD causes acute arthritis or chondrocalcinosis, not painless fascial cords."
+   ],
+   [
+    "Thickening of the skin from systemic sclerosis",
+    "Sclerodactyly tightens the skin of the fingers diffusely without palmar nodules."
+   ]
+  ],
+  "a": 3,
+  "k": "Dupuytren contracture: myofibroblast proliferation in palmar fascia (type III collagen) → cords flexing ring/little MCP; N. European, men, diabetes, alcohol; with Ledderhose and Peyronie."
+ },
 {
  id:'sk11', s:'Skin', d:'Histology',
  q:'A 52-year-old woman comes to the clinic because of 2 months of painful mouth sores that make it hard to eat and, for 3 weeks, blisters on her chest, back and scalp that break easily and leave raw, crusted areas. The blisters do not itch much but hurt. She has lost 5 kg because eating is painful. She has hypothyroidism treated with levothyroxine and takes no other medications, supplements or new products. She has not been sick, and she has never had cold sores or genital herpes. She works as a high school chemistry teacher and lives with her husband. She does not smoke or drink alcohol. Her family is of Ashkenazi Jewish ancestry. Temperature is 37.4°C, pulse is 96/min and blood pressure is 118/72 mm Hg. There are shallow, painful erosions on her gums, inner cheeks and soft palate. On the trunk and scalp there are many flaccid blisters and larger eroded patches with crusts. Gentle sideways pressure on normal-appearing skin next to a blister causes the top layer to slide off. The eyes and genitals are not involved. Results of a biopsy from the edge of a new blister and of blood tests are shown.',

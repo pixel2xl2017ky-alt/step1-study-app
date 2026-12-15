@@ -8,7 +8,8 @@ const vm = require('vm');
 const root = path.join(__dirname, '..');
 const box = { window: {} };
 vm.createContext(box);
-for (const f of ['questions-original.js', 'questions-medmcqa.js']) {
+const bankFiles = fs.readdirSync(path.join(root, 'questions')).filter(f => /^bank-\d+\.js$/.test(f)).sort().map(f => 'questions/' + f);
+for (const f of ['questions-original.js', ...bankFiles, 'questions-medmcqa.js']) {
   vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), box, { filename: f });
 }
 const own = box.window.ORIGINAL_QUESTIONS || [];
