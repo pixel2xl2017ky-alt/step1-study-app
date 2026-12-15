@@ -2341,7 +2341,7 @@ rs247	27	Respiratory	Microbiology	Mycoplasma pneumoniae (new angle vs rs31)
 rs248	27	Respiratory	Pathology	Laryngeal cancer
 rs249	27	Respiratory	Microbiology	Chlamydia psittaci (new angle vs rs93)
 rs250	27	Respiratory	Pathology	Nasopharyngeal carcinoma
-rs251	27	Respiratory	Microbiology	Coxiella burnetii pneumonia (new angle vs rs98)
+rs251	27	Respiratory	Pathology	Ventilator-associated pneumonia: diagnosis and prevention
 rs252	27	Respiratory	Pathology	Peritonsillar abscess
 rs253	28	Respiratory	Microbiology	Ghon complex (new angle vs rs36)
 rs254	28	Respiratory	Pathology	Retropharyngeal abscess
@@ -4417,7 +4417,7 @@ mu315	27	Multisystem	Pathology	Thrombotic microangiopathy: TTP vs HUS
 mu316	27	Multisystem	Pharmacology	Body packer with cocaine: sympathomimetic crisis
 mu317	27	Multisystem	Microbiology	Malaria prophylaxis choices and G6PD
 mu318	27	Multisystem	Pathology	Calciphylaxis in dialysis patient
-mu319	27	Multisystem	Pharmacology	Naloxone duration shorter than long-acting opioid: renarcotization
+mu319	27	Multisystem	Pharmacology	Lipid emulsion rescue in local anesthetic systemic toxicity
 mu320	27	Multisystem	Microbiology	Plasmodium life cycle: liver and blood stages
 mu321	27	Multisystem	Pathology	Nephrogenic systemic fibrosis after gadolinium
 mu322	27	Multisystem	Pharmacology	Fentanyl in illicit supply: potency and naloxone dosing
