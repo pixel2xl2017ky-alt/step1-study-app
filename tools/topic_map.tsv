@@ -2432,7 +2432,7 @@ rn163	18	Renal	Anatomy	Urachal anomalies
 rn164	18	Renal	Histology	Collecting duct principal and intercalated cells (new angle vs rn37)
 rn165	18	Renal	Physiology	Magnesium handling
 rn166	18	Renal	Pathology	Renal amyloidosis
-rn167	19	Renal	Pharmacology	Mirabegron
+rn167	19	Renal	Pharmacology	Tamsulosin for ureteral stone passage (alpha-1A/1D, medical expulsive therapy) (was mirabegron, dup rn161)
 rn168	19	Renal	Microbiology	Leptospira (new angle vs gp139)
 rn169	19	Renal	Anatomy	Ureter constrictions and stone impaction (new angle vs rn32)
 rn170	19	Renal	Physiology	Erythropoietin production
@@ -2782,9 +2782,9 @@ en179	18	Endocrine	Biochemistry	Insulin and glycolysis regulation (new angle vs 
 en180	18	Endocrine	Anatomy	Hypophyseal portal system (new angle vs another phase-2 topic)
 en181	19	Endocrine	Histology	Parathyroid chief and oxyphil cells (new angle vs en124)
 en182	19	Endocrine	Physiology	Catecholamine synthesis in adrenal medulla
-en183	19	Endocrine	Pathology	Familial hypocalciuric hypercalcemia
+en183	19	Endocrine	Pathology	Neonatal severe hyperparathyroidism from homozygous CaSR loss (new angle vs en163 FHH)
 en184	19	Endocrine	Pharmacology	Cabergoline and bromocriptine
-en185	19	Endocrine	Genetics	Androgen receptor mutations (new angle vs en85)
+en185	19	Endocrine	Genetics	new angle vs rp11: hormone pattern (LH high, aromatization) in CAIS
 en186	19	Endocrine	Biochemistry	Ketogenesis in DKA (new angle vs bc49, en111)
 en187	19	Endocrine	Anatomy	Adrenal blood supply and venous drainage (new angle vs another phase-2 topic)
 en188	19	Endocrine	Histology	Islets of Langerhans cell types (new angle vs sk14, sk31, hm85)
@@ -2948,7 +2948,7 @@ rp182	18	Reproductive	Histology	Fallopian tube histology (new angle vs rp9)
 rp183	19	Reproductive	Physiology	Menopause physiology
 rp184	19	Reproductive	Pathology	Serous cystadenocarcinoma
 rp185	19	Reproductive	Pharmacology	Methotrexate for ectopic
-rp186	19	Reproductive	Microbiology	Neisseria gonorrhoeae (new angle vs rp23)
+rp186	19	Reproductive	Microbiology	Gonococcal ophthalmia neonatorum (new angle vs rp23)
 rp187	19	Reproductive	Anatomy	Ureter relation to uterine artery: water under the bridge (new angle vs rn16)
 rp188	19	Reproductive	Histology	Leydig cells (new angle vs rp29)
 rp189	19	Reproductive	Physiology	Andropause
@@ -3114,7 +3114,7 @@ ne192	18	Neurology	Physiology	Vestibulo-ocular reflex
 ne193	18	Neurology	Pathology	Acute disseminated encephalomyelitis
 ne194	18	Neurology	Pharmacology	Interferon beta and natalizumab in MS
 ne195	19	Neurology	Anatomy	Facial nerve branches and parotid
-ne196	19	Neurology	Physiology	Visual phototransduction
+ne196	19	Neurology	Physiology	Macular degeneration and anti-VEGF (was phototransduction, dup ne87)
 ne197	19	Neurology	Pathology	Progressive multifocal leukoencephalopathy
 ne198	19	Neurology	Pharmacology	Riluzole
 ne199	19	Neurology	Anatomy	Trigeminal nerve divisions
@@ -3405,10 +3405,10 @@ ms152	18	Musculoskeletal	Pharmacology	Teriparatide bone
 ms153	18	Musculoskeletal	Microbiology	Salmonella osteomyelitis (new angle vs ms54)
 ms154	19	Musculoskeletal	Anatomy	Interossei and lumbricals
 ms155	19	Musculoskeletal	Histology	Skeletal muscle fiber types (new angle vs gi147, another phase-2 topic)
-ms156	19	Musculoskeletal	Pathology	Legg-Calve-Perthes
+ms156	19	Musculoskeletal	Pathology	new angle vs ms96: medial circumflex femoral supply of femoral head
 ms157	19	Musculoskeletal	Pharmacology	Denosumab bone
 ms158	19	Musculoskeletal	Microbiology	Pseudomonas osteomyelitis puncture (new angle vs ms54)
-ms159	19	Musculoskeletal	Anatomy	Anatomical snuffbox
+ms159	19	Musculoskeletal	Anatomy	Superficial radial nerve and snuffbox (new angle vs ms44)
 ms160	19	Musculoskeletal	Histology	Tendon and ligament collagen (new angle vs bc25, gp119)
 ms161	20	Musculoskeletal	Pathology	Developmental dysplasia of hip
 ms162	20	Musculoskeletal	Pharmacology	Muscle relaxants: cyclobenzaprine
@@ -3534,7 +3534,7 @@ sk105	18	Skin	Pharmacology	Methotrexate psoriasis
 sk106	18	Skin	Histology	Merkel cells (new angle vs sk39)
 sk107	18	Skin	Pathology	Infantile hemangioma
 sk108	18	Skin	Microbiology	Impetigo (new angle vs sk53)
-sk109	19	Skin	Pharmacology	Dupilumab skin
+sk109	19	Skin	Pharmacology	JAK inhibitors in atopic dermatitis (was dupilumab, dup im74)
 sk110	19	Skin	Histology	Sebaceous glands (new angle vs sk48)
 sk111	19	Skin	Pathology	Cafe-au-lait macules
 sk112	19	Skin	Microbiology	Cellulitis (new angle vs another phase-2 topic)
@@ -3662,7 +3662,7 @@ hm176	18	Heme & onc	Pharmacology	Cytarabine
 hm177	19	Heme & onc	Histology	Howell-Jolly bodies (new angle vs hm96)
 hm178	19	Heme & onc	Physiology	Bleeding time and platelet function (new angle vs rn100)
 hm179	19	Heme & onc	Pathology	Myelodysplastic syndrome
-hm180	19	Heme & onc	Pharmacology	5-fluorouracil
+hm180	19	Heme & onc	Pharmacology	5-FU antidote uridine triacetate (new angle vs hm66)
 hm181	19	Heme & onc	Histology	Heinz bodies and bite cells (new angle vs hm1)
 hm182	19	Heme & onc	Physiology	Fibrinolysis (new angle vs hm84, hm86)
 hm183	19	Heme & onc	Pathology	Immune thrombocytopenia
@@ -4292,12 +4292,12 @@ mu190	19	Multisystem	Biochemistry	Fed vs fasting state hormone switch
 mu191	19	Multisystem	Immunology	HLA matching and crossmatch before transplant
 mu192	19	Multisystem	Histology	Hereditary cancer syndromes by gene class
 mu193	19	Multisystem	Anatomy	Fetal alcohol syndrome: midline facial features
-mu194	19	Multisystem	Pharmacology	Phencyclidine intoxication: NMDA antagonist, nystagmus, violence
+mu194	19	Multisystem	Pharmacology	Inhalant (toluene) misuse: distal RTA, hypokalemia, arrhythmia (was PCP, dup ps74)
 mu195	19	Multisystem	Microbiology	Measles complications: SSPE, pneumonia, vitamin A
-mu196	19	Multisystem	Pathology	Amyloidosis AA from chronic inflammation
+mu196	19	Multisystem	Pathology	Heat stroke: multisystem injury (was AA amyloid, dup rn166)
 mu197	19	Multisystem	Physiology	Acid-base: mixed disorders with Winter formula
 mu198	19	Multisystem	Biochemistry	Alcohol metabolism: NADH excess, lactic acidosis, hypoglycemia
-mu199	19	Multisystem	Immunology	Post-transplant lymphoproliferative disorder: EBV
+mu199	19	Multisystem	Immunology	PTLD: EBV LMP1 mimics CD40 (new angle vs hm68)
 mu200	19	Multisystem	Anatomy	Congenital diaphragmatic hernia: pulmonary hypoplasia
 mu201	19	Multisystem	Pharmacology	Stimulant withdrawal: hypersomnia, depression
 mu202	19	Multisystem	Microbiology	Mumps complications: orchitis, pancreatitis
@@ -4547,12 +4547,12 @@ bs138	18	Biostatistics & epidemiology	Biostatistics	Fagan nomogram
 bs139	18	Biostatistics & epidemiology	Biostatistics	Basic reproduction number
 bs140	18	Biostatistics & epidemiology	Biostatistics	Cost-effectiveness analysis
 bs141	18	Biostatistics & epidemiology	Biostatistics	Dose-response relationship
-bs142	19	Biostatistics & epidemiology	Biostatistics	Ecological fallacy
+bs142	19	Biostatistics & epidemiology	Biostatistics	Standard error of the mean vs standard deviation (was ecological fallacy, dup bs24/bs115)
 bs143	19	Biostatistics & epidemiology	Biostatistics	Simpson paradox
 bs144	19	Biostatistics & epidemiology	Biostatistics	Collider bias
 bs145	19	Biostatistics & epidemiology	Biostatistics	Misclassification: differential vs nondifferential
-bs146	19	Biostatistics & epidemiology	Biostatistics	Interim analysis
-bs147	19	Biostatistics & epidemiology	Biostatistics	Subgroup analysis pitfalls
+bs146	19	Biostatistics & epidemiology	Biostatistics	Interrupted time series (quasi-experimental) (was interim analysis, dup bs92)
+bs147	19	Biostatistics & epidemiology	Biostatistics	Run-in period in trials (was subgroup analysis, dup bs93)
 bs148	20	Biostatistics & epidemiology	Biostatistics	Interpreting abstracts: primary outcome
 bs149	20	Biostatistics & epidemiology	Biostatistics	Interpreting drug advertisements
 bs150	20	Biostatistics & epidemiology	Biostatistics	External validity
@@ -4690,11 +4690,11 @@ et187	18	Ethics & communication	Ethics	Hunger strike in prisoner
 et188	18	Ethics & communication	Ethics	Research ethics: Belmont principles
 et189	18	Ethics & communication	Ethics	Institutional review board role
 et190	18	Ethics & communication	Ethics	Placebo-controlled trials ethics
-et191	19	Ethics & communication	Ethics	Equipoise
+et191	19	Ethics & communication	Ethics	Reconsent when new risk information emerges (was equipoise, dup et190)
 et192	19	Ethics & communication	Ethics	Data falsification
 et193	19	Ethics & communication	Ethics	Authorship disputes
 et194	19	Ethics & communication	Ethics	Plagiarism
-et195	19	Ethics & communication	Ethics	Clinical trial stopping rules
+et195	19	Ethics & communication	Ethics	Early stopping for benefit and post-trial access (new angle vs bs92)
 et196	19	Ethics & communication	Ethics	Rationing scarce resources: ventilators
 et197	19	Ethics & communication	Ethics	Accountable care organizations
 et198	19	Ethics & communication	Ethics	Fee-for-service vs capitation incentives
