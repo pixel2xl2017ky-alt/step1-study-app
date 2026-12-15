@@ -2723,7 +2723,7 @@ gi331	31	Gastrointestinal	Pathology	Gallstone ileus and pneumobilia
 gi332	31	Gastrointestinal	Pathology	Biliary atresia (new angle vs gi150)
 gi333	32	Gastrointestinal	Pathology	Acute cholecystitis (new angle vs gi126)
 gi334	32	Gastrointestinal	Pathology	Choledocholithiasis and ascending cholangitis (new angle vs gi130)
-gi335	32	Gastrointestinal	Pathology	Gallstone ileus (new angle vs gi133)
+gi335	32	Gastrointestinal	Pathology	Mirizzi syndrome
 gi336	32	Gastrointestinal	Pathology	Gallbladder carcinoma: porcelain gallbladder (new angle vs gi142)
 gi337	32	Gastrointestinal	Pathology	Pancreatic pseudocyst (new angle vs gi146)
 gi338	32	Gastrointestinal	Pathology	Pancreatic adenocarcinoma: Trousseau, Courvoisier (new angle vs gi142)
@@ -3058,7 +3058,7 @@ rp292	32	Reproductive	Pathology	Invasive lobular carcinoma (new angle vs en19, r
 rp293	32	Reproductive	Pathology	Cryptorchidism (new angle vs rp86, rp96)
 rp294	32	Reproductive	Pathology	Seminoma (new angle vs rp36, rp71)
 rp295	32	Reproductive	Pathology	Klinefelter (new angle vs rp5, rp87)
-rp296	32	Reproductive	Pathology	Androgen insensitivity (new angle vs rp11, another phase-2 topic)
+rp296	32	Reproductive	Pathology	5-alpha-reductase deficiency
 ne141	13	Neurology	Anatomy	Middle cerebral artery stroke: face and arm
 ne142	13	Neurology	Histology	Glial cells: astrocytes, oligodendrocytes, microglia
 ne143	13	Neurology	Physiology	Synaptic transmission and calcium
@@ -3355,7 +3355,7 @@ ps195	31	Psychiatry	Pathology	PCP intoxication (new angle vs another phase-2 top
 ps196	31	Psychiatry	Pathology	Gender dysphoria (new angle vs ps64)
 ps197	31	Psychiatry	Pathology	Brief psychotic disorder (new angle vs ps21, ps22)
 ps198	31	Psychiatry	Pathology	Factitious disorder (new angle vs ps38, another phase-2 topic)
-ps199	32	Psychiatry	Pathology	Narcolepsy (new angle vs ps10, another phase-2 topic)
+ps199	32	Psychiatry	Pathology	REM sleep behavior disorder
 ps200	32	Psychiatry	Pathology	ADHD (new angle vs ps49, ps53)
 ps201	32	Psychiatry	Pathology	Intellectual disability (new angle vs ne26, mu50)
 ps202	32	Psychiatry	Pathology	Conduct disorder (new angle vs ps41, ps52)
@@ -4493,21 +4493,21 @@ mu391	31	Multisystem	Microbiology	Infection in burn patients: Pseudomonas
 mu392	31	Multisystem	Pharmacology	Passive immunization: rabies, tetanus, hepatitis B immune globulin
 mu393	31	Multisystem	Microbiology	Transfusion-related acute lung injury vs circulatory overload
 mu394	31	Multisystem	Pharmacology	Hydrocarbon ingestion in toddler: aspiration pneumonitis
-mu395	32	Multisystem	Microbiology	Infection with complement C5-C9 deficiency
+mu395	32	Multisystem	Microbiology	Capnocytophaga canimorsus after dog bite in asplenia
 mu396	32	Multisystem	Pharmacology	Lomotil (diphenoxylate-atropine) ingestion in child: delayed toxicity
 mu397	32	Multisystem	Microbiology	Infection in diabetes: malignant otitis externa, mucor, emphysematous pyelonephritis
 mu398	32	Multisystem	Pharmacology	Camphor ingestion: seizures
-mu399	32	Multisystem	Microbiology	Infection in alcohol use: Klebsiella, aspiration
+mu399	32	Multisystem	Microbiology	Vibrio vulnificus sepsis in cirrhosis
 mu400	32	Multisystem	Pharmacology	Methylxanthine vs sympathomimetic differentiation in poisoned patient
-mu401	32	Multisystem	Microbiology	Infection in cirrhosis: spontaneous bacterial peritonitis
+mu401	32	Multisystem	Microbiology	Strongyloides hyperinfection with corticosteroids
 mu402	32	Multisystem	Pharmacology	Toxicology screen limits: drugs missed by urine immunoassay
-mu403	32	Multisystem	Microbiology	Infection in neutropenia after chemotherapy
+mu403	32	Multisystem	Microbiology	BK virus nephropathy after kidney transplant
 mu404	32	Multisystem	Pharmacology	Gastrointestinal decontamination: activated charcoal indications and limits
-mu405	32	Multisystem	Microbiology	Infection in TNF-inhibitor therapy: TB, histoplasmosis
-mu406	32	Multisystem	Pharmacology	Whole-bowel irrigation for sustained-release drugs
-mu407	32	Multisystem	Microbiology	Infection with eculizumab: meningococcus
-mu408	32	Multisystem	Pharmacology	Urine alkalinization for salicylate elimination
-mu409	32	Multisystem	Pharmacology	Extracorporeal removal: which toxins dialyze
+mu405	32	Multisystem	Microbiology	Nocardia in impaired cell-mediated immunity
+mu406	32	Multisystem	Pharmacology	Thallium poisoning: alopecia and painful neuropathy
+mu407	32	Multisystem	Pharmacology	Methemoglobinemia: saturation gap and methylene blue
+mu408	32	Multisystem	Pharmacology	Amanita phalloides hepatotoxicity
+mu409	32	Multisystem	Pharmacology	Isoniazid overdose: pyridoxine-responsive seizures
 bs103	13	Biostatistics & epidemiology	Biostatistics	Sensitivity calculation from 2x2 table
 bs104	13	Biostatistics & epidemiology	Biostatistics	Specificity calculation
 bs105	13	Biostatistics & epidemiology	Biostatistics	Changing cutoff: sensitivity-specificity trade-off
@@ -4816,4 +4816,4 @@ et313	32	Ethics & communication	Ethics	Process vs outcome measures (new angle vs
 et314	32	Ethics & communication	Ethics	Capacity fluctuating with delirium (new angle vs ps11, et39)
 et315	32	Ethics & communication	Ethics	HIPAA: disclosure to family (new angle vs et93, et94)
 et316	32	Ethics & communication	Ethics	Conflicts of interest in research (new angle vs et19, et70)
-et317	32	Ethics & communication	Ethics	Boundaries: patient requests friendship on social media (new angle vs bs92, another phase-2 topic)
+et317	32	Ethics & communication	Ethics	Chaperone use during sensitive examinations

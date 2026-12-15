@@ -1,0 +1,13 @@
+mu395	Microbiology	Capnocytophaga canimorsus after dog bite in asplenia
+mu399	Microbiology	Vibrio vulnificus sepsis in cirrhosis
+mu401	Microbiology	Strongyloides hyperinfection with corticosteroids
+mu403	Microbiology	BK virus nephropathy after kidney transplant
+mu405	Microbiology	Nocardia in impaired cell-mediated immunity
+mu406	Pharmacology	Thallium poisoning: alopecia and painful neuropathy
+mu407	Pharmacology	Methemoglobinemia: saturation gap and methylene blue
+mu408	Pharmacology	Amanita phalloides hepatotoxicity
+mu409	Pharmacology	Isoniazid overdose: pyridoxine-responsive seizures
+et317	Ethics	Chaperone use during sensitive examinations
+gi335	Pathology	Mirizzi syndrome
+ps199	Pathology	REM sleep behavior disorder
+rp296	Pathology	5-alpha-reductase deficiency
