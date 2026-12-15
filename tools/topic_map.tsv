@@ -2136,8 +2136,8 @@ cv286	24	Cardiovascular	Pharmacology	Alpha-methyldopa in pregnancy
 cv287	24	Cardiovascular	Physiology	Skeletal muscle blood flow: metabolic regulation
 cv288	25	Cardiovascular	Pathology	Eisenmenger syndrome
 cv289	25	Cardiovascular	Pharmacology	Antihypertensives in pregnancy
-cv290	25	Cardiovascular	Physiology	Renal blood flow autoregulation
-cv291	25	Cardiovascular	Pathology	Torsades de pointes: magnesium
+cv290	25	Cardiovascular	Pathology	Arrhythmogenic right ventricular cardiomyopathy
+cv291	25	Cardiovascular	Physiology	Brugada syndrome and sodium channel loss of function
 cv292	25	Cardiovascular	Pharmacology	Nitrates: venodilation and preload (new angle vs cv30)
 cv293	25	Cardiovascular	Physiology	Skin blood flow and thermoregulation
 cv294	25	Cardiovascular	Pathology	Ventricular tachycardia vs SVT with aberrancy
@@ -2319,11 +2319,11 @@ rs225	24	Respiratory	Physiology	Regional time constants and pendelluft
 rs226	25	Respiratory	Pathology	Solitary pulmonary nodule
 rs227	25	Respiratory	Pharmacology	Anticholinergics: tiotropium, ipratropium (new angle vs ne107, another phase-2 topic)
 rs228	25	Respiratory	Microbiology	Actinomyces israelii
-rs229	25	Respiratory	Physiology	Alveolar gas equation (new angle vs rs23, rs27)
-rs230	25	Respiratory	Pathology	Superior sulcus tumor
+rs229	25	Respiratory	Pathology	Pulmonary alveolar proteinosis
+rs230	25	Respiratory	Pathology	Lymphangioleiomyomatosis
 rs231	25	Respiratory	Pharmacology	Theophylline (new angle vs gi43, gp149)
 rs232	25	Respiratory	Microbiology	Paragonimus
-rs233	25	Respiratory	Physiology	Hypoxic pulmonary vasoconstriction (new angle vs rs37, rs99)
+rs233	25	Respiratory	Anatomy	Bronchopulmonary sequestration
 rs234	25	Respiratory	Pathology	Goodpasture lung hemorrhage
 rs235	26	Respiratory	Pharmacology	Omalizumab (new angle vs rs79, im74)
 rs236	26	Respiratory	Microbiology	Strongyloides lung
@@ -2481,10 +2481,10 @@ rn212	24	Renal	Pathology	Proteinuria evaluation
 rn213	25	Renal	Pharmacology	Carbonic anhydrase inhibitors (new angle vs ms46, rs49, rn103)
 rn214	25	Renal	Physiology	Collecting duct: ADH and aquaporin-2 (new angle vs rn19, rn31, rn104)
 rn215	25	Renal	Pathology	Urinary casts
-rn216	25	Renal	Physiology	Aldosterone on principal cells (new angle vs rn34, rn37, rn44)
+rn216	25	Renal	Physiology	Type 4 renal tubular acidosis
 rn217	25	Renal	Pathology	Acute tubular necrosis: ischemic vs nephrotoxic (new angle vs rn10)
-rn218	25	Renal	Physiology	Free water clearance (new angle vs rn20, mu49, rn70)
-rn219	25	Renal	Pathology	Acute interstitial nephritis (new angle vs rn49)
+rn218	25	Renal	Pathology	Medullary sponge kidney and nephrocalcinosis
+rn219	25	Renal	Pathology	Retroperitoneal fibrosis and ureteral obstruction
 rn220	25	Renal	Physiology	Phosphate handling and FGF23 (new angle vs rn46, en66, en73)
 rn221	26	Renal	Pathology	Postrenal obstruction (new angle vs rn92)
 rn222	26	Renal	Physiology	Renal response to hemorrhage (new angle vs hm34, en55, en56)
@@ -2654,11 +2654,11 @@ gi262	24	Gastrointestinal	Pathology	Hemangioma of liver
 gi263	24	Gastrointestinal	Microbiology	Cryptosporidium in AIDS (new angle vs another phase-2 topic)
 gi264	24	Gastrointestinal	Pathology	Progressive familial intrahepatic cholestasis
 gi265	24	Gastrointestinal	Microbiology	Balantidium coli dysentery
-gi266	25	Gastrointestinal	Pathology	Cholelithiasis: cholesterol vs pigment stones
-gi267	25	Gastrointestinal	Microbiology	Ascaris and hookworm in GI tract (new angle vs gi140)
+gi266	25	Gastrointestinal	Anatomy	Pancreas divisum
+gi267	25	Gastrointestinal	Pathology	Eosinophilic esophagitis
 gi268	25	Gastrointestinal	Pathology	Cholangiocarcinoma: Clonorchis
-gi269	25	Gastrointestinal	Microbiology	Schistosoma mansoni liver (new angle vs another phase-2 topic)
-gi270	25	Gastrointestinal	Pathology	Pancreatic insufficiency: steatorrhea
+gi269	25	Gastrointestinal	Pathology	Boerhaave syndrome
+gi270	25	Gastrointestinal	Anatomy	Superior mesenteric artery syndrome
 gi271	25	Gastrointestinal	Pathology	Hirschsprung vs meconium ileus
 gi272	25	Gastrointestinal	Pathology	Tracheoesophageal fistula
 gi273	25	Gastrointestinal	Pathology	Upper GI bleeding causes
@@ -2829,14 +2829,14 @@ en226	24	Endocrine	Pathology	Hirsutism evaluation
 en227	24	Endocrine	Pharmacology	Thiazolidinediones (new angle vs en48)
 en228	24	Endocrine	Physiology	Inhibin B and activin in the pituitary-gonadal axis
 en229	24	Endocrine	Pathology	Hypogonadism male
-en230	25	Endocrine	Pharmacology	DPP-4 inhibitors (new angle vs en40)
+en230	25	Endocrine	Pathology	VIPoma and the WDHA syndrome
 en231	25	Endocrine	Physiology	Insulin secretion mechanism: K-ATP channel (new angle vs en31)
 en232	25	Endocrine	Pathology	Delayed puberty
-en233	25	Endocrine	Pharmacology	GLP-1 agonists (new angle vs en31)
-en234	25	Endocrine	Physiology	Counterregulatory response to hypoglycemia (new angle vs en56)
+en233	25	Endocrine	Pathology	Glucagonoma and necrolytic migratory erythema
+en234	25	Endocrine	Immunology	Autoimmune polyglandular syndrome type 1 and AIRE
 en235	25	Endocrine	Pathology	5-alpha-reductase deficiency
 en236	25	Endocrine	Pharmacology	Pramlintide (new angle vs en128)
-en237	25	Endocrine	Physiology	Leptin and ghrelin (new angle vs en116)
+en237	25	Endocrine	Pathology	Craniopharyngioma
 en238	25	Endocrine	Pathology	Hypopituitarism (new angle vs en127)
 en239	26	Endocrine	Pharmacology	Bisphosphonates (new angle vs en91)
 en240	26	Endocrine	Physiology	Hormone receptor types by hormone class (new angle vs another phase-2 topic)
@@ -2998,7 +2998,7 @@ rp232	25	Reproductive	Pathology	Twin-twin transfusion
 rp233	25	Reproductive	Pharmacology	Rho(D) immune globulin (new angle vs another phase-2 topic)
 rp234	25	Reproductive	Anatomy	Inguinal canal in females (new angle vs gi56, another phase-2 topic)
 rp235	25	Reproductive	Pathology	Hyperemesis gravidarum
-rp236	25	Reproductive	Pharmacology	Leuprolide continuous vs pulsatile (new angle vs rp89, rp112)
+rp236	25	Reproductive	Anatomy	Mullerian agenesis
 rp237	25	Reproductive	Pathology	Mastitis
 rp238	25	Reproductive	Pathology	Breast abscess
 rp239	25	Reproductive	Pathology	Fat necrosis of breast
@@ -3312,8 +3312,8 @@ ps152	24	Psychiatry	Pathology	Tourette disorder
 ps153	24	Psychiatry	Pathology	Oppositional defiant disorder
 ps154	24	Psychiatry	Pathology	Learning disorder
 ps155	24	Psychiatry	Pathology	Encopresis
-ps156	25	Psychiatry	Pathology	Alcohol use disorder
-ps157	25	Psychiatry	Pathology	Opioid use disorder
+ps156	25	Psychiatry	Behavioral science	Functional neurological symptom disorder
+ps157	25	Psychiatry	Behavioral science	Body dysmorphic disorder
 ps158	25	Psychiatry	Pathology	Cocaine intoxication
 ps159	25	Psychiatry	Pathology	Amphetamine intoxication
 ps160	25	Psychiatry	Pathology	Cannabis intoxication
@@ -3445,13 +3445,13 @@ ms192	24	Musculoskeletal	Anatomy	Suprascapular nerve entrapment at the spinoglen
 ms193	24	Musculoskeletal	Pathology	Lyme arthritis
 ms194	24	Musculoskeletal	Anatomy	Scaphoid fracture and retrograde blood supply
 ms195	24	Musculoskeletal	Microbiology	Prosthetic joint infection with Cutibacterium acnes
-ms196	25	Musculoskeletal	Anatomy	Medial epicondyle fracture: ulnar nerve (new angle vs ms53)
+ms196	25	Musculoskeletal	Pathology	Lumbar spinal stenosis and neurogenic claudication
 ms197	25	Musculoskeletal	Pathology	Behcet
-ms198	25	Musculoskeletal	Anatomy	Radial head subluxation (nursemaid elbow) (new angle vs ms102)
-ms199	25	Musculoskeletal	Pathology	Osteomalacia and rickets (new angle vs ms21)
-ms200	25	Musculoskeletal	Anatomy	Scaphoid fracture: avascular necrosis (new angle vs ms44)
+ms198	25	Musculoskeletal	Pathology	Osteoid osteoma
+ms199	25	Musculoskeletal	Pathology	Fibrous dysplasia and McCune-Albright syndrome
+ms200	25	Musculoskeletal	Pathology	Pigmented villonodular synovitis
 ms201	25	Musculoskeletal	Pathology	Osteopetrosis (new angle vs ms46)
-ms202	25	Musculoskeletal	Anatomy	Lunate dislocation: median nerve (new angle vs ms110)
+ms202	25	Musculoskeletal	Pathology	Chondrosarcoma
 ms203	26	Musculoskeletal	Pathology	Achondroplasia (new angle vs ms51)
 ms204	26	Musculoskeletal	Anatomy	Unhappy triad (new angle vs ms40)
 ms205	26	Musculoskeletal	Pathology	Osteomyelitis (new angle vs ms54)
@@ -3569,8 +3569,8 @@ sk140	24	Skin	Pathology	Morphea
 sk141	25	Skin	Microbiology	Rubella rash (new angle vs rp105)
 sk142	25	Skin	Pharmacology	Calcineurin inhibitors topical (new angle vs im57)
 sk143	25	Skin	Pathology	Alopecia areata
-sk144	25	Skin	Microbiology	Erythema infectiosum (new angle vs hm28)
-sk145	25	Skin	Pathology	Telogen effluvium
+sk144	25	Skin	Pathology	Pyoderma gangrenosum
+sk145	25	Skin	Pathology	Hidradenitis suppurativa
 sk146	26	Skin	Microbiology	Scarlet fever (new angle vs another phase-2 topic)
 sk147	26	Skin	Pathology	Nail findings in systemic disease
 sk148	26	Skin	Microbiology	Rocky Mountain spotted fever (new angle vs mu6)
@@ -3710,15 +3710,15 @@ hm224	24	Heme & onc	Biochemistry	Rapoport-Luebering shunt and 2,3-bisphosphoglyc
 hm225	24	Heme & onc	Pharmacology	Alteplase (new angle vs hm74)
 hm226	24	Heme & onc	Pathology	Hereditary persistence of fetal hemoglobin
 hm227	24	Heme & onc	Pharmacology	Aminocaproic acid and tranexamic acid (new angle vs hm86)
-hm228	25	Heme & onc	Pathology	Autoimmune hemolytic anemia warm (new angle vs hm15)
+hm228	25	Heme & onc	Pathology	Paroxysmal nocturnal hemoglobinuria
 hm229	25	Heme & onc	Pharmacology	Imatinib (new angle vs hm36)
 hm230	25	Heme & onc	Pathology	Cold agglutinin disease (new angle vs hm110)
-hm231	25	Heme & onc	Pharmacology	All-trans retinoic acid (new angle vs hm14)
+hm231	25	Heme & onc	Pathology	Hairy cell leukemia
 hm232	25	Heme & onc	Pathology	Anemia of chronic kidney disease (new angle vs rn119)
 hm233	25	Heme & onc	Pharmacology	6-mercaptopurine (new angle vs bc27)
 hm234	25	Heme & onc	Pathology	Polycythemia vera: JAK2 (new angle vs hm63)
 hm235	25	Heme & onc	Pharmacology	Anthracyclines (new angle vs hm113)
-hm236	25	Heme & onc	Pathology	Secondary polycythemia (new angle vs rs106)
+hm236	25	Heme & onc	Pathology	Essential thrombocythemia
 hm237	26	Heme & onc	Pharmacology	Bleomycin (new angle vs hm116)
 hm238	26	Heme & onc	Pathology	Essential thrombocythemia (new angle vs hm65)
 hm239	26	Heme & onc	Pharmacology	Etoposide (new angle vs hm56)
@@ -3992,12 +3992,12 @@ gp268	24	General principles	Biochemistry	Alternative splicing and exon skipping
 gp269	24	General principles	Pharmacology	Pediatric pharmacokinetics
 gp270	24	General principles	Microbiology	Normal flora by body site
 gp271	24	General principles	Biochemistry	Peroxisome biogenesis and Zellweger spectrum
-gp272	25	General principles	Pharmacology	Drug elimination in neonates
+gp272	25	General principles	Biochemistry	Ubiquitin-proteasome degradation
 gp273	25	General principles	Microbiology	Opportunistic infections and host defects
 gp274	25	General principles	Biochemistry	Plasma membrane composition (new angle vs gp82, gp85)
 gp275	25	General principles	Pharmacology	Antibiotic classes by mechanism overview
 gp276	25	General principles	Microbiology	Sterilization vs disinfection
-gp277	25	General principles	Biochemistry	DNA repair: nucleotide excision, mismatch, base excision (new angle vs bc16, bc18, hm52)
+gp277	25	General principles	Biochemistry	Autophagy and mTOR regulation
 gp278	25	General principles	Pharmacology	Extended-spectrum penicillins with beta-lactamase inhibitors
 gp279	25	General principles	Microbiology	Bacterial virulence factors: IgA protease
 gp280	25	General principles	Biochemistry	Transcription: promoters and enhancers (new angle vs im15, im57, rs115)
@@ -4142,8 +4142,8 @@ bc177	24	Biochem & genetics	Biochemistry	Mevalonate kinase deficiency
 bc178	25	Biochem & genetics	Biochemistry	Phenylketonuria (new angle vs another phase-2 topic)
 bc179	25	Biochem & genetics	Biochemistry	Alkaptonuria (new angle vs ms90)
 bc180	25	Biochem & genetics	Biochemistry	Hartnup disease (new angle vs rn113)
-bc181	25	Biochem & genetics	Biochemistry	Orotic aciduria (new angle vs bc28)
-bc182	25	Biochem & genetics	Biochemistry	Adenosine deaminase deficiency (new angle vs im11)
+bc181	25	Biochem & genetics	Biochemistry	Galactokinase deficiency
+bc182	25	Biochem & genetics	Biochemistry	Carnitine palmitoyltransferase I deficiency
 bc183	25	Biochem & genetics	Biochemistry	Heme synthesis (new angle vs another phase-2 topic)
 bc184	26	Biochem & genetics	Biochemistry	Malnutrition (new angle vs gp92)
 bc185	26	Biochem & genetics	Biochemistry	Ethanol metabolism (new angle vs bc39)
@@ -4391,12 +4391,12 @@ mu289	25	Multisystem	Pharmacology	Nicotine poisoning from e-liquid in toddler
 mu290	25	Multisystem	Microbiology	Sepsis definitions: qSOFA, SOFA
 mu291	25	Multisystem	Pathology	Abdominal compartment syndrome
 mu292	25	Multisystem	Pharmacology	Mushroom (Amanita phalloides) poisoning: RNA polymerase II inhibition
-mu293	25	Multisystem	Microbiology	Sepsis early management: lactate, cultures, antibiotics, fluids
+mu293	25	Multisystem	Pathology	Osmotic demyelination from rapid sodium correction
 mu294	25	Multisystem	Pathology	Amniotic fluid embolism
 mu295	25	Multisystem	Pharmacology	Ricin exposure: ribosome inactivation
-mu296	25	Multisystem	Microbiology	Streptococcus gallolyticus bacteremia and colon cancer
+mu296	25	Multisystem	Genetics	Tuberous sclerosis complex
 mu297	25	Multisystem	Pathology	Hemorrhagic shock in pelvic fracture
-mu298	25	Multisystem	Pharmacology	Strychnine poisoning: glycine receptor antagonism
+mu298	25	Multisystem	Biochemistry	Propionic acidemia
 mu299	26	Multisystem	Microbiology	Brucellosis: chronic relapsing fever from unpasteurized dairy
 mu300	26	Multisystem	Pathology	Trauma triad and damage control
 mu301	26	Multisystem	Pharmacology	Barium ingestion: hypokalemia
@@ -4585,12 +4585,12 @@ bs176	24	Biostatistics & epidemiology	Biostatistics	Loss to follow-up (new angle
 bs177	24	Biostatistics & epidemiology	Biostatistics	Competing risks and cumulative incidence
 bs178	24	Biostatistics & epidemiology	Biostatistics	Regression to the mean (new angle vs bs98)
 bs179	24	Biostatistics & epidemiology	Biostatistics	Confidence intervals (new angle vs cv23)
-bs180	25	Biostatistics & epidemiology	Biostatistics	Confidence interval for relative risk crossing 1 (new angle vs bs9)
-bs181	25	Biostatistics & epidemiology	Biostatistics	Statistical vs clinical significance (new angle vs bs72)
+bs180	25	Biostatistics & epidemiology	Biostatistics	Funnel plot and publication bias
+bs181	25	Biostatistics & epidemiology	Biostatistics	Regression to the mean
 bs182	25	Biostatistics & epidemiology	Biostatistics	ANOVA (new angle vs bs64)
 bs183	25	Biostatistics & epidemiology	Biostatistics	Chi-square test (new angle vs bs64)
-bs184	25	Biostatistics & epidemiology	Biostatistics	Linear regression (new angle vs bs66)
-bs185	25	Biostatistics & epidemiology	Biostatistics	Normal distribution (new angle vs bs67)
+bs184	25	Biostatistics & epidemiology	Biostatistics	Simpson paradox
+bs185	25	Biostatistics & epidemiology	Biostatistics	Interim analysis and stopping rules
 bs186	26	Biostatistics & epidemiology	Biostatistics	Herd immunity (new angle vs bs57)
 bs187	26	Biostatistics & epidemiology	Biostatistics	Outbreak investigation steps (new angle vs bs102)
 bs188	26	Biostatistics & epidemiology	Biostatistics	Epidemic curve: point source (new angle vs bs56)
@@ -4747,10 +4747,10 @@ et244	24	Ethics & communication	Ethics	Checklists in surgery
 et245	24	Ethics & communication	Ethics	Diagnostic errors: cognitive biases
 et246	25	Ethics & communication	Ethics	Anchoring bias
 et247	25	Ethics & communication	Ethics	Availability bias
-et248	25	Ethics & communication	Ethics	Premature closure
+et248	25	Ethics & communication	Ethics	Disclosure of a medical error
 et249	25	Ethics & communication	Ethics	Overuse of imaging
 et250	25	Ethics & communication	Ethics	Choosing Wisely
-et251	25	Ethics & communication	Ethics	Quality improvement: PDSA cycle
+et251	25	Ethics & communication	Ethics	Working with a professional medical interpreter
 et252	25	Ethics & communication	Ethics	Falls prevention in hospital
 et253	25	Ethics & communication	Ethics	Pressure ulcer prevention
 et254	25	Ethics & communication	Ethics	Catheter-associated UTI prevention
