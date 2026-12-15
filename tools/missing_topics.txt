@@ -4,3 +4,4 @@ Three overlap earlier substitutes, so they take a different angle:
 bs44 negative likelihood ratio (bs99 already covers LR+ and post-test probability)
 cv62 ezetimibe compensatory synthesis and statin synergy (cv168 covers the NPC1L1 mechanism)
 gp57 CYP2D6 poor metabolizer with tamoxifen (bc83 covers ultrarapid codeine toxicity)
+rn145 (batch 16) Potassium handling: draft was stopped mid-write; not retried in this thread
