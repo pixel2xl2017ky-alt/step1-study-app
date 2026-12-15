@@ -1,0 +1,203 @@
+# Review pass 2: duplicate questions rewritten (2026-12-15)
+# 226 candidate pairs reviewed; 200 genuine repeats replaced with fresh topics.
+# Columns: id, system, discipline, new topic
+bc101	Biochem & genetics	Biochemistry	S-adenosylmethionine as universal methyl donor
+bc103	Biochem & genetics	Biochemistry	pyrimidine salvage and uridine rescue
+bc104	Biochem & genetics	Genetics	somatic mosaicism
+bc109	Biochem & genetics	Biochemistry	cholesteryl ester transfer protein
+bc110	Biochem & genetics	Genetics	ring chromosome
+bc112	Biochem & genetics	Genetics	pericentric inversion
+bc117	Biochem & genetics	Biochemistry	LCAT deficiency
+bc118	Biochem & genetics	Genetics	mitochondrial DNA depletion syndrome
+bc131	Biochem & genetics	Biochemistry	aconitase and iron-responsive element
+bc201	Biochem & genetics	Biochemistry	argininosuccinate lyase deficiency
+bc203	Biochem & genetics	Biochemistry	hepatic lipase deficiency
+bc205	Biochem & genetics	Biochemistry	myoadenylate deaminase deficiency
+bc212	Biochem & genetics	Biochemistry	sucrase-isomaltase deficiency
+bc216	Biochem & genetics	Biochemistry	citrate shuttle for lipogenesis
+bc217	Biochem & genetics	Biochemistry	glycogen debranching enzyme deficiency
+bc223	Biochem & genetics	Biochemistry	serine biosynthesis defect
+bc36	Biochem & genetics	Genetics	codominance
+bs10	Biostatistics & epidemiology	Biostatistics	incidence density ratio and person-time
+bs89	Biostatistics & epidemiology	Biostatistics	years of potential life lost
+bs106	Biostatistics & epidemiology	Biostatistics	heterogeneity I squared
+bs111	Biostatistics & epidemiology	Biostatistics	multicollinearity
+bs121	Biostatistics & epidemiology	Biostatistics	factorial trial design
+bs127	Biostatistics & epidemiology	Biostatistics	Youden index
+bs130	Biostatistics & epidemiology	Biostatistics	Poisson regression of rare events
+bs141	Biostatistics & epidemiology	Biostatistics	permuted block randomization
+bs209	Biostatistics & epidemiology	Biostatistics	overmatching
+cv184	Cardiovascular	Histology	cardiac myocyte T tubule and dyad
+cv186	Cardiovascular	Pathology	papillary fibroelastoma
+cv188	Cardiovascular	Microbiology	Granulicatella endocarditis
+cv195	Cardiovascular	Pathology	ruptured sinus of Valsalva aneurysm
+cv202	Cardiovascular	Physiology	ventricular wall stress and Laplace
+cv206	Cardiovascular	Genetics	Wolf-Hirschhorn syndrome
+cv216	Cardiovascular	Anatomy	coronary sinus and cardiac venous drainage
+cv225	Cardiovascular	Histology	fenestrated vs continuous capillary endothelium
+cv231	Cardiovascular	Histology	Purkinje fiber histology
+cv341	Cardiovascular	Pathology	intramural hematoma of the aorta
+cv348	Cardiovascular	Pathology	mitral annular disjunction
+cv363	Cardiovascular	Pathology	May-Thurner syndrome
+en135	Endocrine	Pharmacology	teplizumab
+en147	Endocrine	Immunology	CTLA-4 haploinsufficiency
+en149	Endocrine	Behavioral science	teach-back for insulin self-management
+en163	Endocrine	Genetics	Smith-Magenis syndrome
+en218	Endocrine	Pharmacology	tirzepatide
+en234	Endocrine	Immunology	STAT1 gain of function
+en250	Endocrine	Pathology	lymphocytic hypophysitis
+en272	Endocrine	Pathology	Rathke cleft cyst
+en283	Endocrine	Pathology	adrenal myelolipoma
+en284	Endocrine	Pathology	primary pigmented nodular adrenocortical disease
+en285	Endocrine	Pathology	insulin autoimmune syndrome
+en294	Endocrine	Pathology	hyperparathyroidism-jaw tumor syndrome
+et148	Ethics & communication	Ethics	duty to warn genetic relatives
+et150	Ethics & communication	Ethics	medical futility and inappropriate treatment
+et152	Ethics & communication	Ethics	donation after circulatory death
+et153	Ethics & communication	Ethics	treating family members
+et171	Ethics & communication	Ethics	discriminatory request for another physician
+et89	Ethics & communication	Ethics	parental refusal of vaccination
+et98	Ethics & communication	Ethics	brain death determination
+gp173	General principles	Ethics	request for a second opinion
+gi114	Gastrointestinal	Biochemistry	GLUT5 fructose malabsorption
+gi122	Gastrointestinal	Immunology	autoimmune enteropathy
+gi145	Gastrointestinal	Anatomy	ischioanal fossa
+gi154	Gastrointestinal	Pathology	groove pancreatitis
+gi160	Gastrointestinal	Behavioral science	harm reduction and syringe services
+gi176	Gastrointestinal	Microbiology	Sarcocystis
+gi187	Gastrointestinal	Biochemistry	histidine catabolism and FIGLU
+gi188	Gastrointestinal	Anatomy	Couinaud hepatic segments
+gi191	Gastrointestinal	Pathology	pancreatic serous cystadenoma
+gi194	Gastrointestinal	Genetics	MNGIE
+gi195	Gastrointestinal	Anatomy	lumbar triangle hernia
+gi196	Gastrointestinal	Histology	crypt base columnar stem cells
+gi201	Gastrointestinal	Anatomy	greater omentum
+gi202	Gastrointestinal	Histology	parietal cell canaliculus
+gi210	Gastrointestinal	Pathology	intraductal papillary mucinous neoplasm
+gi213	Gastrointestinal	Anatomy	arc of Riolan
+gi289	Gastrointestinal	Pathology	solid pseudopapillary neoplasm
+gi335	Gastrointestinal	Pathology	benign recurrent intrahepatic cholestasis
+gi339	Gastrointestinal	Pathology	collagenous colitis
+gp85	General principles	Pathology	foreign body giant cell reaction
+gp119	General principles	Biochemistry	tyrosinemia type II
+gp147	General principles	Pharmacology	sildenafil and nitrate interaction
+gp174	General principles	Pharmacology	intraoperative floppy iris syndrome
+gp175	General principles	Microbiology	Vibrio alginolyticus
+gp176	General principles	Immunology	panel reactive antibody and desensitization
+gp240	General principles	Biochemistry	kwashiorkor and visceral protein synthesis
+gp312	General principles	Pharmacology	denosumab rebound
+gp321	General principles	Pharmacology	methimazole embryopathy
+hm126	Heme & onc	Histology	splenic marginal zone
+hm131	Heme & onc	Microbiology	Malassezia fungemia
+hm148	Heme & onc	Genetics	telomere biology and aplastic anemia
+hm149	Heme & onc	Microbiology	Trichosporon
+hm158	Heme & onc	Pathology	congenital dyserythropoietic anemia
+hm159	Heme & onc	Pharmacology	emicizumab
+hm170	Heme & onc	Pathology	hereditary stomatocytosis
+hm179	Heme & onc	Pathology	myelodysplastic syndrome with del 5q
+hm235	Heme & onc	Pharmacology	ATRA differentiation syndrome
+hm240	Heme & onc	Pathology	chronic myelomonocytic leukemia
+hm268	Heme & onc	Pathology	factor XIII deficiency
+hm271	Heme & onc	Pathology	dysfibrinogenemia
+hm272	Heme & onc	Pathology	hemoglobin H disease
+hm275	Heme & onc	Pathology	angioimmunoblastic T-cell lymphoma
+im34	Immunology	Pharmacology	anti-thymocyte globulin
+im87	Immunology	Immunology	RAG deficiency and Omenn syndrome
+im91	Immunology	Immunology	ZAP-70 deficiency
+im96	Immunology	Immunology	TLR3 deficiency and HSV encephalitis
+im109	Immunology	Immunology	C2 deficiency and lupus-like disease
+im114	Immunology	Immunology	leukocyte adhesion deficiency type 2
+im137	Immunology	Immunology	post-transfusion purpura
+im175	Immunology	Immunology	specific granule deficiency
+ms115	Musculoskeletal	Pathology	aneurysmal bone cyst
+ms126	Musculoskeletal	Immunology	antisynthetase syndrome
+ms130	Musculoskeletal	Physiology	ryanodine receptor excitation-contraction coupling
+ms131	Musculoskeletal	Pathology	nonossifying fibroma
+ms134	Musculoskeletal	Immunology	anti-HMGCR necrotizing myopathy
+ms206	Musculoskeletal	Anatomy	adductor canal
+ms210	Musculoskeletal	Anatomy	popliteal fossa boundaries
+ms216	Musculoskeletal	Pathology	synovial chondromatosis
+ms228	Musculoskeletal	Pathology	melorheostosis
+ms237	Musculoskeletal	Anatomy	carpal tunnel contents
+ms65	Musculoskeletal	Anatomy	axillary nerve at the surgical neck
+mu36	Multisystem	Microbiology	chromoblastomycosis
+mu82	Multisystem	Pathology	hypertrophic osteoarthropathy
+mu90	Multisystem	Microbiology	Scedosporium
+mu100	Multisystem	Anatomy	internal pudendal artery
+mu105	Multisystem	Biochemistry	nonoxidative pentose phosphate pathway
+mu107	Multisystem	Genetics	paternal age effect
+mu137	Multisystem	Genetics	pseudoautosomal region
+mu138	Multisystem	Immunology	GATA2 deficiency
+mu152	Multisystem	Microbiology	Mycobacterium ulcerans
+mu159	Multisystem	Anatomy	lumbar plexus branches
+mu162	Multisystem	Pathology	Erdheim-Chester disease
+mu166	Multisystem	Immunology	activated PI3K delta syndrome
+mu168	Multisystem	Anatomy	greater sciatic foramen and piriformis
+mu235	Multisystem	Anatomy	radial nerve in the spiral groove
+mu315	Multisystem	Pathology	blastic plasmacytoid dendritic cell neoplasm
+mu324	Multisystem	Pathology	systemic capillary leak syndrome
+mu363	Multisystem	Pharmacology	ibrutinib BTK inhibitor atrial fibrillation and bleeding
+mu367	Multisystem	Microbiology	eumycetoma
+mu386	Multisystem	Pharmacology	daratumumab anti-CD38 interference with blood bank testing
+ne158	Neurology	Physiology	nerve fiber classification and conduction velocity
+ne167	Neurology	Histology	peripheral nerve connective tissue sheaths and blood-nerve barrier
+ne177	Neurology	Histology	neuromuscular junction histology
+ne182	Neurology	Histology	cerebellar cortical layers and Bergmann glia
+ne186	Neurology	Anatomy	posterior interosseous nerve
+ne219	Neurology	Anatomy	deep fibular (peroneal) nerve
+ne303	Neurology	Pathology	Creutzfeldt-Jakob prion disease
+ne314	Neurology	Pathology	normal pressure hydrocephalus
+ps38	Psychiatry	Behavioral science	stereotypic movement disorder
+ps86	Psychiatry	Pharmacology	lithium toxicity
+ps87	Psychiatry	Pathology	delirium tremens
+ps90	Psychiatry	Pathology	intermittent explosive disorder
+ps107	Psychiatry	Pharmacology	pimavanserin
+ps127	Psychiatry	Behavioral science	night eating syndrome
+ps176	Psychiatry	Pathology	premenstrual dysphoric disorder
+ps177	Psychiatry	Pathology	rumination disorder
+ps190	Psychiatry	Behavioral science	internet gaming disorder
+rn37	Renal	Physiology	renal handling of uric acid
+rn78	Renal	Physiology	aldosterone escape
+rn101	Renal	Genetics	nail-patella syndrome
+rn158	Renal	Histology	urothelium (transitional epithelium) umbrella cells
+rn168	Renal	Microbiology	urinary schistosomiasis
+rn169	Renal	Anatomy	retroaortic left renal vein and renal vascular variants
+rn171	Renal	Pathology	fibrillary glomerulonephritis
+rn237	Renal	Pathology	light chain deposition disease
+rn238	Renal	Pathology	atheroembolic (cholesterol embolization) renal disease
+rn244	Renal	Pathology	bile cast nephropathy
+rn250	Renal	Pathology	warfarin-related nephropathy
+rn265	Renal	Pathology	multilocular cystic nephroma
+rp78	Reproductive	Anatomy	spermatic cord layers
+rp90	Reproductive	Pathology	placental site trophoblastic tumor
+rp133	Reproductive	Anatomy	broad ligament and mesosalpinx
+rp138	Reproductive	Microbiology	Actinomyces and intrauterine device
+rp151	Reproductive	Anatomy	deep perineal pouch
+rp153	Reproductive	Physiology	capacitation and acrosome reaction
+rp169	Reproductive	Anatomy	uterosacral ligament and ureteric relations
+rp260	Reproductive	Pathology	endometrial stromal sarcoma
+rs27	Respiratory	Physiology	dynamic airway compression
+rs34	Respiratory	Immunology	allergic bronchopulmonary aspergillosis
+rs118	Respiratory	Microbiology	Burkholderia cepacia
+rs122	Respiratory	Histology	olfactory epithelium
+rs123	Respiratory	Physiology	shunt fraction
+rs126	Respiratory	Microbiology	Chlamydophila psittaci (psittacosis)
+rs128	Respiratory	Histology	vocal fold histology
+rs131	Respiratory	Pharmacology	benzonatate
+rs134	Respiratory	Histology	pleural mesothelium
+rs154	Respiratory	Pathology	cryptogenic organizing pneumonia
+rs171	Respiratory	Physiology	West zones
+rs172	Respiratory	Pathology	acute eosinophilic pneumonia
+rs224	Respiratory	Microbiology	Rhodococcus equi
+rs258	Respiratory	Pathology	pulmonary Langerhans cell histiocytosis
+rs259	Respiratory	Microbiology	Legionella micdadei
+rs269	Respiratory	Pathology	rounded atelectasis
+rs286	Respiratory	Pathology	pulmonary alveolar microlithiasis
+rs291	Respiratory	Pathology	solitary fibrous tumor of the pleura
+sk79	Skin	Pharmacology	calcipotriene
+sk80	Skin	Genetics	Darier disease (ATP2A2)
+sk95	Skin	Pathology	lupus panniculitis
+sk155	Skin	Pathology	linear IgA bullous dermatosis
+sk164	Skin	Biochemistry	transglutaminase 1 lamellar ichthyosis
+sk171	Skin	Pathology	paraneoplastic pemphigus
+sk178	Skin	Pathology	atypical fibroxanthoma
