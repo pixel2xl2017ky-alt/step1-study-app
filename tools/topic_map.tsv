@@ -845,7 +845,7 @@ rp54	4	Reproductive	Histology	Fibrocystic change: cyclic bilateral tender lumps;
 rp55	4	Reproductive	Microbiology	Trichomoniasis: flagellated motile protozoan; frothy yellow-green discharge, strawberry cervix, pH >4.5. Treat
 rp56	4	Reproductive	Pathology	Placental abruption: painful bleeding, tender firm uterus, fetal distress; risk factors trauma, hypertension, 
 rp57	4	Reproductive	Anatomy	Prostate zones: BPH = transition (periurethral) zone → obstructive symptoms. Carcinoma = peripheral zone (post
-rs45	4	Respiratory	Genetics	Alpha-1 antitrypsin deficiency (PiZZ, codominant): misfolded AAT in hepatocyte ER (PAS+, diastase-resistant) →
+rs45	4	Respiratory	Genetics	Surfactant protein B deficiency
 rs46	4	Respiratory	Behavioral science	Varenicline: partial agonist at alpha-4 beta-2 nicotinic receptor → ↓craving and ↓reward. Side effects: nausea
 rs47	4	Respiratory	Microbiology	Histoplasma: Ohio/Mississippi valleys, bird/bat droppings, small yeast inside macrophages; disseminated in AID
 rs48	4	Respiratory	Pathology	PE: V/Q mismatch (dead space + overperfused regions) → hypoxemia with ↑A-a gradient, respiratory alkalosis. In
@@ -1202,7 +1202,7 @@ gi94	7	Gastrointestinal	Pathology	Hereditary pancreatitis: AD PRSS1 gain of func
 gi95	7	Gastrointestinal	Physiology	Stool osmotic gap = 290 − 2(Na + K); >125 osmotic (stops with fasting, e.g., lactose intolerance), <50 secreto
 gi96	7	Gastrointestinal	Pathology	Necrotizing enterocolitis: preterm, after enteral feeds; terminal ileum/colon necrosis; pneumatosis intestinal
 gp91	7	General principles	Microbiology	Enveloped viruses (host membrane lipid) are killed by ether/detergent, drying and acid; naked viruses resist t
-gp92	7	General principles	Physiology	Edema: ↑Pc (HF, venous obstruction), ↓πc (nephrotic, cirrhosis, malnutrition), ↑Kf (inflammation, burns, sepsi
+gp92	7	General principles	Physiology	Reflection coefficient and effective oncotic pressure
 gp93	7	General principles	Pharmacology	TMP-SMX: sulfonamide (PABA analog, dihydropteroate synthase) + trimethoprim (bacterial DHFR); SJS, G6PD hemoly
 gp94	7	General principles	Histology	Autophagy: starvation/↓mTOR → double-membrane autophagosomes engulf cytoplasm/organelles → fuse with lysosomes
 gp95	7	General principles	Pharmacology	Metronidazole + alcohol → disulfiram-like reaction (ALDH inhibition → acetaldehyde): flushing, headache, nause
@@ -1693,7 +1693,7 @@ ps68	10	Psychiatry	Behavioral science	Dissociative identity disorder (multiple i
 ps69	10	Psychiatry	Behavioral science	CAGE (Cut, Annoyed, Guilty, Eye-opener): ≥2 positive → assess for AUD; AUDIT-C is the preferred primary care s
 rn95	10	Renal	Pathology	Angiomyolipoma: vessels, smooth muscle, fat; tuberous sclerosis (mTOR); bleeding if >4 cm; everolimus, emboliz
 rn96	10	Renal	Pathology	Multicystic dysplastic kidney: ureteric bud–metanephric mesenchyme failure; usually unilateral, sporadic, nonf
-rn97	10	Renal	Physiology	CKD-MBD: phosphate retention → ↑ FGF23 → ↓ calcitriol → ↓ Ca → ↑ PTH (secondary HPT); renal osteodystrophy, va
+rn97	10	Renal	Physiology	Glucose transport maximum, threshold and splay
 rn98	10	Renal	Physiology	Hypomagnesemia (alcohol, diarrhea, PPI, diuretics, cisplatin) → refractory hypokalemia (ROMK) and hypocalcemia
 rn99	10	Renal	Microbiology	Asymptomatic candiduria with catheter: remove/replace catheter, usually no antifungals; treat if symptomatic, 
 rn100	10	Renal	Pathology	Uremia: pericarditis, encephalopathy, platelet dysfunction (normal count, ↑ bleeding time; desmopressin); AEIO
@@ -1917,7 +1917,7 @@ gi144	12	Gastrointestinal	Biochemistry	Zinc deficiency/acrodermatitis enteropath
 gi145	12	Gastrointestinal	Anatomy	Dentate line: above → internal iliac/IMA nodes, adenocarcinoma, painless; below → superficial inguinal, SCC, p
 gi146	12	Gastrointestinal	Pathology	Pancreatic pseudocyst: ≥4 weeks after pancreatitis; fibrous/granulation wall without epithelium; amylase-rich;
 gi147	12	Gastrointestinal	Histology	Esophagus: nonkeratinized stratified squamous, skeletal→smooth muscle, adventitia (no serosa); goblet cells = 
-gi148	12	Gastrointestinal	Microbiology	Taenia solium: pork cysticerci → intestinal tapeworm; eggs (fecal-oral from human carrier) → cysticercosis/neu
+gi148	12	Gastrointestinal	Microbiology	Microsporidiosis in advanced immunosuppression
 gi149	12	Gastrointestinal	Pharmacology	Variceal bleeding: octreotide (splanchnic vasoconstriction) or terlipressin + band ligation + ceftriaxone; NSB
 gi150	12	Gastrointestinal	Pathology	Neonatal jaundice: physiologic = unconjugated, days 2–7; conjugated = always abnormal; biliary atresia → achol
 gp150	12	General principles	Pathology	Lipofuscin: perinuclear yellow-brown wear-and-tear pigment (lipid peroxidation) in aging heart/liver/neurons; 
@@ -2003,7 +2003,7 @@ sk72	12	Skin	Pathology	Seborrheic dermatitis: greasy yellow scale in sebum-rich 
 sk73	12	Skin	Pathology	Lichen planus: 6 Ps, Wickham striae, oral lacy lesions, Koebner; band-like infiltrate, sawtooth rete, Civatte 
 sk74	12	Skin	Microbiology	Head lice: nits glued to hair; permethrin (Na⁺ channel), repeat in 7–10 days; body lice transmit Bartonella qu
 sk75	12	Skin	Microbiology	Ecthyma gangrenosum: Pseudomonas bacteremia in neutropenia; vascular invasion → necrotic eschar; antipseudomon
-bs99	12	Biostatistics & epidemiology	Biostatistics	LR+ = sens/(1−spec); LR− = (1−sens)/spec; post-test odds = pretest odds × LR; probability = odds/(1+odds).
+bs99	12	Biostatistics & epidemiology	Biostatistics	Area under the receiver operating characteristic curve
 bs100	12	Biostatistics & epidemiology	Biostatistics	Cluster randomized trial: randomize groups to avoid contamination; ICC inflates sample size (design effect); a
 bs101	12	Biostatistics & epidemiology	Biostatistics	Case-crossover: cases as own controls for transient exposures with acute effects; removes fixed confounders; r
 bs102	12	Biostatistics & epidemiology	Biostatistics	Outbreak investigation: compare attack rates (ill/exposed vs ill/unexposed); suspect item has high RR; onset s
@@ -2038,7 +2038,7 @@ cv188	14	Cardiovascular	Microbiology	Endocarditis prophylaxis indications
 cv189	14	Cardiovascular	Genetics	Hypertrophic cardiomyopathy inheritance: MYH7 (new angle vs cv11)
 cv190	14	Cardiovascular	Biochemistry	Lipoprotein lipase deficiency
 cv191	15	Cardiovascular	Immunology	Transplant coronary vasculopathy (new angle vs cv145)
-cv192	15	Cardiovascular	Anatomy	Circumflex occlusion: lateral wall, posterior papillary muscle
+cv192	15	Cardiovascular	Anatomy	Ischemic preconditioning
 cv193	15	Cardiovascular	Histology	Endothelial functions: nitric oxide, prostacyclin, vWF
 cv194	15	Cardiovascular	Physiology	Frank-Starling mechanism and preload
 cv195	15	Cardiovascular	Pathology	Ventricular aneurysm after MI
@@ -2054,7 +2054,7 @@ cv204	16	Cardiovascular	Pharmacology	Sacubitril-valsartan: neprilysin
 cv205	16	Cardiovascular	Microbiology	Purulent pericarditis
 cv206	16	Cardiovascular	Genetics	Friedreich ataxia cardiomyopathy (new angle vs ne77)
 cv207	16	Cardiovascular	Biochemistry	Myocardial energy metabolism: fatty acids
-cv208	16	Cardiovascular	Anatomy	Pericardial sinuses: transverse sinus in cardiac surgery
+cv208	16	Cardiovascular	Anatomy	Hibernating myocardium
 cv209	16	Cardiovascular	Histology	Atherosclerosis plaque components: fibrous cap, foam cells
 cv210	17	Cardiovascular	Physiology	Pressure-volume loops: aortic stenosis
 cv211	17	Cardiovascular	Pathology	Arrhythmogenic right ventricular cardiomyopathy
@@ -2080,7 +2080,7 @@ cv230	19	Cardiovascular	Anatomy	Vascular rings: double aortic arch compressing t
 cv231	19	Cardiovascular	Histology	Purkinje fiber histology (new angle vs cv94)
 cv232	19	Cardiovascular	Physiology	Myocardial oxygen demand determinants
 cv233	19	Cardiovascular	Pathology	Peripheral artery disease: claudication, ABI
-cv234	19	Cardiovascular	Pharmacology	Hydralazine-isosorbide dinitrate
+cv234	19	Cardiovascular	Pharmacology	Soluble guanylate cyclase stimulator
 cv235	19	Cardiovascular	Microbiology	Diphtheria myocarditis (new angle vs rs87)
 cv236	19	Cardiovascular	Anatomy	Foramen ovale and paradoxical embolism
 cv237	19	Cardiovascular	Histology	Rheumatic fever: Aschoff bodies, Anitschkow cells (new angle vs cv28)
@@ -2230,18 +2230,18 @@ rs136	14	Respiratory	Pathology	COPD exacerbation
 rs137	14	Respiratory	Pharmacology	Anti-IL-5 therapy
 rs138	14	Respiratory	Microbiology	Pseudomonas pneumonia
 rs139	15	Respiratory	Anatomy	Thoracentesis needle placement: intercostal neurovascular bundle
-rs140	15	Respiratory	Histology	Asthma histology: Curschmann spirals, Charcot-Leyden crystals
-rs141	15	Respiratory	Physiology	Pulmonary vascular resistance and lung volume
+rs140	15	Respiratory	Histology	Bronchiole: defining histologic features
+rs141	15	Respiratory	Physiology	Pulmonary capillary recruitment and distension in exercise
 rs142	15	Respiratory	Pathology	Allergic bronchopulmonary aspergillosis
 rs143	15	Respiratory	Pharmacology	Methacholine challenge
 rs144	15	Respiratory	Microbiology	Legionella pneumophila
 rs145	15	Respiratory	Anatomy	Chest tube placement landmarks
 rs146	15	Respiratory	Histology	Asbestos bodies
 rs147	15	Respiratory	Physiology	Pleural pressure changes during breathing
-rs148	16	Respiratory	Pathology	Pneumoconioses: coal workers
+rs148	16	Respiratory	Pathology	Catamenial pneumothorax and thoracic endometriosis
 rs149	16	Respiratory	Pharmacology	Pirfenidone and nintedanib
 rs150	16	Respiratory	Microbiology	Chlamydia pneumoniae
-rs151	16	Respiratory	Anatomy	Larynx anatomy: recurrent laryngeal nerve injury
+rs151	16	Respiratory	Anatomy	Thoracic duct injury and chylothorax
 rs152	16	Respiratory	Histology	Granuloma in tuberculosis
 rs153	16	Respiratory	Physiology	PEEP effects
 rs154	16	Respiratory	Pathology	Asbestosis and mesothelioma
@@ -2266,11 +2266,11 @@ rs172	18	Respiratory	Pathology	Transient tachypnea of newborn
 rs173	18	Respiratory	Pharmacology	Decongestants: pseudoephedrine
 rs174	19	Respiratory	Microbiology	Histoplasma capsulatum
 rs175	19	Respiratory	Anatomy	Mediastinal compartments and masses
-rs176	19	Respiratory	Histology	Alveolar macrophages (new angle vs rs101, rs114)
+rs176	19	Respiratory	Histology	Pulmonary neuroendocrine cells and neuroepithelial bodies
 rs177	19	Respiratory	Physiology	Flow-volume loops: obstructive vs restrictive (new angle vs rs61)
 rs178	19	Respiratory	Pathology	Meconium aspiration
 rs179	19	Respiratory	Pharmacology	CF modulators: ivacaftor
-rs180	19	Respiratory	Microbiology	Blastomyces dermatitidis
+rs180	19	Respiratory	Microbiology	Postinfectious constrictive bronchiolitis (unilateral hyperlucent lung)
 rs181	19	Respiratory	Anatomy	Thymus location and anterior mediastinal mass
 rs182	19	Respiratory	Histology	Type I and type II pneumocytes (new angle vs rs19, rs56, rp68)
 rs183	20	Respiratory	Physiology	Obstructive sleep apnea pathophysiology (was fixed upper airway loop, dup rs61)
@@ -2391,7 +2391,7 @@ rn122	13	Renal	Histology	Glomerular filtration barrier
 rn123	13	Renal	Physiology	Filtration fraction
 rn124	13	Renal	Pathology	Acute kidney injury: prerenal
 rn125	13	Renal	Pharmacology	Osmotic diuretics
-rn126	13	Renal	Microbiology	Staphylococcus saprophyticus
+rn126	13	Renal	Microbiology	Proteus and xanthogranulomatous pyelonephritis
 rn127	13	Renal	Genetics	Fabry kidney
 rn128	13	Renal	Immunology	Anti-GBM (new angle vs rn12)
 rn129	14	Renal	Anatomy	Renal hilum structures order
@@ -2413,7 +2413,7 @@ rn144	16	Renal	Histology	Juxtaglomerular apparatus
 rn145	16	Renal	Physiology	Potassium handling
 rn146	16	Renal	Pathology	Nephritic syndrome overview
 rn147	16	Renal	Pharmacology	Phosphate binders
-rn148	16	Renal	Microbiology	Proteus (new angle vs rn60)
+rn148	16	Renal	Microbiology	Adenovirus hemorrhagic cystitis after transplantation
 rn149	16	Renal	Genetics	Von Hippel-Lindau RCC (new angle vs another phase-2 topic)
 rn150	16	Renal	Anatomy	Vesicoureteral reflux
 rn151	16	Renal	Histology	Proximal tubule brush border
@@ -2537,7 +2537,7 @@ rn268	32	Renal	Pathology	Renal tubular acidosis type 1 (new angle vs hm34, rs78,
 rn269	32	Renal	Pathology	Renal tubular acidosis type 2 (new angle vs hm34, rs78, rp122)
 rn270	32	Renal	Pathology	Renal tubular acidosis type 4 (new angle vs hm34, rs78, rp122)
 rn271	32	Renal	Pathology	Hyperkalemia (new angle vs cv7, mu18, ne18)
-rn272	32	Renal	Pathology	Hypokalemia (new angle vs rn7, en3, en74)
+rn272	32	Renal	Pathology	Aristolochic acid nephropathy
 rn273	32	Renal	Pathology	Hyponatremia (new angle vs rs14, rn9, rn64)
 gi151	13	Gastrointestinal	Anatomy	Esophageal constrictions and foreign body impaction
 gi152	13	Gastrointestinal	Histology	Gastric glands: parietal, chief cells
@@ -2740,14 +2740,14 @@ en137	13	Endocrine	Immunology	Type 1 diabetes autoantibodies
 en138	13	Endocrine	Biochemistry	Lipolysis regulation
 en139	13	Endocrine	Behavioral science	Body image and anabolic steroids
 en140	14	Endocrine	Biostatistics	Diabetes screening
-en141	14	Endocrine	Anatomy	Thyroid embryology: foramen cecum, thyroglossal duct
+en141	14	Endocrine	Anatomy	Pituitary stalk interruption
 en142	14	Endocrine	Histology	Pineal gland
 en143	14	Endocrine	Physiology	TSH and thyroid hormone synthesis steps
 en144	14	Endocrine	Pathology	Toxic multinodular goiter
 en145	14	Endocrine	Pharmacology	Beta-blockers in hyperthyroidism
 en146	14	Endocrine	Genetics	Congenital adrenal hyperplasia genetics
 en147	14	Endocrine	Immunology	Autoimmune polyendocrine syndrome
-en148	15	Endocrine	Biochemistry	Steroidogenic enzymes
+en148	15	Endocrine	Biochemistry	Autoimmune adrenalitis and 21-hydroxylase antibodies
 en149	15	Endocrine	Behavioral science	Eating disorders endocrine effects (new angle vs another phase-2 topic)
 en150	15	Endocrine	Anatomy	Parathyroid embryology: inferior from third pouch
 en151	15	Endocrine	Histology	Thyroid follicle histology (new angle vs en72)
@@ -2918,7 +2918,7 @@ rp152	15	Reproductive	Histology	Epididymis and stereocilia
 rp153	15	Reproductive	Physiology	Spermatogenesis regulation: FSH, testosterone
 rp154	15	Reproductive	Pathology	Dysmenorrhea
 rp155	15	Reproductive	Pharmacology	Mifepristone and misoprostol
-rp156	15	Reproductive	Microbiology	Trichomonas
+rp156	15	Reproductive	Microbiology	Group B Streptococcus screening and intrapartum prophylaxis
 rp157	15	Reproductive	Anatomy	Ejaculation innervation: sympathetic and somatic
 rp158	16	Reproductive	Histology	Prostate glands histology
 rp159	16	Reproductive	Physiology	Fertilization and implantation
@@ -2930,7 +2930,7 @@ rp164	16	Reproductive	Histology	Seminal vesicle
 rp165	16	Reproductive	Physiology	Human placental lactogen
 rp166	17	Reproductive	Pathology	Abnormal uterine bleeding PALM-COEIN
 rp167	17	Reproductive	Pharmacology	Raloxifene
-rp168	17	Reproductive	Microbiology	TORCH infections
+rp168	17	Reproductive	Microbiology	Listeria monocytogenes in pregnancy
 rp169	17	Reproductive	Anatomy	Mullerian duct anomalies: bicornuate uterus
 rp170	17	Reproductive	Histology	Breast lobule histology
 rp171	17	Reproductive	Physiology	Parturition: oxytocin, prostaglandins
@@ -2949,7 +2949,7 @@ rp183	19	Reproductive	Physiology	Menopause physiology
 rp184	19	Reproductive	Pathology	Serous cystadenocarcinoma
 rp185	19	Reproductive	Pharmacology	Methotrexate for ectopic
 rp186	19	Reproductive	Microbiology	Gonococcal ophthalmia neonatorum (new angle vs rp23)
-rp187	19	Reproductive	Anatomy	Ureter relation to uterine artery: water under the bridge (new angle vs rn16)
+rp187	19	Reproductive	Anatomy	Perineal body and obstetric laceration
 rp188	19	Reproductive	Histology	Leydig cells (new angle vs rp29)
 rp189	19	Reproductive	Physiology	Andropause
 rp190	19	Reproductive	Pathology	Mucinous tumors
@@ -3079,27 +3079,27 @@ ne157	14	Neurology	Histology	Pick bodies
 ne158	14	Neurology	Physiology	Muscle spindle and Golgi tendon organ
 ne159	15	Neurology	Pathology	Global cerebral ischemia
 ne160	15	Neurology	Pharmacology	COMT inhibitors
-ne161	15	Neurology	Anatomy	Lacunar infarcts: pure motor internal capsule
+ne161	15	Neurology	Anatomy	One and a half syndrome
 ne162	15	Neurology	Histology	Negri bodies
 ne163	15	Neurology	Physiology	Pain pathways and gate control
 ne164	15	Neurology	Pathology	Concussion
 ne165	15	Neurology	Pharmacology	Amantadine
 ne166	15	Neurology	Anatomy	Thalamic stroke: sensory loss, pain syndrome
 ne167	15	Neurology	Histology	Rosenthal fibers in pilocytic astrocytoma
-ne168	16	Neurology	Physiology	Sleep stages and EEG
+ne168	16	Neurology	Physiology	Regulation of cerebral blood flow by carbon dioxide
 ne169	16	Neurology	Pathology	Obstructive hydrocephalus
 ne170	16	Neurology	Pharmacology	Anticholinergics for Parkinson
 ne171	16	Neurology	Anatomy	Cranial nerve nuclei locations in brainstem
 ne172	16	Neurology	Histology	Homer Wright rosettes
-ne173	16	Neurology	Physiology	CSF production and absorption
-ne174	16	Neurology	Pathology	Creutzfeldt-Jakob disease
+ne173	16	Neurology	Physiology	Transient effect of hyperventilation on intracranial pressure
+ne174	16	Neurology	Pathology	Progressive supranuclear palsy
 ne175	16	Neurology	Pharmacology	Gabapentin
 ne176	16	Neurology	Anatomy	Cranial nerve exits from skull foramina
 ne177	17	Neurology	Histology	Neuron histology: Nissl substance (new angle vs ne70)
 ne178	17	Neurology	Physiology	Intracranial pressure and Cushing reflex
 ne179	17	Neurology	Pathology	Wilson disease neurologic
 ne180	17	Neurology	Pharmacology	Migraine prophylaxis
-ne181	17	Neurology	Anatomy	Trochlear nerve palsy: head tilt
+ne181	17	Neurology	Anatomy	Midbrain tegmental infarct and the red nucleus
 ne182	17	Neurology	Histology	Axonal transport: kinesin, dynein (new angle vs gp106)
 ne183	17	Neurology	Physiology	Cerebral autoregulation
 ne184	17	Neurology	Pathology	Multiple sclerosis
@@ -3201,7 +3201,7 @@ ne279	28	Neurology	Anatomy	Pupillary light reflex pathway (new angle vs ne66)
 ne280	28	Neurology	Pathology	Febrile seizures (new angle vs sk46)
 ne281	28	Neurology	Anatomy	Internuclear ophthalmoplegia: MLF (new angle vs ne6)
 ne282	28	Neurology	Pathology	Cluster headache (new angle vs ne95)
-ne283	28	Neurology	Anatomy	Tabes dorsalis (new angle vs ne35)
+ne283	28	Neurology	Anatomy	Meckel cave and the trigeminal ganglion
 ne284	29	Neurology	Pathology	Tension headache (new angle vs en5)
 ne285	29	Neurology	Anatomy	Long thoracic nerve: winged scapula (new angle vs ms26)
 ne286	29	Neurology	Pathology	Trigeminal neuralgia (new angle vs ne98)
@@ -3210,7 +3210,7 @@ ne288	29	Neurology	Pathology	Idiopathic intracranial hypertension (new angle vs 
 ne289	29	Neurology	Anatomy	Basal ganglia circuits: direct and indirect (new angle vs ne99)
 ne290	29	Neurology	Pathology	Frontotemporal dementia (new angle vs ne65)
 ne291	29	Neurology	Anatomy	Neural tube development: alar and basal plates (new angle vs bc72)
-ne292	29	Neurology	Pathology	Lewy body dementia (new angle vs ne62)
+ne292	29	Neurology	Pathology	Corticobasal degeneration
 ne293	30	Neurology	Anatomy	Spinal cord tracts: dorsal columns, spinothalamic, corticospinal (new angle vs ne33, rs88)
 ne294	30	Neurology	Pharmacology	Essential tremor: primidone vs propranolol choice
 ne295	30	Neurology	Pathology	Restless legs syndrome (new angle vs ne135)
@@ -3368,14 +3368,14 @@ ms115	13	Musculoskeletal	Pathology	Avascular necrosis
 ms116	13	Musculoskeletal	Pharmacology	COX-2 inhibitors
 ms117	13	Musculoskeletal	Genetics	Marfan musculoskeletal
 ms118	13	Musculoskeletal	Immunology	Anti-Jo-1
-ms119	14	Musculoskeletal	Microbiology	Tuberculous spondylitis
+ms119	14	Musculoskeletal	Microbiology	Brucella spondylitis
 ms120	14	Musculoskeletal	Anatomy	Clavicle fracture
-ms121	14	Musculoskeletal	Histology	Sarcomere bands
+ms121	14	Musculoskeletal	Histology	Skeletal muscle triad and excitation-contraction coupling
 ms122	14	Musculoskeletal	Physiology	Motor units and recruitment
 ms123	14	Musculoskeletal	Pathology	Septic arthritis
 ms124	14	Musculoskeletal	Pharmacology	Febuxostat
 ms125	14	Musculoskeletal	Genetics	Duchenne dystrophin (new angle vs ms7)
-ms126	15	Musculoskeletal	Immunology	Anti-centromere and anti-Scl-70
+ms126	15	Musculoskeletal	Immunology	Sjogren syndrome and MALT lymphoma risk
 ms127	15	Musculoskeletal	Microbiology	Kingella
 ms128	15	Musculoskeletal	Anatomy	Humerus fractures and nerves: midshaft radial
 ms129	15	Musculoskeletal	Histology	Neuromuscular junction
@@ -3394,7 +3394,7 @@ ms141	17	Musculoskeletal	Immunology	Anti-dsDNA and anti-Smith (new angle vs ms52
 ms142	17	Musculoskeletal	Microbiology	Borrelia burgdorferi
 ms143	17	Musculoskeletal	Anatomy	Popliteal (Baker) cyst rupture
 ms144	17	Musculoskeletal	Histology	Endochondral vs intramembranous ossification (new angle vs ms51)
-ms145	17	Musculoskeletal	Physiology	Bone remodeling: RANKL and OPG (new angle vs ms68)
+ms145	17	Musculoskeletal	Physiology	Length-tension relationship of skeletal muscle
 ms146	17	Musculoskeletal	Pathology	Enchondroma
 ms147	18	Musculoskeletal	Pharmacology	Raloxifene bone
 ms148	18	Musculoskeletal	Microbiology	Parvovirus arthritis
@@ -3404,7 +3404,7 @@ ms151	18	Musculoskeletal	Pathology	Slipped capital femoral epiphysis
 ms152	18	Musculoskeletal	Pharmacology	Teriparatide bone
 ms153	18	Musculoskeletal	Microbiology	Salmonella osteomyelitis (new angle vs ms54)
 ms154	19	Musculoskeletal	Anatomy	Interossei and lumbricals
-ms155	19	Musculoskeletal	Histology	Skeletal muscle fiber types (new angle vs gi147, another phase-2 topic)
+ms155	19	Musculoskeletal	Histology	Satellite cells and muscle regeneration
 ms156	19	Musculoskeletal	Pathology	new angle vs ms96: medial circumflex femoral supply of femoral head
 ms157	19	Musculoskeletal	Pharmacology	Denosumab bone
 ms158	19	Musculoskeletal	Microbiology	Pseudomonas osteomyelitis puncture (new angle vs ms54)
@@ -3474,7 +3474,7 @@ ms221	28	Musculoskeletal	Pathology	Systemic sclerosis (new angle vs ms30)
 ms222	28	Musculoskeletal	Pathology	Inclusion body myositis (new angle vs ms41)
 ms223	28	Musculoskeletal	Pathology	Polymyalgia rheumatica (new angle vs ms36)
 ms224	29	Musculoskeletal	Pathology	Osteosarcoma (new angle vs ms9)
-ms225	29	Musculoskeletal	Pathology	Ewing sarcoma (new angle vs ms60)
+ms225	29	Musculoskeletal	Pathology	Chordoma
 ms226	29	Musculoskeletal	Pathology	Chondrosarcoma (new angle vs ms67)
 ms227	29	Musculoskeletal	Pathology	Osteochondroma (new angle vs ms64)
 ms228	29	Musculoskeletal	Pathology	Giant cell tumor of bone (new angle vs ms63)
@@ -3494,21 +3494,21 @@ ms241	31	Musculoskeletal	Pathology	Rotator cuff tendinopathy (new angle vs ms14)
 ms242	31	Musculoskeletal	Pathology	Baker cyst (new angle vs ms97)
 ms243	31	Musculoskeletal	Pathology	Charcot joint (new angle vs ms94)
 ms244	31	Musculoskeletal	Pathology	Hemarthrosis (new angle vs ms35)
-ms245	32	Musculoskeletal	Pathology	Paget disease of bone (new angle vs ms10, another phase-2 topic)
+ms245	32	Musculoskeletal	Pathology	Heterotopic ossification
 ms246	32	Musculoskeletal	Pathology	Osteogenesis imperfecta (new angle vs bc25, ms49)
 ms247	32	Musculoskeletal	Pathology	Drug-induced lupus (new angle vs cv87, ms76)
 ms248	32	Musculoskeletal	Pathology	Dermatomyositis (new angle vs ms12, another phase-2 topic)
 ms249	32	Musculoskeletal	Pathology	Fibromyalgia (new angle vs ms38, another phase-2 topic)
 ms250	32	Musculoskeletal	Pathology	Osteoid osteoma (new angle vs ms21, ms70)
-ms251	32	Musculoskeletal	Pathology	Carpal tunnel syndrome (new angle vs ms106, ms110)
-sk76	13	Skin	Histology	Epidermis layers
+ms251	32	Musculoskeletal	Pathology	Ulnar neuropathy at the cubital tunnel
+sk76	13	Skin	Histology	Eccrine glands and hypohidrotic ectodermal dysplasia
 sk77	13	Skin	Pathology	Macule, papule, plaque terminology
 sk78	13	Skin	Microbiology	Folliculitis
 sk79	13	Skin	Pharmacology	Topical corticosteroids
 sk80	13	Skin	Genetics	Neurofibromatosis skin
 sk81	13	Skin	Immunology	Autoimmune blistering immunology
 sk82	14	Skin	Physiology	Skin thermoregulation (new angle vs another phase-2 topic)
-sk83	14	Skin	Histology	Keratinocytes and desmosomes
+sk83	14	Skin	Histology	Solar elastosis
 sk84	14	Skin	Pathology	Hyperkeratosis vs parakeratosis
 sk85	14	Skin	Microbiology	Furuncles and carbuncles
 sk86	14	Skin	Pharmacology	Benzoyl peroxide
@@ -3621,24 +3621,24 @@ hm135	14	Heme & onc	Pharmacology	Vitamin B12 replacement routes
 hm136	14	Heme & onc	Genetics	G6PD X-linked
 hm137	14	Heme & onc	Microbiology	Hookworm anemia
 hm138	14	Heme & onc	Histology	Erythrocyte morphology: target cells
-hm139	14	Heme & onc	Physiology	Hemoglobin structure: fetal vs adult
+hm139	14	Heme & onc	Physiology	2,3-bisphosphoglycerate depletion in stored red cells
 hm140	14	Heme & onc	Pathology	Lead poisoning anemia
 hm141	14	Heme & onc	Pharmacology	Folate supplementation
 hm142	14	Heme & onc	Genetics	Down syndrome and leukemia
 hm143	15	Heme & onc	Microbiology	Parvovirus B19 (new angle vs hm28)
-hm144	15	Heme & onc	Histology	Teardrop cells: myelofibrosis
+hm144	15	Heme & onc	Histology	Bone marrow sinusoid and cell release
 hm145	15	Heme & onc	Physiology	Coagulation cascade: extrinsic vs intrinsic
 hm146	15	Heme & onc	Pathology	Diamond-Blackfan anemia
 hm147	15	Heme & onc	Pharmacology	Erythropoietin-stimulating agents
 hm148	15	Heme & onc	Genetics	JAK2 mutation
-hm149	15	Heme & onc	Microbiology	Babesia (new angle vs gp146)
+hm149	15	Heme & onc	Microbiology	Ehrlichia chaffeensis (monocytic ehrlichiosis)
 hm150	15	Heme & onc	Histology	Auer rods
 hm151	15	Heme & onc	Physiology	Natural anticoagulants: protein C, protein S, antithrombin
 hm152	16	Heme & onc	Pathology	Paroxysmal nocturnal hemoglobinuria
 hm153	16	Heme & onc	Pharmacology	Desmopressin in von Willebrand
 hm154	16	Heme & onc	Genetics	Hereditary spherocytosis genes (new angle vs hm13)
 hm155	16	Heme & onc	Microbiology	Diphyllobothrium (new angle vs another phase-2 topic)
-hm156	16	Heme & onc	Histology	Hairy cells: TRAP
+hm156	16	Heme & onc	Histology	Ring sideroblasts in myelodysplastic syndrome
 hm157	16	Heme & onc	Physiology	Red cell lifespan and destruction
 hm158	16	Heme & onc	Pathology	Hemolytic disease of the newborn
 hm159	16	Heme & onc	Pharmacology	Antiplatelet drugs
@@ -3667,7 +3667,7 @@ hm181	19	Heme & onc	Histology	Heinz bodies and bite cells (new angle vs hm1)
 hm182	19	Heme & onc	Physiology	Fibrinolysis (new angle vs hm84, hm86)
 hm183	19	Heme & onc	Pathology	Immune thrombocytopenia
 hm184	19	Heme & onc	Pharmacology	Hydroxyurea in myeloproliferative disease
-hm185	19	Heme & onc	Histology	Basophilic stippling (new angle vs mu85)
+hm185	19	Heme & onc	Histology	Toxic granulation and Dohle bodies
 hm186	20	Heme & onc	Physiology	PT vs PTT interpretation (new angle vs new, another phase-2 topic)
 hm187	20	Heme & onc	Pathology	Thrombotic thrombocytopenic purpura: ADAMTS13
 hm188	20	Heme & onc	Pharmacology	Alkylating agents
@@ -3744,7 +3744,7 @@ hm258	28	Heme & onc	Pathology	Multiple myeloma (new angle vs hm3)
 hm259	28	Heme & onc	Pharmacology	Mesna (new angle vs hm109, gp164)
 hm260	28	Heme & onc	Pathology	MGUS (new angle vs hm83)
 hm261	28	Heme & onc	Pharmacology	Dexrazoxane (new angle vs hm113, another phase-2 topic)
-hm262	29	Heme & onc	Pathology	Leukemoid reaction vs CML (new angle vs hm89)
+hm262	29	Heme & onc	Pathology	Spur cell anemia of liver disease
 hm263	29	Heme & onc	Pharmacology	Leuprolide (new angle vs rp89, rp112)
 hm264	29	Heme & onc	Pathology	Heparin-induced thrombocytopenia (new angle vs hm6)
 hm265	29	Heme & onc	Pathology	Von Willebrand disease (new angle vs hm39)
@@ -3898,11 +3898,11 @@ gp174	14	General principles	Pharmacology	First-order vs zero-order elimination
 gp175	14	General principles	Microbiology	Bacterial spores
 gp176	14	General principles	Immunology	Complement pathways
 gp177	14	General principles	Biochemistry	Post-translational modifications
-gp178	14	General principles	Genetics	Penetrance and expressivity
+gp178	14	General principles	Genetics	Hereditary leiomyomatosis and renal cell cancer (fumarate hydratase)
 gp179	14	General principles	Pathology	Chemical mediators: histamine, bradykinin, prostaglandins
 gp180	14	General principles	Physiology	Osmosis and tonicity
 gp181	14	General principles	Behavioral science	Defense mechanisms overview
-gp182	14	General principles	Pharmacology	Bioavailability and first-pass metabolism
+gp182	14	General principles	Pharmacology	Time to steady state and loading dose
 gp183	15	General principles	Microbiology	Capsule and quellung reaction
 gp184	15	General principles	Immunology	Antibody isotypes and functions
 gp185	15	General principles	Biochemistry	Sodium-potassium ATPase
@@ -4076,13 +4076,13 @@ bc111	14	Biochem & genetics	Biochemistry	Von Gierke disease
 bc112	14	Biochem & genetics	Genetics	Chromosomal translocations
 bc113	14	Biochem & genetics	Biochemistry	Galactose metabolism
 bc114	15	Biochem & genetics	Genetics	Inversions
-bc115	15	Biochem & genetics	Biochemistry	Sorbitol pathway and diabetic complications
+bc115	15	Biochem & genetics	Biochemistry	Creatine synthesis and guanidinoacetate methyltransferase deficiency
 bc116	15	Biochem & genetics	Genetics	Polyploidy: triploidy
 bc117	15	Biochem & genetics	Biochemistry	Ketone bodies
 bc118	15	Biochem & genetics	Genetics	X-linked dominant: Rett, hypophosphatemic rickets (new angle vs bc29)
 bc119	15	Biochem & genetics	Biochemistry	Familial dyslipidemias
 bc120	15	Biochem & genetics	Genetics	Mitochondrial inheritance (new angle vs bc31)
-bc121	16	Biochem & genetics	Biochemistry	Sphingolipidoses: Tay-Sachs
+bc121	16	Biochem & genetics	Biochemistry	Purine nucleoside phosphorylase deficiency
 bc122	16	Biochem & genetics	Genetics	Imprinting (new angle vs bc22)
 bc123	16	Biochem & genetics	Biochemistry	Histidine to histamine
 bc124	16	Biochem & genetics	Genetics	Trinucleotide repeat disorders (new angle vs another phase-2 topic)
@@ -4215,8 +4215,8 @@ mu113	14	Multisystem	Pathology	Radiation exposure: acute radiation syndrome phas
 mu114	14	Multisystem	Physiology	Exertional hyponatremia in marathon runner
 mu115	14	Multisystem	Biochemistry	Glycogen storage disease overview
 mu116	14	Multisystem	Behavioral science	Language delay workup: hearing test first
-mu117	14	Multisystem	Genetics	MEN1 multisystem tumors
-mu118	14	Multisystem	Immunology	Dermatomyositis with malignancy association
+mu117	14	Multisystem	Genetics	Basal cell nevus syndrome (PTCH1)
+mu118	14	Multisystem	Immunology	Checkpoint inhibitor colitis
 mu119	14	Multisystem	Histology	Intracellular accumulations: fatty change
 mu120	14	Multisystem	Anatomy	Branchial arch derivatives
 mu121	14	Multisystem	Pharmacology	Paraquat ingestion: pulmonary fibrosis via free radicals
@@ -4240,7 +4240,7 @@ mu138	15	Multisystem	Immunology	Eosinophilic granulomatosis with polyangiitis: a
 mu139	16	Multisystem	Histology	Stem cells and tissue regeneration capacity
 mu140	16	Multisystem	Anatomy	Umbilical cord remnants: urachus, vitelline duct
 mu141	16	Multisystem	Pharmacology	Brown recluse bite: dermonecrosis, sphingomyelinase D
-mu142	16	Multisystem	Microbiology	Blastomycosis disseminated: skin and bone
+mu142	16	Multisystem	Microbiology	Toxocara canis (visceral larva migrans)
 mu143	16	Multisystem	Pathology	Burn hypermetabolism: catecholamines, catabolism
 mu144	16	Multisystem	Physiology	Spaceflight physiology: fluid shift, bone loss
 mu145	16	Multisystem	Biochemistry	Phenylketonuria and maternal PKU
@@ -4248,10 +4248,10 @@ mu146	16	Multisystem	Behavioral science	Intimate partner violence screening
 mu147	16	Multisystem	Genetics	DiGeorge vs velocardiofacial phenotype spectrum
 mu148	16	Multisystem	Immunology	Microscopic polyangiitis: p-ANCA
 mu149	16	Multisystem	Histology	Cell cycle regulation: Rb and p53 checkpoints
-mu150	16	Multisystem	Anatomy	Situs inversus and Kartagener syndrome
+mu150	16	Multisystem	Anatomy	Accessory spleen after splenectomy
 mu151	16	Multisystem	Pharmacology	Ciguatera fish poisoning: temperature reversal, sodium channels
 mu152	16	Multisystem	Microbiology	Coccidioidomycosis disseminated
-mu153	16	Multisystem	Pathology	Cachexia of malignancy: TNF-alpha, IL-6, muscle loss
+mu153	16	Multisystem	Pathology	Cancer-associated migratory thrombophlebitis
 mu154	16	Multisystem	Physiology	Exercise physiology: cardiac output, oxygen extraction, lactate threshold
 mu155	17	Multisystem	Biochemistry	Medium-chain acyl-CoA dehydrogenase deficiency
 mu156	17	Multisystem	Behavioral science	Sleep physiology across life span
@@ -4296,9 +4296,9 @@ mu194	19	Multisystem	Pharmacology	Inhalant (toluene) misuse: distal RTA, hypokal
 mu195	19	Multisystem	Microbiology	Measles complications: SSPE, pneumonia, vitamin A
 mu196	19	Multisystem	Pathology	Heat stroke: multisystem injury (was AA amyloid, dup rn166)
 mu197	19	Multisystem	Physiology	Acid-base: mixed disorders with Winter formula
-mu198	19	Multisystem	Biochemistry	Alcohol metabolism: NADH excess, lactic acidosis, hypoglycemia
+mu198	19	Multisystem	Biochemistry	Transcobalamin II deficiency
 mu199	19	Multisystem	Immunology	PTLD: EBV LMP1 mimics CD40 (new angle vs hm68)
-mu200	19	Multisystem	Anatomy	Congenital diaphragmatic hernia: pulmonary hypoplasia
+mu200	19	Multisystem	Anatomy	Arcuate line and rectus sheath hematoma
 mu201	19	Multisystem	Pharmacology	Stimulant withdrawal: hypersomnia, depression
 mu202	19	Multisystem	Microbiology	Mumps complications: orchitis, pancreatitis
 mu203	20	Multisystem	Pathology	Transthyretin amyloidosis: hereditary and wild-type
@@ -4519,7 +4519,7 @@ bs110	14	Biostatistics & epidemiology	Biostatistics	Relative risk calculation
 bs111	14	Biostatistics & epidemiology	Biostatistics	Attributable risk percent
 bs112	14	Biostatistics & epidemiology	Biostatistics	Population attributable risk
 bs113	14	Biostatistics & epidemiology	Biostatistics	Survival curves: Kaplan-Meier
-bs114	14	Biostatistics & epidemiology	Biostatistics	Cross-sectional study
+bs114	14	Biostatistics & epidemiology	Biostatistics	Cluster randomization and the design effect
 bs115	14	Biostatistics & epidemiology	Biostatistics	Ecological study
 bs116	15	Biostatistics & epidemiology	Biostatistics	Case series
 bs117	15	Biostatistics & epidemiology	Biostatistics	Factorial trial
@@ -4538,7 +4538,7 @@ bs129	17	Biostatistics & epidemiology	Biostatistics	Fisher exact test
 bs130	17	Biostatistics & epidemiology	Biostatistics	Correlation coefficient
 bs131	17	Biostatistics & epidemiology	Biostatistics	Logistic regression
 bs132	17	Biostatistics & epidemiology	Biostatistics	Nonparametric tests
-bs133	17	Biostatistics & epidemiology	Biostatistics	Skewed distributions: mean, median, mode
+bs133	17	Biostatistics & epidemiology	Biostatistics	Carryover in crossover trials
 bs134	17	Biostatistics & epidemiology	Biostatistics	Bimodal distribution
 bs135	18	Biostatistics & epidemiology	Biostatistics	Percentiles and z-scores
 bs136	18	Biostatistics & epidemiology	Biostatistics	Bayes theorem
@@ -4658,7 +4658,7 @@ et155	15	Ethics & communication	Ethics	Medication reconciliation errors
 et156	15	Ethics & communication	Ethics	Look-alike sound-alike drugs
 et157	15	Ethics & communication	Ethics	Alarm fatigue
 et158	15	Ethics & communication	Ethics	Sentinel events
-et159	15	Ethics & communication	Ethics	Patient safety culture: just culture
+et159	15	Ethics & communication	Ethics	Required reconsideration of do-not-resuscitate orders in surgery
 et160	15	Ethics & communication	Ethics	Colleague's error not disclosed
 et161	15	Ethics & communication	Ethics	Gifts from patients
 et162	15	Ethics & communication	Ethics	Self-referral and financial conflicts
@@ -4669,7 +4669,7 @@ et166	16	Ethics & communication	Ethics	Jehovah's Witness and blood products
 et167	16	Ethics & communication	Ethics	Interpreters: use of trained medical interpreter
 et168	16	Ethics & communication	Ethics	Angry patient de-escalation
 et169	16	Ethics & communication	Ethics	Patient asks for physician's personal opinion
-et170	16	Ethics & communication	Ethics	Patient asks about prognosis: uncertainty
+et170	16	Ethics & communication	Ethics	Reporting an impaired colleague
 et171	16	Ethics & communication	Ethics	Delivering a cancer diagnosis when family asks to withhold it
 et172	16	Ethics & communication	Ethics	Collusion with family to hide diagnosis
 et173	17	Ethics & communication	Ethics	Discussing code status

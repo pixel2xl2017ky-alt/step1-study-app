@@ -1,0 +1,61 @@
+Questions rewritten in review pass 1 (duplicate topics), 60 total:
+bc115	Biochem & genetics	Biochemistry	Creatine is made from arginine and glycine by amidinotransferase and then methylated by guanidinoacetate methy
+bc121	Biochem & genetics	Biochemistry	Purine nucleoside phosphorylase deficiency blocks purine salvage, so deoxyguanosine triphosphate accumulates a
+bs114	Biostatistics & epidemiology	Biostatistics	In a cluster randomized trial, correlation of outcomes within clusters inflates variance by a design effect of
+bs133	Biostatistics & epidemiology	Biostatistics	Crossover trials require a washout of about four to five half-lives; a shorter interval allows carryover, whic
+bs99	Biostatistics & epidemiology	Biostatistics	The area under the receiver operating characteristic curve is the probability that a randomly chosen diseased 
+cv192	Cardiovascular	Anatomy	Ischemic preconditioning protects myocardium through adenosine and protein kinase C signaling that opens mitoc
+cv208	Cardiovascular	Anatomy	Hibernating myocardium is chronically hypoperfused but viable tissue with downregulated contraction, showing r
+cv234	Cardiovascular	Pharmacology	Soluble guanylate cyclase stimulators bind the enzyme heme-containing beta subunit, sensitizing it to nitric o
+en141	Endocrine	Anatomy	Interruption of the pituitary stalk cuts the hypophyseal portal supply to the anterior lobe, causing anterior 
+en148	Endocrine	Biochemistry	Autoimmune adrenalitis is characterized by antibodies against 21-hydroxylase, with destruction of all cortical
+et159	Ethics & communication	Ethics	A do-not-resuscitate order is neither automatically suspended nor automatically retained for surgery; required
+et170	Ethics & communication	Ethics	A physician whose impairment puts patients at risk must be reported promptly to a supervisor or the institutio
+gi148	Gastrointestinal	Microbiology	Microsporidia are intracellular spore-forming fungi causing chronic watery diarrhea with malabsorption in adva
+gp178	General principles	Genetics	Hereditary leiomyomatosis and renal cell cancer results from germline fumarate hydratase loss with somatic los
+gp182	General principles	Pharmacology	Steady state is reached after four to five half-lives whatever the dose or interval, so for a half-life of 8 h
+gp92	General principles	Physiology	Effective osmotic pressure depends on the reflection coefficient; when a protein crosses freely or endothelial
+hm139	Heme & onc	Physiology	During red cell storage 2,3-bisphosphoglycerate is depleted, and because it binds and stabilizes deoxyhemoglob
+hm144	Heme & onc	Histology	Marrow sinusoids have discontinuous endothelium and an incomplete basement membrane; granulocytes cross throug
+hm149	Heme & onc	Microbiology	Ehrlichia chaffeensis, transmitted by the lone star tick, forms morulae in monocytes and causes fever with leu
+hm156	Heme & onc	Histology	Ring sideroblasts are erythroid precursors whose perinuclear mitochondria accumulate iron because heme synthes
+hm185	Heme & onc	Histology	Toxic granulation is prominent retained primary granulation in neutrophils released early during severe infect
+hm262	Heme & onc	Pathology	Spur cell anemia of advanced liver disease results from transfer of free cholesterol to the red cell membrane 
+ms119	Musculoskeletal	Microbiology	Brucella melitensis from unpasteurized goat milk causes lumbar spondylitis with endplate erosion but preserved
+ms121	Musculoskeletal	Histology	The skeletal muscle triad is a transverse tubule with two flanking terminal cisternae at each A-I junction, wh
+ms126	Musculoskeletal	Immunology	Sjogren syndrome causes lymphocytic destruction of exocrine glands with anti-Ro and anti-La antibodies and foc
+ms145	Musculoskeletal	Physiology	The plateau of the length-tension curve occurs at sarcomere lengths of about 2.0 to 2.2 micrometers, where thi
+ms155	Musculoskeletal	Histology	Satellite cells are quiescent paired box protein 7-positive progenitors beneath the muscle basal lamina that a
+ms225	Musculoskeletal	Pathology	Chordoma arises from notochordal remnants in the midline, typically sacrococcygeal or clival, and consists of 
+ms245	Musculoskeletal	Pathology	Heterotopic ossification follows neurologic injury, burns or trauma when soft tissue mesenchymal cells differe
+ms251	Musculoskeletal	Pathology	Ulnar nerve compression at the cubital tunnel lies proximal to the dorsal cutaneous branch, so sensory loss in
+mu117	Multisystem	Genetics	Germline loss of PTCH1 releases smoothened from inhibition and activates hedgehog signaling, producing basal c
+mu118	Multisystem	Immunology	Checkpoint inhibitors against cytotoxic T-lymphocyte-associated antigen 4 and programmed cell death protein 1 
+mu142	Multisystem	Microbiology	Toxocara canis eggs from dog-contaminated soil hatch larvae that migrate through viscera without maturing, pro
+mu150	Multisystem	Anatomy	Accessory spleens result from unfused splenic buds in the dorsal mesogastrium and lie most often at the spleni
+mu153	Multisystem	Pathology	Mucin-producing adenocarcinomas, classically pancreatic, release tissue factor-bearing microvesicles and mucin
+mu198	Multisystem	Biochemistry	Transcobalamin II delivers the small fraction of plasma cobalamin that cells can internalize, so its congenita
+mu200	Multisystem	Anatomy	Above the arcuate line the rectus sheath has a posterior layer that confines bleeding to one side, while below
+ne161	Neurology	Anatomy	A pontine lesion involving the abducens nucleus or paramedian pontine reticular formation plus the adjacent me
+ne168	Neurology	Physiology	Carbon dioxide is the most sensitive regulator of cerebral blood flow, acting through perivascular pH, whereas
+ne173	Neurology	Physiology	Hypocapnic vasoconstriction lowers cerebral blood volume and intracranial pressure only transiently, because p
+ne174	Neurology	Pathology	Progressive supranuclear palsy is a four-repeat tauopathy with early backward falls, axial rigidity and neck e
+ne181	Neurology	Anatomy	Paramedian midbrain tegmental infarction damages the oculomotor fascicles and the red nucleus, giving an ipsil
+ne283	Neurology	Anatomy	Meckel cave is the dural recess at the petrous apex containing the trigeminal ganglion, so tumors there cause 
+ne292	Neurology	Pathology	Corticobasal degeneration is a four-repeat tauopathy causing asymmetric rigidity and dystonia with stimulus-se
+rn126	Renal	Microbiology	Proteus mirabilis swarms and produces urease that alkalinizes urine and forms struvite staghorn calculi; chron
+rn148	Renal	Microbiology	Adenovirus types 11 and 21 cause late hemorrhagic cystitis weeks after hematopoietic stem cell transplantation
+rn272	Renal	Pathology	Aristolochic acid nephropathy, from Aristolochia-contaminated grain in Danubian regions or from herbal remedie
+rn97	Renal	Physiology	Glucose reabsorption is saturable, so glucosuria begins above a threshold and excretion parallels filtered loa
+rp156	Reproductive	Microbiology	Rectovaginal screening at 36 to 37 weeks identifies group B Streptococcus, a hippurate-positive, bacitracin-re
+rp168	Reproductive	Microbiology	Listeria monocytogenes, a catalase-positive facultative intracellular gram-positive rod with tumbling motility
+rp187	Reproductive	Anatomy	The perineal body is the central fibromuscular node between vagina and anal canal that anchors the bulbospongi
+rs140	Respiratory	Histology	Bronchioles lack cartilage, submucosal glands and goblet cells, are lined by simple columnar to cuboidal epith
+rs141	Respiratory	Physiology	Pulmonary vascular resistance falls during exercise because rising arterial pressure recruits closed apical ca
+rs148	Respiratory	Pathology	Catamenial pneumothorax results from thoracic endometriosis with right diaphragmatic implants and fenestration
+rs151	Respiratory	Anatomy	The thoracic duct enters through the aortic hiatus, ascends on the right and crosses behind the esophagus at t
+rs176	Respiratory	Histology	Pulmonary neuroendocrine cells form innervated neuroepithelial bodies at bronchiolar branch points, contain de
+rs180	Respiratory	Microbiology	Severe adenovirus pneumonia in infancy can cause postinfectious constrictive bronchiolitis, producing a small 
+rs45	Respiratory	Genetics	Autosomal recessive surfactant protein B deficiency prevents lamellar body formation and surfactant protein C 
+sk76	Skin	Histology	Eccrine glands open directly onto the skin surface and secrete a hypotonic watery fluid under sympathetic chol
+sk83	Skin	Histology	Solar elastosis is the accumulation of abnormal, tangled elastic material in the upper dermis with degradation

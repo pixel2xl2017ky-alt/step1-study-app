@@ -1,6 +1,6 @@
 // Offline support. Bump VERSION whenever you change the files listed in SHELL or MEDIA.
 // tools/check_questions.js checks that every photo and sound a question uses is in MEDIA.
-const VERSION = 'v36';
+const VERSION = 'v37';
 const CACHE = 'step1-' + VERSION;
 const SHELL = [
   './',
