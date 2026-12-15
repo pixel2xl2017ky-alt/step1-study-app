@@ -6,7 +6,7 @@ hm45	Myoglobin vs hemoglobin oxygen binding (cooperativity)
 mu43	Hemophagocytic lymphohistiocytosis
 sk28	Epidermolysis bullosa simplex (keratin 5/14)
 # TODO later: hm87 (HLH used by mu43) and sk75 (EB used by sk28) need new topics
-Skipped (safety stop, do not regenerate): gp57 gp58 gp59 gp60 (batch 4, p11)
+Skipped earlier by safety stop: gp57 gp58 gp59 gp60 (batch 4); written 2026-12-15
 hm87 -> Vitamin K deficiency bleeding of the newborn; rs81 -> (see below); rp92 -> Acute bacterial prostatitis
 rs81 -> Pneumothorax: tension vs spontaneous (check); ms79 -> Developmental dysplasia of the hip
 rs81 -> EGFR-mutant lung adenocarcinoma targeted therapy (Pharmacology)

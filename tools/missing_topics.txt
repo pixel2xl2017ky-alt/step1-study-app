@@ -1,14 +1,6 @@
-Topics not written (safety stop; listed for the user at the end)
-bs41 Odds ratio approximates RR rare disease
-bs42 Absolute vs relative risk communication
-bs43 Number needed to harm
-bs44 Likelihood ratios
-bs45 Pretest probability and Bayes
-cv60 Pacemaker cell If current and autonomic effects
-cv61 Stable angina vs unstable angina pathophysiology
-cv62 Ezetimibe mechanism
-cv63 Venous return curve and mean systemic filling pressure
-gp57 Pharmacogenomics: CYP2D6 codeine ultra-rapid metabolizers
-gp58 Tetracyclines teeth and photosensitivity
-gp59 Beta-blocker selectivity
-gp60 Teratogenic period
+Topics not written (safety stop): none.
+All 13 slots that were blocked earlier (bs41-45, cv60-63, gp57-60) were written on 2026-12-15 in questions/bank-04.js.
+Three overlap earlier substitutes, so they take a different angle:
+bs44 negative likelihood ratio (bs99 already covers LR+ and post-test probability)
+cv62 ezetimibe compensatory synthesis and statin synergy (cv168 covers the NPC1L1 mechanism)
+gp57 CYP2D6 poor metabolizer with tamoxifen (bc83 covers ultrarapid codeine toxicity)

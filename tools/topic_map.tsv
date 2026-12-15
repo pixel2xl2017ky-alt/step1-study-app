@@ -722,15 +722,15 @@ bc41	4	Biochem & genetics	Genetics	Robertsonian translocation: fusion of long ar
 bc42	4	Biochem & genetics	Biochemistry	Pompe (GSD II): lysosomal acid α-glucosidase (acid maltase) deficiency; cardiomegaly, hypotonia, macroglossia,
 bs39	4	Biostatistics & epidemiology	Biostatistics	Kaplan-Meier: survival probability steps down at each event; censored patients (lost, alive at end) contribute
 bs40	4	Biostatistics & epidemiology	Biostatistics	Hazard ratio: ratio of instantaneous event rates (Cox model), assumes proportional hazards; HR <1 favors treat
-bs41	4	Biostatistics & epidemiology	Biostatistics	Odds ratio approximates RR rare disease  [not written: blocked]
-bs42	4	Biostatistics & epidemiology	Biostatistics	Absolute vs relative risk communication  [not written: blocked]
-bs43	4	Biostatistics & epidemiology	Biostatistics	Number needed to harm  [not written: blocked]
-bs44	4	Biostatistics & epidemiology	Biostatistics	Likelihood ratios  [not written: blocked]
-bs45	4	Biostatistics & epidemiology	Biostatistics	Pretest probability and Bayes  [not written: blocked]
-cv60	4	Cardiovascular	Physiology	Pacemaker cell If current and autonomic effects  [not written: blocked]
-cv61	4	Cardiovascular	Pathology	Stable angina vs unstable angina pathophysiology  [not written: blocked]
-cv62	4	Cardiovascular	Biochemistry	Ezetimibe mechanism  [not written: blocked]
-cv63	4	Cardiovascular	Physiology	Venous return curve and mean systemic filling pressure  [not written: blocked]
+bs41	4	Biostatistics & epidemiology	Biostatistics	Odds ratio approximates RR rare disease
+bs42	4	Biostatistics & epidemiology	Biostatistics	Absolute vs relative risk communication
+bs43	4	Biostatistics & epidemiology	Biostatistics	Number needed to harm
+bs44	4	Biostatistics & epidemiology	Biostatistics	Negative likelihood ratio to rule out (choosing a test by LR−; bs99 covers LR+ post-test)
+bs45	4	Biostatistics & epidemiology	Biostatistics	Pretest probability and Bayes
+cv60	4	Cardiovascular	Physiology	Pacemaker cell If current and autonomic effects
+cv61	4	Cardiovascular	Pathology	Stable angina vs unstable angina pathophysiology
+cv62	4	Cardiovascular	Biochemistry	Ezetimibe: compensatory hepatic synthesis and synergy with statins (cv168 covers basic mechanism)
+cv63	4	Cardiovascular	Physiology	Venous return curve and mean systemic filling pressure
 cv64	4	Cardiovascular	Pathology	Vasospastic (Prinzmetal) angina: rest angina, early morning, transient ST elevation, normal or near-normal cor
 cv65	4	Cardiovascular	Anatomy	PA chest x-ray borders: right = SVC, right atrium (± IVC); left = aortic knob, pulmonary trunk, left atrial ap
 cv66	4	Cardiovascular	Microbiology	Streptococcus gallolyticus (S bovis): group D, bile-esculin positive, no growth in 6.5% NaCl; endocarditis/bac
@@ -771,10 +771,10 @@ gi62	4	Gastrointestinal	Pharmacology	Misoprostol (PGE1 analog): ↑mucus and HCO
 gi63	4	Gastrointestinal	Histology	Juvenile polyp: children, rectum, hamartoma with cystic mucus-filled glands; solitary = no cancer risk; juveni
 gi64	4	Gastrointestinal	Pathology	Colonic diverticulosis: false (pulsion) diverticula at vasa recta entry sites, sigmoid, low fiber; complicatio
 gp56	4	General principles	Histology	Hyperplasia (↑number) → metaplasia (cell type swap) → dysplasia (atypia, loss of maturation, reversible; full 
-gp57	4	General principles	Pharmacology	Pharmacogenomics: CYP2D6 codeine ultra-rapid metabolizers  [not written: blocked]
-gp58	4	General principles	Pathology	Tetracyclines teeth and photosensitivity  [not written: blocked]
-gp59	4	General principles	Physiology	Beta-blocker selectivity  [not written: blocked]
-gp60	4	General principles	Pharmacology	Teratogenic period  [not written: blocked]
+gp57	4	General principles	Pharmacology	Pharmacogenomics: CYP2D6 poor metabolizer (codeine, tamoxifen→endoxifen); bc83 covers ultrarapid codeine
+gp58	4	General principles	Pathology	Tetracyclines teeth and photosensitivity
+gp59	4	General principles	Physiology	Beta-blocker selectivity
+gp60	4	General principles	Pharmacology	Teratogenic period
 gp61	4	General principles	Microbiology	Transposition: transposon (inverted repeats + transposase) jumps between plasmid and chromosome, no homology o
 gp62	4	General principles	Pharmacology	Ion trapping: weak acid ionized when pH > pKa, weak base when pH < pKa; ionized drug is trapped in urine. Alka
 gp63	4	General principles	Pathology	Fluoroquinolones: DNA gyrase/topo IV inhibitors. Toxicity: tendinitis/rupture (age >60, steroids, CKD), QT pro
