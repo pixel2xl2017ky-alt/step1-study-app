@@ -1,0 +1,41 @@
+cv272	Pathology	Loffler endomyocardial fibrosis in hypereosinophilic syndrome
+cv274	Physiology	Pulsus bisferiens and the arterial pulse contour
+cv277	Anatomy	Myocardial bridging of the left anterior descending artery
+rs209	Physiology	Bronchial circulation and anatomic right-to-left shunt
+rs213	Pathology	Hepatopulmonary syndrome and platypnea-orthodeoxia
+rs215	Pathology	Yellow nail syndrome and pulmonary lymphatic hypoplasia
+rn199	Pharmacology	Amphotericin B nephrotoxicity and distal renal tubular acidosis
+rn205	Pathology	Contrast-associated acute kidney injury
+gi248	Anatomy	Choledochal cyst and biliary tree anatomy
+gi249	Pathology	Caroli disease
+gi251	Pathology	Gastric volvulus
+gi252	Pathology	Chronic mesenteric ischemia (intestinal angina)
+gi253	Anatomy	Rectal prolapse and pelvic floor support
+gi254	Physiology	Bile acid malabsorption after ileal resection
+en216	Physiology	Laron syndrome: growth hormone receptor resistance
+en219	Pathology	Septo-optic dysplasia
+en221	Pharmacology	Pasireotide for Cushing disease
+ne233	Anatomy	Dandy-Walker malformation and posterior fossa development
+ne236	Anatomy	Lissencephaly and neuronal migration
+ps144	Pathology	Dependent personality disorder
+ms187	Anatomy	Intervertebral disc structure and herniation level
+hm211	Pharmacology	Asparaginase
+hm217	Pathology	Paroxysmal cold hemoglobinuria (Donath-Landsteiner antibody)
+hm218	Pharmacology	Plerixafor and stem cell mobilization
+im131	Immunology	High endothelial venules and lymphocyte homing
+gp254	Biochemistry	N-linked glycosylation in the endoplasmic reticulum
+gp256	Biochemistry	Clathrin-mediated endocytosis
+gp257	Biochemistry	Nucleolus and ribosome assembly
+gp258	Biochemistry	Messenger RNA capping and polyadenylation
+gp260	Pathology	Carbon tetrachloride hepatotoxicity and free radical injury
+gp261	Pharmacology	Hydrofluoric acid burn and calcium chelation
+bc166	Biochemistry	Malate-aspartate shuttle
+bc168	Biochemistry	Essential fatty acid deficiency and desaturases
+bc169	Biochemistry	Nonketotic hyperglycinemia and the glycine cleavage system
+bc170	Biochemistry	Biotinidase deficiency
+mu252	Physiology	Magnesium deficiency and refractory hypocalcemia
+mu256	Pathology	Biphasic anaphylaxis
+mu264	Pharmacology	Strychnine poisoning and glycine receptor blockade
+mu266	Microbiology	Erysipelothrix rhusiopathiae (erysipeloid in fish handlers)
+bs167	Biostatistics	Non-inferiority trials and the non-inferiority margin
+bs169	Biostatistics	Case-cohort study design

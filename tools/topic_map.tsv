@@ -2118,12 +2118,12 @@ cv268	23	Cardiovascular	Pharmacology	Vasopressin in shock
 cv269	23	Cardiovascular	Physiology	Cardiac reserve in athletes: athlete's heart
 cv270	23	Cardiovascular	Pathology	Cardiac tumors: metastases most common
 cv271	23	Cardiovascular	Pharmacology	Epinephrine dose-dependent receptor effects
-cv272	23	Cardiovascular	Physiology	Fetal hemoglobin and placental oxygen transfer to heart
+cv272	23	Cardiovascular	Pathology	Loffler endomyocardial fibrosis in hypereosinophilic syndrome
 cv273	23	Cardiovascular	Pathology	Total anomalous pulmonary venous return
-cv274	23	Cardiovascular	Pharmacology	Dopamine dose effects
+cv274	23	Cardiovascular	Physiology	Pulsus bisferiens and the arterial pulse contour
 cv275	23	Cardiovascular	Physiology	Mean arterial pressure calculation
 cv276	23	Cardiovascular	Pathology	Tricuspid atresia
-cv277	23	Cardiovascular	Pharmacology	Clevidipine, labetalol in hypertensive emergency
+cv277	23	Cardiovascular	Anatomy	Myocardial bridging of the left anterior descending artery
 cv278	24	Cardiovascular	Physiology	Cardiac and vascular function curves intersection
 cv279	24	Cardiovascular	Pathology	Hypoplastic left heart syndrome
 cv280	24	Cardiovascular	Pharmacology	Endothelin antagonists in pulmonary hypertension
@@ -2299,13 +2299,13 @@ rs205	22	Respiratory	Pathology	Atelectasis postoperative
 rs206	22	Respiratory	Pharmacology	Isoniazid preventive therapy
 rs207	22	Respiratory	Microbiology	RSV
 rs208	22	Respiratory	Anatomy	Epistaxis: Kiesselbach plexus (new angle vs sk60)
-rs209	23	Respiratory	Physiology	Exercise ventilation (new angle vs rs71)
+rs209	23	Respiratory	Physiology	Bronchial circulation and anatomic right-to-left shunt
 rs210	23	Respiratory	Pathology	Aspiration pneumonia
 rs211	23	Respiratory	Pharmacology	Short-acting beta agonists (new angle vs rs29)
 rs212	23	Respiratory	Microbiology	Adenovirus
-rs213	23	Respiratory	Physiology	Positive pressure ventilation effects on venous return (new angle vs cv63)
+rs213	23	Respiratory	Pathology	Hepatopulmonary syndrome and platypnea-orthodeoxia
 rs214	23	Respiratory	Pathology	Community-acquired pneumonia
-rs215	23	Respiratory	Pharmacology	Long-acting beta agonists (new angle vs rs29)
+rs215	23	Respiratory	Pathology	Yellow nail syndrome and pulmonary lymphatic hypoplasia
 rs216	23	Respiratory	Microbiology	Rhinovirus
 rs217	23	Respiratory	Physiology	Lung defense mechanisms (new angle vs another phase-2 topic)
 rs218	24	Respiratory	Pathology	Hospital-acquired pneumonia
@@ -2464,13 +2464,13 @@ rn195	22	Renal	Pharmacology	ARBs (new angle vs rn6, mu41)
 rn196	22	Renal	Physiology	Acid-base: metabolic acidosis compensation (new angle vs new, another phase-2 topic)
 rn197	22	Renal	Pathology	Hypercalcemia renal effects
 rn198	23	Renal	Pharmacology	Erythropoietin in CKD (new angle vs new, another phase-2 topic)
-rn199	23	Renal	Physiology	Urine anion gap (new angle vs rn7, rn50)
+rn199	23	Renal	Pharmacology	Amphotericin B nephrotoxicity and distal renal tubular acidosis
 rn200	23	Renal	Pathology	Non-anion gap acidosis
 rn201	23	Renal	Pharmacology	Drug-induced interstitial nephritis (new angle vs rn49, another phase-2 topic)
 rn202	23	Renal	Physiology	Diuretic sites of action (new angle vs rn32, rn54)
 rn203	23	Renal	Pathology	Urinary incontinence types
 rn204	23	Renal	Pharmacology	Bethanechol (new angle vs gp81, another phase-2 topic)
-rn205	23	Renal	Physiology	Renal plasma flow: PAH (new angle vs rn4, rn89, another phase-2 topic)
+rn205	23	Renal	Pathology	Contrast-associated acute kidney injury
 rn206	24	Renal	Pathology	Neurogenic bladder
 rn207	24	Renal	Pharmacology	Loop diuretics (new angle vs ms3, rn54, rn107)
 rn208	24	Renal	Physiology	Proximal tubule reabsorption (new angle vs ps8, rn26, en43)
@@ -2636,13 +2636,13 @@ gi244	22	Gastrointestinal	Physiology	Bilirubin conjugation and enterohepatic cir
 gi245	22	Gastrointestinal	Pathology	Carcinoid tumor of small intestine
 gi246	22	Gastrointestinal	Pharmacology	Alosetron and tegaserod for irritable bowel syndrome
 gi247	23	Gastrointestinal	Microbiology	Enterohemorrhagic E coli O157:H7 (new angle vs rn85)
-gi248	23	Gastrointestinal	Anatomy	Internal vs external hemorrhoids (new angle vs gi125)
-gi249	23	Gastrointestinal	Physiology	GIP and incretin effect (new angle vs gi131)
+gi248	23	Gastrointestinal	Anatomy	Choledochal cyst and biliary tree anatomy
+gi249	23	Gastrointestinal	Pathology	Caroli disease
 gi250	23	Gastrointestinal	Pathology	Wilson disease hepatic presentation
-gi251	23	Gastrointestinal	Pharmacology	Octreotide in variceal bleeding (new angle vs gi149)
-gi252	23	Gastrointestinal	Microbiology	Yersinia enterocolitica: pseudoappendicitis (new angle vs gi85)
-gi253	23	Gastrointestinal	Anatomy	Midgut rotation embryology (new angle vs gi67)
-gi254	23	Gastrointestinal	Physiology	Carbohydrate digestion and absorption: SGLT1, GLUT5 (new angle vs gi53)
+gi251	23	Gastrointestinal	Pathology	Gastric volvulus
+gi252	23	Gastrointestinal	Pathology	Chronic mesenteric ischemia (intestinal angina)
+gi253	23	Gastrointestinal	Anatomy	Rectal prolapse and pelvic floor support
+gi254	23	Gastrointestinal	Physiology	Bile acid malabsorption after ileal resection
 gi255	23	Gastrointestinal	Pathology	Hepatocellular carcinoma
 gi256	23	Gastrointestinal	Pharmacology	Orlistat (new angle vs gi87)
 gi257	24	Gastrointestinal	Microbiology	Clostridium perfringens food poisoning (new angle vs gi127)
@@ -2815,12 +2815,12 @@ en212	22	Endocrine	Physiology	Thyroid hormone and basal metabolic rate
 en213	22	Endocrine	Physiology	Endocrine changes in starvation
 en214	23	Endocrine	Pathology	MEN 1
 en215	23	Endocrine	Pharmacology	Fludrocortisone (new angle vs en77)
-en216	23	Endocrine	Physiology	Steroid hormone synthesis pathway
+en216	23	Endocrine	Physiology	Laron syndrome: growth hormone receptor resistance
 en217	23	Endocrine	Pathology	MEN 2A
 en218	23	Endocrine	Pharmacology	Spironolactone and eplerenone (new angle vs cv1)
-en219	23	Endocrine	Physiology	Growth hormone and IGF-1 regulation (new angle vs en12)
+en219	23	Endocrine	Pathology	Septo-optic dysplasia
 en220	23	Endocrine	Pathology	MEN 2B
-en221	23	Endocrine	Pharmacology	Octreotide in acromegaly (new angle vs en62)
+en221	23	Endocrine	Pharmacology	Pasireotide for Cushing disease
 en222	24	Endocrine	Physiology	Prolactin regulation by dopamine (new angle vs en30)
 en223	24	Endocrine	Pathology	Obesity endocrine causes
 en224	24	Endocrine	Pharmacology	Pegvisomant (new angle vs en114)
@@ -3151,10 +3151,10 @@ ne229	22	Neurology	Pharmacology	Cycloplegics and mydriatics
 ne230	23	Neurology	Anatomy	Dermatome landmarks
 ne231	23	Neurology	Pathology	Neurosyphilis
 ne232	23	Neurology	Pharmacology	Nimodipine in subarachnoid hemorrhage
-ne233	23	Neurology	Anatomy	Brachial plexus: Erb palsy
+ne233	23	Neurology	Anatomy	Dandy-Walker malformation and posterior fossa development
 ne234	23	Neurology	Pathology	Cerebral toxoplasmosis vs CNS lymphoma
 ne235	23	Neurology	Pharmacology	Ethosuximide (new angle vs ne13)
-ne236	23	Neurology	Anatomy	Klumpke palsy
+ne236	23	Neurology	Anatomy	Lissencephaly and neuronal migration
 ne237	23	Neurology	Pathology	Rabies encephalitis
 ne238	23	Neurology	Pharmacology	Topiramate (new angle vs ne130)
 ne239	24	Neurology	Anatomy	Common peroneal nerve: foot drop
@@ -3300,7 +3300,7 @@ ps140	22	Psychiatry	Pathology	Paranoid personality
 ps141	22	Psychiatry	Pharmacology	Acamprosate (new angle vs ps62)
 ps142	22	Psychiatry	Pathology	Schizoid personality
 ps143	23	Psychiatry	Pharmacology	Methadone (new angle vs cv9)
-ps144	23	Psychiatry	Pathology	Schizotypal personality
+ps144	23	Psychiatry	Pathology	Dependent personality disorder
 ps145	23	Psychiatry	Pharmacology	Bupropion (new angle vs ps27, another phase-2 topic)
 ps146	23	Psychiatry	Pathology	Antisocial personality
 ps147	23	Psychiatry	Pathology	Histrionic personality
@@ -3436,7 +3436,7 @@ ms183	23	Musculoskeletal	Pharmacology	Acetaminophen (new angle vs mu1, gp34)
 ms184	23	Musculoskeletal	Anatomy	Rotator interval and biceps tendon
 ms185	23	Musculoskeletal	Pathology	Bursitis
 ms186	23	Musculoskeletal	Pharmacology	Colchicine (new angle vs ms31, mu88)
-ms187	23	Musculoskeletal	Anatomy	Spinal stenosis
+ms187	23	Musculoskeletal	Anatomy	Intervertebral disc structure and herniation level
 ms188	23	Musculoskeletal	Pathology	Patellofemoral pain
 ms189	24	Musculoskeletal	Pharmacology	Probenecid (new angle vs ms39, rn86)
 ms190	24	Musculoskeletal	Anatomy	Spondylolisthesis
@@ -3693,14 +3693,14 @@ hm207	22	Heme & onc	Pharmacology	Chemotherapy resistance: P-glycoprotein
 hm208	22	Heme & onc	Histology	Bone marrow erythroblastic island and stem cell niche
 hm209	22	Heme & onc	Pathology	Cancer epidemiology: incidence vs mortality
 hm210	22	Heme & onc	Pharmacology	Rasburicase
-hm211	23	Heme & onc	Histology	Spleen: red vs white pulp (new angle vs hm21, hm91, cv155)
+hm211	23	Heme & onc	Pharmacology	Asparaginase
 hm212	23	Heme & onc	Pathology	Carcinogenesis multistep
 hm213	23	Heme & onc	Pharmacology	Flutamide
 hm214	23	Heme & onc	Pathology	Thalassemia minor vs iron deficiency (new angle vs hm115)
 hm215	23	Heme & onc	Pharmacology	G-CSF (new angle vs hm124)
 hm216	23	Heme & onc	Pathology	Sideroblastic anemia (new angle vs bc70)
-hm217	23	Heme & onc	Pharmacology	Low molecular weight heparin (new angle vs another phase-2 topic)
-hm218	23	Heme & onc	Pathology	Aplastic anemia (new angle vs hm24)
+hm217	23	Heme & onc	Pathology	Paroxysmal cold hemoglobinuria (Donath-Landsteiner antibody)
+hm218	23	Heme & onc	Pharmacology	Plerixafor and stem cell mobilization
 hm219	23	Heme & onc	Pharmacology	Fondaparinux (new angle vs hm102)
 hm220	24	Heme & onc	Pathology	Fanconi anemia (new angle vs hm52)
 hm221	24	Heme & onc	Pharmacology	Direct thrombin inhibitors (new angle vs cv105)
@@ -3832,7 +3832,7 @@ im127	22	Immunology	Immunology	MHC class I assembly and the TAP transporter
 im128	22	Immunology	Immunology	Macrophage activation (new angle vs another phase-2 topic)
 im129	22	Immunology	Immunology	Dendritic cells antigen presentation (new angle vs gi99)
 im130	22	Immunology	Immunology	Original antigenic sin
-im131	23	Immunology	Immunology	Somatic hypermutation (new angle vs im64)
+im131	23	Immunology	Immunology	High endothelial venules and lymphocyte homing
 im132	23	Immunology	Immunology	VDJ recombination (new angle vs bc81)
 im133	23	Immunology	Immunology	IgG subclasses (new angle vs im19)
 im134	23	Immunology	Immunology	Inflammasome (new angle vs gp159)
@@ -3974,14 +3974,14 @@ gp250	22	General principles	Pharmacology	Beta-blocker selectivity and partial ag
 gp251	22	General principles	Microbiology	Quorum sensing and bacterial conjugation
 gp252	22	General principles	Biochemistry	Cell cycle regulation: cyclins and CDKs (new angle vs another phase-2 topic)
 gp253	22	General principles	Pathology	Carcinogens: chemical and radiation (new angle vs hm104, another phase-2 topic)
-gp254	23	General principles	Pharmacology	Alpha blockers: prazosin vs phenoxybenzamine
+gp254	23	General principles	Biochemistry	N-linked glycosylation in the endoplasmic reticulum
 gp255	23	General principles	Microbiology	Fungal structure: ergosterol
-gp256	23	General principles	Biochemistry	Cytoskeleton: microtubules, actin, intermediate filaments (new angle vs im25)
-gp257	23	General principles	Pathology	Cell injury: reversible signs (new angle vs gp24, gp34, hm58)
-gp258	23	General principles	Pharmacology	Drug development phases
+gp256	23	General principles	Biochemistry	Clathrin-mediated endocytosis
+gp257	23	General principles	Biochemistry	Nucleolus and ribosome assembly
+gp258	23	General principles	Biochemistry	Messenger RNA capping and polyadenylation
 gp259	23	General principles	Microbiology	Protozoa vs helminths
-gp260	23	General principles	Biochemistry	Elastin and fibrillin (new angle vs gp126)
-gp261	23	General principles	Pathology	Necrosis types: coagulative, liquefactive, caseous (new angle vs gp5, mu1, rn10)
+gp260	23	General principles	Pathology	Carbon tetrachloride hepatotoxicity and free radical injury
+gp261	23	General principles	Pharmacology	Hydrofluoric acid burn and calcium chelation
 gp262	23	General principles	Pharmacology	Pharmacogenetics overview
 gp263	24	General principles	Microbiology	Koch postulates and molecular detection
 gp264	24	General principles	Biochemistry	DNA replication: leading and lagging strands (new angle vs sk29, im70)
@@ -4127,11 +4127,11 @@ bc162	22	Biochem & genetics	Biochemistry	PCR
 bc163	22	Biochem & genetics	Biochemistry	Blotting techniques
 bc164	22	Biochem & genetics	Biochemistry	Knock-out mice
 bc165	23	Biochem & genetics	Biochemistry	RNA interference
-bc166	23	Biochem & genetics	Biochemistry	Glycolysis regulation: PFK-1 (new angle vs another phase-2 topic)
+bc166	23	Biochem & genetics	Biochemistry	Malate-aspartate shuttle
 bc167	23	Biochem & genetics	Biochemistry	Uncouplers: 2,4-dinitrophenol (new angle vs bc37)
-bc168	23	Biochem & genetics	Biochemistry	Pentose phosphate pathway (new angle vs bc40)
-bc169	23	Biochem & genetics	Biochemistry	Pompe disease (new angle vs bc42)
-bc170	23	Biochem & genetics	Biochemistry	McArdle disease (new angle vs ms104)
+bc168	23	Biochem & genetics	Biochemistry	Essential fatty acid deficiency and desaturases
+bc169	23	Biochem & genetics	Biochemistry	Nonketotic hyperglycinemia and the glycine cleavage system
+bc170	23	Biochem & genetics	Biochemistry	Biotinidase deficiency
 bc171	24	Biochem & genetics	Biochemistry	Fructose metabolism: essential fructosuria (new angle vs another phase-2 topic)
 bc172	24	Biochem & genetics	Biochemistry	Cholesterol synthesis (new angle vs bc51)
 bc173	24	Biochem & genetics	Biochemistry	Lipoprotein lipase (new angle vs another phase-2 topic)
@@ -4350,11 +4350,11 @@ mu248	22	Multisystem	Physiology	Oxygen delivery equation: hemoglobin, saturation
 mu249	22	Multisystem	Pharmacology	Chemotherapy toxicities by organ: cardio, pulm, renal, neuro
 mu250	22	Multisystem	Microbiology	Scrub typhus: eschar
 mu251	23	Multisystem	Pathology	Hemophagocytic triggers: EBV in adolescents
-mu252	23	Multisystem	Physiology	Compensation for acid-base disorders
+mu252	23	Multisystem	Physiology	Magnesium deficiency and refractory hypocalcemia
 mu253	23	Multisystem	Pharmacology	Doxorubicin cardiotoxicity and dexrazoxane
 mu254	23	Multisystem	Microbiology	Rat-bite fever
 mu255	23	Multisystem	Pathology	Erdheim-Chester disease: BRAF V600E histiocytes
-mu256	23	Multisystem	Physiology	Body temperature regulation in fever vs hyperthermia
+mu256	23	Multisystem	Pathology	Biphasic anaphylaxis
 mu257	23	Multisystem	Pharmacology	mTOR inhibitor adverse effects
 mu258	23	Multisystem	Microbiology	Pasteurella from cat bite: cellulitis
 mu259	23	Multisystem	Pathology	Castleman disease: IL-6
@@ -4362,9 +4362,9 @@ mu260	23	Multisystem	Physiology	Stress hyperglycemia: counterregulatory hormones
 mu261	23	Multisystem	Pharmacology	Biologic TNF inhibitors: TB reactivation
 mu262	23	Multisystem	Microbiology	Capnocytophaga sepsis after dog bite in asplenic patient
 mu263	23	Multisystem	Pathology	POEMS syndrome
-mu264	23	Multisystem	Physiology	Starvation adaptation: protein sparing
+mu264	23	Multisystem	Pharmacology	Strychnine poisoning and glycine receptor blockade
 mu265	23	Multisystem	Pharmacology	Hypersensitivity to penicillin: types and cross-reactivity
-mu266	23	Multisystem	Microbiology	Listeria in pregnancy and neonates
+mu266	23	Multisystem	Microbiology	Erysipelothrix rhusiopathiae (erysipeloid in fish handlers)
 mu267	24	Multisystem	Pathology	Neuroendocrine tumor syndromes: VIPoma, glucagonoma
 mu268	24	Multisystem	Physiology	Infant fluid requirements: Holliday-Segar
 mu269	24	Multisystem	Pharmacology	Isotretinoin systemic effects
@@ -4572,9 +4572,9 @@ bs163	22	Biostatistics & epidemiology	Biostatistics	Attributable risk (new angle
 bs164	22	Biostatistics & epidemiology	Biostatistics	Channeling bias (confounding by indication)
 bs165	22	Biostatistics & epidemiology	Biostatistics	Kappa statistic and interrater agreement
 bs166	22	Biostatistics & epidemiology	Biostatistics	Stepped-wedge cluster randomized design
-bs167	23	Biostatistics & epidemiology	Biostatistics	Phases of clinical trials (new angle vs bs95)
+bs167	23	Biostatistics & epidemiology	Biostatistics	Non-inferiority trials and the non-inferiority margin
 bs168	23	Biostatistics & epidemiology	Biostatistics	Meta-analysis (new angle vs bs25)
-bs169	23	Biostatistics & epidemiology	Biostatistics	Funnel plot and publication bias (new angle vs bs26)
+bs169	23	Biostatistics & epidemiology	Biostatistics	Case-cohort study design
 bs170	23	Biostatistics & epidemiology	Biostatistics	Berkson bias (new angle vs bs27)
 bs171	23	Biostatistics & epidemiology	Biostatistics	Recall bias (new angle vs bs29)
 bs172	23	Biostatistics & epidemiology	Biostatistics	Measurement bias (new angle vs bs33)
