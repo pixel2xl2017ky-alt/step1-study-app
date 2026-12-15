@@ -1,0 +1,7 @@
+bs218	Biostatistics	Ecological fallacy and group-level inference
+mu393	Microbiology	Transfusion-related acute lung injury vs circulatory overload
+mu385	Pharmacology	Fluoroquinolone tendinopathy and tendon rupture
+mu386	Pharmacology	Topiramate adverse effects: acidosis, stones, glaucoma
+mu379	Pharmacology	Polymyxins: colistin mechanism and nephrotoxicity
+gi331	Pathology	Gallstone ileus and pneumobilia
+en287	Pathology	VIPoma: WDHA syndrome

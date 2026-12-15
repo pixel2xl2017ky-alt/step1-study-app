@@ -2719,7 +2719,7 @@ gi327	31	Gastrointestinal	Pathology	Primary biliary cholangitis (new angle vs gi
 gi328	31	Gastrointestinal	Pathology	Budd-Chiari syndrome (new angle vs gi113)
 gi329	31	Gastrointestinal	Pathology	Hepatic encephalopathy: ammonia (new angle vs gi137)
 gi330	31	Gastrointestinal	Pathology	Spontaneous bacterial peritonitis (new angle vs another phase-2 topic)
-gi331	31	Gastrointestinal	Pathology	Reye syndrome (new angle vs gi39)
+gi331	31	Gastrointestinal	Pathology	Gallstone ileus and pneumobilia
 gi332	31	Gastrointestinal	Pathology	Biliary atresia (new angle vs gi150)
 gi333	32	Gastrointestinal	Pathology	Acute cholecystitis (new angle vs gi126)
 gi334	32	Gastrointestinal	Pathology	Choledocholithiasis and ascending cholangitis (new angle vs gi130)
@@ -2886,7 +2886,7 @@ en283	31	Endocrine	Pathology	Amiodarone thyroid effects (new angle vs en20, cv15
 en284	31	Endocrine	Pathology	Secondary hyperparathyroidism (new angle vs mu16, en66)
 en285	31	Endocrine	Pathology	Osteomalacia (new angle vs ms21, gi132)
 en286	31	Endocrine	Pathology	MODY (new angle vs en28, another phase-2 topic)
-en287	31	Endocrine	Pathology	Zollinger-Ellison (new angle vs gi13, another phase-2 topic)
+en287	31	Endocrine	Pathology	VIPoma: WDHA syndrome
 en288	32	Endocrine	Pathology	Glucagonoma (new angle vs en78, another phase-2 topic)
 en289	32	Endocrine	Pathology	Short stature: growth hormone deficiency (new angle vs rp4, another phase-2 topic)
 en290	32	Endocrine	Pathology	Pituitary adenoma: prolactinoma (new angle vs en4, en45, ne78)
@@ -4477,21 +4477,21 @@ mu375	30	Multisystem	Microbiology	Antibiotic resistance mechanisms: ESBL, carbap
 mu376	30	Multisystem	Pharmacology	Drug-induced gingival hyperplasia
 mu377	30	Multisystem	Microbiology	Vancomycin-resistant Enterococcus: VanA D-Ala-D-Lac
 mu378	30	Multisystem	Pharmacology	Drug-induced photosensitivity
-mu379	31	Multisystem	Microbiology	VRE: vanA
+mu379	31	Multisystem	Pharmacology	Polymyxins: colistin mechanism and nephrotoxicity
 mu380	31	Multisystem	Pharmacology	Drug-induced osteoporosis
 mu381	31	Multisystem	Microbiology	Biofilm-forming organisms on devices
 mu382	31	Multisystem	Pharmacology	Ototoxic drugs: loop diuretics, cisplatin, aminoglycosides
 mu383	31	Multisystem	Microbiology	Hospital water-borne Legionella outbreak
 mu384	31	Multisystem	Pharmacology	Hydroxychloroquine retinal toxicity
-mu385	31	Multisystem	Microbiology	Hand hygiene and C difficile spores: soap vs alcohol
-mu386	31	Multisystem	Pharmacology	Vigabatrin visual field loss
+mu385	31	Multisystem	Pharmacology	Fluoroquinolone tendinopathy and tendon rupture
+mu386	31	Multisystem	Pharmacology	Topiramate adverse effects: acidosis, stones, glaucoma
 mu387	31	Multisystem	Microbiology	Standard, contact, droplet, airborne precautions
 mu388	31	Multisystem	Pharmacology	Corticosteroid withdrawal and stress dosing
 mu389	31	Multisystem	Microbiology	Needlestick risk: HBV vs HCV vs HIV transmission rates
 mu390	31	Multisystem	Pharmacology	Immunizations for adults with no spleen, HIV, transplant
 mu391	31	Multisystem	Microbiology	Infection in burn patients: Pseudomonas
 mu392	31	Multisystem	Pharmacology	Passive immunization: rabies, tetanus, hepatitis B immune globulin
-mu393	31	Multisystem	Microbiology	Infection after splenectomy: overwhelming post-splenectomy infection
+mu393	31	Multisystem	Microbiology	Transfusion-related acute lung injury vs circulatory overload
 mu394	31	Multisystem	Pharmacology	Hydrocarbon ingestion in toddler: aspiration pneumonitis
 mu395	32	Multisystem	Microbiology	Infection with complement C5-C9 deficiency
 mu396	32	Multisystem	Pharmacology	Lomotil (diphenoxylate-atropine) ingestion in child: delayed toxicity
@@ -4623,7 +4623,7 @@ bs214	30	Biostatistics & epidemiology	Biostatistics	Standard deviation vs standa
 bs215	30	Biostatistics & epidemiology	Biostatistics	Surveillance: passive vs active (new angle vs bs73, bs74)
 bs216	30	Biostatistics & epidemiology	Biostatistics	Health disparities measures (new angle vs bs78, another phase-2 topic)
 bs217	30	Biostatistics & epidemiology	Biostatistics	Incidence vs prevalence (new angle vs bs12, bs51, bs52)
-bs218	31	Biostatistics & epidemiology	Biostatistics	Prevalence = incidence x duration (new angle vs bs12, bs51, bs52)
+bs218	31	Biostatistics & epidemiology	Biostatistics	Ecological fallacy and group-level inference
 bs219	31	Biostatistics & epidemiology	Biostatistics	Case fatality rate (new angle vs bs51, bs53, ms95)
 bs220	31	Biostatistics & epidemiology	Biostatistics	Odds ratio calculation (new angle vs bs5, bs10, bs41)
 bs221	31	Biostatistics & epidemiology	Biostatistics	Relative risk reduction (new angle vs bs4, bs18, bs75)
