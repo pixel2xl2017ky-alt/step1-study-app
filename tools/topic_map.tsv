@@ -2095,15 +2095,15 @@ cv245	20	Cardiovascular	Anatomy	Venous drainage: coronary sinus and persistent l
 cv246	20	Cardiovascular	Physiology	Venous return curve and mean systemic filling pressure (was orthostatic response, dup cv43)
 cv247	20	Cardiovascular	Pathology	Buerger disease (thromboangiitis obliterans)
 cv248	20	Cardiovascular	Pharmacology	Atropine for bradycardia
-cv249	21	Cardiovascular	Anatomy	Coronary artery dominance and SA/AV nodal supply (new angle vs cv27)
+cv249	21	Cardiovascular	Anatomy	Anomalous origin of a coronary artery (ALCAPA, interarterial course)
 cv250	21	Cardiovascular	Physiology	Series vs parallel resistance in circulation
 cv251	21	Cardiovascular	Pathology	Varicose veins and chronic venous insufficiency
 cv252	21	Cardiovascular	Pharmacology	P2Y12 inhibitors
-cv253	21	Cardiovascular	Anatomy	Ductus arteriosus closure: prostaglandin E2 and indomethacin (new angle vs cv20)
+cv253	21	Cardiovascular	Anatomy	Aortic arch derivatives: aberrant right subclavian and dysphagia lusoria
 cv254	21	Cardiovascular	Physiology	Capillary Starling forces and edema
 cv255	21	Cardiovascular	Pathology	Superficial thrombophlebitis
 cv256	21	Cardiovascular	Pharmacology	Glycoprotein IIb/IIIa inhibitors
-cv257	21	Cardiovascular	Physiology	Natriuretic peptides: BNP physiology
+cv257	21	Cardiovascular	Physiology	Pulse pressure and arterial compliance in aging
 cv258	21	Cardiovascular	Pathology	Secondary hypertension causes
 cv259	22	Cardiovascular	Pharmacology	Thrombolytics: contraindications
 cv260	22	Cardiovascular	Physiology	Murmur maneuvers: handgrip, squatting, Valsalva
@@ -2283,12 +2283,12 @@ rs189	20	Respiratory	Physiology	Spirometry: FEV1/FVC (new angle vs rs102)
 rs190	20	Respiratory	Pathology	Empyema
 rs191	21	Respiratory	Pharmacology	Nicotine replacement
 rs192	21	Respiratory	Microbiology	Aspergillus fumigatus
-rs193	21	Respiratory	Anatomy	Right vs left main bronchus aspiration (new angle vs rs86)
+rs193	21	Respiratory	Anatomy	Costodiaphragmatic recess and the chest tube safe triangle
 rs194	21	Respiratory	Physiology	Oxygen content calculation (new angle vs rs5)
 rs195	21	Respiratory	Pathology	Chylothorax
 rs196	21	Respiratory	Pharmacology	Anticoagulation in PE
 rs197	21	Respiratory	Microbiology	Pneumocystis jirovecii
-rs198	21	Respiratory	Anatomy	Superior laryngeal nerve injury in thyroidectomy (new angle vs ms62)
+rs198	21	Respiratory	Anatomy	Lung fissures and lobar surface anatomy on auscultation
 rs199	21	Respiratory	Physiology	Bohr effect (new angle vs rs52)
 rs200	22	Respiratory	Pathology	Hemothorax
 rs201	22	Respiratory	Pharmacology	Thrombolysis in massive PE
@@ -2450,11 +2450,11 @@ rn181	20	Renal	Pharmacology	Urinary citrate mechanism in calcium stone preventio
 rn182	20	Renal	Anatomy	Posterior urethral valves (new angle vs rn79, rp126)
 rn183	21	Renal	Physiology	GFR measurement: inulin vs creatinine (new angle vs bs33)
 rn184	21	Renal	Pathology	Malignant nephrosclerosis
-rn185	21	Renal	Pharmacology	Potassium-sparing diuretics (new angle vs cv1)
+rn185	21	Renal	Pharmacology	Spironolactone vs eplerenone: antiandrogen effects
 rn186	21	Renal	Anatomy	Renal agenesis (new angle vs rn87, rp97)
 rn187	21	Renal	Physiology	Renal handling of glucose: transport maximum (new angle vs rn115)
 rn188	21	Renal	Pathology	Renal infarction
-rn189	21	Renal	Pharmacology	Vasopressin antagonists (new angle vs another phase-2 topic)
+rn189	21	Renal	Pharmacology	Lithium-induced nephrogenic diabetes insipidus and amiloride
 rn190	22	Renal	Physiology	Renal handling of urea (new angle vs rn89)
 rn191	22	Renal	Pathology	Chronic kidney disease stages
 rn192	22	Renal	Pharmacology	Sodium bicarbonate (new angle vs another phase-2 topic)
@@ -2621,10 +2621,10 @@ gi229	21	Gastrointestinal	Physiology	Gastrin levels with PPI
 gi230	21	Gastrointestinal	Pathology	Colonic polyps: adenomatous vs hyperplastic
 gi231	21	Gastrointestinal	Pharmacology	Budesonide in Crohn disease
 gi232	21	Gastrointestinal	Microbiology	Listeria gastroenteritis
-gi233	21	Gastrointestinal	Anatomy	Inguinal canal: direct vs indirect hernia (new angle vs gi56)
+gi233	21	Gastrointestinal	Anatomy	Gastrosplenic and splenorenal ligaments in splenic injury
 gi234	21	Gastrointestinal	Physiology	Cholecystokinin: gallbladder and pancreas (new angle vs gi3)
 gi235	21	Gastrointestinal	Pathology	Familial adenomatous polyposis
-gi236	21	Gastrointestinal	Pharmacology	Misoprostol (new angle vs gi62)
+gi236	21	Gastrointestinal	Pharmacology	Lubiprostone and linaclotide for constipation
 gi237	22	Gastrointestinal	Microbiology	Campylobacter: Guillain-Barre (new angle vs ne8)
 gi238	22	Gastrointestinal	Anatomy	Hesselbach triangle (new angle vs gi46)
 gi239	22	Gastrointestinal	Physiology	Somatostatin inhibitory actions (new angle vs en84)
@@ -2796,15 +2796,15 @@ en193	20	Endocrine	Histology	Anterior pituitary cell types: acidophils and basop
 en194	20	Endocrine	Physiology	Glucagon actions
 en195	20	Endocrine	Pathology	Ionized vs total calcium: alkalosis, albumin binding and tetany (was Chvostek/Trousseau, dup en63)
 en196	20	Endocrine	Pharmacology	Meglitinides
-en197	21	Endocrine	Anatomy	Recurrent laryngeal nerve during thyroidectomy (new angle vs en64, new, another phase-2 topic)
-en198	21	Endocrine	Physiology	GLUT4 vs GLUT2
+en197	21	Endocrine	Anatomy	Thyroid anatomy: pyramidal lobe and thyroid ima artery
+en198	21	Endocrine	Physiology	Insulin degradation: renal clearance and hypoglycemia in kidney disease
 en199	21	Endocrine	Pathology	Congenital adrenal hyperplasia: 21-hydroxylase
 en200	21	Endocrine	Pharmacology	Alpha-glucosidase inhibitors
-en201	21	Endocrine	Physiology	Vitamin D activation
-en202	21	Endocrine	Pathology	17-alpha-hydroxylase deficiency
+en201	21	Endocrine	Physiology	Leptin and energy balance
+en202	21	Endocrine	Pathology	Adrenal incidentaloma evaluation
 en203	21	Endocrine	Pharmacology	Denosumab
 en204	21	Endocrine	Physiology	Calcium-sensing receptor
-en205	21	Endocrine	Pathology	Secondary hyperaldosteronism
+en205	21	Endocrine	Pathology	Mineralocorticoid escape in primary aldosteronism
 en206	22	Endocrine	Pharmacology	Testosterone replacement
 en207	22	Endocrine	Physiology	ADH regulation and actions
 en208	22	Endocrine	Pathology	Adrenocortical carcinoma
@@ -2961,14 +2961,14 @@ rp195	20	Reproductive	Physiology	Sexual response cycle (new angle vs rp63)
 rp196	20	Reproductive	Pathology	Brenner tumor
 rp197	20	Reproductive	Pharmacology	Emergency contraception: weight and enzyme inducers, copper IUD (new angle vs rp80, rp143)
 rp198	20	Reproductive	Microbiology	Candida vaginitis (new angle vs rp61)
-rp199	21	Reproductive	Anatomy	Pudendal nerve block landmarks (new angle vs rp47)
-rp200	21	Reproductive	Histology	Corpus luteum (new angle vs rp3, rp34)
+rp199	21	Reproductive	Anatomy	Rectouterine pouch and the vaginal fornix
+rp200	21	Reproductive	Histology	Decidualization: endometrial stroma vs glands
 rp201	21	Reproductive	Physiology	Maternal physiologic changes: cardiovascular (new angle vs another phase-2 topic)
 rp202	21	Reproductive	Pathology	Spontaneous abortion
 rp203	21	Reproductive	Pharmacology	Clomiphene (new angle vs rp44)
 rp204	21	Reproductive	Microbiology	Chancroid (new angle vs rp77)
 rp205	21	Reproductive	Anatomy	Varicocele: left gonadal vein (new angle vs rn47)
-rp206	21	Reproductive	Histology	Sertoli cells (new angle vs rp29, rp96)
+rp206	21	Reproductive	Histology	Seminal vesicle histology and fructose
 rp207	22	Reproductive	Physiology	Fetal growth and gestational age (new angle vs en99)
 rp208	22	Reproductive	Pathology	Gestational hypertension
 rp209	22	Reproductive	Pharmacology	Tocolytics (new angle vs rp123)
@@ -3132,12 +3132,12 @@ ne210	20	Neurology	Pharmacology	Intravenous anesthetics
 ne211	20	Neurology	Anatomy	Spinal accessory nerve injury
 ne212	20	Neurology	Physiology	Cervical spondylotic myelopathy: segmental LMN with UMN signs below (new angle vs ne12)
 ne213	21	Neurology	Pathology	Botulism neurologic
-ne214	21	Neurology	Pharmacology	Neuromuscular blockers: depolarizing vs nondepolarizing
+ne214	21	Neurology	Pharmacology	Dexmedetomidine: alpha-2A agonist sedation
 ne215	21	Neurology	Anatomy	Visual pathway lesions
 ne216	21	Neurology	Physiology	Accommodation reflex (new angle vs gi76)
 ne217	21	Neurology	Pathology	Bell palsy
 ne218	21	Neurology	Pharmacology	Dantrolene
-ne219	21	Neurology	Anatomy	Horner syndrome localization
+ne219	21	Neurology	Anatomy	Hypoglossal canal and tongue deviation
 ne220	21	Neurology	Physiology	Temperature regulation hypothalamus (new angle vs another phase-2 topic)
 ne221	21	Neurology	Pathology	Neurocutaneous syndromes
 ne222	22	Neurology	Pharmacology	Opioid analgesics
@@ -3289,10 +3289,10 @@ ps129	20	Psychiatry	Pathology	Malingering
 ps130	20	Psychiatry	Behavioral science	Classical conditioning (new angle vs ps65, another phase-2 topic)
 ps131	21	Psychiatry	Pharmacology	Esketamine (new angle vs ps78)
 ps132	21	Psychiatry	Pathology	ARFID
-ps133	21	Psychiatry	Pharmacology	Neuroleptic malignant syndrome (new angle vs ps4)
+ps133	21	Psychiatry	Pharmacology	Lithium toxicity and monitoring
 ps134	21	Psychiatry	Pathology	Insomnia disorder
 ps135	21	Psychiatry	Pharmacology	Buspirone (new angle vs ps70)
-ps136	21	Psychiatry	Pathology	Nightmare disorder
+ps136	21	Psychiatry	Pathology	Delayed sleep phase in adolescents
 ps137	22	Psychiatry	Pharmacology	Stimulants for ADHD (new angle vs ps49)
 ps138	22	Psychiatry	Pathology	Personality disorders cluster A
 ps139	22	Psychiatry	Pharmacology	Naltrexone (new angle vs ps62)
@@ -3545,10 +3545,10 @@ sk116	20	Skin	Microbiology	Erysipelas (new angle vs sk17)
 sk117	20	Skin	Pharmacology	Finasteride hair
 sk118	20	Skin	Histology	Melanocytes (new angle vs sk14, sk42)
 sk119	21	Skin	Pathology	Sweet syndrome
-sk120	21	Skin	Microbiology	Necrotizing fasciitis (new angle vs ms55)
+sk120	21	Skin	Microbiology	Erythrasma: Corynebacterium minutissimum
 sk121	21	Skin	Pharmacology	Sunscreens
 sk122	21	Skin	Pathology	Leser-Trelat sign
-sk123	21	Skin	Microbiology	Staphylococcal scalded skin (new angle vs sk13)
+sk123	21	Skin	Microbiology	Hot tub folliculitis: Pseudomonas aeruginosa
 sk124	21	Skin	Pharmacology	Imiquimod
 sk125	22	Skin	Pathology	Granuloma annulare
 sk126	22	Skin	Microbiology	Tinea corporis (new angle vs sk21)
@@ -3681,8 +3681,8 @@ hm195	21	Heme & onc	Pharmacology	Vinca alkaloids
 hm196	21	Heme & onc	Histology	Megakaryocytes (new angle vs hm65)
 hm197	21	Heme & onc	Pathology	Hyperhomocysteinemia thrombosis
 hm198	21	Heme & onc	Pharmacology	Cetuximab
-hm199	21	Heme & onc	Histology	Ringed sideroblasts (new angle vs bc70, hm117)
-hm200	21	Heme & onc	Pathology	Infectious mononucleosis atypical lymphocytes
+hm199	21	Heme & onc	Histology	Bone marrow myeloid-to-erythroid ratio in hemolysis
+hm200	21	Heme & onc	Pathology	Dohle bodies and toxic granulation in sepsis
 hm201	21	Heme & onc	Pharmacology	Cell-cycle specific chemotherapy
 hm202	21	Heme & onc	Histology	Schistocytes (new angle vs hm8, hm9, hm33)
 hm203	22	Heme & onc	Pathology	Hypersplenism
@@ -3826,7 +3826,7 @@ im121	21	Immunology	Immunology	Spleen immunology
 im122	21	Immunology	Immunology	Thymus involution
 im123	21	Immunology	Immunology	Aging immune system
 im124	21	Immunology	Immunology	Pregnancy immunology
-im125	21	Immunology	Immunology	Immunologic memory: memory T and B cells
+im125	21	Immunology	Immunology	Germinal center dark and light zones
 im126	22	Immunology	Immunology	Immune privilege sites
 im127	22	Immunology	Immunology	Regulatory T cells: FOXP3 (new angle vs im18)
 im128	22	Immunology	Immunology	Macrophage activation (new angle vs another phase-2 topic)
@@ -3962,8 +3962,8 @@ gp238	21	General principles	Pharmacology	Autonomic receptors: M1, M2, M3
 gp239	21	General principles	Microbiology	Pigment-producing bacteria
 gp240	21	General principles	Biochemistry	Microarrays and karyotyping
 gp241	21	General principles	Pathology	Neoplasia: benign vs malignant features (new angle vs rp24, another phase-2 topic)
-gp242	21	General principles	Pharmacology	Alpha-1 vs alpha-2 receptors
-gp243	21	General principles	Microbiology	Viral structure: enveloped vs naked
+gp242	21	General principles	Pharmacology	Phenoxybenzamine vs phentolamine and epinephrine reversal
+gp243	21	General principles	Microbiology	Obligate anaerobes and oxygen tolerance
 gp244	21	General principles	Biochemistry	Mitochondrial vs nuclear protein import
 gp245	22	General principles	Pathology	Oncogenes vs tumor suppressors (new angle vs bc81, hm101)
 gp246	22	General principles	Pharmacology	Dopamine receptor subtypes
@@ -4117,7 +4117,7 @@ bc152	21	Biochem & genetics	Genetics	22q11 (new angle vs im3, im69)
 bc153	21	Biochem & genetics	Biochemistry	mRNA processing errors: splice site mutations
 bc154	21	Biochem & genetics	Genetics	Huntington (new angle vs bc8, et128)
 bc155	21	Biochem & genetics	Biochemistry	tRNA charging
-bc156	21	Biochem & genetics	Genetics	Incomplete penetrance (new angle vs bc17, hm25)
+bc156	21	Biochem & genetics	Genetics	Founder effect and population carrier screening
 bc157	21	Biochem & genetics	Biochemistry	Ribosomes
 bc158	21	Biochem & genetics	Genetics	Mosaicism (new angle vs bc38, another phase-2 topic)
 bc159	22	Biochem & genetics	Biochemistry	Antibiotics targeting ribosomes
@@ -4318,13 +4318,13 @@ mu216	20	Multisystem	Microbiology	EBV-associated malignancies
 mu217	20	Multisystem	Pathology	Superior vena cava syndrome
 mu218	20	Multisystem	Physiology	Hypophosphatemia effects: weakness, hemolysis
 mu219	21	Multisystem	Biochemistry	Purine salvage: Lesch-Nyhan
-mu220	21	Multisystem	Immunology	IPEX syndrome: FOXP3
-mu221	21	Multisystem	Anatomy	Holoprosencephaly and sonic hedgehog
+mu220	21	Multisystem	Immunology	Immune reconstitution inflammatory syndrome
+mu221	21	Multisystem	Anatomy	Caudal regression and sirenomelia in diabetic pregnancy
 mu222	21	Multisystem	Pharmacology	Stevens-Johnson syndrome triggers
 mu223	21	Multisystem	Microbiology	Rabies exposure and postexposure prophylaxis
 mu224	21	Multisystem	Pathology	Hypercoagulability of malignancy (Trousseau)
 mu225	21	Multisystem	Physiology	Thermoregulation: heat loss mechanisms
-mu226	21	Multisystem	Biochemistry	Calcium homeostasis integrated: PTH, vitamin D, calcitonin
+mu226	21	Multisystem	Biochemistry	Vitamin K cycle: epoxide reductase, osteocalcin, newborn prophylaxis
 mu227	21	Multisystem	Immunology	Autoimmune polyglandular syndrome type 1: AIRE
 mu228	21	Multisystem	Anatomy	Limb development: zone of polarizing activity, apical ectodermal ridge
 mu229	21	Multisystem	Pharmacology	Steroid long-term adverse effects across systems
@@ -4559,13 +4559,13 @@ bs150	20	Biostatistics & epidemiology	Biostatistics	External validity
 bs151	20	Biostatistics & epidemiology	Biostatistics	Internal validity
 bs152	20	Biostatistics & epidemiology	Biostatistics	N-of-1 trial design (was run-in period, dup bs147)
 bs153	20	Biostatistics & epidemiology	Biostatistics	Adherence measures
-bs154	21	Biostatistics & epidemiology	Biostatistics	Pragmatic vs explanatory trials
+bs154	21	Biostatistics & epidemiology	Biostatistics	Interim analysis and stopping rules
 bs155	21	Biostatistics & epidemiology	Biostatistics	Control charts
-bs156	21	Biostatistics & epidemiology	Biostatistics	Screening program evaluation
-bs157	21	Biostatistics & epidemiology	Biostatistics	Positive predictive value and prevalence (new angle vs bs3)
-bs158	21	Biostatistics & epidemiology	Biostatistics	Negative predictive value and prevalence (new angle vs bs3)
-bs159	21	Biostatistics & epidemiology	Biostatistics	Serial vs parallel testing (new angle vs bs47)
-bs160	21	Biostatistics & epidemiology	Biostatistics	Precision vs accuracy (new angle vs bs48)
+bs156	21	Biostatistics & epidemiology	Biostatistics	Verification (workup) bias in test accuracy studies
+bs157	21	Biostatistics & epidemiology	Biostatistics	Mendelian randomization
+bs158	21	Biostatistics & epidemiology	Biostatistics	E-value and unmeasured confounding
+bs159	21	Biostatistics & epidemiology	Biostatistics	Minimal clinically important difference
+bs160	21	Biostatistics & epidemiology	Biostatistics	Number needed to screen
 bs161	22	Biostatistics & epidemiology	Biostatistics	Validity types (new angle vs bs50)
 bs162	22	Biostatistics & epidemiology	Biostatistics	Age adjustment (new angle vs ps33)
 bs163	22	Biostatistics & epidemiology	Biostatistics	Attributable risk (new angle vs bs13)
@@ -4708,9 +4708,9 @@ et205	20	Ethics & communication	Ethics	Students performing procedures: disclosur
 et206	20	Ethics & communication	Ethics	Supervision and student role
 et207	20	Ethics & communication	Ethics	Unprofessional behavior of attending
 et208	20	Ethics & communication	Ethics	Duty hours violation
-et209	21	Ethics & communication	Ethics	Fatigued resident
-et210	21	Ethics & communication	Ethics	Physician suicide risk
-et211	21	Ethics & communication	Ethics	Impaired physician programs
+et209	21	Ethics & communication	Ethics	Requests for a clinician of a specific gender or background
+et210	21	Ethics & communication	Ethics	Medical student mistreatment and reporting
+et211	21	Ethics & communication	Ethics	Ghostwriting and authorship in publication
 et212	21	Ethics & communication	Ethics	Advertising and professionalism
 et213	21	Ethics & communication	Ethics	Electronic health record copy-forward errors
 et214	21	Ethics & communication	Ethics	Incidental findings in genetic testing
