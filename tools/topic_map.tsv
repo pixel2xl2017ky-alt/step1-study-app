@@ -2148,7 +2148,7 @@ cv298	26	Cardiovascular	Pharmacology	Digoxin mechanism and indications (new angl
 cv299	26	Cardiovascular	Physiology	Collateral circulation
 cv300	26	Cardiovascular	Pathology	Hypercalcemia and hypocalcemia ECG
 cv301	26	Cardiovascular	Pharmacology	Ezetimibe and PCSK9 inhibitors (new angle vs cv79)
-cv302	26	Cardiovascular	Physiology	Capillary hydrostatic pressure in heart failure
+cv302	26	Cardiovascular	Pathology	Sinus of Valsalva aneurysm rupture
 cv303	26	Cardiovascular	Pathology	Sick sinus syndrome
 cv304	26	Cardiovascular	Pharmacology	Omega-3 fatty acids (new angle vs bc47)
 cv305	26	Cardiovascular	Physiology	Ejection fraction and stroke volume calculation (new angle vs cv32)
@@ -2331,7 +2331,7 @@ rs237	26	Respiratory	Physiology	Respiratory acidosis compensation (new angle vs 
 rs238	26	Respiratory	Pathology	Eosinophilic pneumonia
 rs239	26	Respiratory	Pharmacology	Smoking cessation drugs: varenicline (new angle vs ps27, another phase-2 topic)
 rs240	26	Respiratory	Microbiology	Streptococcus pneumoniae (new angle vs rs21)
-rs241	26	Respiratory	Pathology	Lymphangioleiomyomatosis
+rs241	26	Respiratory	Pathology	Pulmonary arteriovenous malformation in hereditary hemorrhagic telangiectasia
 rs242	26	Respiratory	Pharmacology	Bupropion for smoking cessation (new angle vs ps27, another phase-2 topic)
 rs243	26	Respiratory	Microbiology	Klebsiella pneumoniae (new angle vs rs26)
 rs244	27	Respiratory	Pathology	Laryngomalacia
@@ -2664,12 +2664,12 @@ gi272	25	Gastrointestinal	Pathology	Tracheoesophageal fistula
 gi273	25	Gastrointestinal	Pathology	Upper GI bleeding causes
 gi274	25	Gastrointestinal	Pathology	Lower GI bleeding causes
 gi275	25	Gastrointestinal	Pathology	Menetrier disease
-gi276	26	Gastrointestinal	Pathology	Dumping syndrome after gastrectomy
-gi277	26	Gastrointestinal	Pathology	Hemochromatosis liver
+gi276	26	Gastrointestinal	Physiology	Bile acid malabsorption after ileal resection
+gi277	26	Gastrointestinal	Pathology	Hepatic adenoma and oral contraceptive use
 gi278	26	Gastrointestinal	Pathology	Nonalcoholic steatohepatitis progression
 gi279	26	Gastrointestinal	Pathology	Congestive hepatopathy: nutmeg liver
 gi280	26	Gastrointestinal	Pathology	Hepatic abscess: pyogenic vs amebic
-gi281	26	Gastrointestinal	Pathology	Peptic stricture
+gi281	26	Gastrointestinal	Anatomy	Zenker diverticulum
 gi282	26	Gastrointestinal	Pathology	Barrett esophagus dysplasia management
 gi283	26	Gastrointestinal	Pathology	Esophageal webs and rings: Schatzki
 gi284	26	Gastrointestinal	Pathology	Achalasia secondary to Chagas
@@ -3181,7 +3181,7 @@ ne259	26	Neurology	Anatomy	Brain vesicles derivatives
 ne260	26	Neurology	Pathology	Spinal epidural abscess
 ne261	26	Neurology	Anatomy	Chiari malformations
 ne262	26	Neurology	Pathology	Neonatal intraventricular hemorrhage
-ne263	26	Neurology	Anatomy	Dandy-Walker malformation
+ne263	26	Neurology	Anatomy	Tethered cord syndrome
 ne264	26	Neurology	Pathology	Cerebral palsy
 ne265	26	Neurology	Anatomy	Inner ear anatomy: cochlea and vestibule
 ne266	27	Neurology	Pathology	Shaken baby syndrome
@@ -3720,7 +3720,7 @@ hm234	25	Heme & onc	Pathology	Polycythemia vera: JAK2 (new angle vs hm63)
 hm235	25	Heme & onc	Pharmacology	Anthracyclines (new angle vs hm113)
 hm236	25	Heme & onc	Pathology	Essential thrombocythemia
 hm237	26	Heme & onc	Pharmacology	Bleomycin (new angle vs hm116)
-hm238	26	Heme & onc	Pathology	Essential thrombocythemia (new angle vs hm65)
+hm238	26	Heme & onc	Pathology	Castleman disease
 hm239	26	Heme & onc	Pharmacology	Etoposide (new angle vs hm56)
 hm240	26	Heme & onc	Pathology	Primary myelofibrosis (new angle vs hm67)
 hm241	26	Heme & onc	Pharmacology	Trastuzumab (new angle vs rp13)
@@ -4005,7 +4005,7 @@ gp281	26	General principles	Pharmacology	Cephalosporin generations
 gp282	26	General principles	Microbiology	Endotoxin effects (new angle vs gp14)
 gp283	26	General principles	Biochemistry	Translation: initiation, elongation, termination (new angle vs ms35, bc53, bc59)
 gp284	26	General principles	Pharmacology	Clindamycin and C difficile
-gp285	26	General principles	Microbiology	Superantigens (new angle vs im56)
+gp285	26	General principles	Microbiology	Bacterial spores and sterilization
 gp286	26	General principles	Pharmacology	Sulfonamides and trimethoprim: folate pathway
 gp287	26	General principles	Microbiology	Conjugation and F plasmid (new angle vs gp9)
 gp288	26	General principles	Pharmacology	Metronidazole uses
@@ -4397,20 +4397,20 @@ mu295	25	Multisystem	Pharmacology	Ricin exposure: ribosome inactivation
 mu296	25	Multisystem	Genetics	Tuberous sclerosis complex
 mu297	25	Multisystem	Pathology	Hemorrhagic shock in pelvic fracture
 mu298	25	Multisystem	Biochemistry	Propionic acidemia
-mu299	26	Multisystem	Microbiology	Brucellosis: chronic relapsing fever from unpasteurized dairy
-mu300	26	Multisystem	Pathology	Trauma triad and damage control
+mu299	26	Multisystem	Microbiology	Q fever and Coxiella burnetii
+mu300	26	Multisystem	Pathology	Citrate toxicity during massive transfusion
 mu301	26	Multisystem	Pharmacology	Barium ingestion: hypokalemia
-mu302	26	Multisystem	Microbiology	Actinomyces: sulfur granules, sinus tracts
-mu303	26	Multisystem	Pathology	Ischemia-reperfusion injury: free radicals, calcium
-mu304	26	Multisystem	Pharmacology	Hydrofluoric acid burn: hypocalcemia, calcium gluconate
+mu302	26	Multisystem	Microbiology	Cat-scratch disease and Bartonella henselae
+mu303	26	Multisystem	Pharmacology	Malignant hyperthermia and dantrolene
+mu304	26	Multisystem	Pathology	Caustic alkali ingestion
 mu305	26	Multisystem	Microbiology	Histoplasmosis vs blastomycosis vs coccidioidomycosis microscopy
 mu306	26	Multisystem	Pathology	Hypoxic-ischemic injury: watershed areas across organs
-mu307	26	Multisystem	Pharmacology	Caustic alkali ingestion: liquefactive necrosis
+mu307	26	Multisystem	Pharmacology	Extracorporeal removal of dialyzable poisons
 mu308	26	Multisystem	Microbiology	Pneumocystis prophylaxis thresholds
-mu309	26	Multisystem	Pathology	Stress ulcer in critical illness: Curling, Cushing
+mu309	26	Multisystem	Pathology	Abdominal compartment syndrome
 mu310	26	Multisystem	Pharmacology	Button battery ingestion in a child
-mu311	26	Multisystem	Microbiology	Cryptococcus: India ink and capsule antigen
-mu312	26	Multisystem	Pathology	Disseminated intravascular coagulation in acute promyelocytic leukemia
+mu311	26	Multisystem	Microbiology	Mucormycosis in diabetic ketoacidosis
+mu312	26	Multisystem	Pathology	Tumor lysis syndrome
 mu313	26	Multisystem	Pharmacology	Iron supplement poisoning stages in child
 mu314	26	Multisystem	Microbiology	Talaromyces marneffei in Southeast Asia
 mu315	27	Multisystem	Pathology	Thrombotic microangiopathy: TTP vs HUS
@@ -4593,7 +4593,7 @@ bs184	25	Biostatistics & epidemiology	Biostatistics	Simpson paradox
 bs185	25	Biostatistics & epidemiology	Biostatistics	Interim analysis and stopping rules
 bs186	26	Biostatistics & epidemiology	Biostatistics	Herd immunity (new angle vs bs57)
 bs187	26	Biostatistics & epidemiology	Biostatistics	Outbreak investigation steps (new angle vs bs102)
-bs188	26	Biostatistics & epidemiology	Biostatistics	Epidemic curve: point source (new angle vs bs56)
+bs188	26	Biostatistics & epidemiology	Biostatistics	Immortal time bias in cohort studies
 bs189	26	Biostatistics & epidemiology	Biostatistics	Notifiable diseases (new angle vs bs76)
 bs190	26	Biostatistics & epidemiology	Biostatistics	Vaccine efficacy calculation (new angle vs bs75)
 bs191	26	Biostatistics & epidemiology	Biostatistics	Disability-adjusted life years (new angle vs im53)
@@ -4756,10 +4756,10 @@ et253	25	Ethics & communication	Ethics	Pressure ulcer prevention
 et254	25	Ethics & communication	Ethics	Catheter-associated UTI prevention
 et255	26	Ethics & communication	Ethics	Ventilator-associated pneumonia bundles
 et256	26	Ethics & communication	Ethics	Readmission reduction
-et257	26	Ethics & communication	Ethics	Substituted judgment vs best interest standard (new angle vs et42)
+et257	26	Ethics & communication	Ethics	Conscientious objection and duty to refer
 et258	26	Ethics & communication	Ethics	Withdrawing vs withholding life-sustaining treatment (new angle vs et14)
-et259	26	Ethics & communication	Ethics	Palliative sedation (new angle vs et54)
-et260	26	Ethics & communication	Ethics	Double effect principle with opioids (new angle vs et6)
+et259	26	Ethics & communication	Ethics	Hospice eligibility and prognosis communication
+et260	26	Ethics & communication	Ethics	Moral distress and the impaired colleague
 et261	26	Ethics & communication	Ethics	Brain death and organ donation conversation (new angle vs et50)
 et262	26	Ethics & communication	Ethics	Organ donation after cardiac death (new angle vs et50)
 et263	26	Ethics & communication	Ethics	Therapeutic privilege (new angle vs et23)

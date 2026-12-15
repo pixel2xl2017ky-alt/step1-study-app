@@ -1,0 +1,22 @@
+cv302	Pathology	Sinus of Valsalva aneurysm rupture
+gi276	Physiology	Bile acid malabsorption after ileal resection
+gi277	Pathology	Hepatic adenoma and oral contraceptive use
+gi281	Anatomy	Zenker diverticulum
+mu299	Microbiology	Q fever and Coxiella burnetii
+mu300	Pathology	Citrate toxicity during massive transfusion
+mu302	Microbiology	Cat-scratch disease and Bartonella henselae
+mu303	Pharmacology	Malignant hyperthermia and dantrolene
+mu304	Pathology	Caustic alkali ingestion
+mu309	Pathology	Abdominal compartment syndrome
+mu311	Microbiology	Mucormycosis in diabetic ketoacidosis
+mu312	Pathology	Tumor lysis syndrome
+bs188	Biostatistics	Herd immunity threshold and vaccination coverage
+et257	Ethics	Conscientious objection and duty to refer
+et259	Ethics	Hospice eligibility and prognosis communication
+et260	Ethics	Moral distress and the impaired colleague
+ne263	Anatomy	Tethered cord syndrome
+rs241	Pathology	Pulmonary arteriovenous malformation in hereditary hemorrhagic telangiectasia
+hm238	Pathology	Castleman disease
+gp285	Microbiology	Bacterial spores and sterilization
+mu307	Pharmacology	Extracorporeal removal of dialyzable poisons
+bs188	Biostatistics	Immortal time bias in cohort studies
